@@ -1,0 +1,40 @@
+name: Generate H5P catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.h5p'
+      - 'scripts/generate_h5p_catalog.py'
+      - '.github/workflows/h5p-catalog.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: h5p-catalog-main
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Extract and validate H5P metadata
+        run: |
+          python3 scripts/generate_h5p_catalog.py
+          python3 -m json.tool h5p-examples.json > /dev/null
+      - name: Commit catalog
+        run: |
+          git add -- h5p-examples.json
+          if git diff --cached --quiet; then
+            echo "Catalog is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update H5P metadata catalog"
+          git push origin HEAD:main
