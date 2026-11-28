@@ -1,14 +1,37 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "270d293c407c9c1903b82aeeca9128cac28bbd47",
+  "sourceCommit": "7e26f0bd0c8abe5a6b8b3b656595be000d07414b",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 19,
+  "total": 68,
   "descriptionLanguage": "pt-BR",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências.",
   "items": [
+    {
+      "filename": "20mph-logic-model-interactive-book-demo-25",
+      "folder": "20mph-logic-model-interactive-book-demo-25",
+      "title": "20mph Course presentation test",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Modelo lógico de políticas de limite de velocidade de 20 mph, com contexto histórico, legislação, atores políticos, evidências, fiscalização, educação, mudanças comportamentais e resultados no trânsito. Navegação entre tópicos por elementos clicáveis.",
+      "topics": [
+        "Mobilidade",
+        "Segurança viária",
+        "Políticas públicas"
+      ],
+      "structure": {
+        "slides": 51
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
     {
       "filename": "3391-2-33",
       "folder": "3391-2-33",
@@ -28,6 +51,51 @@
       },
       "embeddedLibraries": [],
       "status": "incomplete"
+    },
+    {
+      "filename": "895-10-46",
+      "folder": "895-10-46",
+      "title": "895_10",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Visita guiada à unidade de avaliação obstétrica do Royal Infirmary of Edinburgh, acompanhando Hannah e Chris. Apresenta equipe, histórico de James Young Simpson, pressão arterial, cardiotocografia e ultrassonografia.",
+      "topics": [
+        "Obstetrícia",
+        "Assistência pré-natal",
+        "Hospital"
+      ],
+      "structure": {
+        "slides": 10
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "895-3-48",
+      "folder": "895-3-48",
+      "title": "895_3",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Seis pontos explicam alterações e sintomas da gravidez, incluindo falta de ar, dificuldades para dormir, dores nas costas, secreção mamária, estrias, contrações de Braxton Hicks, dores inguinais e edema.",
+      "topics": [
+        "Gestação",
+        "Obstetrícia",
+        "Sintomas"
+      ],
+      "structure": {
+        "hotspots": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
     },
     {
       "filename": "946-13-visual-pathways-27",
@@ -53,6 +121,97 @@
       "status": "catalogued"
     },
     {
+      "filename": "agamotto-example-46",
+      "folder": "agamotto-example-46",
+      "title": "Agamotto - example",
+      "mainLibrary": "H5P.Agamotto",
+      "type": "Sequência comparativa de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Cinco imagens sequenciais de material sobre pesquisa de dados e direitos das crianças, com diálogo entre professor, pesquisador e alunos e indicação de materiais complementares.",
+      "topics": [
+        "Pesquisa de dados",
+        "Direitos das crianças",
+        "Privacidade"
+      ],
+      "structure": {
+        "items": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "aspiring-protocol-training-assessment-v2-58",
+      "folder": "aspiring-protocol-training-assessment-v2-58",
+      "title": "Aspiring - Protocol training assessment v2",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Avaliação de treinamento de investigadores do estudo ASPIRING, com dez questões sobre hemorragia intracerebral, estudo RESTART, critérios de elegibilidade, randomização e tratamento antitrombótico. Exige 100% segundo a introdução.",
+      "topics": [
+        "Pesquisa clínica",
+        "AVC hemorrágico",
+        "Protocolo de estudo"
+      ],
+      "structure": {
+        "questions": 10
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.MultiChoice 1.16",
+        "H5P.TrueFalse 1.8"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "assemble-the-permease-subunits-to-create-a-circle-in-the-middle-6",
+      "folder": "assemble-the-permease-subunits-to-create-a-circle-in-the-middle-6",
+      "title": "Assemble the permease subunits to create a space in the middle",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Montagem de subunidades de uma permease por arraste de cinco imagens para cinco regiões, formando um espaço central.",
+      "topics": [
+        "Bioquímica",
+        "Proteínas de membrana",
+        "Permease"
+      ],
+      "structure": {
+        "elements": 5,
+        "dropZones": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "biochemistry-programme-2-6",
+      "folder": "biochemistry-programme-2-6",
+      "title": "Biochemistry Programme",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Mapa curricular de bioquímica com seis pontos sobre projeto de pesquisa, tutoriais, exame integrado, técnicas bioquímicas, biologia estrutural e disciplinas eletivas, incluindo créditos e semestres.",
+      "topics": [
+        "Bioquímica",
+        "Currículo",
+        "Pesquisa acadêmica"
+      ],
+      "structure": {
+        "hotspots": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
       "filename": "branching-example-11",
       "folder": "branching-example-11",
       "title": "Branching Example",
@@ -73,6 +232,52 @@
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1",
         "H5P.BranchingQuestion 1.0"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "building-content-in-h5p-1",
+      "folder": "building-content-in-h5p-1",
+      "title": "Building content in H5P",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Identificação de um animal em imagem, com quatro opções: girafa, alpaca, marmota e elefante. A resposta configurada é alpaca.",
+      "topics": [
+        "Animais",
+        "Identificação visual"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "cal-3-how-do-i-obtain-a-single-odds-value-19",
+      "folder": "cal-3-how-do-i-obtain-a-single-odds-value-19",
+      "title": "CAL 3: How do I obtain a single odds value?",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Quatro slides sobre cálculo de odds a partir de uma tabela de contingência, comparando complicações pós-operatórias em pacientes submetidos a reparo aberto ou endovascular.",
+      "topics": [
+        "Bioestatística",
+        "Odds",
+        "Cirurgia",
+        "Tabela de contingência"
+      ],
+      "structure": {
+        "slides": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
     },
@@ -104,6 +309,170 @@
       "status": "catalogued"
     },
     {
+      "filename": "calculating-measures-of-central-tendency-in-hospital-costs-for-open-repair-of-aaas-11",
+      "folder": "calculating-measures-of-central-tendency-in-hospital-costs-for-open-repair-of-aaas-11",
+      "title": "Calculating measures of central tendency: in-hospital costs for open repair of AAAs",
+      "mainLibrary": "H5P.DragText",
+      "type": "Arrastar palavras",
+      "language": "en",
+      "license": "U",
+      "description": "Associação por arraste de cinco medidas estatísticas (mínimo, mediana, média, máximo e moda) a valores de custos hospitalares de reparo aberto de aneurismas da aorta abdominal.",
+      "topics": [
+        "Estatística",
+        "Custos hospitalares",
+        "Medidas descritivas"
+      ],
+      "structure": {
+        "blanks": 5
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "calculating-medetomidine-dose-for-a-rabbit-step-1-37",
+      "folder": "calculating-medetomidine-dose-for-a-rabbit-step-1-37",
+      "title": "Calculating medetomidine dose for a rabbit - step 1",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Questão didática de cálculo de dose de medetomidina para um coelho a partir de peso e taxa de dose, com cinco alternativas e feedback.",
+      "topics": [
+        "Medicina veterinária",
+        "Farmacologia",
+        "Cálculo de dose"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 5
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "case-01-non-contrast-ct-head-5",
+      "folder": "case-01-non-contrast-ct-head-5",
+      "title": "Case 01: Non contrast CT head",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Caso de interpretação de tomografia de crânio sem contraste. Inclui questão de múltiplas respostas com nove opções sobre sinais de AVC e slide de feedback com quatro imagens de tomografia e regiões destacadas.",
+      "topics": [
+        "Radiologia",
+        "Tomografia",
+        "AVC isquêmico"
+      ],
+      "structure": {
+        "slides": 2,
+        "questions": 1,
+        "alternatives": 9
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.14",
+        "H5P.Shape 1.0",
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "clinical-practice-v2-5",
+      "folder": "clinical-practice-v2-5",
+      "title": "Clinical practice V2",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Dezoito pontos sobre ética e contexto da prática clínica, incluindo lugar, pessoas, princípios, precedentes, cultura institucional, relação terapêutica, formulação de caso, intervenção, acompanhamento e encerramento.",
+      "topics": [
+        "Ética clínica",
+        "Relação terapêutica",
+        "Diversidade cultural"
+      ],
+      "structure": {
+        "hotspots": 18
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "cognition-and-insight-15",
+      "folder": "cognition-and-insight-15",
+      "title": "Cognition and Insight",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Módulo de 22 slides sobre exame do estado mental, cognição e insight, orientação, memória, rastreio cognitivo, delirium, testes 4AT e MoCA. Combina textos, tabelas, perguntas, cartões, vídeo interativo e resumo.",
+      "topics": [
+        "Psiquiatria",
+        "Cognição",
+        "Exame do estado mental"
+      ],
+      "structure": {
+        "slides": 22
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.0",
+        "H5P.Table 1.1",
+        "H5P.MultiChoice 1.10",
+        "H5P.Dialogcards 1.6",
+        "H5P.InteractiveVideo 1.17",
+        "H5P.Text 1.1",
+        "H5P.Summary 1.8"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "collage-example-45",
+      "folder": "collage-example-45",
+      "title": "Collage - example",
+      "mainLibrary": "H5P.Collage",
+      "type": "Colagem de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Colagem de três imagens sobre introdução e boas práticas de ordenha manual e preparação para ordenha, em layout de duas imagens mais uma.",
+      "topics": [
+        "Pecuária",
+        "Ordenha",
+        "Produção de leite"
+      ],
+      "structure": {
+        "images": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "column-with-images-and-quiz-7",
+      "folder": "column-with-images-and-quiz-7",
+      "title": "007 - Column with images and t/f quiz",
+      "mainLibrary": "H5P.Column",
+      "type": "Coluna de conteúdos",
+      "language": "en",
+      "license": "U",
+      "description": "Quatro blocos sobre Willowbank Wildlife Reserve: foto de cervo, questão de verdadeiro ou falso sobre localização na Austrália, colagem e texto informando que a reserva fica na Nova Zelândia.",
+      "topics": [
+        "Animais",
+        "Nova Zelândia",
+        "Reserva natural"
+      ],
+      "structure": {
+        "blocks": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.0",
+        "H5P.TrueFalse 1.1",
+        "H5P.Collage 0.3",
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
       "filename": "confidence-interval-21",
       "folder": "confidence-interval-21",
       "title": "Confidence interval",
@@ -122,6 +491,95 @@
       },
       "embeddedLibraries": [
         "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "dialog-cards-9",
+      "folder": "dialog-cards-9",
+      "title": "009 - Dialog cards -Animals",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de estudo",
+      "language": "en",
+      "license": "U",
+      "description": "Três cartões ilustrados para reconhecer animais e raças: ganso Sebastopol, ave pukeko e cabra Arapawa. A resposta aparece ao virar o cartão.",
+      "topics": [
+        "Animais",
+        "Raças",
+        "Vocabulário"
+      ],
+      "structure": {
+        "cards": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "diy-film-school-storyboard-26",
+      "folder": "diy-film-school-storyboard-26",
+      "title": "DIY Film School - Storyboard",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Seis slides documentam uma oficina de produção de vídeo: divisão de papéis, storyboard, jornalismo móvel, equipamentos, roteiro, fantoche e recursos de papel para comunicação visual.",
+      "topics": [
+        "Audiovisual",
+        "Storyboard",
+        "Produção de vídeo"
+      ],
+      "structure": {
+        "slides": 6
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "double-printing-6",
+      "folder": "double-printing-6",
+      "title": "Double Printing",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Três pontos com instruções de formatação de tese para impressão frente e verso: quebra de seção em página ímpar, margens espelhadas e cabeçalhos e rodapés diferentes em páginas pares e ímpares.",
+      "topics": [
+        "Editoração",
+        "Microsoft Word",
+        "Formatação acadêmica"
+      ],
+      "structure": {
+        "hotspots": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "drag-and-drop-test-14",
+      "folder": "drag-and-drop-test-14",
+      "title": "Drag and drop - test",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Classificação de componentes de um modelo lógico para limites de 20 mph em três categorias: fatores proximais, atividades e resultados intermediários de atitudes e comportamento. Há 12 elementos, incluindo um título fixo.",
+      "topics": [
+        "Mobilidade",
+        "Segurança viária",
+        "Políticas públicas"
+      ],
+      "structure": {
+        "elements": 12,
+        "draggables": 11,
+        "dropZones": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
     },
@@ -166,6 +624,97 @@
       "structure": {
         "draggables": 8,
         "dropZones": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "example-image-hotspots-insulin-aims-2-7",
+      "folder": "example-image-hotspots-insulin-aims-2-7",
+      "title": "Example: Image hotspots: Alcohol coma mechanisms",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Quatro pontos com diagramas sobre mecanismos de coma associado ao álcool: efeito direto no cérebro, interação com outras drogas, lesões e efeitos metabólicos indiretos.",
+      "topics": [
+        "Medicina",
+        "Álcool",
+        "Coma",
+        "Metabolismo"
+      ],
+      "structure": {
+        "hotspots": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "example-image-hotspots-insulin-aims-6",
+      "folder": "example-image-hotspots-insulin-aims-6",
+      "title": "Example: Image slider: Insulin aims",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Quatro imagens apresentam objetivos do tratamento do diabetes: restaurar o metabolismo, prevenir ou retardar complicações e educar pessoas sobre a condição.",
+      "topics": [
+        "Diabetes",
+        "Educação em saúde",
+        "Metabolismo"
+      ],
+      "structure": {
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "example-quiz-question-set-genital-ulceration-8",
+      "folder": "example-quiz-question-set-genital-ulceration-8",
+      "title": "Example: Quiz (Question Set): Genital ulceration",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Duas questões de verdadeiro ou falso sobre investigação de úlcera genital, abordando histórico e características da lesão e contato recente com cães ou gatos. Possui feedback e percentual de aprovação configurado em 50%.",
+      "topics": [
+        "Medicina",
+        "Úlcera genital",
+        "Anamnese"
+      ],
+      "structure": {
+        "questions": 2,
+        "passPercentage": 50
+      },
+      "embeddedLibraries": [
+        "H5P.TrueFalse 1.6"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "faq-rgp-assessment-26",
+      "folder": "faq-rgp-assessment-26",
+      "title": "FAQ RGP Assessment",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Sanfona de conteúdos",
+      "language": "en",
+      "license": "U",
+      "description": "Duas perguntas frequentes sobre avaliação de propostas de pesquisa: possibilidade de experimentos além de abordagens bioquímicas e uso de propostas anteriores fornecidas por orientadores.",
+      "topics": [
+        "Pesquisa científica",
+        "Avaliação acadêmica",
+        "Proposta de pesquisa"
+      ],
+      "structure": {
+        "panels": 2
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
@@ -218,6 +767,50 @@
       "status": "catalogued"
     },
     {
+      "filename": "ica-week-1-activity-1-4-33",
+      "folder": "ica-week-1-activity-1-4-33",
+      "title": "ICA Week 1 : Activity 1.4",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Questão de identificação do conceito de arbitragem internacional entre quatro opções, distinguindo-a de mediação, conciliação e determinação por especialista.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Resolução de conflitos"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 4
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "ica-week-2-activity-2-concepts-a-2",
+      "folder": "ica-week-2-activity-2-concepts-a-2",
+      "title": "ICA Week 2 : Activity 2 : Concepts : A",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Questão de associação conceitual sobre regras de arbitragem da UNCITRAL, com 14 alternativas envolvendo datas, regras processuais, arbitragem ad hoc e institucional e instrumentos jurídicos relacionados.",
+      "topics": [
+        "Direito",
+        "UNCITRAL",
+        "Arbitragem"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
       "filename": "ica-week-7-activity-2-a-44",
       "folder": "ica-week-7-activity-2-a-44",
       "title": "ICA Week 7 : Activity 2 : A",
@@ -236,6 +829,29 @@
         "questions": 1
       },
       "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "image-choice-30",
+      "folder": "image-choice-30",
+      "title": "Image Choice",
+      "mainLibrary": "H5P.MultiMediaChoice",
+      "type": "Escolha de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Questão de seleção de animais encontrados na floresta entre onze imagens, incluindo tigre, papagaio, lobo, elefante, peixe, esquilo, golfinho, cervo, vaca, gato doméstico e coala.",
+      "topics": [
+        "Animais",
+        "Habitat",
+        "Florestas"
+      ],
+      "structure": {
+        "questions": 1,
+        "options": 11
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
       "status": "catalogued"
     },
     {
@@ -308,6 +924,126 @@
       "status": "catalogued"
     },
     {
+      "filename": "interactive-video-example-3-48",
+      "folder": "interactive-video-example-3-48",
+      "title": "Interactive video - example",
+      "mainLibrary": "H5P.InteractiveVideo",
+      "type": "Vídeo interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Demonstração com vídeo externo do YouTube, quatro hotspots temporizados de navegação para páginas, tela de envio e componente de resumo. O tema do vídeo não é identificado nos textos dos JSONs.",
+      "topics": [
+        "Vídeo interativo",
+        "Navegação",
+        "Demonstração H5P"
+      ],
+      "structure": {
+        "videoSources": 1,
+        "interactions": 4,
+        "endScreens": 1,
+        "summaryGroups": 1
+      },
+      "embeddedLibraries": [
+        "H5P.IVHotspot 1.2",
+        "H5P.Summary 1.10"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "is-this-normal-3-11",
+      "folder": "is-this-normal-3-11",
+      "title": "Is this normal? (3)",
+      "mainLibrary": "H5P.GuessTheAnswer",
+      "type": "Adivinhar a resposta",
+      "language": "en",
+      "license": "U",
+      "description": "Vídeo de camundongos sem pelos para avaliar se seu comportamento é normal. A solução revela que estão saudáveis e dormindo, exemplificando dificuldades de avaliação de bem-estar em animais inativos.",
+      "topics": [
+        "Bem-estar animal",
+        "Comportamento",
+        "Camundongos"
+      ],
+      "structure": {
+        "questions": 1,
+        "videoSources": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Video 1.5"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "lab-book-variation-31",
+      "folder": "lab-book-variation-31",
+      "title": "Lab book variation",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Classificação de 22 práticas de registro em caderno de laboratório em áreas de condutas recomendadas ou inadequadas, incluindo rastreabilidade, dados brutos, correções, erros, datas e condições experimentais.",
+      "topics": [
+        "Laboratório",
+        "Integridade científica",
+        "Documentação"
+      ],
+      "structure": {
+        "elements": 22,
+        "dropZones": 30
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "learning-types-16",
+      "folder": "learning-types-16",
+      "title": "Learning types",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Seis pontos explicam tipos de aprendizagem: aquisição, investigação, discussão, prática, produção e colaboração, com exemplos de atividades e recursos educacionais.",
+      "topics": [
+        "Pedagogia",
+        "Design instrucional",
+        "Aprendizagem"
+      ],
+      "structure": {
+        "hotspots": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "management-of-tone-spasticity-after-stroke-clip-2-interactive-video-12",
+      "folder": "management-of-tone-spasticity-after-stroke-clip-2-interactive-video-12",
+      "title": "Management of Tone & Spasticity After Stroke - Muscle position and stretch - Interactive video",
+      "mainLibrary": "H5P.InteractiveVideo",
+      "type": "Vídeo interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Vídeo externo sobre posicionamento e alongamento muscular no manejo de tônus e espasticidade após AVC. Não há interações configuradas e o grupo de resumo não contém afirmações.",
+      "topics": [
+        "Fisioterapia",
+        "AVC",
+        "Espasticidade",
+        "Reabilitação"
+      ],
+      "structure": {
+        "videoSources": 1,
+        "interactions": 0,
+        "summaryGroups": 1,
+        "summaryStatements": 0
+      },
+      "embeddedLibraries": [
+        "H5P.Summary 1.7"
+      ],
+      "status": "incomplete"
+    },
+    {
       "filename": "mark-the-words-17",
       "folder": "mark-the-words-17",
       "title": "017 - Mark the words",
@@ -346,6 +1082,74 @@
       },
       "embeddedLibraries": [],
       "status": "incomplete"
+    },
+    {
+      "filename": "nasa-space-rockets-39",
+      "folder": "nasa-space-rockets-39",
+      "title": "NASA space rockets",
+      "mainLibrary": "H5P.ImageSequencing",
+      "type": "Ordenação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Ordenação cronológica de oito imagens de lançamentos e missões espaciais: Explorer I, Freedom 7, X-15 nº 2, Gemini VI, Apollo 13, Apollo 17, Viking I e STS-85.",
+      "topics": [
+        "Astronáutica",
+        "NASA",
+        "História espacial"
+      ],
+      "structure": {
+        "images": 8
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "negative-interference-and-non-reciprocality-2-8",
+      "folder": "negative-interference-and-non-reciprocality-2-8",
+      "title": "Negative interference and non-reciprocality",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Vinte e dois slides sobre interferência negativa e não reciprocidade na recombinação genética, com diagramas de DNA, crossing-over, heterodúplex, genótipos e questões de múltipla escolha.",
+      "topics": [
+        "Genética",
+        "Recombinação",
+        "DNA"
+      ],
+      "structure": {
+        "slides": 22
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.MultiChoice 1.14"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "online-case-discussion-1-the-early-years-23",
+      "folder": "online-case-discussion-1-the-early-years-23",
+      "title": "Case Discussion 1: \"The Early Years\": preparation",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Preparação de discussão clínica em psiquiatria infantil, acompanhando Aisha desde a gestação até os sete anos, com vídeos, perguntas reflexivas sobre desenvolvimento, contexto familiar, encaminhamentos, consentimento e TDAH.",
+      "topics": [
+        "Psiquiatria infantil",
+        "Desenvolvimento",
+        "Saúde mental",
+        "TDAH"
+      ],
+      "structure": {
+        "slides": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.0",
+        "H5P.AdvancedText 1.1",
+        "H5P.Video 1.3"
+      ],
+      "status": "catalogued"
     },
     {
       "filename": "permanence-of-co2-storage-26",
@@ -391,6 +1195,215 @@
       "status": "catalogued"
     },
     {
+      "filename": "refinement-7",
+      "folder": "refinement-7",
+      "title": "Refinement",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de estudo",
+      "language": "en",
+      "license": "U",
+      "description": "Três cartões sobre refinamento de procedimentos em pesquisa animal: evitar procedimentos desnecessários, aliviar dor e sofrimento e avaliar sinais de desconforto em roedores.",
+      "topics": [
+        "Bem-estar animal",
+        "Pesquisa",
+        "Princípio dos 3Rs"
+      ],
+      "structure": {
+        "cards": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "revision-of-the-male-cycle-25",
+      "folder": "revision-of-the-male-cycle-25",
+      "title": "946-02 Revision of the male cycle",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Nove pontos sobre o eixo hormonal reprodutivo masculino, com hipotálamo, hipófise, GnRH, FSH, LH, testículos, células de Sertoli e Leydig e produção de espermatozoides.",
+      "topics": [
+        "Endocrinologia",
+        "Reprodução masculina",
+        "Fisiologia"
+      ],
+      "structure": {
+        "hotspots": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "schedule-1-procedures-for-prenatal-rodents-13",
+      "folder": "schedule-1-procedures-for-prenatal-rodents-13",
+      "title": "Schedule 1 Procedures for Prenatal Rodents",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de estudo",
+      "language": "en",
+      "license": "U",
+      "description": "Três cartões de treinamento sobre métodos de eutanásia de roedores pré-natais no contexto de procedimentos Schedule 1, com imagens e explicações reveláveis.",
+      "topics": [
+        "Bem-estar animal",
+        "Eutanásia",
+        "Pesquisa animal"
+      ],
+      "structure": {
+        "cards": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "single-choice-set-19",
+      "folder": "single-choice-set-19",
+      "title": "019 - Single choice set",
+      "mainLibrary": "H5P.SingleChoiceSet",
+      "type": "Conjunto de escolha única",
+      "language": "en",
+      "license": "U",
+      "description": "Três questões sobre técnicas de pintura: preparação de tela, uso de goma-laca na pintura a óleo e seleção de pincéis para aquarela.",
+      "topics": [
+        "Artes",
+        "Pintura",
+        "Materiais artísticos"
+      ],
+      "structure": {
+        "questions": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "space-rockets-marc-32",
+      "folder": "space-rockets-marc-32",
+      "title": "Space Rockets - Marc",
+      "mainLibrary": "H5P.ImageSequencing",
+      "type": "Ordenação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de ordenação de quatro imagens, identificado pelo título como relacionado a foguetes espaciais. Os textos alternativos são genéricos (image 1 a image 4), sem identificação das missões ou critério específico além da sequência correta.",
+      "topics": [
+        "Astronáutica",
+        "Ordenação visual"
+      ],
+      "structure": {
+        "images": 4
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "stereotyping-patients-36",
+      "folder": "stereotyping-patients-36",
+      "title": "Stereotyping patients",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Sanfona de conteúdos",
+      "language": "en",
+      "license": "U",
+      "description": "Três painéis definem objetivos epistêmicos, custos éticos e custos epistêmicos no contexto de estereótipos sobre pacientes, justiça e qualidade do diagnóstico.",
+      "topics": [
+        "Ética médica",
+        "Estereótipos",
+        "Epistemologia"
+      ],
+      "structure": {
+        "panels": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "summary-20",
+      "folder": "summary-20",
+      "title": "020 - Summary",
+      "mainLibrary": "H5P.Summary",
+      "type": "Resumo interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Dois grupos de afirmações para selecionar a correta sobre a localização de Kirkwall em Orkney e a presença histórica dos vikings na região.",
+      "topics": [
+        "Geografia",
+        "Escócia",
+        "História viking"
+      ],
+      "structure": {
+        "groups": 2,
+        "statements": 5
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "supercytes-memory-game-35",
+      "folder": "supercytes-memory-game-35",
+      "title": "‘Supercytes Memory Game - Myles",
+      "mainLibrary": "H5P.MemoryGame",
+      "type": "Jogo da memória",
+      "language": "en",
+      "license": "U",
+      "description": "Jogo da memória com oito cartões de personagens ilustrados, incluindo representações de células imunológicas e descrições informais das figuras.",
+      "topics": [
+        "Imunologia",
+        "Células",
+        "Memória visual"
+      ],
+      "structure": {
+        "cards": 8
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "test-1",
+      "folder": "test-1",
+      "title": "Test",
+      "mainLibrary": "H5P.BranchingScenario",
+      "type": "Cenário ramificado",
+      "language": "en",
+      "license": "U",
+      "description": "Cenário de teste com uma apresentação inicial de um slide sem elementos e pergunta baseada na expressão Enney Meany Miny Moh, quatro escolhas com feedback e uma tela final.",
+      "topics": [
+        "Demonstração H5P",
+        "Ramificação"
+      ],
+      "structure": {
+        "nodes": 2,
+        "alternatives": 4,
+        "endScreens": 1
+      },
+      "embeddedLibraries": [
+        "H5P.CoursePresentation 1.25",
+        "H5P.BranchingQuestion 1.0"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "filename": "test-image-juxtaposition-hospital-dave-6",
+      "folder": "test-image-juxtaposition-hospital-dave-6",
+      "title": "Test image juxtaposition: Hospital Dave",
+      "mainLibrary": "H5P.ImageJuxtaposition",
+      "type": "Comparação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Comparação de duas imagens de atendimento hospitalar: avaliação por equipe de AVC em unidade especializada e atendimento em unidade de admissão clínica geral. Controle deslizante vertical.",
+      "topics": [
+        "Assistência hospitalar",
+        "AVC",
+        "Comparação visual"
+      ],
+      "structure": {
+        "images": 2
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
       "filename": "test-what-this-arithmetic-quiz-can-do-14",
       "folder": "test-what-this-arithmetic-quiz-can-do-14",
       "title": "Test what this Arithmetic quiz can do",
@@ -409,6 +1422,55 @@
         "useFractions": false
       },
       "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "three-curves-test-34",
+      "folder": "three-curves-test-34",
+      "title": "Three curves - test",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Nove slides com curvas e navegação interativa para comparar efeitos da média populacional (0, -2, 3) e do erro padrão da média (1, 1/2, 2) na forma e posição das distribuições.",
+      "topics": [
+        "Estatística",
+        "Média populacional",
+        "Erro padrão"
+      ],
+      "structure": {
+        "slides": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.Image 1.1",
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "what-is-a-laboratory-rodent-4",
+      "folder": "what-is-a-laboratory-rodent-4",
+      "title": "What is a Laboratory Rodent?",
+      "mainLibrary": "H5P.Column",
+      "type": "Coluna de conteúdos",
+      "language": "en",
+      "license": "U",
+      "description": "Introdução aos roedores de laboratório, espécies e origem dos camundongos, seguida de imagem interativa com quatro pontos sobre visão, olfato, audição/vocalização e vibrissas. O texto de olfato repete o conteúdo de audição.",
+      "topics": [
+        "Animais de laboratório",
+        "Roedores",
+        "Fisiologia sensorial"
+      ],
+      "structure": {
+        "blocks": 2,
+        "hotspots": 4
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Text 1.1",
+        "H5P.ImageHotspots 1.8"
+      ],
       "status": "catalogued"
     },
     {
@@ -434,6 +1496,53 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued"
+    },
+    {
+      "filename": "would-you-anaesthetise-this-mouse-4",
+      "folder": "would-you-anaesthetise-this-mouse-4",
+      "title": "Would you anaesthetise this mouse?",
+      "mainLibrary": "H5P.GuessTheAnswer",
+      "type": "Adivinhar a resposta",
+      "language": "en",
+      "license": "U",
+      "description": "Caso de avaliação pré-anestésica de camundongo C57BL/6J-Min, com fotografia de patas pálidas e solução sobre suspeita de anemia associada a adenomas intestinais e adequação ao procedimento.",
+      "topics": [
+        "Medicina veterinária",
+        "Anemia",
+        "Bem-estar animal"
+      ],
+      "structure": {
+        "questions": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "would-you-anaesthetise-this-mouse-6",
+      "folder": "would-you-anaesthetise-this-mouse-6",
+      "title": "Would you anaesthetise this mouse?",
+      "mainLibrary": "H5P.GuessTheAnswer",
+      "type": "Adivinhar a resposta",
+      "language": "en",
+      "license": "U",
+      "description": "Caso de avaliação pré-anestésica de camundongo C57BL/6J-Min, com fotografia de patas pálidas e solução sobre suspeita de anemia associada a adenomas intestinais e adequação ao procedimento. O content.json é idêntico ao da pasta would-you-anaesthetise-this-mouse-4.",
+      "topics": [
+        "Medicina veterinária",
+        "Anemia",
+        "Bem-estar animal"
+      ],
+      "structure": {
+        "questions": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "duplicateContentOf": "would-you-anaesthetise-this-mouse-4"
     }
   ]
 }
