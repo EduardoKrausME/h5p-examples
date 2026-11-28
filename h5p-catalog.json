@@ -1,0 +1,439 @@
+{
+  "repository": "EduardoKrausME/h5p-examples",
+  "sourceCommit": "270d293c407c9c1903b82aeeca9128cac28bbd47",
+  "sourceFiles": [
+    "h5p.json",
+    "content/content.json"
+  ],
+  "total": 19,
+  "descriptionLanguage": "pt-BR",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências.",
+  "items": [
+    {
+      "filename": "3391-2-33",
+      "folder": "3391-2-33",
+      "title": "3391.2 Image hotspot",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Gráfico de densidade de probabilidade das distribuições t de Student e comparação com a distribuição normal. Há um ponto interativo central, mas sem conteúdo explicativo associado.",
+      "topics": [
+        "Estatística",
+        "Distribuição t de Student",
+        "Distribuição normal"
+      ],
+      "structure": {
+        "hotspots": 1
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete"
+    },
+    {
+      "filename": "946-13-visual-pathways-27",
+      "folder": "946-13-visual-pathways-27",
+      "title": "946-13 Visual pathways",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Diagrama das vias visuais com um ponto que abre uma imagem sobre o cruzamento de fibras no quiasma óptico e questiona o efeito de um tumor hipofisário nos campos visuais.",
+      "topics": [
+        "Anatomia",
+        "Neurociência",
+        "Quiasma óptico",
+        "Campos visuais"
+      ],
+      "structure": {
+        "hotspots": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "branching-example-11",
+      "folder": "branching-example-11",
+      "title": "Branching Example",
+      "mainLibrary": "H5P.BranchingScenario",
+      "type": "Cenário ramificado",
+      "language": "en",
+      "license": "U",
+      "description": "Demonstração de escolha de cor favorita entre verde, vermelho e amarelo, com feedback específico por alternativa e pergunta sobre o motivo da escolha. Sem pontuação.",
+      "topics": [
+        "Cores",
+        "Tomada de decisão",
+        "Ramificação"
+      ],
+      "structure": {
+        "nodes": 3,
+        "alternatives": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.BranchingQuestion 1.0"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "cal1469-18-course-presentation-19",
+      "folder": "cal1469-18-course-presentation-19",
+      "title": "CAL1469-18 Course presentation",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Caso clínico sobre suspeita de sífilis em paciente com úlcera genital. Inclui pergunta de múltipla escolha com quatro alternativas, feedback individual e um segundo slide com explicações gerais e navegação de retorno.",
+      "topics": [
+        "Medicina",
+        "Sífilis",
+        "Diagnóstico diferencial",
+        "Úlcera genital"
+      ],
+      "structure": {
+        "slides": 2,
+        "questions": 1,
+        "alternatives": 4
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.14",
+        "H5P.Shape 1.0",
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "confidence-interval-21",
+      "folder": "confidence-interval-21",
+      "title": "Confidence interval",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Gráfico de intervalo de confiança de 95% com dois pontos que explicam a interpretação dos valores 13 e 15 em relação ao intervalo e à rejeição da hipótese nula.",
+      "topics": [
+        "Estatística",
+        "Intervalo de confiança",
+        "Teste de hipóteses"
+      ],
+      "structure": {
+        "hotspots": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "europe-map-strategyccus-32",
+      "folder": "europe-map-strategyccus-32",
+      "title": "Europe Map - strategyccus",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Mapa interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Mapa da Europa com oito pontos e links para regiões: bacia de Paris, vale do Ródano, bacia do Ebro, bacia Lusitânica, norte da Croácia, região de Galati, Macedônia Ocidental e Alta Silésia.",
+      "topics": [
+        "Geografia",
+        "Europa",
+        "CCUS",
+        "Regiões"
+      ],
+      "structure": {
+        "hotspots": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "example-001-simple-matching-game-1",
+      "folder": "example-001-simple-matching-game-1",
+      "title": "Example 001 - Simple matching game",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Associação de oito nomes de frutas e hortaliças às suas descrições: cebola, kiwi, pepino, laranja, banana, morango, pimentão e cereja ácida. Usa imagem de fundo e oito zonas de destino.",
+      "topics": [
+        "Alimentação",
+        "Frutas",
+        "Hortaliças",
+        "Vocabulário em inglês"
+      ],
+      "structure": {
+        "draggables": 8,
+        "dropZones": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "germinal-author-1",
+      "folder": "germinal-author-1",
+      "title": "Germinal - author",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Pergunta sobre a autoria do romance Germinal, com três alternativas: Émile Zola, Guy de Maupassant e Honoré de Balzac. O gabarito configurado é Émile Zola.",
+      "topics": [
+        "Literatura francesa",
+        "Germinal",
+        "Émile Zola"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "human-anatomy-joe-33",
+      "folder": "human-anatomy-joe-33",
+      "title": "Human Anatomy - Joe",
+      "mainLibrary": "H5P.ImageJuxtaposition",
+      "type": "Comparação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Comparação deslizante de duas ilustrações anatômicas: sistema esquelético (caixa torácica e trato gastrointestinal, conforme texto alternativo) e sistema muscular do torso.",
+      "topics": [
+        "Anatomia humana",
+        "Esqueleto",
+        "Musculatura"
+      ],
+      "structure": {
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "ica-week-7-activity-2-a-44",
+      "folder": "ica-week-7-activity-2-a-44",
+      "title": "ICA Week 7 : Activity 2 : A",
+      "mainLibrary": "H5P.TrueFalse",
+      "type": "Verdadeiro ou falso",
+      "language": "en",
+      "license": "U",
+      "description": "Questão jurídica sobre ordens judiciais antiprocesso (anti-suit injunctions) e sua disponibilidade nas tradições common law e civil law. A resposta configurada é verdadeira, com feedback explicativo.",
+      "topics": [
+        "Direito",
+        "Common law",
+        "Civil law",
+        "Anti-suit injunctions"
+      ],
+      "structure": {
+        "questions": 1
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "image-hotspots-38",
+      "folder": "image-hotspots-38",
+      "title": "Image Hotspots",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem com quatro pontos sobre morangos, mirtilos, framboesas e amoras. Combina vídeos e textos sobre frutas, nutrientes e alegados benefícios à saúde.",
+      "topics": [
+        "Alimentação",
+        "Frutas vermelhas",
+        "Nutrição"
+      ],
+      "structure": {
+        "hotspots": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Video 1.6",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "image-sequencing-example-planets-quiz-1",
+      "folder": "image-sequencing-example-planets-quiz-1",
+      "title": "Image sequencing example - 'Planets Quiz'",
+      "mainLibrary": "H5P.ImageSequencing",
+      "type": "Ordenação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Ordenação dos oito planetas do Sistema Solar por tamanho, do menor ao maior: Mercúrio, Marte, Vênus, Terra, Netuno, Urano, Saturno e Júpiter.",
+      "topics": [
+        "Astronomia",
+        "Sistema Solar",
+        "Planetas"
+      ],
+      "structure": {
+        "images": 8
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "in-80-days-around-the-world-40",
+      "folder": "in-80-days-around-the-world-40",
+      "title": "In 80 days around the world",
+      "mainLibrary": "H5P.StoryMap",
+      "type": "Mapa narrativo",
+      "language": "en",
+      "license": "U",
+      "description": "Mapa com 24 pontos que narram a viagem fictícia de Phileas Fogg e Passepartout em A Volta ao Mundo em 80 Dias, de Londres a Londres, passando pela Europa, Ásia e América do Norte. Combina textos datados, imagens, áudio e vídeo.",
+      "topics": [
+        "Literatura",
+        "Júlio Verne",
+        "Geografia",
+        "Viagens"
+      ],
+      "structure": {
+        "waypoints": 24
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Video 1.6",
+        "H5P.Image 1.1",
+        "H5P.Audio 1.5"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "mark-the-words-17",
+      "folder": "mark-the-words-17",
+      "title": "017 - Mark the words",
+      "mainLibrary": "H5P.MarkTheWords",
+      "type": "Marcar palavras",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de identificação de frutas em uma frase em inglês sobre café da manhã. As palavras marcadas como corretas são mango, raspberries e raisin.",
+      "topics": [
+        "Inglês",
+        "Vocabulário",
+        "Alimentação"
+      ],
+      "structure": {
+        "correctWords": 3
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "match-the-stuff-26",
+      "folder": "match-the-stuff-26",
+      "title": "Match the stuff!",
+      "mainLibrary": "H5P.ImagePair",
+      "type": "Associação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de associação de imagens da esquerda com correspondentes da direita. Contém seis cartões com imagens e textos alternativos, incluindo Liz Truss, Thatcher, burro, lixeira em chamas, Titanic e Earthly Delights, mas não há imagens de correspondência explícitas nos cartões.",
+      "topics": [
+        "Associação visual",
+        "Cultura geral"
+      ],
+      "structure": {
+        "cards": 6,
+        "explicitMatchImages": 0
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete"
+    },
+    {
+      "filename": "permanence-of-co2-storage-26",
+      "folder": "permanence-of-co2-storage-26",
+      "title": "Permanence of CO2 Storage",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Atividade sobre permanência do armazenamento de CO2, com imagem de fundo e configurações de pontuação. O objeto question.task está vazio, sem elementos arrastáveis ou zonas de destino; não é possível detalhar o conteúdo da imagem apenas pelos JSONs.",
+      "topics": [
+        "Meio ambiente",
+        "CO2",
+        "Armazenamento de carbono"
+      ],
+      "structure": {
+        "draggables": 0,
+        "dropZones": 0
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete"
+    },
+    {
+      "filename": "photograph-51-15",
+      "folder": "photograph-51-15",
+      "title": "Photograph 51",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Fotografia de difração de raios X do DNA com seis pontos sobre eixo helicoidal, distância entre bases, passo da hélice B-DNA, ângulo de inclinação, linhas de camada e relações geométricas do padrão de difração. O ponto do eixo helicoidal não contém texto explicativo.",
+      "topics": [
+        "Biologia molecular",
+        "DNA",
+        "Difração de raios X"
+      ],
+      "structure": {
+        "hotspots": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued"
+    },
+    {
+      "filename": "test-what-this-arithmetic-quiz-can-do-14",
+      "folder": "test-what-this-arithmetic-quiz-can-do-14",
+      "title": "Test what this Arithmetic quiz can do",
+      "mainLibrary": "H5P.ArithmeticQuiz",
+      "type": "Questionário de aritmética",
+      "language": "en",
+      "license": "U",
+      "description": "Questionário de multiplicação com até 20 questões geradas pelo próprio H5P, sem frações, com pontuação e tempo de resolução.",
+      "topics": [
+        "Matemática",
+        "Aritmética",
+        "Multiplicação"
+      ],
+      "structure": {
+        "maxQuestions": 20,
+        "useFractions": false
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued"
+    },
+    {
+      "filename": "would-you-anaesthetise-this-animal-2",
+      "folder": "would-you-anaesthetise-this-animal-2",
+      "title": "Would you anaesthetise this animal?",
+      "mainLibrary": "H5P.GuessTheAnswer",
+      "type": "Adivinhar a resposta",
+      "language": "en",
+      "license": "U",
+      "description": "Caso de bem-estar animal em pesquisa: foto de rato com lesão cutânea, pergunta sobre sua inclusão em um estudo que prevê anestesia e resposta revelável que explica por que o animal não é adequado ao procedimento naquele estado e recomenda avaliação veterinária.",
+      "topics": [
+        "Medicina veterinária",
+        "Bem-estar animal",
+        "Anestesia",
+        "Pesquisa"
+      ],
+      "structure": {
+        "questions": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued"
+    }
+  ]
+}
