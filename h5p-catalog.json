@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 633,
+  "total": 635,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -25770,69 +25770,7 @@
     },
     {
       "filename": "meet-the-professional-services-team-19",
-      "folder": "meet-the-professional-services-team-19",
-      "title": "Meet the professional services team",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "H5P.BranchingScenario",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.BranchingScenario: Meet the professional services team. . Conteúdo original extraído: The Professional Services staff XXXXX. | Professional Services staff | The Director of Porfessional Services (DoPS) for New College is Julie Robertson. More text here.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.0.type.params.text",
-          "text": "The Professional Services staff XXXXX."
-        },
-        {
-          "path": "branchingScenario.content.0.type.metadata.title",
-          "text": "Professional Services staff"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.text",
-          "text": "The Director of Porfessional Services (DoPS) for New College is Julie Robertson. More text here."
-        },
-        {
-          "path": "branchingScenario.content.1.type.metadata.title",
-          "text": "Director of Professional Services"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Teaching and Student Support team"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.text",
-          "text": "Marketing and Communications team"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.2.text",
-          "text": "Finance team"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.question",
-          "text": "Choose the team you'd like to learn more about."
-        },
-        {
-          "path": "branchingScenario.content.2.type.metadata.title",
-          "text": "Professional Services"
-        }
-      ],
-      "metadata": {
-        "title": "Meet the professional services team",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -31344,6 +31282,10 @@
       "warnings": []
     },
     {
+      "filename": "snowboard-5",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "solenoid-model-18",
       "folder": "solenoid-model-18",
       "title": "solenoid model",
@@ -34823,6 +34765,10 @@
       "warnings": []
     },
     {
+      "filename": "timeline-of-events-2",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "timeline-test-001-1",
       "folder": "timeline-test-001-1",
       "title": "Timeline 001",
@@ -36034,17 +35980,17 @@
   ],
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
-    "discarded": 87,
-    "remaining": 546,
+    "discarded": 90,
+    "remaining": 545,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 15,
       "duplicateImages": 10,
       "emptyOrMediaOnly": 15,
-      "testOrPlaceholder": 17,
-      "trivial": 19
+      "testOrPlaceholder": 19,
+      "trivial": 20
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player."
   }
 }
