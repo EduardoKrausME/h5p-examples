@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 580,
+  "total": 588,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -5219,6 +5219,484 @@
       "warnings": []
     },
     {
+      "filename": "776-26-172",
+      "folder": "776-26-172",
+      "title": "776-26",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: 776-26. Estrutura: images: 1, elements: 8, dropZones: 8. Conteúdo original extraído: Hypothalamus | Median Eminence | Short Portal Vein | Supraoptic Nucleus",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 8,
+        "dropZones": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Hypothalamus"
+        },
+        {
+          "path": "question.task.elements.1.type.params.text",
+          "text": "Median Eminence"
+        },
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "Short Portal Vein"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Supraoptic Nucleus"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Secretory Cells"
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Paraventricular Nucleus"
+        },
+        {
+          "path": "question.task.elements.6.type.params.text",
+          "text": "Optic Chiasm"
+        },
+        {
+          "path": "question.task.elements.7.type.params.text",
+          "text": "Long Portal Vein"
+        }
+      ],
+      "metadata": {
+        "title": "776-26",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.DragQuestion",
+            "majorVersion": "1",
+            "minorVersion": "13"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Question",
+            "majorVersion": "1",
+            "minorVersion": "4"
+          },
+          {
+            "machineName": "jQuery.ui",
+            "majorVersion": "1",
+            "minorVersion": "10"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-27-173",
+      "folder": "776-27-173",
+      "title": "776-27",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: 776-27. Estrutura: images: 1, elements: 8, dropZones: 8. Conteúdo original extraído: Zona reticularis | Mineralocorticoids | Androgens | Zona fasciculata",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 8,
+        "dropZones": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Zona reticularis"
+        },
+        {
+          "path": "question.task.elements.1.type.params.text",
+          "text": "Mineralocorticoids"
+        },
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "Androgens"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Zona fasciculata"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Catecholamines"
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Zona glomerulosa"
+        },
+        {
+          "path": "question.task.elements.6.type.params.text",
+          "text": "Medulla"
+        },
+        {
+          "path": "question.task.elements.7.type.params.text",
+          "text": "Glucocorticoids"
+        }
+      ],
+      "metadata": {
+        "title": "776-27",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.DragQuestion",
+            "majorVersion": "1",
+            "minorVersion": "13"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Question",
+            "majorVersion": "1",
+            "minorVersion": "4"
+          },
+          {
+            "machineName": "jQuery.ui",
+            "majorVersion": "1",
+            "minorVersion": "10"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-3-146",
+      "folder": "776-3-146",
+      "title": "776-3",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-3. Estrutura: hotspots: 4, images: 5. Conteúdo original extraído: Rollover image showing the structure of the cortex",
+      "topics": [],
+      "structure": {
+        "hotspots": 4,
+        "images": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image showing the structure of the cortex"
+        }
+      ],
+      "metadata": {
+        "title": "776-3",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-7-149",
+      "folder": "776-7-149",
+      "title": "776-7",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-7. Estrutura: hotspots: 6, images: 7. Conteúdo original extraído: Rollover image showing several structures of hormones | Rollover image showing several structures of hormones",
+      "topics": [],
+      "structure": {
+        "hotspots": 6,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Rollover image showing several structures of hormones"
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image showing several structures of hormones"
+        }
+      ],
+      "metadata": {
+        "title": "776-7",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-8-150",
+      "folder": "776-8-150",
+      "title": "776-8",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-8. Estrutura: hotspots: 3, images: 4. Conteúdo original extraído: Rollover image showing where adrenal hormones are produced | Rollover image showing where adrenal hormones are produced",
+      "topics": [],
+      "structure": {
+        "hotspots": 3,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Rollover image showing where adrenal hormones are produced"
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image showing where adrenal hormones are produced"
+        }
+      ],
+      "metadata": {
+        "title": "776-8",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-9-151",
+      "folder": "776-9-151",
+      "title": "776-9",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-9. Estrutura: hotspots: 7, images: 8. Conteúdo original extraído: Rollover image showing the steroid biosynthesis in each zone of the gland | Rollover image showing the steroid biosynthesis in each zone of the gland",
+      "topics": [],
+      "structure": {
+        "hotspots": 7,
+        "images": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Rollover image showing the steroid biosynthesis in each zone of the gland"
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image showing the steroid biosynthesis in each zone of the gland"
+        }
+      ],
+      "metadata": {
+        "title": "776-9",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "777-01-adrenocortical-hormones-84",
       "folder": "777-01-adrenocortical-hormones-84",
       "title": "777-01 Adrenocortical Hormones",
@@ -5834,6 +6312,88 @@
       "warnings": []
     },
     {
+      "filename": "895-05-147",
+      "folder": "895-05-147",
+      "title": "895_05",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 895_05. Estrutura: imageSlides: 8, images: 8. Conteúdo original extraído: Which would concern you? | Image | Image | Image",
+      "topics": [],
+      "structure": {
+        "imageSlides": 8,
+        "images": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Which would concern you?"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "imageSlides.7.params.image.params.alt",
+          "text": "Image"
+        }
+      ],
+      "metadata": {
+        "title": "895_05",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "895-09-49",
       "folder": "895-09-49",
       "title": "895_09",
@@ -6006,6 +6566,55 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued"
+    },
+    {
+      "filename": "928-12-will-039-s-father-161",
+      "folder": "928-12-will-039-s-father-161",
+      "title": "628.12 - Will's Father",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 628.12 - Will's Father. Estrutura: imageSlides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 3,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "628.12 - Will's Father",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
     },
     {
       "filename": "944-04-63",
