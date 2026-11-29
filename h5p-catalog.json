@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 609,
+  "total": 617,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -3585,6 +3585,425 @@
       "contentExcerpts": [],
       "metadata": {
         "title": "3391.7 - T distribution",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3392-1-228",
+      "folder": "3392-1-228",
+      "title": "3392-2",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de curso: 3392-2. slides: 5, images: 9. Material visual; conteúdo das imagens não inspecionado.",
+      "topics": [],
+      "structure": {
+        "slides": 5,
+        "images": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3392-2",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3392-3-229",
+      "folder": "3392-3-229",
+      "title": "3392-3",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de curso: 3392-3. slides: 3, images: 14. Conteúdo original extraído: No of open repair patients who had at least one post-operative complication | No of open repair patients who had no post-operative complication | No of endovascular patients who had at least one post-operative complication",
+      "topics": [],
+      "structure": {
+        "slides": 3,
+        "images": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.1.action.params.title",
+          "text": "No of open repair patients who had at least one post-operative complication"
+        },
+        {
+          "path": "presentation.slides.0.elements.2.action.params.alt",
+          "text": "No of open repair patients who had no post-operative complication"
+        },
+        {
+          "path": "presentation.slides.0.elements.3.action.params.title",
+          "text": "No of endovascular patients who had at least one post-operative complication"
+        },
+        {
+          "path": "presentation.slides.0.elements.4.action.params.title",
+          "text": "No of endovascular patients who had no post-operative complication"
+        }
+      ],
+      "metadata": {
+        "title": "3392-3",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3393-2-under-relative-risk-219",
+      "folder": "3393-2-under-relative-risk-219",
+      "title": "3393.2 - Under Relative Risk",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3393.2 - Under Relative Risk. slides: 2, images: 2. Conteúdo original extraído: Notice that as the odds ratio increases from 0.1 to 1, the maximum % underestimation of relative risk gradually decreases from just over 90% to 0%. | So, if the odds ratio happens to be between 0 and 1, the closer to 1 the better if we want to minimize the error in estimating the relative risk.",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Notice that as the odds ratio increases from 0.1 to 1, the maximum % underestimation of relative risk gradually decreases from just over 90% to 0%."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "So, if the odds ratio happens to be between 0 and 1, the closer to 1 the better if we want to minimize the error in estimating the relative risk."
+        }
+      ],
+      "metadata": {
+        "title": "3393.2 - Under Relative Risk",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3394-1-unexpected-risk-220",
+      "folder": "3394-1-unexpected-risk-220",
+      "title": "3394.1 - Unexpected Risk",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 3394.1 - Unexpected Risk. hotspots: 4, images: 1. Conteúdo original extraído: No. of exposed persons who experienced the specific adverse event. | a | No. of exposed persons who did not experience the specified adverse event.",
+      "topics": [],
+      "structure": {
+        "hotspots": 4,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "No. of exposed persons who experienced the specific adverse event."
+        },
+        {
+          "path": "hotspots.0.header",
+          "text": "a"
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "No. of exposed persons who did not experience the specified adverse event."
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "b"
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "No. of unexposed persons who experienced the specific adverse event."
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "c"
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "No. of unexposed persons who did not experience the specific adverse event."
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "d"
+        }
+      ],
+      "metadata": {
+        "title": "3394.1 - Unexpected Risk",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3396-1-221",
+      "folder": "3396-1-221",
+      "title": "3396_1",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3396_1. slides: 5, images: 5. Conteúdo original extraído: Illustration of student reading book | Book cover &#039;Spotlight on the Number Needed to Treat&#039; | Book pages 1-2",
+      "topics": [],
+      "structure": {
+        "slides": 5,
+        "images": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Illustration of student reading book"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Book cover &#039;Spotlight on the Number Needed to Treat&#039;"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Book pages 1-2"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Book pages 3 and 4"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Book pages 5 and 6"
+        }
+      ],
+      "metadata": {
+        "title": "3396_1",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3396-2-222",
+      "folder": "3396-2-222",
+      "title": "3396_2",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3396_2. slides: 5, images: 5. Conteúdo original extraído: Graph showing NNT over ARR(%); 1: Note that for an ARR of 50% or more, the NNT remains fixed at 2, unless that is, the ARR is 100%, in which case the NNT is only 1! | 1 | 2: Thus, for an ARR of at least 50% but less than 100%, it is expected that the first, or failing that, the second person to receive the intervention will be prevented from having the adverse effect.",
+      "topics": [],
+      "structure": {
+        "slides": 5,
+        "images": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Graph showing NNT over ARR(%); 1: Note that for an ARR of 50% or more, the NNT remains fixed at 2, unless that is, the ARR is 100%, in which case the NNT is only 1!"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "1"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "2: Thus, for an ARR of at least 50% but less than 100%, it is expected that the first, or failing that, the second person to receive the intervention will be prevented from having the adverse effect."
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "2"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "3: On the other hand, for an ARR of 100%, it is expected that the first person to receive the intervention will benefit from the treatment."
+        },
+        {
+          "path": "imageSlides.2.metadata.title",
+          "text": "3"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "4: Notice that for a negative ARR, the NNT is also negative and thus does not make a lot of sense. Have you ever met a negative number of people?"
+        },
+        {
+          "path": "imageSlides.3.metadata.title",
+          "text": "4"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "5: These observations lead us to consider a new risk notion, namely the number needed to harm."
+        },
+        {
+          "path": "imageSlides.4.metadata.title",
+          "text": "5"
+        }
+      ],
+      "metadata": {
+        "title": "3396_2",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3396-3-223",
+      "folder": "3396-3-223",
+      "title": "3396_3",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3396_3. slides: 7, images: 7. Conteúdo original extraído: Illustration of student on rug with book deep in thought | Spotlight on the Number Need to Harm | Pages 1 and 2",
+      "topics": [],
+      "structure": {
+        "slides": 7,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Illustration of student on rug with book deep in thought"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Spotlight on the Number Need to Harm"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Pages 1 and 2"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Pages 3 and 4"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Pages 5 and 6"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Pages 7 and 8"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Pages 9 and 10"
+        }
+      ],
+      "metadata": {
+        "title": "3396_3",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3396-4-224",
+      "folder": "3396-4-224",
+      "title": "3396_4",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3396_4. slides: 4, images: 4. Material visual; conteúdo das imagens não inspecionado.",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3396_4",
         "language": "en",
         "mainLibrary": "H5P.ImageSlider",
         "embedTypes": [
@@ -34454,7 +34873,7 @@
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
     "discarded": 87,
-    "remaining": 522,
+    "remaining": 530,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
