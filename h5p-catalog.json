@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "cabffd627e40dc0dedab16b8dc6a6eeca211ad46",
+  "sourceCommit": "066ff32bc7318f412a8f54acd768a0e436263637",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 715,
+  "total": 729,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -2709,6 +2709,63 @@
       "warnings": []
     },
     {
+      "filename": "1820-09-272",
+      "folder": "1820-09-272",
+      "title": "1820-09",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: 1820-09. Estrutura: 1 images, 6 elements, 14 dropZones. Conteúdo original extraído: Allergic contact dermatitis | Herpes Simplex Virus (HSV) | Genital Warts",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 6,
+        "dropZones": 14
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Allergic contact dermatitis"
+        },
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "Herpes Simplex Virus (HSV)"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Genital Warts"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Chlamydia trachomatis infection"
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Neisseria gonorrhoeae infection"
+        },
+        {
+          "path": "question.task.dropZones.1.label",
+          "text": "Least likely"
+        }
+      ],
+      "metadata": {
+        "title": "1820-09",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "2-a-note-on-the-standard-normal-distribution-16",
       "folder": "2-a-note-on-the-standard-normal-distribution-16",
       "title": "A note on the standard Normal distribution - Image slider",
@@ -3144,6 +3201,10 @@
     },
     {
       "filename": "20mph-hotspots-demo-v2-2-147d033282f3",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "20mph-hotspots-demo-v2-2-147d033282f3-2",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -5297,6 +5358,10 @@
     },
     {
       "filename": "744-03-292",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "744-13-297-9b7860dfd658",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -9743,6 +9808,45 @@
       "warnings": []
     },
     {
+      "filename": "accordion-example-1-2",
+      "folder": "accordion-example-1-2",
+      "title": "Accordion example 1",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Acordeão",
+      "language": "en",
+      "license": "U",
+      "description": "Acordeão: Accordion example 1. Estrutura: 2 panels. Conteúdo original extraído: You can create dropdown text with multiple panels | And more information here...",
+      "topics": [],
+      "structure": {
+        "panels": 2
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "panels.0.content.params.text",
+          "text": "You can create dropdown text with multiple panels"
+        },
+        {
+          "path": "panels.1.content.params.text",
+          "text": "And more information here..."
+        }
+      ],
+      "metadata": {
+        "title": "Accordion example 1",
+        "language": "en",
+        "mainLibrary": "H5P.Accordion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "activity-classification-mcguire-leisure-26",
       "folder": "activity-classification-mcguire-leisure-26",
       "title": "activity classification mcguire leisure",
@@ -10478,6 +10582,48 @@
         "title": "Agamotto test",
         "language": "en",
         "mainLibrary": "H5P.Agamotto",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "alcohol-overload-and-blood-glucose-370",
+      "folder": "alcohol-overload-and-blood-glucose-370",
+      "title": "Alcohol overload and blood Glucose",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: Alcohol overload and blood Glucose. Estrutura: 2 slides, 8 elements, 2 images. Conteúdo original extraído: Alcohol inhibiting gluconeogenesis | Alcohol inhibiting gluconeogenesis (formula version)",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "elements": 8,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "Alcohol inhibiting gluconeogenesis"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.alt",
+          "text": "Alcohol inhibiting gluconeogenesis (formula version)"
+        }
+      ],
+      "metadata": {
+        "title": "Alcohol overload and blood Glucose",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
           "div"
         ],
@@ -11562,6 +11708,59 @@
       "warnings": []
     },
     {
+      "filename": "beck-039-s-shot-game-363",
+      "folder": "beck-039-s-shot-game-363",
+      "title": "Beck's shot game",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: Beck's shot game. Estrutura: 11 slides, 11 images. Conteúdo original extraído: Normal vision | Vision deteriorates slightly | Vision deteriorates more",
+      "topics": [],
+      "structure": {
+        "slides": 11,
+        "images": 11
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Normal vision"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Vision deteriorates slightly"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Vision deteriorates more"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Vision gets darker and blurrier"
+        },
+        {
+          "path": "imageSlides.10.params.image.params.alt",
+          "text": "Vision is now vert dark and blurry with blind spots"
+        }
+      ],
+      "metadata": {
+        "title": "Beck's shot game",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "bio-energy-and-ccs-beccs-28",
       "folder": "bio-energy-and-ccs-beccs-28",
       "title": "Bio-Energy and CCS (BECCS)",
@@ -12258,6 +12457,87 @@
     {
       "filename": "branching-example-11",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "branching-scenario-example-8",
+      "folder": "branching-scenario-example-8",
+      "title": "Scenarios",
+      "mainLibrary": "H5P.BranchingScenario",
+      "type": "Cenário ramificado",
+      "language": "en",
+      "license": "U",
+      "description": "Cenário ramificado: Scenarios. Estrutura: 9 components, 1 images. Conteúdo original extraído: A pupil in a workshop asks you about entry requirements and information on a degree course. | Refer their questions to LEAPS staff | Answer as best you can, you remember information from when you were applying.",
+      "topics": [],
+      "structure": {
+        "components": 9,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.BranchingQuestion 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "branchingScenario.content.0.type.params.text",
+          "text": "A pupil in a workshop asks you about entry requirements and information on a degree course."
+        },
+        {
+          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.text",
+          "text": "Refer their questions to LEAPS staff"
+        },
+        {
+          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.text",
+          "text": "Answer as best you can, you remember information from when you were applying."
+        },
+        {
+          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
+          "text": "How do you respond?"
+        },
+        {
+          "path": "branchingScenario.content.2.type.params.text",
+          "text": "While you are discussing social opportunities for students in a workshop an S6 pupil asks where you socialise."
+        },
+        {
+          "path": "branchingScenario.content.3.type.params.branchingQuestion.alternatives.0.text",
+          "text": "Tell them you usually head along to the Peer Tree most Friday nights to catch-up with friends."
+        },
+        {
+          "path": "branchingScenario.content.3.type.params.branchingQuestion.alternatives.1.text",
+          "text": "Tell them the types of activities / places you like, but not exactly where."
+        },
+        {
+          "path": "branchingScenario.content.3.type.params.branchingQuestion.question",
+          "text": "What do you say?"
+        },
+        {
+          "path": "branchingScenario.content.4.type.params.text",
+          "text": "In an S3 workshop a pupil asks ‘is it true that Welcome Week is all about drinking?'"
+        },
+        {
+          "path": "branchingScenario.content.5.type.params.branchingQuestion.alternatives.0.text",
+          "text": "Tell them about all the different kinds of activities in Welcome Week"
+        },
+        {
+          "path": "branchingScenario.content.5.type.params.branchingQuestion.alternatives.1.text",
+          "text": "Agree with them!"
+        },
+        {
+          "path": "branchingScenario.content.5.type.params.branchingQuestion.question",
+          "text": "How do you react?"
+        }
+      ],
+      "metadata": {
+        "title": "Scenarios",
+        "language": "en",
+        "mainLibrary": "H5P.BranchingScenario",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
     },
     {
       "filename": "building-content-in-h5p-1",
@@ -26632,6 +26912,10 @@
       "status": "catalogued"
     },
     {
+      "filename": "lectures-01-07-quiz-2-7ea3bedc378b",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "lectures-01-07-quiz-2-7ea3bedc378b-2",
       "folder": "lectures-01-07-quiz-2-7ea3bedc378b-2",
       "title": "Lectures 01-07 Quiz",
@@ -27808,6 +28092,69 @@
       "warnings": []
     },
     {
+      "filename": "milestones-of-digital-health-23",
+      "folder": "milestones-of-digital-health-23",
+      "title": "[HEIN11043] Milestones of Digital Health",
+      "mainLibrary": "H5P.InteractiveBook",
+      "type": "Livro interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Livro interativo: [HEIN11043] Milestones of Digital Health. Estrutura: 4 chapters, 9 components, 3 images. Conteúdo original extraído: Milestones of Digital Health: Key events (1989-2010) | Adapted from the Medical Futurist - 'Milestones of Digital Health' -&nbsp; https://medicalfuturist.com/infographics/milestones-of-digital-health/ | Milestones of Digital Health: Key events (2012-2019)",
+      "topics": [],
+      "structure": {
+        "chapters": 4,
+        "components": 9,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Column 1.18",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "chapters.0.params.content.0.content.params.alt",
+          "text": "Milestones of Digital Health: Key events (1989-2010)"
+        },
+        {
+          "path": "chapters.0.params.content.1.content.params.text",
+          "text": "Adapted from the Medical Futurist - 'Milestones of Digital Health' -&nbsp; https://medicalfuturist.com/infographics/milestones-of-digital-health/"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.alt",
+          "text": "Milestones of Digital Health: Key events (2012-2019)"
+        },
+        {
+          "path": "chapters.2.params.content.0.content.params.alt",
+          "text": "Milestones of Digital Health: Key events (2019-2022)"
+        },
+        {
+          "path": "chapters.3.params.content.0.content.params.text",
+          "text": "2023 OpenAI launches GPT-4 - New England Journal of Medicine says GPT-4 correctly diagnosed 52.7% of complex cases compared to only 36% of medical journal readers."
+        },
+        {
+          "path": "chapters.3.params.content.1.content.params.text",
+          "text": "2024 Rapid increase in commercial availability of software-based digital therapies - 140 prescription digital therapeutics (TX) are approved for patient use at home.&nbsp;"
+        },
+        {
+          "path": "chapters.3.params.content.2.content.params.text",
+          "text": "2025 Nationwide NHS roll out of AI tool from Cera Care that can predict a patient’s risk of falling with 97% accuracy, preventing up to 2,000 falls and hospital admissions each day. &nbsp;"
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN11043] Milestones of Digital Health",
+        "language": "en",
+        "mainLibrary": "H5P.InteractiveBook",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "missus-t-17",
       "naoValeAPenaTrabalho": true
     },
@@ -28462,6 +28809,52 @@
         "title": "CAL1469-18 Multiple choice",
         "language": "en",
         "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "my-diabetes-my-way-quotes-45",
+      "folder": "my-diabetes-my-way-quotes-45",
+      "title": "My Diabetes My Way quotes",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: My Diabetes My Way quotes. Estrutura: 3 slides, 6 elements, 3 images. Conteúdo original extraído: \"My Diabetes My Way' is NHS Scotland's interactive diabetes website and app for patients and carers. It is supported and funded by the Scottish Diabetes Group who provide expert advice to the Scottish Government. This website is for people with diabetes and their families and friends to help find diabetes information and resources. All the information has been checked, so you can be sure that everything is reliable and accurate.\" | \"Patients reported that MDMW improved their knowledge (90.3%) and motivation (89.3%). It allowed them to make better use of consultation time (89.6%) and meant that they did not need to keep paper records (84.4%) or phone their doctor for results (85.2%). Users found graphs helpful to monitor changes (95.9%) and help them meet their diabetes goals (83.5%).\" | \"7,689 active users of MDMW had 3 or more years of follow-up data. There was a reduction in HbA1c in active users, with patients with type 2 diabetes not treated with insulin (n=943) showing most significant changes (intervention cohort reduction from 59 to 54 mmol/mol (females) and 58 to 53 mmol/mol (males) within 1 year, versus matched control reducing from 58 to 57 mmol/mol (females) and 58 to 57 mmol/mol (males) during the same period). Intervention patients remained between 4 mmol/mol (fema",
+      "topics": [],
+      "structure": {
+        "slides": 3,
+        "elements": 6,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.1.action.params.text",
+          "text": "\"My Diabetes My Way' is NHS Scotland's interactive diabetes website and app for patients and carers. It is supported and funded by the Scottish Diabetes Group who provide expert advice to the Scottish Government. This website is for people with diabetes and their families and friends to help find diabetes information and resources. All the information has been checked, so you can be sure that everything is reliable and accurate.\""
+        },
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "\"Patients reported that MDMW improved their knowledge (90.3%) and motivation (89.3%). It allowed them to make better use of consultation time (89.6%) and meant that they did not need to keep paper records (84.4%) or phone their doctor for results (85.2%). Users found graphs helpful to monitor changes (95.9%) and help them meet their diabetes goals (83.5%).\""
+        },
+        {
+          "path": "presentation.slides.2.elements.1.action.params.text",
+          "text": "\"7,689 active users of MDMW had 3 or more years of follow-up data. There was a reduction in HbA1c in active users, with patients with type 2 diabetes not treated with insulin (n=943) showing most significant changes (intervention cohort reduction from 59 to 54 mmol/mol (females) and 58 to 53 mmol/mol (males) within 1 year, versus matched control reducing from 58 to 57 mmol/mol (females) and 58 to 57 mmol/mol (males) during the same period). Intervention patients remained between 4 mmol/mol (fema"
+        }
+      ],
+      "metadata": {
+        "title": "My Diabetes My Way quotes",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
           "div"
         ],
@@ -36569,6 +36962,37 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "test-for-rise-24",
+      "folder": "test-for-rise-24",
+      "title": "[TEST] Test for Rise",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Conjunto de questões: [TEST] Test for Rise. Estrutura: 1 questions, 3 answers. Requer inspeção do conteúdo original para avaliação temática.",
+      "topics": [],
+      "structure": {
+        "questions": 1,
+        "answers": 3
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.16"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "[TEST] Test for Rise",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "test-image-juxtaposition-hospital-dave-6",
       "folder": "test-image-juxtaposition-hospital-dave-6",
       "title": "Test image juxtaposition: Hospital Dave",
@@ -37018,6 +37442,10 @@
       "warnings": []
     },
     {
+      "filename": "the-question-is-in-the-answer-30-7152765aee8e",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "the-structure-of-a-news-views-article-5",
       "folder": "the-structure-of-a-news-views-article-5",
       "title": "The structure of a News & Views article, Week 8 workshop",
@@ -37428,6 +37856,41 @@
         "title": "Top1B complex structure",
         "language": "en",
         "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "transcript-accordion-3",
+      "folder": "transcript-accordion-3",
+      "title": "Transcript accordion",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Acordeão",
+      "language": "en",
+      "license": "U",
+      "description": "Acordeão: Transcript accordion. Estrutura: 1 panels. Conteúdo original extraído: In this video, I will show you how to submit an assignment in Learn. Note that the Learn platform is regularly improved and updated. There maybe some slight differences in its appearance in the current version. First, navigate to the course where you want to submit the assignmentinformation on your course assignments. In the assignment submission Dropbox will usually be located in a folder clearly labeled Assessment.This icon indicates an assignment drop box for assignments submitted via learn. ",
+      "topics": [],
+      "structure": {
+        "panels": 1
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "panels.0.content.params.text",
+          "text": "In this video, I will show you how to submit an assignment in Learn. Note that the Learn platform is regularly improved and updated. There maybe some slight differences in its appearance in the current version. First, navigate to the course where you want to submit the assignmentinformation on your course assignments. In the assignment submission Dropbox will usually be located in a folder clearly labeled Assessment.This icon indicates an assignment drop box for assignments submitted via learn. "
+        }
+      ],
+      "metadata": {
+        "title": "Transcript accordion",
+        "language": "en",
+        "mainLibrary": "H5P.Accordion",
         "embedTypes": [
           "div"
         ],
@@ -38281,6 +38744,45 @@
       "warnings": []
     },
     {
+      "filename": "what-rhymes-with-victoria-4",
+      "folder": "what-rhymes-with-victoria-4",
+      "title": "What rhymes with Victoria?",
+      "mainLibrary": "H5P.Crossword",
+      "type": "Palavras cruzadas",
+      "language": "en",
+      "license": "U",
+      "description": "Palavras cruzadas: What rhymes with Victoria?. Estrutura: ver JSON original. Conteúdo original extraído: phantasmagoria | waldorfastoria | It's a crossword puzzle but everything rhymes with Victoria.",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "words.2.answer",
+          "text": "phantasmagoria"
+        },
+        {
+          "path": "words.7.answer",
+          "text": "waldorfastoria"
+        },
+        {
+          "path": "taskDescription",
+          "text": "It's a crossword puzzle but everything rhymes with Victoria."
+        }
+      ],
+      "metadata": {
+        "title": "What rhymes with Victoria?",
+        "language": "en",
+        "mainLibrary": "H5P.Crossword",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "what-stage-are-you-at-14",
       "folder": "what-stage-are-you-at-14",
       "title": "Where are you now in your career planning?",
@@ -38785,15 +39287,15 @@
     }
   ],
   "triage": {
-    "sourceCommit": "cabffd627e40dc0dedab16b8dc6a6eeca211ad46",
-    "discarded": 107,
-    "remaining": 608,
+    "sourceCommit": "066ff32bc7318f412a8f54acd768a0e436263637",
+    "discarded": 111,
+    "remaining": 618,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
-      "duplicateContent": 18,
+      "duplicateContent": 21,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 25,
+      "emptyOrMediaOnly": 26,
       "testOrPlaceholder": 19,
       "trivial": 24
     },
