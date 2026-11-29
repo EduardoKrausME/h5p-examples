@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 564,
+  "total": 572,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -3944,6 +3944,568 @@
       ],
       "metadata": {
         "title": "775_24",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-1-144",
+      "folder": "776-1-144",
+      "title": "776-1",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-1. Estrutura: hotspots: 1, images: 3. Conteúdo original extraído: Rollover image showing kidney information | Rollover image showing kidney information",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Rollover image showing kidney information"
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image showing kidney information"
+        }
+      ],
+      "metadata": {
+        "title": "776-1",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-10-153",
+      "folder": "776-10-153",
+      "title": "776-10",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-10. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Rollover image showing the zones involved in the control of hormone secretions",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "Rollover image showing the zones involved in the control of hormone secretions"
+        }
+      ],
+      "metadata": {
+        "title": "776-10",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-11-154",
+      "folder": "776-11-154",
+      "title": "776-11",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-11. Estrutura: slides: 4, images: 4. Conteúdo original extraído: Rollover image of the POMC protein structure | Go Back | Go Back | Go Back",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "Rollover image of the POMC protein structure"
+        },
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.2.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.3.elements.1.action.params.text",
+          "text": "Go Back"
+        }
+      ],
+      "metadata": {
+        "title": "776-11",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-12-155",
+      "folder": "776-12-155",
+      "title": "776-12",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-12. Estrutura: hotspots: 1, images: 2. Conteúdo original extraído: Rollover image detaling the structure of the pituitary gland | Rollover image detaling the structure of the pituitary gland",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Rollover image detaling the structure of the pituitary gland"
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image detaling the structure of the pituitary gland"
+        }
+      ],
+      "metadata": {
+        "title": "776-12",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-13-156",
+      "folder": "776-13-156",
+      "title": "776-13",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-13. Estrutura: hotspots: 2, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 2,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-13",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-14-158",
+      "folder": "776-14-158",
+      "title": "776-14",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-14. Estrutura: slides: 11, images: 11. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 11,
+        "images": 11
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-14",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-15-159",
+      "folder": "776-15-159",
+      "title": "776-15",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-15. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-15",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": [
+        "Há pontos interativos sem conteúdo associado."
+      ]
+    },
+    {
+      "filename": "776-16-162",
+      "folder": "776-16-162",
+      "title": "776-16",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-16. Estrutura: slides: 3, images: 3. Conteúdo original extraído: Go Back",
+      "topics": [],
+      "structure": {
+        "slides": 3,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.2.elements.2.action.params.text",
+          "text": "Go Back"
+        }
+      ],
+      "metadata": {
+        "title": "776-16",
         "language": "en",
         "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
