@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 601,
+  "total": 609,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -2797,6 +2797,121 @@
       "warnings": []
     },
     {
+      "filename": "20mph-hotspots-demo-v2-2",
+      "folder": "20mph-hotspots-demo-v2-2",
+      "title": "20mph hotspots demo V2 - not used",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 20mph hotspots demo V2 - not used. hotspots: 50, images: 9. Conteúdo original extraído: Background, context and history | International bodies and their policy statements and guidance Background legislation and policy Local jurisdictions Local histories Politics ­Government and local authority officers Evidence and data Enforcement and the police services The public | A number of high-level policies on transport and health have been produced by international agencies such as the World Health Organization (WHO) and the European Union (EU). These policies provide a general policy direction for national governments to follow.",
+      "topics": [],
+      "structure": {
+        "hotspots": 50,
+        "images": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "Background, context and history"
+        },
+        {
+          "path": "hotspots.0.content.1.params.text",
+          "text": "International bodies and their policy statements and guidance Background legislation and policy Local jurisdictions Local histories Politics ­Government and local authority officers Evidence and data Enforcement and the police services The public"
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "A number of high-level policies on transport and health have been produced by international agencies such as the World Health Organization (WHO) and the European Union (EU). These policies provide a general policy direction for national governments to follow."
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "International bodies and their policy statements and guidance"
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "The national government typically sets the policy framework for road safety. It is usually the responsibility of local authorities to implement measures locally. A key early step is to ensure 20mph complies with the national framework. Where 20mph does not fit within the national framework, lobbying for change at the national level may be required."
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Background legislation and policy"
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "In Edinburgh, the scheme was initially led by the Lothian Regional Council, and then Edinburgh City Council. The formal legal mechanism for implementing speed restrictions in Scotland is via Transport Regulation Orders, which follows a statutory process including a robust consultation. Local jurisdictions did not play a role in Belfast, as the scheme there was led and managed by the Northern Ireland Government - the Department for Regional Development/ Department for Infrastructure (the Department changed its name in May 2016)."
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "Local jurisdictions"
+        },
+        {
+          "path": "hotspots.4.content.0.params.text",
+          "text": "Local history is important for understanding traffic issues, previously tested interventions, and public perceptions and attitudes. We found a 20-year timeline to be helpful although this will likely vary from place to place. There may be particular historical factors that remain important, for example medieval and Victorian street design, and railway developments and closures, but these will be specific to localities. Local traffic data (for example on volume, speed and collisions) can be used to ‘make the case’ for speed reduction interventions around schools or in other “accident hot spots”. If small-scale interventions are shown to be effective, this provides local data that 20mph is an appropriate solution to address road safety. Having small scale interventions being implemented in different locations (for example around schools) can help to create a societal ‘norm’."
+        },
+        {
+          "path": "hotspots.4.header",
+          "text": "Local histories"
+        },
+        {
+          "path": "hotspots.5.content.0.params.text",
+          "text": "Strong political leadership is required to push the agenda forward. Securing support across political parties helps to prevent the issue becoming party political."
+        },
+        {
+          "path": "hotspots.5.header",
+          "text": "Politics"
+        },
+        {
+          "path": "hotspots.6.content.0.params.text",
+          "text": "Officers within Edinburgh City Council and civil servants in Belfast were central to making the schemes happen. These officers supported the politicians and political decisions, and implemented the relevant processes to take 20mph from an idea to a reality."
+        },
+        {
+          "path": "hotspots.6.header",
+          "text": "Government and local authority officers"
+        },
+        {
+          "path": "hotspots.7.content.0.params.text",
+          "text": "The evidence discussed mostly related to vehicle speed and the related risks as opposed to the effectiveness of 20mph restrictions specifically. The limited available evidence on the effectiveness of 20mph restrictions on slowing traffic and reducing collision and casualties was important in persuading different stakeholder groups that the speed limit policy may be worth pursuing. This evidence came mostly from evaluations of 20mph ‘zones’ with traffic calming infrastructure as opposed to ‘limits’ which don’t use physical traffic calming measures. Without this evidence, is it likely that the idea would never have ‘taken off’."
+        },
+        {
+          "path": "hotspots.7.header",
+          "text": "Evidence and data"
+        },
+        {
+          "path": "hotspots.8.content.0.params.text",
+          "text": "20mph limits have no physical traffic calming measures.&nbsp; A concern around 20mph sign only schemes is the perception that enforcement is required to ensure compliance, which puts additional strain on the police service. Policy enforcement was implemented in both Edinburgh and Belfast, although some stakeholders felt more visible enforcement would be beneficial. A combination of awareness, enforcement, education, driver training and community and statutory involvement was recommended for future interventions."
+        },
+        {
+          "path": "hotspots.8.header",
+          "text": "Enforcement and the police services"
+        },
+        {
+          "path": "hotspots.9.content.0.params.text",
+          "text": "Engaging the public in a democratic decision-making process can help to ensure buy-in and support. Public support can add weight to political debates. Running ‘pilot’ schemes can allow the public to experience 20mph on a small scale. Evidence from Edinburgh and Belfast indicates that some of those that are opposed to 20mph can be ‘won-over’ when they see the intervention in practice."
+        },
+        {
+          "path": "hotspots.9.header",
+          "text": "The public"
+        }
+      ],
+      "metadata": {
+        "title": "20mph hotspots demo V2 - not used",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "20mph-logic-model-interactive-book-demo-25",
       "folder": "20mph-logic-model-interactive-book-demo-25",
       "title": "20mph Course presentation test",
@@ -3016,6 +3131,76 @@
       "warnings": []
     },
     {
+      "filename": "3382-1-beta-252",
+      "folder": "3382-1-beta-252",
+      "title": "3382-1 beta",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de curso: 3382-1 beta. slides: 2, images: 3. Conteúdo original extraído: (a) 95% confidence level; (b) 99% confidence level | (a) -7.2 | (a) 0",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "(a) 95% confidence level; (b) 99% confidence level"
+        },
+        {
+          "path": "presentation.slides.0.elements.1.title",
+          "text": "(a) -7.2"
+        },
+        {
+          "path": "presentation.slides.0.elements.2.title",
+          "text": "(a) 0"
+        },
+        {
+          "path": "presentation.slides.0.elements.3.title",
+          "text": "(a) 1.5"
+        },
+        {
+          "path": "presentation.slides.0.elements.4.title",
+          "text": "(a) 2.5"
+        },
+        {
+          "path": "presentation.slides.0.elements.5.title",
+          "text": "(b) -7.2"
+        },
+        {
+          "path": "presentation.slides.0.elements.6.title",
+          "text": "(b) 0"
+        },
+        {
+          "path": "presentation.slides.0.elements.7.title",
+          "text": "(b) 1.5"
+        },
+        {
+          "path": "presentation.slides.0.elements.8.title",
+          "text": "(b) 2.5"
+        }
+      ],
+      "metadata": {
+        "title": "3382-1 beta",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "3382-1-hotspots-32",
       "folder": "3382-1-hotspots-32",
       "title": "3382-1 Hotspots",
@@ -3150,8 +3335,266 @@
       "warnings": []
     },
     {
+      "filename": "3385-01-a-note-on-the-standard-normal-distribution-206",
+      "folder": "3385-01-a-note-on-the-standard-normal-distribution-206",
+      "title": "3385-01 A note on the standard Normal distribution",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3385-01 A note on the standard Normal distribution. slides: 5, images: 5. Conteúdo original extraído: 1: The standard error of the mean (SE) is 1. It is symmetric about the line z=0. Most of the area under the distribution lies between -3 and 3. | 2: 68% of the area under the distribution lies between -1 and 1. | 3: 90% of the area under the distribution lies between -1.64 and 1.64.",
+      "topics": [],
+      "structure": {
+        "slides": 5,
+        "images": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "1: The standard error of the mean (SE) is 1. It is symmetric about the line z=0. Most of the area under the distribution lies between -3 and 3."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "2: 68% of the area under the distribution lies between -1 and 1."
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "3: 90% of the area under the distribution lies between -1.64 and 1.64."
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "4: 95% of the area under the distribution lies between -1.96 and 1.96."
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "5: 99% of the area under the distribution lies between -2.58 and 2.58."
+        }
+      ],
+      "metadata": {
+        "title": "3385-01 A note on the standard Normal distribution",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
+      "folder": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
+      "title": "3389-01 An introduction to the confidence interval calculator",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 3389-01 An introduction to the confidence interval calculator. hotspots: 6, images: 7. Conteúdo original extraído: 1 | 2 | 3",
+      "topics": [],
+      "structure": {
+        "hotspots": 6,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "1"
+        },
+        {
+          "path": "hotspots.1.content.0.params.alt",
+          "text": "2"
+        },
+        {
+          "path": "hotspots.2.content.0.params.alt",
+          "text": "3"
+        },
+        {
+          "path": "hotspots.3.content.0.params.alt",
+          "text": "4"
+        },
+        {
+          "path": "hotspots.4.content.0.params.alt",
+          "text": "5"
+        },
+        {
+          "path": "hotspots.5.content.0.params.alt",
+          "text": "6"
+        }
+      ],
+      "metadata": {
+        "title": "3389-01 An introduction to the confidence interval calculator",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3391-10-zoe-216",
+      "folder": "3391-10-zoe-216",
+      "title": "3391.10 - Zoe",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 3391.10 - Zoe. hotspots: 1, images: 2. Conteúdo original extraído: The formula for the standard error of the mean is as follows: &#039;SE=s over √n&#039; where ‘s’ and ‘n’ denote the sample standard deviation and sample size, respectively.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.alt",
+          "text": "The formula for the standard error of the mean is as follows: &#039;SE=s over √n&#039; where ‘s’ and ‘n’ denote the sample standard deviation and sample size, respectively."
+        }
+      ],
+      "metadata": {
+        "title": "3391.10 - Zoe",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "3391-2-33",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "3391-3-standard-normal-curve-peaks-239",
+      "folder": "3391-3-standard-normal-curve-peaks-239",
+      "title": "3391.3 - Standard Normal Curve Peaks",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3391.3 - Standard Normal Curve Peaks. slides: 4, images: 4. Conteúdo original extraído: t-distributions tend to have greater area under their tails than the Standard Normal curve",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "t-distributions tend to have greater area under their tails than the Standard Normal curve"
+        }
+      ],
+      "metadata": {
+        "title": "3391.3 - Standard Normal Curve Peaks",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3391-4-fatter-tails-213",
+      "folder": "3391-4-fatter-tails-213",
+      "title": "3391.4 - Fatter Tails",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3391.4 - Fatter Tails. slides: 2, images: 2. Material visual sobre distribuição estatística; conteúdo das imagens não inspecionado.",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3391.4 - Fatter Tails",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3391-7-t-distribution-215",
+      "folder": "3391-7-t-distribution-215",
+      "title": "3391.7 - T distribution",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3391.7 - T distribution. slides: 2, images: 2. Material visual sobre distribuição estatística; conteúdo das imagens não inspecionado.",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3391.7 - T distribution",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
     },
     {
       "filename": "3678-13-pituitary-gland-104",
@@ -34011,7 +34454,7 @@
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
     "discarded": 87,
-    "remaining": 514,
+    "remaining": 522,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
