@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 572,
+  "total": 580,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -4522,6 +4522,657 @@
             "machineName": "H5P.Shape",
             "majorVersion": "1",
             "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-17-164",
+      "folder": "776-17-164",
+      "title": "776-17",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-17. Estrutura: hotspots: 4, images: 1. Conteúdo original extraído: Liver: glucocorticoids are key regulators of carbohydrate and lipid metabolism. | Adipose: glucocorticoids regulate lipid homeostasis and adipocyte hypertrophy and hyperplasia. | Muscle: glucocorticoids regulate glucose uptake and protein turnover. | Immune system: glucocorticoids suppress inflammatory responses.",
+      "topics": [],
+      "structure": {
+        "hotspots": 4,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Liver: glucocorticoids are key regulators of carbohydrate and lipid metabolism."
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Adipose: glucocorticoids regulate lipid homeostasis and adipocyte hypertrophy and hyperplasia."
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "Muscle: glucocorticoids regulate glucose uptake and protein turnover."
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "Immune system: glucocorticoids suppress inflammatory responses."
+        }
+      ],
+      "metadata": {
+        "title": "776-17",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Text",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-18-165",
+      "folder": "776-18-165",
+      "title": "776-18",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-18. Estrutura: slides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 3,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-18",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-19-166",
+      "folder": "776-19-166",
+      "title": "776-19",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-19. Estrutura: slides: 4, images: 4. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-19",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-2-145",
+      "folder": "776-2-145",
+      "title": "776-2",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 776-2. Estrutura: hotspots: 1, images: 3. Conteúdo original extraído: Haematoxylin and eosin stains nuclei blue and cytoplasm in varying degrees of pink or red. This is due to haematoxylin, which is a basic dye, staining acidic structures (ribosomes, rough ER) a purplish blue whereas eosin, which is an acidic dye, stains basic structures (most cytoplasmic proteins) pink or pinkish red. | Rollover image about adrenal gland tissues",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Haematoxylin and eosin stains nuclei blue and cytoplasm in varying degrees of pink or red. This is due to haematoxylin, which is a basic dye, staining acidic structures (ribosomes, rough ER) a purplish blue whereas eosin, which is an acidic dye, stains basic structures (most cytoplasmic proteins) pink or pinkish red."
+        },
+        {
+          "path": "backgroundImageAltText",
+          "text": "Rollover image about adrenal gland tissues"
+        }
+      ],
+      "metadata": {
+        "title": "776-2",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Text",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-21-168",
+      "folder": "776-21-168",
+      "title": "776-21",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-21. Estrutura: slides: 7, images: 7. Conteúdo original extraído: Go Back | Go Back | Go Back | Go Back",
+      "topics": [],
+      "structure": {
+        "slides": 7,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.2.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.3.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.5.elements.1.action.params.text",
+          "text": "Go Back"
+        },
+        {
+          "path": "presentation.slides.6.elements.1.action.params.text",
+          "text": "Go Back"
+        }
+      ],
+      "metadata": {
+        "title": "776-21",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-23-169",
+      "folder": "776-23-169",
+      "title": "776-23",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-23. Estrutura: slides: 7, images: 7. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 7,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "776-23",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-24-170",
+      "folder": "776-24-170",
+      "title": "776-24",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-24. Estrutura: slides: 23, images: 23. Conteúdo original extraído: Try Again | Try Again",
+      "topics": [],
+      "structure": {
+        "slides": 23,
+        "images": 23
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.2.elements.2.action.params.text",
+          "text": "Try Again"
+        },
+        {
+          "path": "presentation.slides.13.elements.1.action.params.text",
+          "text": "Try Again"
+        }
+      ],
+      "metadata": {
+        "title": "776-24",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "776-25-171",
+      "folder": "776-25-171",
+      "title": "776-25",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 776-25. Estrutura: slides: 49, images: 49. Conteúdo original extraído: Try Again | Try Again | Try Again | Try Again",
+      "topics": [],
+      "structure": {
+        "slides": 49,
+        "images": 49
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.2.elements.1.action.params.text",
+          "text": "Try Again"
+        },
+        {
+          "path": "presentation.slides.15.elements.1.action.params.text",
+          "text": "Try Again"
+        },
+        {
+          "path": "presentation.slides.28.elements.1.action.params.text",
+          "text": "Try Again"
+        },
+        {
+          "path": "presentation.slides.38.elements.1.action.params.text",
+          "text": "Try Again"
+        }
+      ],
+      "metadata": {
+        "title": "776-25",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
           },
           {
             "machineName": "H5P.AdvancedText",
