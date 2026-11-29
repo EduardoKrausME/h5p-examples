@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "adddead2621bf6c8f28faecadec04764de139e32",
+  "sourceCommit": "310b6d88f00809065cbbea6b8df4cf82248e9cab",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 849,
+  "total": 859,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -17592,6 +17592,49 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "ct-pause-for-thought-15",
+      "folder": "ct-pause-for-thought-15",
+      "title": "[TEST] CT: Pause for thought",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Slide de reflexão com campo de resposta exportável sobre por que os efeitos teratogênicos da talidomida não foram detectados nos testes históricos e explicação de referência. O título de teste não invalida o conteúdo.",
+      "topics": [
+        "Farmacologia",
+        "Talidomida",
+        "Segurança de medicamentos"
+      ],
+      "structure": {
+        "slides": 1,
+        "elements": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.ExportableTextArea 1.3"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.3.action.params.label",
+          "text": "Q. Why were the teratogenic effects not detected for thalidomide? Type in your answer."
+        }
+      ],
+      "metadata": {
+        "title": "[TEST] CT: Pause for thought",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "ct-stop-and-think-21",
       "folder": "ct-stop-and-think-21",
       "title": "[TEST] CT: Stop and think",
@@ -17665,6 +17708,46 @@
       "warnings": []
     },
     {
+      "filename": "cv-steps-to-success-6",
+      "folder": "cv-steps-to-success-6",
+      "title": "CV Steps to Success",
+      "mainLibrary": "H5P.GameMap",
+      "type": "Mapa de jogo",
+      "language": "en",
+      "license": "U",
+      "description": "Mapa de três etapas para desenvolver um currículo profissional, com questões sobre dados de contato, formação, experiência, habilidades e seleção de informações relevantes.",
+      "topics": [
+        "Empregabilidade",
+        "Currículo profissional"
+      ],
+      "structure": {
+        "elements": 3
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.16",
+        "H5P.MarkTheWords 1.11",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "gamemapSteps.gamemap.elements.0.label",
+          "text": "Getting Started writing your CV"
+        }
+      ],
+      "metadata": {
+        "title": "CV Steps to Success",
+        "language": "en",
+        "mainLibrary": "H5P.GameMap",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "demystifying-the-recruitment-process-10",
       "folder": "demystifying-the-recruitment-process-10",
       "title": "Demystifying the recruitment process",
@@ -17714,6 +17797,46 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "detailed-history-356",
+      "folder": "detailed-history-356",
+      "title": "Detailed history",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Questão com seis alternativas para identificar perguntas relevantes na anamnese sexual e clínica, incluindo parceiros recentes, vacinação contra hepatite B e alergias.",
+      "topics": [
+        "Anamnese",
+        "Saúde sexual"
+      ],
+      "structure": {
+        "answers": 6
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question",
+          "text": "What further questions would be important to ask? Select from the options below:"
+        }
+      ],
+      "metadata": {
+        "title": "Detailed history",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "deu-ftw-game-2",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "diabetes-foot-screening-timeline-62",
@@ -19018,6 +19141,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "endocrine-gland-disorders-functional-effects-2-361",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "endocrine-gland-disorders-functional-effects-360",
@@ -21327,6 +21454,56 @@
     {
       "filename": "fantasy-map-1",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "fantasy-map-1-e7f2b7ce4129",
+      "folder": "fantasy-map-1-e7f2b7ce4129",
+      "title": "Fantasy Map",
+      "mainLibrary": "H5P.GameMap",
+      "type": "Mapa de jogo",
+      "language": "en",
+      "license": "CC0 1.0",
+      "description": "Mapa gamificado com 17 etapas, caminhos condicionais, vidas e diferentes tipos de desafios, incluindo vocabulário norueguês, lacunas, memória, cruzadinha e cadeado de combinação. Licença principal CC0 1.0 conforme metadados; mídias internas podem ter licenças próprias.",
+      "topics": [
+        "Gamificação",
+        "Idiomas",
+        "Design instrucional"
+      ],
+      "structure": {
+        "elements": 17,
+        "paths": 19
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Blanks 1.14",
+        "H5P.MarkTheWords 1.11",
+        "H5P.DragText 1.10",
+        "H5P.Video 1.6",
+        "H5P.MemoryGame 1.3",
+        "H5P.TrueFalse 1.8",
+        "H5P.MultiChoice 1.16",
+        "H5P.Crossword 0.5",
+        "H5P.CombinationLock 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "gamemapSteps.gamemap.elements.1.label",
+          "text": "The hills"
+        }
+      ],
+      "metadata": {
+        "title": "Fantasy Map",
+        "language": "en",
+        "mainLibrary": "H5P.GameMap",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "CC0 1.0"
+      },
+      "warnings": []
     },
     {
       "filename": "fantasy-map-12",
@@ -24757,6 +24934,91 @@
       "warnings": []
     },
     {
+      "filename": "hein11063-defining-evaluation-2-54",
+      "folder": "hein11063-defining-evaluation-2-54",
+      "title": "[HEIN11063] Week 1 vocabulary check",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de diálogo",
+      "language": "en",
+      "license": "U",
+      "description": "Quatro cartões de revisão de conceitos de monitoramento, avaliação, auditoria e implementação no contexto de saúde digital e serviços de assistência.",
+      "topics": [
+        "Avaliação",
+        "Monitoramento",
+        "Saúde digital"
+      ],
+      "structure": {
+        "dialogs": 4
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "dialogs.0.text",
+          "text": "Monitoring"
+        },
+        {
+          "path": "dialogs.1.text",
+          "text": "Evaluation"
+        },
+        {
+          "path": "dialogs.3.text",
+          "text": "Implementation"
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN11063] Week 1 vocabulary check",
+        "language": "en",
+        "mainLibrary": "H5P.Dialogcards",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "hein11063-defining-evaluation-53",
+      "folder": "hein11063-defining-evaluation-53",
+      "title": "[HEIN11063] Defining evaluation",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de diálogo",
+      "language": "en",
+      "license": "U",
+      "description": "Dois cartões que distinguem avaliação formativa e somativa, descrevendo seus objetivos e momentos de aplicação.",
+      "topics": [
+        "Avaliação formativa",
+        "Avaliação somativa"
+      ],
+      "structure": {
+        "dialogs": 2
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "dialogs.0.text",
+          "text": "Formative evaluations"
+        },
+        {
+          "path": "dialogs.1.text",
+          "text": "Summative evaluations"
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN11063] Defining evaluation",
+        "language": "en",
+        "mainLibrary": "H5P.Dialogcards",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "hein11063-week-2-vocabulary-check-56",
       "folder": "hein11063-week-2-vocabulary-check-56",
       "title": "[HEIN11063] Week 2 vocabulary check",
@@ -24790,6 +25052,47 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "hein110632024-drag-and-drop-57",
+      "folder": "hein110632024-drag-and-drop-57",
+      "title": "[HEIN110632024] Drag and drop",
+      "mainLibrary": "H5P.DragText",
+      "type": "Arrastar palavras",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de arrastar expressões para distinguir finalidade e objetivos de uma avaliação de programa digital de terapia cognitivo-comportamental, com objetivos de uso, necessidades não atendidas e satisfação dos usuários.",
+      "topics": [
+        "Avaliação",
+        "Saúde digital",
+        "Terapia cognitivo-comportamental"
+      ],
+      "structure": {
+        "blanks": 2
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "textField",
+          "text": "*Aim of evaluation*: To evaluate whether a digital cognitive behaviour therapy (CBT) programme can improve the quality of life for people with anxiety disorders."
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN110632024] Drag and drop",
+        "language": "en",
+        "mainLibrary": "H5P.DragText",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "hein110632024-fill-in-the-blanks-58",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "hein11064-communication-tools-37",
@@ -42866,18 +43169,18 @@
     }
   ],
   "triage": {
-    "sourceCommit": "adddead2621bf6c8f28faecadec04764de139e32",
-    "discarded": 173,
-    "remaining": 676,
+    "sourceCommit": "310b6d88f00809065cbbea6b8df4cf82248e9cab",
+    "discarded": 176,
+    "remaining": 683,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
-      "duplicateContent": 70,
+      "duplicateContent": 71,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 38,
+      "emptyOrMediaOnly": 39,
       "testOrPlaceholder": 20,
-      "trivial": 24
+      "trivial": 25
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player."
   }
 }
