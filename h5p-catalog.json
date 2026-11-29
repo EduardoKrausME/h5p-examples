@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 556,
+  "total": 564,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -2668,6 +2668,153 @@
       "warnings": []
     },
     {
+      "filename": "3380-6-summations-2-185",
+      "folder": "3380-6-summations-2-185",
+      "title": "3380.6 - Summations 2",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3380.6 - Summations 2. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3380.6 - Summations 2",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "3380-7-summations-3-186",
+      "folder": "3380-7-summations-3-186",
+      "title": "3380.7 - Summations 3",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3380.7 - Summations 3. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3380.7 - Summations 3",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "3380-8-summations-4-187",
+      "folder": "3380-8-summations-4-187",
+      "title": "3380.8 - Summations 4",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3380.8 - Summations 4. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3380.8 - Summations 4",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "3382-1-hotspots-32",
       "folder": "3382-1-hotspots-32",
       "title": "3382-1 Hotspots",
@@ -2728,6 +2875,76 @@
           "div"
         ],
         "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "3384-2-mean-188",
+      "folder": "3384-2-mean-188",
+      "title": "3384.2 - Mean",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3384.2 - Mean. Estrutura: imageSlides: 11, images: 11. Conteúdo original extraído: Being true to the data: Why the mean is not universally the best choice. | The method for calculating an arithmetic mean can explain why extremes in our data can be so influential. Let's have a look again at the morphine data we met earlier in the module. | Mean = 567/32 = 17.72 | Adding only one value which is markedly different from the others will pull the mean towards that value, thus misrepresenting what is typical of the data as a whole.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 11,
+        "images": 11
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Being true to the data: Why the mean is not universally the best choice."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "The method for calculating an arithmetic mean can explain why extremes in our data can be so influential. Let's have a look again at the morphine data we met earlier in the module."
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Mean = 567/32 = 17.72"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Adding only one value which is markedly different from the others will pull the mean towards that value, thus misrepresenting what is typical of the data as a whole."
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Now let's look at some Parsonnet score data. You will meet the Parsonnet score again later in this CAL. However, for clarity, we note here that this score can be used, among other things, to predict risk of hospital mortality further to cardiac surgery."
+        }
+      ],
+      "metadata": {
+        "title": "3384.2 - Mean",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
       },
       "warnings": []
     },
@@ -3029,6 +3246,79 @@
       "warnings": []
     },
     {
+      "filename": "3712-1-175",
+      "folder": "3712-1-175",
+      "title": "3712-1",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 3712-1. Estrutura: slides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 3,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3712-1",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "3d-image-hotspots-demo-39",
       "folder": "3d-image-hotspots-demo-39",
       "title": "3D Image Hotspots (Demo)",
@@ -3104,6 +3394,120 @@
         "license": "CC0 1.0",
         "yearFrom": "2025",
         "defaultLanguage": "en"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "626-01-the-wedding-party-152",
+      "folder": "626-01-the-wedding-party-152",
+      "title": "626-01 The wedding party",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 626-01 The wedding party. Estrutura: imageSlides: 16, images: 16. Conteúdo original extraído: One Saturday in Edinburgh a wedding was held | Will Archer, 19 medical student and waiter at the wedding. &quot;Hi, I'm Will. I'm in my second year at Edinburgh doing medicine. This is a picture of me and my dad, the surgeon Dr Francis Archer - a man who works, drinks and plays hard. | Bobby Deuchar, 38 stand up comedian, raconteur, and best man | Harry Black, 26 Stella's next door neighbour",
+      "topics": [],
+      "structure": {
+        "imageSlides": 16,
+        "images": 16
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "One Saturday in Edinburgh a wedding was held"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Will Archer, 19 medical student and waiter at the wedding. &quot;Hi, I'm Will. I'm in my second year at Edinburgh doing medicine. This is a picture of me and my dad, the surgeon Dr Francis Archer - a man who works, drinks and plays hard."
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Bobby Deuchar, 38 stand up comedian, raconteur, and best man"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Harry Black, 26 Stella's next door neighbour"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Cheryl Longbow, 29 Stella best friend, confidante, and bridesmaid"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Mai Tai Lee, 24 guest at the wedding"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Jean Cann, 50 secretary"
+        },
+        {
+          "path": "imageSlides.7.params.image.params.alt",
+          "text": "Dr Francis Archer, 54 Will's father and eminent surgeon"
+        },
+        {
+          "path": "imageSlides.8.params.image.params.alt",
+          "text": "Davie Cann, 51 Kylie's uncle, who works as a printer"
+        },
+        {
+          "path": "imageSlides.9.params.image.params.alt",
+          "text": "Hughie Blue, Archie's upstairs neighbour"
+        },
+        {
+          "path": "imageSlides.10.params.image.params.alt",
+          "text": "Archie Gordon, 48 the groom Jimmy's older brother, an ex-merchant seaman"
+        },
+        {
+          "path": "imageSlides.11.params.image.params.alt",
+          "text": "Kylie Murphy, 15 daughter of the bride"
+        },
+        {
+          "path": "imageSlides.12.params.image.params.alt",
+          "text": "Rebecca (Becks) Cann, 16 cousin of Kylie"
+        },
+        {
+          "path": "imageSlides.13.params.image.params.alt",
+          "text": "Chandi Patel, 19 medical student and Will's best friend"
+        },
+        {
+          "path": "imageSlides.14.params.image.params.alt",
+          "text": "Stella Gordon, 37 beautiful bride, welder and Kylie's mum"
+        },
+        {
+          "path": "imageSlides.15.params.image.params.alt",
+          "text": "Jimmy Gordon, 44 groom and proprietor of the local working men's club"
+        }
+      ],
+      "metadata": {
+        "title": "626-01 The wedding party",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
       },
       "warnings": []
     },
@@ -3380,6 +3784,94 @@
       "warnings": []
     },
     {
+      "filename": "775-20-141",
+      "folder": "775-20-141",
+      "title": "775_20",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 775_20. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Add enzyme conjugate | Competition between enzyme conjugate and varying plasma cortisol concentrations",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.1.action.params.text",
+          "text": "Add enzyme conjugate"
+        },
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "Competition between enzyme conjugate and varying plasma cortisol concentrations"
+        }
+      ],
+      "metadata": {
+        "title": "775_20",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "775-24-132",
       "folder": "775-24-132",
       "title": "775_24",
@@ -3412,6 +3904,104 @@
           "div"
         ],
         "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "775-25-142",
+      "folder": "775-25-142",
+      "title": "775_24",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 775_24. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Image | After wash | After enzyme substrate",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "Image"
+        },
+        {
+          "path": "presentation.slides.0.elements.2.action.params.text",
+          "text": "After wash"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.text",
+          "text": "After enzyme substrate"
+        }
+      ],
+      "metadata": {
+        "title": "775_24",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
       },
       "warnings": []
     },
