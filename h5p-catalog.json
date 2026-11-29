@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 625,
+  "total": 633,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -22468,6 +22468,69 @@
       "warnings": []
     },
     {
+      "filename": "ica-week-5-activity-1-a-24",
+      "folder": "ica-week-5-activity-1-a-24",
+      "title": "ICA Week 5 : Activity 1 : A",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "H5P.MultiChoice",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.MultiChoice: ICA Week 5 : Activity 1 : A. . Conteúdo original extraído: The challenge must be raised promptly after the arbitrator nomination and, in any case, no later than 15 days after the circumstances giving raise to the challenge became known to Mathias. | The first step which Mathias should take is to raise the challenge before the arbitrator. In other words, the first procedural stage is to invite Paul to withdraw | If Mathias’ challenge had already been considered and rejected by Paul, Mathias still has the option of an “institutional or internal challenge” which will be resolved by the appointing authority selected by the parties",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "answers.0.text",
+          "text": "The challenge must be raised promptly after the arbitrator nomination and, in any case, no later than 15 days after the circumstances giving raise to the challenge became known to Mathias."
+        },
+        {
+          "path": "answers.1.text",
+          "text": "The first step which Mathias should take is to raise the challenge before the arbitrator. In other words, the first procedural stage is to invite Paul to withdraw"
+        },
+        {
+          "path": "answers.2.text",
+          "text": "If Mathias’ challenge had already been considered and rejected by Paul, Mathias still has the option of an “institutional or internal challenge” which will be resolved by the appointing authority selected by the parties"
+        },
+        {
+          "path": "answers.3.text",
+          "text": "If Mathias’ challenge had already been rejected by the authority referred to in Article 13 (4) of the UNCITRAL Arbitration Rules, Mathias still has the option to apply to the Utopian courts for a judicial removal of Paul"
+        },
+        {
+          "path": "answers.4.text",
+          "text": "Mathias can only apply to the courts of the seat to have Paul removed only if the challenge has been previously raised before the arbitrator."
+        },
+        {
+          "path": "answers.5.text",
+          "text": "Mathias and Utomic can revoke the appointment of Paul"
+        },
+        {
+          "path": "answers.6.text",
+          "text": "The Model Law permits judicial challenges to arbitrators in ad hoc arbitrations, where no contractually agreed challenge procedure exist"
+        },
+        {
+          "path": "overallFeedback.0.feedback",
+          "text": "All options are true. Please read articles 11, 12 and 13 of the UNCITRAL Arbitration Rules, and article 13 of the UNCITRAL Model Law."
+        },
+        {
+          "path": "question",
+          "text": "Mathias, an Austrian engineer, entered into a contract with Utomic plc, a Utopian company which operates nuclear power stations in Utopia.&nbsp; According to that contract, Mathias agreed to provide technical advice in connection with the repair of one of the nuclear reactors of a power station in Utopia. The contract included the following clauses: 45. Any dispute arising in connection with this contract shall be referred to arbitration by a sole arbitrator appointed by the President of the Utopian Supreme Court. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 46. The seat of arbitration shall be Utopia. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 47. Any such arbitration shall be governed by the UNCITRAL Arbitration Rules. Utomic alleged that Mathias’ advice was negligent and referred its claim for damages to arbitration. Paul, a Singaporean national, was appointed as sole arbitrator by the President of the Utopian Supreme Court. Paul owns a block of shares in C’energie SA, a French energy company. After the commencement of the arbitration Mathias discovered that, shortly before the dispute "
+        }
+      ],
+      "metadata": {
+        "title": "ICA Week 5 : Activity 1 : A",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "ica-week-5-activity-1-b-25",
       "folder": "ica-week-5-activity-1-b-25",
       "title": "ICA Week 5 : Activity 1 : B",
@@ -22522,6 +22585,37 @@
         "title": "ICA Week 5 : Activity 1 : B",
         "language": "en",
         "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "ica-week-5-activity-1-c-26",
+      "folder": "ica-week-5-activity-1-c-26",
+      "title": "ICA Week 5 : Activity 1 : C",
+      "mainLibrary": "H5P.Essay",
+      "type": "H5P.Essay",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.Essay: ICA Week 5 : Activity 1 : C. . Conteúdo original extraído: How would your advice differ in Part B, if at all, if Paul had said during the hearings: “In my experience all Austrians are liars”?",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "taskDescription",
+          "text": "How would your advice differ in Part B, if at all, if Paul had said during the hearings: “In my experience all Austrians are liars”?"
+        }
+      ],
+      "metadata": {
+        "title": "ICA Week 5 : Activity 1 : C",
+        "language": "en",
+        "mainLibrary": "H5P.Essay",
         "embedTypes": [
           "div"
         ],
@@ -23349,6 +23443,121 @@
     {
       "filename": "image-slider-1",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "image-slider-demo-4",
+      "folder": "image-slider-demo-4",
+      "title": "Image slider test - not used",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: Image slider test - not used. slides: 32, images: 31. Conteúdo original extraído: The evaluation of large-scale speed limit policies in two major UK cities | The 20mph project | 1. The 20mph project",
+      "topics": [],
+      "structure": {
+        "slides": 32,
+        "images": 31
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "The evaluation of large-scale speed limit policies in two major UK cities"
+        },
+        {
+          "path": "imageSlides.0.params.image.params.title",
+          "text": "The 20mph project"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "1. The 20mph project"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "A list of our team members for the 20mph project"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.title",
+          "text": "Team members"
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "2. Our team members"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Study design and methods to evaluate a complex 20mph speed reduction intervention"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.title",
+          "text": "Study design and methods"
+        },
+        {
+          "path": "imageSlides.2.metadata.title",
+          "text": "3. Study design and methods"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "To use rigorous and transparent scientific methods to explore ‘what happens and why’ when 20mph limits are introduced in 2 UK cities. To explore how they came to be, and what was learned, so that future initiatives may benefit from the information."
+        },
+        {
+          "path": "imageSlides.3.params.image.params.title",
+          "text": "Our approach"
+        },
+        {
+          "path": "imageSlides.3.metadata.title",
+          "text": "4. Our approach"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "1: How do various outcomes change (or not)? 2: Why do various outcomes change (or not)? 3: Policy lessons and transferability 4: What is the (health) economic value of 20mph?"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.title",
+          "text": "4 work packages"
+        },
+        {
+          "path": "imageSlides.4.metadata.title",
+          "text": "5. Study objectives"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.title",
+          "text": "Conceptual model"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "The conceptual model flow chart - check the interactive version for more details"
+        },
+        {
+          "path": "imageSlides.5.metadata.title",
+          "text": "6. Conceptual model of 20mph (~30km/h) speed limits"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "The political processes that made large-scale 20mph speed limit policies a reality in two major UK cities"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.title",
+          "text": "The political processes"
+        }
+      ],
+      "metadata": {
+        "title": "Image slider test - not used",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
     },
     {
       "filename": "in-80-days-around-the-world-40",
@@ -24952,6 +25161,61 @@
       "warnings": []
     },
     {
+      "filename": "making-notes-in-lectures-4",
+      "folder": "making-notes-in-lectures-4",
+      "title": "Making notes in lectures",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Acordeão",
+      "language": "en",
+      "license": "U",
+      "description": "Acordeão: Making notes in lectures. panels: 3. Conteúdo original extraído: If your lecturer has assigned preparatory work, make sure to do this as it may be important groundwork to ensure that you can understand the lecture. Additionally, check what your lecture is about to familiarise yourself with the topic. You may also find it helpful to look at the slides in advance. | Before your lecture | Don't try to write down every word that your lecturer says. It is much better to make briefer notes on key ideas. This will help you to process the material as you go, to be able to distinguish the main point from the fine detail, and to focus on understanding rather than worrying about getting everything written down. There are several different methods of making notes in class. You may wish to try a few and see what works for you. Write in simple bullet points Note down the main points of the lecture as bullet points, including, for example, central concepts (and what they mean), names of important people (and why they're important), and key dates (and what happened then). Annotate your handout or PowerPoint slides If the handouts and slides are available on the Learn site, print them out or have them downloaded to use during your lecture. Different lecturers use these resources differently. Some will include the main points of the lecture on them. If so, you can mark these up with your own additions to indicate the sub-points around these main points. Try the Cornell Method In the Cornell Method, you block off a wide margin on the left side of your page and a wide footer at the ",
+      "topics": [],
+      "structure": {
+        "panels": 3
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "panels.0.content.params.text",
+          "text": "If your lecturer has assigned preparatory work, make sure to do this as it may be important groundwork to ensure that you can understand the lecture. Additionally, check what your lecture is about to familiarise yourself with the topic. You may also find it helpful to look at the slides in advance."
+        },
+        {
+          "path": "panels.0.title",
+          "text": "Before your lecture"
+        },
+        {
+          "path": "panels.1.content.params.text",
+          "text": "Don't try to write down every word that your lecturer says. It is much better to make briefer notes on key ideas. This will help you to process the material as you go, to be able to distinguish the main point from the fine detail, and to focus on understanding rather than worrying about getting everything written down. There are several different methods of making notes in class. You may wish to try a few and see what works for you. Write in simple bullet points Note down the main points of the lecture as bullet points, including, for example, central concepts (and what they mean), names of important people (and why they're important), and key dates (and what happened then). Annotate your handout or PowerPoint slides If the handouts and slides are available on the Learn site, print them out or have them downloaded to use during your lecture. Different lecturers use these resources differently. Some will include the main points of the lecture on them. If so, you can mark these up with your own additions to indicate the sub-points around these main points. Try the Cornell Method In the Cornell Method, you block off a wide margin on the left side of your page and a wide footer at the "
+        },
+        {
+          "path": "panels.1.title",
+          "text": "During your lecture"
+        },
+        {
+          "path": "panels.2.content.params.text",
+          "text": "Look back at your notes to revise its key points. Make sure that your notes will still make sense to you if you look back at them at a later date. If they are unclear, edit them to improve clarity (e.g. by expanding single words into full sentences or adding graphic elements to indicate structure)."
+        },
+        {
+          "path": "panels.2.title",
+          "text": "After your lecture"
+        }
+      ],
+      "metadata": {
+        "title": "Making notes in lectures",
+        "language": "en",
+        "mainLibrary": "H5P.Accordion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "management-of-tone-spasticity-after-stroke-clip-1-interactive-video-11",
       "folder": "management-of-tone-spasticity-after-stroke-clip-1-interactive-video-11",
       "title": "Management of Tone & Spasticity After Stroke - Assessment of muscle tone after stroke - Interactive video",
@@ -25439,8 +25703,136 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "materials-required-to-carry-out-an-elisa-364",
+      "folder": "materials-required-to-carry-out-an-elisa-364",
+      "title": "Materials required to carry out an ELISA",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: Materials required to carry out an ELISA. hotspots: 7, images: 1. Conteúdo original extraído: 96 well plate containing wells coated with anti-cortisol antibody. | Tetramethylbenzidine: substrate for the enzyme. | Stop solution: suplhuric acid which stops the reaction of the enzyme.",
+      "topics": [],
+      "structure": {
+        "hotspots": 7,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "96 well plate containing wells coated with anti-cortisol antibody."
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Tetramethylbenzidine: substrate for the enzyme."
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "Stop solution: suplhuric acid which stops the reaction of the enzyme."
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "Enzyme conjugate: solution of cortisol labelled with an enzyme conjugate, in this case horseradish peroxidase."
+        },
+        {
+          "path": "hotspots.4.content.0.params.text",
+          "text": "Cortisol standards: these are the solutions of cortisol prepared accurately over a concentration range which represents normal and pathological values.&nbsp;"
+        },
+        {
+          "path": "hotspots.5.content.0.params.text",
+          "text": "Assay diluent: a buffer solution to create the correct pH environment for the assay (3.5-9). The pink dye is a pH indicator which alerts the scientist to samples of unusual acidity or alkalinity."
+        },
+        {
+          "path": "hotspots.6.content.0.params.text",
+          "text": "Wash buffer: buffer to wash away unbound components."
+        }
+      ],
+      "metadata": {
+        "title": "Materials required to carry out an ELISA",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "mcq-18",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "meet-the-professional-services-team-19",
+      "folder": "meet-the-professional-services-team-19",
+      "title": "Meet the professional services team",
+      "mainLibrary": "H5P.BranchingScenario",
+      "type": "H5P.BranchingScenario",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.BranchingScenario: Meet the professional services team. . Conteúdo original extraído: The Professional Services staff XXXXX. | Professional Services staff | The Director of Porfessional Services (DoPS) for New College is Julie Robertson. More text here.",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.BranchingQuestion 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "branchingScenario.content.0.type.params.text",
+          "text": "The Professional Services staff XXXXX."
+        },
+        {
+          "path": "branchingScenario.content.0.type.metadata.title",
+          "text": "Professional Services staff"
+        },
+        {
+          "path": "branchingScenario.content.1.type.params.text",
+          "text": "The Director of Porfessional Services (DoPS) for New College is Julie Robertson. More text here."
+        },
+        {
+          "path": "branchingScenario.content.1.type.metadata.title",
+          "text": "Director of Professional Services"
+        },
+        {
+          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.0.text",
+          "text": "Teaching and Student Support team"
+        },
+        {
+          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.text",
+          "text": "Marketing and Communications team"
+        },
+        {
+          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.2.text",
+          "text": "Finance team"
+        },
+        {
+          "path": "branchingScenario.content.2.type.params.branchingQuestion.question",
+          "text": "Choose the team you'd like to learn more about."
+        },
+        {
+          "path": "branchingScenario.content.2.type.metadata.title",
+          "text": "Professional Services"
+        }
+      ],
+      "metadata": {
+        "title": "Meet the professional services team",
+        "language": "en",
+        "mainLibrary": "H5P.BranchingScenario",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -25865,6 +26257,77 @@
         "title": "Monitoring anaesthetic depth",
         "language": "en",
         "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "monitoring-and-audit-week-2-accordion-6",
+      "folder": "monitoring-and-audit-week-2-accordion-6",
+      "title": "Monitoring and Audit Week 2 Accordion",
+      "mainLibrary": "H5P.Accordion",
+      "type": "Acordeão",
+      "language": "en",
+      "license": "U",
+      "description": "Acordeão: Monitoring and Audit Week 2 Accordion. panels: 5. Conteúdo original extraído: The sponsor must implement an appropriate quality management system (QMS). This includes documented processes to assess internal compliance to ensure that the study is conducted in accordance with legislation, GCP, the protocol, written procedures (SOPs, work instructions, operations manual, etc.) and any other applicable regulatory requirements. If the CTM was the TM for the study to be audited that would be unacceptable, as it would be in breach of one of the fundamental principles of audit - that the auditor must be independent of the activities being audited. It would be possible to assist if the CTM was independent of the study (and ideally independent of the PI) and have evidence of appropriate audit training. There may be specific tasks within the audit process that could be delegated with appropriate training and guidance documents (SOP/Working Practice Guidelines), for example reviewing versions of ICF with associated PIS, protocol and approval dates. There appears to be a high level of stress indicated - staff shortages, inexperienced staff being asked to assist, 35 studies, and an MHRA inspection pending. However, a sponsor should review QMS processes on a rolling schedu | Outline the problems inherent to this situation. | The Trial Master File (TMF) is the overarching filing system for all the essential documents associated with the trial. This may include several parts, including the Sponsor File and Investigator Site File (ISF). The segregation is required as a) the sponsor may be geographically separate from the investigator site (particularly in multisite trials), and b) there is often identifiable information held in the ISF (signed consent forms, subject identification logs, etc.) which the sponsor should not have access to (unless ethically approved, with specific consent given). However, when the CI is employed by the institution which is sponsoring the study, often the TMF is held by the CI and in that instance the sponsor will have a file that ensures oversight of the study (sponsor file). Duplication is often an issue and documents are often missed when filed in one location and not the other. The sponsor must have processes to ensure that all relevant documentation is held in the appropriate files. Identification of omitted documents is often established at audit and/or monitoring and rectified as a result. eTMFs allow for one centralised document library, therefore limiting omissions an",
+      "topics": [],
+      "structure": {
+        "panels": 5
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "panels.0.content.params.text",
+          "text": "The sponsor must implement an appropriate quality management system (QMS). This includes documented processes to assess internal compliance to ensure that the study is conducted in accordance with legislation, GCP, the protocol, written procedures (SOPs, work instructions, operations manual, etc.) and any other applicable regulatory requirements. If the CTM was the TM for the study to be audited that would be unacceptable, as it would be in breach of one of the fundamental principles of audit - that the auditor must be independent of the activities being audited. It would be possible to assist if the CTM was independent of the study (and ideally independent of the PI) and have evidence of appropriate audit training. There may be specific tasks within the audit process that could be delegated with appropriate training and guidance documents (SOP/Working Practice Guidelines), for example reviewing versions of ICF with associated PIS, protocol and approval dates. There appears to be a high level of stress indicated - staff shortages, inexperienced staff being asked to assist, 35 studies, and an MHRA inspection pending. However, a sponsor should review QMS processes on a rolling schedu"
+        },
+        {
+          "path": "panels.0.title",
+          "text": "Outline the problems inherent to this situation."
+        },
+        {
+          "path": "panels.1.content.params.text",
+          "text": "The Trial Master File (TMF) is the overarching filing system for all the essential documents associated with the trial. This may include several parts, including the Sponsor File and Investigator Site File (ISF). The segregation is required as a) the sponsor may be geographically separate from the investigator site (particularly in multisite trials), and b) there is often identifiable information held in the ISF (signed consent forms, subject identification logs, etc.) which the sponsor should not have access to (unless ethically approved, with specific consent given). However, when the CI is employed by the institution which is sponsoring the study, often the TMF is held by the CI and in that instance the sponsor will have a file that ensures oversight of the study (sponsor file). Duplication is often an issue and documents are often missed when filed in one location and not the other. The sponsor must have processes to ensure that all relevant documentation is held in the appropriate files. Identification of omitted documents is often established at audit and/or monitoring and rectified as a result. eTMFs allow for one centralised document library, therefore limiting omissions an"
+        },
+        {
+          "path": "panels.1.title",
+          "text": "What are the differences between the Trial Master File, Sponsor File, and an Investigator Site File?"
+        },
+        {
+          "path": "panels.2.content.params.text",
+          "text": "Prior to audit, the QA Manager would review the Sponsor File / TMF to establish study approval status, note any amendments and approval status, protocol (version control), pharmacovigilance (any SAEs / SUSARs / frequency / patterns?), IMP Management Plan, Case Report Form templates (version control), all agreements (site, financial), etc. At site, the QA Manager would review for example, the Investigator Site File (ISF), Pharmacy Site File, completed CRFs, medical notes, source documents / access to source documents, delegation logs, CV / GCP certificates / trial specific training (evidence documented), drug accountability logs, lists of SOPs, work instructions, etc."
+        },
+        {
+          "path": "panels.2.title",
+          "text": "Which documents would the QA manager review prior to conducting the audit and expect to be available on site for inspection?"
+        },
+        {
+          "path": "panels.3.content.params.text",
+          "text": "As the outstanding approval is from the MHRA it is study specific, therefore cannot be implemented at any site until approved, unlike NHS R&amp;D approval which is site specific and could therefore result in a cascaded implementation (if all other approvals are in place, e.g. sponsor green light, MHRA, REC, other regulatory approvals as required). Management approval from NHS R&amp;D can be implemented as approved per centre. However, some studies may wait until all sites can implement amendments simultaneously. While noting the samples in the BioBank, the auditor could establish the site, participant study ID, date of sample and date of delivery to the BioBank, and depending on the sample documentation sent with the sample, the individual responsible for taking and sending the sample. The assessor would establish how many participants had been randomised at the identified site. Are the samples from individual participants (n=5) or multiple samples from 1 or more participants? Had the site sent the samples in error to the BioBank - are the samples in the correct tubes, labelled correctly as per BioBank sample type? A request should be made to establish which versions of the PIS/ICF"
+        },
+        {
+          "path": "panels.3.title",
+          "text": "During the audit it was noted that the latest amendment requested additional blood sample for long-term storage in Bonnie City BioBank. The amendment had all but MHRA approval evident in the Sponsor File. On review of the BioBank sample logs, there were 5"
+        },
+        {
+          "path": "panels.4.content.params.text",
+          "text": "Implementing an amendment at different time points is administratively cumbersome and makes trial management and monitoring more difficult. An accurate amendments approval and implementation log would highlight site specific details allowing cross-checking if correct PIS / ICF / CRFs, etc. have been used. Often the scientific impact is assessed and managed during statistical analysis. There is a risk of waiting for all sites as it may take some time to gain all approvals, for example if the amendment was pertaining to a new inclusion criteria that has been estimated to increase recruitment, the study sponsor may request that it is implemented immediately per centre."
+        },
+        {
+          "path": "panels.4.title",
+          "text": "What is the possible impact(s) of commencing amendments in one centre before the other sites have approval?"
+        }
+      ],
+      "metadata": {
+        "title": "Monitoring and Audit Week 2 Accordion",
+        "language": "en",
+        "mainLibrary": "H5P.Accordion",
         "embedTypes": [
           "div"
         ],
@@ -28296,6 +28759,118 @@
           "div"
         ],
         "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "pre-mortem-42",
+      "folder": "pre-mortem-42",
+      "title": "Pre-mortem",
+      "mainLibrary": "H5P.InteractiveBook",
+      "type": "H5P.InteractiveBook",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.InteractiveBook: Pre-mortem. . Conteúdo original extraído: What is a pre-mortem and where does it come from?&nbsp; The concept of the pre-mortem was developed in the early 2000s by psychologist Gary Klein. Unlike traditional risk assessment, which tends to be optimistic and focused on why a project will succeed, Klein’s pre-mortem approach explicitly assumes failure to encourage more honest reflection about possible pitfalls. Klein introduces the concept here: https://hbr.org/2007/09/performing-a-project-premortem The pre-mortem approach is built on cognitive psychology principles, including prospective hindsight —a mental strategy where people look back from a future vantage point to understand the possible causes of an event. This mental exercise can increase our ability to identify potential causes of future outcomes. Pre-mortems are popular in high-risk industries and fit well within agile frameworks, as they allow iterative identification and mitigation of risks, supporting the agile focus on continuous improvement and adaptability. | How is a pre-mortem done? A pre-mortem is typically done in a structured meeting where team members collaboratively explore potential reasons a project might fail. The next page provides you with a step-by-step guide on how to conduct an effective pre-mortem: | Introduction",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [
+        "H5P.Accordion 1.0",
+        "H5P.AdvancedText 1.1",
+        "H5P.Column 1.18"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "chapters.0.params.content.0.content.params.text",
+          "text": "What is a pre-mortem and where does it come from?&nbsp; The concept of the pre-mortem was developed in the early 2000s by psychologist Gary Klein. Unlike traditional risk assessment, which tends to be optimistic and focused on why a project will succeed, Klein’s pre-mortem approach explicitly assumes failure to encourage more honest reflection about possible pitfalls. Klein introduces the concept here: https://hbr.org/2007/09/performing-a-project-premortem The pre-mortem approach is built on cognitive psychology principles, including prospective hindsight —a mental strategy where people look back from a future vantage point to understand the possible causes of an event. This mental exercise can increase our ability to identify potential causes of future outcomes. Pre-mortems are popular in high-risk industries and fit well within agile frameworks, as they allow iterative identification and mitigation of risks, supporting the agile focus on continuous improvement and adaptability."
+        },
+        {
+          "path": "chapters.0.params.content.1.content.params.text",
+          "text": "How is a pre-mortem done? A pre-mortem is typically done in a structured meeting where team members collaboratively explore potential reasons a project might fail. The next page provides you with a step-by-step guide on how to conduct an effective pre-mortem:"
+        },
+        {
+          "path": "chapters.0.metadata.title",
+          "text": "Introduction"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.0.content.params.text",
+          "text": "Define the project : Start by briefly reviewing the project’s goals, scope, timeline, and key objectives to ensure everyone understands the context. Imagine failure : Ask the team to imagine that the project has been completed but has failed spectacularly. The failure might be total (the project was abandoned) or partial (significant goals weren’t met). Set the mindset : Make it clear that this is a hypothetical exercise meant to surface potential risks—not a criticism of the project or people involved."
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.0.title",
+          "text": "Step 1: Set the scene"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.1.content.params.text",
+          "text": "Individual reflection : Give each participant a few minutes to individually consider why they think the project may have failed and to jot down their thoughts. This reduces groupthink and encourages diverse perspectives. Group discussion : Ask everyone to share their ideas in a round-robin style, aiming for a wide range of failure points. Document ideas : Write down every reason mentioned, ideally on a whiteboard or shared document that everyone can see. Encourage participants to build on each other’s points, aiming for a thorough and honest list."
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.1.title",
+          "text": "Step 2: Brainstorm reasons for failure"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.2.content.params.text",
+          "text": "Evaluate likelihood and impact : Discuss each potential failure point to assess how likely it is to happen and how impactful it would be if it did occur. Some teams use a simple rating system (e.g., high, medium, low) to make this process quicker. Prioritise top risks : Identify the most critical risks—the ones that are both likely and high-impact. Focusing on these helps allocate resources more effectively."
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.2.title",
+          "text": "Step 3: Analyse and prioritise risks"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.3.content.params.text",
+          "text": "Brainstorm solutions : For each top-priority risk, brainstorm specific actions that could either prevent the risk from occurring or minimize its impact. Assign responsibilities : Assign someone to be responsible for each preventative action.&nbsp;"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.3.title",
+          "text": "Step 4: Develop preventative actions"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.4.content.params.text",
+          "text": "Integrate changes : Based on the insights from the pre-mortem, revise the project plan to include new risk mitigation steps. Update timelines, resource allocation, or milestones as needed to account for these changes. Document and review : Record the findings and decisions from the pre-mortem. This document can serve as a reference throughout the project and can be revisited if new risks emerge."
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.4.title",
+          "text": "Step 5: Adjust the project plan"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.5.content.params.text",
+          "text": "Set regular checkpoints : Schedule follow-up sessions or checkpoints throughout the project to review the identified risks and assess the effectiveness of mitigation efforts. Adjust as needed : Be flexible and adjust the plan if new risks arise or if the original risks evolve. This iterative approach helps keep the project resilient and responsive to unexpected challenges."
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.panels.5.title",
+          "text": "Step 6: Follow up and monitor"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.metadata.title",
+          "text": "Step-by-step guide"
+        },
+        {
+          "path": "chapters.1.metadata.title",
+          "text": "How to conduct an effective pre-mortem"
+        },
+        {
+          "path": "chapters.2.params.content.0.content.params.text",
+          "text": "Can you do a pre-mortem on your own? Yes. While it’s often done in teams to bring in diverse perspectives, doing a solo pre-mortem can still be very effective, especially for personal projects, planning, or when working independently."
+        },
+        {
+          "path": "chapters.2.metadata.title",
+          "text": "Question"
+        },
+        {
+          "path": "chapters.3.params.content.0.content.params.text",
+          "text": "Pre-mortem analysis for a telemedicine platform across a hospital network Aim of the platform: to enable remote consultations, reduce patient wait times, and improve access to healthcare. Pre-mortem Imagine it’s six months after launch, and the project has been unsuccessful. Now identify potential reasons for this hypothetical failure and create strategies to address each one. The next page details how this might look."
+        }
+      ],
+      "metadata": {
+        "title": "Pre-mortem",
+        "language": "en",
+        "mainLibrary": "H5P.InteractiveBook",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "defaultLanguage": "en"
       },
       "warnings": []
     },
@@ -35460,7 +36035,7 @@
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
     "discarded": 87,
-    "remaining": 538,
+    "remaining": 546,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
