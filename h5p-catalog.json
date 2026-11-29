@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 593,
+  "total": 601,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -243,6 +243,49 @@
       "warnings": []
     },
     {
+      "filename": "1098-4-276",
+      "folder": "1098-4-276",
+      "title": "1098-4",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 1098-4. slides: 1, images: 1. Conteúdo original extraído: Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell | Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors",
+      "topics": [],
+      "structure": {
+        "slides": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors"
+        }
+      ],
+      "metadata": {
+        "title": "1098-4",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "1181-01-becks-pregnancy-intro-189",
       "folder": "1181-01-becks-pregnancy-intro-189",
       "title": "1181-01 Becks Pregnancy Intro",
@@ -297,6 +340,54 @@
             "minorVersion": "1"
           }
         ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-03-what-should-beck-039-s-have-done-204",
+      "folder": "1181-03-what-should-beck-039-s-have-done-204",
+      "title": "1181-03 What should Beck's have done?",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 1181-03 What should Beck's have done?. hotspots: 4, images: 1. Conteúdo original extraído: Optimum Glycaemic Control Good glycaemic control before pregnancy reduces congenital malformations and stillbirth. Pregnant women should try to maintain blood glucose as near to the non-diabetic range as possible without excessive risk of hypoglycaemia. This usually means targeting blood glucose levels between 4 and 7 mmol/l. | Retinopathy Screening Diabetic retinal disease can deteriorate during pregnancy. Fundal examination before conception and during each trimester is advised. Pregnant women with moderate retinopathy should be referred quickly to an ophthalmologist as neovascularisation can develop rapidly during pregnancy. | Nephropathy Women should be screened for existing nephropathy by testing for microalbuminuria or albuminuria as there is an association between pre-pregnancy nephropathy and poor pregnancy outcome. Proteinuria usually increases during pregnancy and returns to a pre-pregnancy level within three months of delivery.",
+      "topics": [],
+      "structure": {
+        "hotspots": 4,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Optimum Glycaemic Control Good glycaemic control before pregnancy reduces congenital malformations and stillbirth. Pregnant women should try to maintain blood glucose as near to the non-diabetic range as possible without excessive risk of hypoglycaemia. This usually means targeting blood glucose levels between 4 and 7 mmol/l."
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Retinopathy Screening Diabetic retinal disease can deteriorate during pregnancy. Fundal examination before conception and during each trimester is advised. Pregnant women with moderate retinopathy should be referred quickly to an ophthalmologist as neovascularisation can develop rapidly during pregnancy."
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "Nephropathy Women should be screened for existing nephropathy by testing for microalbuminuria or albuminuria as there is an association between pre-pregnancy nephropathy and poor pregnancy outcome. Proteinuria usually increases during pregnancy and returns to a pre-pregnancy level within three months of delivery."
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "Dietary Advice Folic Acid Tablets All women with diabetes should be prescribed pre-pregnancy 5mg folate supplementation continuing up to 5 weeks gestation. Other Dietary Advice Dietetic advice is available in diabetes antenatal clinics and should encourage diets with high levels of complex carbohydrates, soluble fibre and vitamins and reduced levels of saturated fats."
+        }
+      ],
+      "metadata": {
+        "title": "1181-03 What should Beck's have done?",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
       },
       "warnings": []
     },
@@ -841,6 +932,10 @@
       "warnings": []
     },
     {
+      "filename": "1181-14-diabetic-pregnancy-and-pre-eclampsia-205",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "1181-15-revision-of-diabetic-neuropathy-199",
       "folder": "1181-15-revision-of-diabetic-neuropathy-199",
       "title": "1181-15 Revision of Diabetic Neuropathy",
@@ -888,6 +983,147 @@
         ]
       },
       "warnings": []
+    },
+    {
+      "filename": "1181-16-macrosomia-200",
+      "folder": "1181-16-macrosomia-200",
+      "title": "1181-16 Macrosomia",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 1181-16 Macrosomia. slides: 2, images: 2. Conteúdo original extraído: Hi there. Becks&#039; pregnancy is going fine. Dr Jaap and I have been seeing Becks at the clinic regularly and there is not long to go now! One of our main concerns for the foetus towards the end of the pregnancy is that he/she is very large. | We say that the foetus has macrosomia if he/she is above the 95th centile for the gestational age. Macrosomia is a very common problem for diabetic mothers. Why might it occur and what problems do you think could it cause for the mother and foetus?",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Hi there. Becks&#039; pregnancy is going fine. Dr Jaap and I have been seeing Becks at the clinic regularly and there is not long to go now! One of our main concerns for the foetus towards the end of the pregnancy is that he/she is very large."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "We say that the foetus has macrosomia if he/she is above the 95th centile for the gestational age. Macrosomia is a very common problem for diabetic mothers. Why might it occur and what problems do you think could it cause for the mother and foetus?"
+        }
+      ],
+      "metadata": {
+        "title": "1181-16 Macrosomia",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "1181-17-becks-at-36-weeks-201",
+      "folder": "1181-17-becks-at-36-weeks-201",
+      "title": "1181-17 Becks at 36 Weeks",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 1181-17 Becks at 36 Weeks. slides: 2, images: 2. Conteúdo original extraído: Hi! I&#039;m now 36 weeks pregnant. I&#039;ve started to the attend the day assessment unit twice a week so they can check everything is ok. I&#039;m feeling really quite nervous cos I know its not long till the baby comes.. | I&#039;ve been told that I&#039;m to have my baby in the hospital, so that we have all the facilities for newborn babies just in case theres any problems. But fingers crossed. I really hope that everything goes ok.",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Hi! I&#039;m now 36 weeks pregnant. I&#039;ve started to the attend the day assessment unit twice a week so they can check everything is ok. I&#039;m feeling really quite nervous cos I know its not long till the baby comes.."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "I&#039;ve been told that I&#039;m to have my baby in the hospital, so that we have all the facilities for newborn babies just in case theres any problems. But fingers crossed. I really hope that everything goes ok."
+        }
+      ],
+      "metadata": {
+        "title": "1181-17 Becks at 36 Weeks",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "1181-18-becks-goes-into-labour-202",
+      "folder": "1181-18-becks-goes-into-labour-202",
+      "title": "1181-18 Becks goes into Labour",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 1181-18 Becks goes into Labour. slides: 4, images: 4. Conteúdo original extraído: 1 | 2 | 3",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "1"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "2"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "3"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "4"
+        }
+      ],
+      "metadata": {
+        "title": "1181-18 Becks goes into Labour",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "1181-20-acknowledgements-203",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1405-2-parameters-167",
@@ -2179,6 +2415,65 @@
             "minorVersion": "1"
           }
         ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1820-06-270",
+      "folder": "1820-06-270",
+      "title": "1820-06",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Conjunto de questões: 1820-06. questions: 6. Conteúdo original extraído: 1. Further culture plates should be obtained for Chlamydia trachomatis | From the options below choose the correct statements | 2. Asithromycin 1g oral stat should be used to treat Mark's Chlamydia",
+      "topics": [],
+      "structure": {
+        "questions": 6
+      },
+      "embeddedLibraries": [
+        "H5P.TrueFalse 1.6"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "questions.0.params.question",
+          "text": "1. Further culture plates should be obtained for Chlamydia trachomatis"
+        },
+        {
+          "path": "questions.0.metadata.title",
+          "text": "From the options below choose the correct statements"
+        },
+        {
+          "path": "questions.1.params.question",
+          "text": "2. Asithromycin 1g oral stat should be used to treat Mark's Chlamydia"
+        },
+        {
+          "path": "questions.2.params.question",
+          "text": "3. A test of cure (TOC) should be carried out 3 weeks following treatment"
+        },
+        {
+          "path": "questions.3.params.question",
+          "text": "4. Partner notification should be discussed with Mark"
+        },
+        {
+          "path": "questions.4.params.question",
+          "text": "5. Ceftriaxone 500mg IM should be used to treat Mark's infection"
+        },
+        {
+          "path": "questions.5.params.question",
+          "text": "6. Mark should abstain from sexual contact for 7 days"
+        }
+      ],
+      "metadata": {
+        "title": "1820-06",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
       },
       "warnings": []
     },
@@ -33715,17 +34010,17 @@
   ],
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
-    "discarded": 85,
-    "remaining": 508,
+    "discarded": 87,
+    "remaining": 514,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 15,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 14,
+      "emptyOrMediaOnly": 15,
       "testOrPlaceholder": 17,
-      "trivial": 18
+      "trivial": 19
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados."
   }
 }
