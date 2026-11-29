@@ -9031,31 +9031,7 @@
     },
     {
       "filename": "animal-farm-2",
-      "folder": "animal-farm-2",
-      "title": "002 - Collage - Animal farm",
-      "mainLibrary": "H5P.Collage",
-      "type": "Colagem",
-      "language": "en",
-      "license": "U",
-      "description": "Colagem: 002 - Collage - Animal farm. Estrutura: 4 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "images": 4
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "002 - Collage - Animal farm",
-        "language": "en",
-        "mainLibrary": "H5P.Collage",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "appearance-and-behaviour-mania-19",
@@ -13629,48 +13605,7 @@
     },
     {
       "filename": "drag-and-drop-test-1",
-      "folder": "drag-and-drop-test-1",
-      "title": "Drag and Drop (test)",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Drag and Drop (test). Estrutura: 3 elementos arrastáveis, 1 zonas de destino, 1 imagens. Conteúdo original extraído: Vaccinium | Fragaria | Rubus",
-      "topics": [],
-      "structure": {
-        "draggables": 3,
-        "dropZones": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.text",
-          "text": "Vaccinium"
-        },
-        {
-          "path": "question.task.elements.1.type.params.text",
-          "text": "Fragaria"
-        },
-        {
-          "path": "question.task.elements.2.type.params.text",
-          "text": "Rubus"
-        }
-      ],
-      "metadata": {
-        "title": "Drag and Drop (test)",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "drag-and-drop-test-14",
@@ -14152,42 +14087,7 @@
     },
     {
       "filename": "ecce-homo-behold-the-man-2-14",
-      "folder": "ecce-homo-behold-the-man-2-14",
-      "title": "Ecce Homo (Behold the Man)",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Ecce Homo (Behold the Man). Estrutura: 2 imagens. Conteúdo original extraído: Distressed fresco depicting Jesus crowned with thorns. | Poorly restored fresco now looking like a monkey.",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Distressed fresco depicting Jesus crowned with thorns."
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Poorly restored fresco now looking like a monkey."
-        }
-      ],
-      "metadata": {
-        "title": "Ecce Homo (Behold the Man)",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ecori-dna-surface-wire-2-2",
@@ -15535,65 +15435,7 @@
     },
     {
       "filename": "example-content-image-hotspots-8-bcf5e27d7ead",
-      "folder": "example-content-image-hotspots-8-bcf5e27d7ead",
-      "title": "Example Content - Image hotspots",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: Example Content - Image hotspots. Estrutura: 3 pontos interativos, 4 imagens. Conteúdo original extraído: Estonia | Latvia | Lithuania | Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe. It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east",
-      "topics": [],
-      "structure": {
-        "hotspots": 3,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.header",
-          "text": "Estonia"
-        },
-        {
-          "path": "hotspots.1.header",
-          "text": "Latvia"
-        },
-        {
-          "path": "hotspots.2.header",
-          "text": "Lithuania"
-        },
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe. It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east by Lake Peipus and Russia. Capital city is Tallinn ."
-        },
-        {
-          "path": "hotspots.1.content.0.params.text",
-          "text": "Latvia , officially the Republic of Latvia , is a country in the Baltic region of Northern Europe, one of the three Baltic states. It is bordered by Estonia to the north, Lithuania to the south, Russia to the east, and Belarus to the southeast, as well as a maritime border to the west alongside Sweden. Latvia has 1,957,200 inhabitants and a territory of 64,589 km2. Capital city is Riga ."
-        },
-        {
-          "path": "hotspots.2.content.0.params.text",
-          "text": "Lithuania , officially the Republic of Lithuania , is a country in Northern Europe. One of the three Baltic states, it is situated along the southeastern shore of the Baltic Sea, to the east of Sweden and Denmark. It is bordered by Latvia to the north, Belarus to the east and south, Poland to the south, and Kaliningrad Oblast (a Russian exclave) to the southwest. Lithuania has an estimated population of 2.9 million people as of 2015. Capital city is Vilnius ."
-        },
-        {
-          "path": "hotspots.0.content.1.params.alt",
-          "text": "flag"
-        }
-      ],
-      "metadata": {
-        "title": "Example Content - Image hotspots",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-drag-and-drop-hypopit-symptoms-5",
@@ -21555,71 +21397,7 @@
     },
     {
       "filename": "image-choice-demo-27",
-      "folder": "image-choice-demo-27",
-      "title": "Image Choice demo",
-      "mainLibrary": "H5P.MultiMediaChoice",
-      "type": "Escolha de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Escolha de imagens: Image Choice demo. Estrutura: 1 questões, 8 imagens. Conteúdo original extraído: Based on the CHSS website who is in the module 'Cognition and perception following stroke'? | Archie | Alec | Bob",
-      "topics": [],
-      "structure": {
-        "questions": 1,
-        "images": 8
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "Based on the CHSS website who is in the module 'Cognition and perception following stroke'?"
-        },
-        {
-          "path": "options.0.media.params.alt",
-          "text": "Archie"
-        },
-        {
-          "path": "options.1.media.params.alt",
-          "text": "Alec"
-        },
-        {
-          "path": "options.2.media.params.alt",
-          "text": "Bob"
-        },
-        {
-          "path": "options.3.media.params.alt",
-          "text": "Dorothy"
-        },
-        {
-          "path": "options.4.media.params.alt",
-          "text": "Jean"
-        },
-        {
-          "path": "options.5.media.params.alt",
-          "text": "Maisie"
-        },
-        {
-          "path": "options.6.media.params.alt",
-          "text": "Mark"
-        },
-        {
-          "path": "options.7.media.params.alt",
-          "text": "Norah"
-        }
-      ],
-      "metadata": {
-        "title": "Image Choice demo",
-        "language": "en",
-        "mainLibrary": "H5P.MultiMediaChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "image-hotspots-38",
@@ -22239,140 +22017,7 @@
     },
     {
       "filename": "interactive-video-2",
-      "folder": "interactive-video-2",
-      "title": "Interactive Video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: Interactive Video. Estrutura: 6 interações, 1 questões, 2 arquivos de vídeo, 6 imagens. Conteúdo original extraído: Choose the correct statement. | What kind of berry is this? | Highlight the ingredients that have been added so far. | Interactive Video",
-      "topics": [],
-      "structure": {
-        "interactions": 6,
-        "questions": 1,
-        "video": 2,
-        "images": 6
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.7",
-        "H5P.DragQuestion 1.9",
-        "H5P.Image 1.0",
-        "H5P.MarkTheWords 1.6",
-        "H5P.MultiChoice 1.9",
-        "H5P.Summary 1.7",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.question",
-          "text": "What kind of berry is this?"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.taskDescription",
-          "text": "Highlight the ingredients that have been added so far."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scorePerfect.title",
-          "text": "PERFECT!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver70.title",
-          "text": "Great!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver0.title",
-          "text": "Not good"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.0.type.params.title",
-          "text": "Smoothie"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.1.type.params.title",
-          "text": "Blueberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.2.type.params.title",
-          "text": "Strawberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.3.type.params.title",
-          "text": "Blackberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.4.type.params.title",
-          "text": "Raspberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.text",
-          "text": "The ingredients for this delicious smoothie is: 1 cup milk 100g blueberries 200g strawberries 2 tablespoons condensed milk, sweetened 4 oatmeal cookies"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.action.params.text",
-          "text": "Fill in the correct ingredients"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.5.type.params.text",
-          "text": "Drag & drop the berries used in this recipe on the picture!"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.action.params.text",
-          "text": "Add a few berries on top of the glass and serve immediately!"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.textField",
-          "text": "*Strawberries* Cookies *Blueberries* Milk"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.label",
-          "text": "Ingredients list"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.label",
-          "text": "Multiple choice quiz"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.label",
-          "text": "Fill in the blanks"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.label",
-          "text": "Drag & drop quiz"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.label",
-          "text": "Serving tips"
-        },
-        {
-          "path": "interactiveVideo.assets.bookmarks.0.label",
-          "text": "Recipe"
-        },
-        {
-          "path": "interactiveVideo.assets.bookmarks.1.label",
-          "text": "Preparing"
-        }
-      ],
-      "metadata": {
-        "title": "Interactive Video",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-video-example-12",
@@ -22480,29 +22125,7 @@
     },
     {
       "filename": "interactive-video-example-3-48",
-      "folder": "interactive-video-example-3-48",
-      "title": "Interactive video - example",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Demonstração com vídeo externo do YouTube, quatro hotspots temporizados de navegação para páginas, tela de envio e componente de resumo. O tema do vídeo não é identificado nos textos dos JSONs.",
-      "topics": [
-        "Vídeo interativo",
-        "Navegação",
-        "Demonstração H5P"
-      ],
-      "structure": {
-        "videoSources": 1,
-        "interactions": 4,
-        "endScreens": 1,
-        "summaryGroups": 1
-      },
-      "embeddedLibraries": [
-        "H5P.IVHotspot 1.2",
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-video-example-4-49",
@@ -23894,23 +23517,7 @@
     },
     {
       "filename": "mark-the-words-17",
-      "folder": "mark-the-words-17",
-      "title": "017 - Mark the words",
-      "mainLibrary": "H5P.MarkTheWords",
-      "type": "Marcar palavras",
-      "language": "en",
-      "license": "U",
-      "description": "Exercício de identificação de frutas em uma frase em inglês sobre café da manhã. As palavras marcadas como corretas são mango, raspberries e raisin.",
-      "topics": [
-        "Inglês",
-        "Vocabulário",
-        "Alimentação"
-      ],
-      "structure": {
-        "correctWords": 3
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "mary-039-s-experiments-activity-1",
@@ -32381,80 +31988,11 @@
     },
     {
       "filename": "test-video-1",
-      "folder": "test-video-1",
-      "title": "Test video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: Test video. Estrutura: 2 interações. Conteúdo original extraído: Choose the correct statement. | Global Research Institute Seminar - Interactive Video | Subtitles | Press play to continue",
-      "topics": [],
-      "structure": {
-        "interactions": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Nil 1.0",
-        "H5P.Summary 1.8"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Global Research Institute Seminar - Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.label",
-          "text": "Press play to continue"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.label",
-          "text": "Please use the bookmark in the video controls to jump to 'start'."
-        },
-        {
-          "path": "interactiveVideo.assets.bookmarks.0.label",
-          "text": "Start"
-        }
-      ],
-      "metadata": {
-        "title": "Test video",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test-what-this-arithmetic-quiz-can-do-14",
-      "folder": "test-what-this-arithmetic-quiz-can-do-14",
-      "title": "Test what this Arithmetic quiz can do",
-      "mainLibrary": "H5P.ArithmeticQuiz",
-      "type": "Questionário de aritmética",
-      "language": "en",
-      "license": "U",
-      "description": "Questionário de multiplicação com até 20 questões geradas pelo próprio H5P, sem frações, com pontuação e tempo de resolução.",
-      "topics": [
-        "Matemática",
-        "Aritmética",
-        "Multiplicação"
-      ],
-      "structure": {
-        "maxQuestions": 20,
-        "useFractions": false
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test1-2",
@@ -34029,46 +33567,7 @@
     },
     {
       "filename": "would-you-anaesthetise-this-animal-4",
-      "folder": "would-you-anaesthetise-this-animal-4",
-      "title": "Would you anaesthetise this animal?",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Adivinhar a resposta: Would you anaesthetise this animal?. Estrutura: 1 imagens. Conteúdo original extraído: The previous week you have highlighted a cage of 5 rats you wanted to include in your study. On Tuesday morning you come in to weigh them prior to starting the planned anaesthetic on the Wednesday. You take out the first | Rat with skin lesion | This rat has an obvious skin laceration. The wound to the skin could have been caused by a traumatic injury or as a result of fighting. it looks inflamed and likely to be causing discomfort. In its current condition it i",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "The previous week you have highlighted a cage of 5 rats you wanted to include in your study. On Tuesday morning you come in to weigh them prior to starting the planned anaesthetic on the Wednesday. You take out the first rat shown on the image. Do you think this animal should be included in the study?"
-        },
-        {
-          "path": "media.params.title",
-          "text": "Rat with skin lesion"
-        },
-        {
-          "path": "solutionText",
-          "text": "This rat has an obvious skin laceration. The wound to the skin could have been caused by a traumatic injury or as a result of fighting. it looks inflamed and likely to be causing discomfort. In its current condition it is NOT a suitable candidate for a procedure or an anaesthetic. You will need to decide and consult with the NVS if treatment and postponing the procedure is an option or if the animal is to be humanely killed."
-        }
-      ],
-      "metadata": {
-        "title": "Would you anaesthetise this animal?",
-        "language": "en",
-        "mainLibrary": "H5P.GuessTheAnswer",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "would-you-anaesthetise-this-mouse-4",
@@ -34216,16 +33715,17 @@
   ],
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
-    "discarded": 74,
-    "remaining": 519,
+    "discarded": 85,
+    "remaining": 508,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
-      "duplicateContent": 10,
+      "duplicateContent": 15,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 12,
-      "testOrPlaceholder": 14,
-      "trivial": 17
-    }
+      "emptyOrMediaOnly": 14,
+      "testOrPlaceholder": 17,
+      "trivial": 18
+    },
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído."
   }
 }
