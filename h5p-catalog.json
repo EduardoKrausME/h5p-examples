@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "9e64a0ac1b37ee12e9d753c3a12871e3f70f8f89",
+  "sourceCommit": "ae481c1338aa095382a540a6943ca1863d73e928",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 687,
+  "total": 701,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -3436,6 +3436,43 @@
       ]
     },
     {
+      "filename": "3382-1-beta-252-4c05ab45beba-2",
+      "folder": "3382-1-beta-252-4c05ab45beba-2",
+      "title": "3382-1 beta",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 3382-1 beta. Estrutura: 2 slides, 11 elements, 3 images. Conteúdo original extraído: (a) 95% confidence level; (b) 99% confidence level",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "elements": 11,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.alt",
+          "text": "(a) 95% confidence level; (b) 99% confidence level"
+        }
+      ],
+      "metadata": {
+        "title": "3382-1 beta",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "3382-1-hotspots-32",
       "folder": "3382-1-hotspots-32",
       "title": "3382-1 Hotspots",
@@ -3796,6 +3833,47 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ]
+    },
+    {
+      "filename": "3391-3-standard-normal-curve-peaks-239-bf7e31e1f5ba",
+      "folder": "3391-3-standard-normal-curve-peaks-239-bf7e31e1f5ba",
+      "title": "3391.3 - Standard Normal Curve Peaks",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3391.3 - Standard Normal Curve Peaks. Estrutura: 4 slides, 4 images. Conteúdo original extraído: t-distributions tend to have greater area under their tails than the Standard Normal curve\u0000 | t-distributions tend to have greater area under their tails than the Standard Normal curve",
+      "topics": [],
+      "structure": {
+        "slides": 4,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "t-distributions tend to have greater area under their tails than the Standard Normal curve\u0000"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "t-distributions tend to have greater area under their tails than the Standard Normal curve"
+        }
+      ],
+      "metadata": {
+        "title": "3391.3 - Standard Normal Curve Peaks",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
     },
     {
       "filename": "3391-4-fatter-tails-213",
@@ -5131,6 +5209,14 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "744-03-292",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "745-03-287",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "775-06-128",
@@ -14086,6 +14172,37 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "colliston-castle-quiz-1-3",
+      "folder": "colliston-castle-quiz-1-3",
+      "title": "Colliston Castle Quiz 1",
+      "mainLibrary": "H5P.FindTheWords",
+      "type": "H5P.FindTheWords",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.FindTheWords: Colliston Castle Quiz 1. Estrutura: ver JSON original. Conteúdo original extraído: Find the words from the grid",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "taskDescription",
+          "text": "Find the words from the grid"
+        }
+      ],
+      "metadata": {
+        "title": "Colliston Castle Quiz 1",
+        "language": "en",
+        "mainLibrary": "H5P.FindTheWords",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "column-test-10",
       "naoValeAPenaTrabalho": true
     },
@@ -15114,6 +15231,57 @@
         "title": "CV Layout Sorter",
         "language": "en",
         "mainLibrary": "H5P.SortParagraphs",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "demystifying-the-recruitment-process-10",
+      "folder": "demystifying-the-recruitment-process-10",
+      "title": "Demystifying the recruitment process",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Conjunto de questões: Demystifying the recruitment process. Estrutura: 4 questions. Conteúdo original extraído: 20% of the University of Edinburgh undergraduate population are mature students | Employers can ask for your age during the recruitment process and can set an age limit for a job posting &nbsp; | Employers can ask for your age during the recruitment process and can set an age limit for a job posting",
+      "topics": [],
+      "structure": {
+        "questions": 4
+      },
+      "embeddedLibraries": [
+        "H5P.TrueFalse 1.8"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "questions.0.params.question",
+          "text": "20% of the University of Edinburgh undergraduate population are mature students"
+        },
+        {
+          "path": "questions.1.params.question",
+          "text": "Employers can ask for your age during the recruitment process and can set an age limit for a job posting &nbsp;"
+        },
+        {
+          "path": "questions.1.metadata.title",
+          "text": "Employers can ask for your age during the recruitment process and can set an age limit for a job posting"
+        },
+        {
+          "path": "questions.2.params.question",
+          "text": "When making a CV, you should include your date of birth, and age to make sure your experience fully reflects your career journey"
+        },
+        {
+          "path": "questions.3.params.question",
+          "text": "Employers have the right to ask for your sexuality in the recruitment process"
+        }
+      ],
+      "metadata": {
+        "title": "Demystifying the recruitment process",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
         "embedTypes": [
           "div"
         ],
@@ -21928,6 +22096,36 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "human-anatomy-2-3",
+      "folder": "human-anatomy-2-3",
+      "title": "Human Anatomy",
+      "mainLibrary": "H5P.ImageJuxtaposition",
+      "type": "H5P.ImageJuxtaposition",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.ImageJuxtaposition: Human Anatomy. Estrutura: 2 images. Requer inspeção do conteúdo original para avaliação temática.",
+      "topics": [],
+      "structure": {
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "Human Anatomy",
+        "language": "en",
+        "mainLibrary": "H5P.ImageJuxtaposition",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "human-anatomy-31",
       "folder": "human-anatomy-31",
       "title": "Human Anatomy",
@@ -25820,6 +26018,87 @@
       "status": "catalogued"
     },
     {
+      "filename": "lectures-01-07-quiz-2-7ea3bedc378b-2",
+      "folder": "lectures-01-07-quiz-2-7ea3bedc378b-2",
+      "title": "Lectures 01-07 Quiz",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Conjunto de questões: Lectures 01-07 Quiz. Estrutura: 9 questions, 29 answers. Conteúdo original extraído: Carbon Dioxide | Nitrogen Trifloride | Chlorofluorocarbon",
+      "topics": [],
+      "structure": {
+        "questions": 9,
+        "answers": 29
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.14",
+        "H5P.TrueFalse 1.6"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "questions.0.params.answers.1.text",
+          "text": "Carbon Dioxide"
+        },
+        {
+          "path": "questions.0.params.answers.2.text",
+          "text": "Nitrogen Trifloride"
+        },
+        {
+          "path": "questions.0.params.answers.3.text",
+          "text": "Chlorofluorocarbon"
+        },
+        {
+          "path": "questions.0.params.question",
+          "text": "Which of the following greenhouse gases is not covered by the Greenhouse Gas Protocol Corporate Accounting and Reporting Standard?"
+        },
+        {
+          "path": "questions.1.params.question",
+          "text": "Policy level accounting is a type of attributional accounting?"
+        },
+        {
+          "path": "questions.2.params.question",
+          "text": "Which of the following standards relates to Product Carbon Footprinting?"
+        },
+        {
+          "path": "questions.3.params.answers.0.text",
+          "text": "Equity Share"
+        },
+        {
+          "path": "questions.3.params.answers.1.text",
+          "text": "Financial Control"
+        },
+        {
+          "path": "questions.3.params.answers.2.text",
+          "text": "Operational Control"
+        },
+        {
+          "path": "questions.3.params.answers.3.text",
+          "text": "Market Share"
+        },
+        {
+          "path": "questions.3.params.question",
+          "text": "Under the Greenhouse Gas Protocol Corporate Accounting and Reporting standard, which is not an accepted method for setting the organisational boundary?"
+        },
+        {
+          "path": "questions.4.params.answers.0.text",
+          "text": "Emissions from natural gas used for heating"
+        }
+      ],
+      "metadata": {
+        "title": "Lectures 01-07 Quiz",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "leisure-important-27",
       "folder": "leisure-important-27",
       "title": "leisure important",
@@ -27807,6 +28086,32 @@
         "title": "New College Rooms – Technical facilities",
         "language": "en",
         "mainLibrary": "H5P.InteractiveBook",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "new-college-tour-22",
+      "folder": "new-college-tour-22",
+      "title": "New College tour",
+      "mainLibrary": "H5P.IFrameEmbed",
+      "type": "H5P.IFrameEmbed",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.IFrameEmbed: New College tour. Estrutura: ver JSON original. Requer inspeção do conteúdo original para avaliação temática.",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "New College tour",
+        "language": "en",
+        "mainLibrary": "H5P.IFrameEmbed",
         "embedTypes": [
           "div"
         ],
@@ -31183,6 +31488,95 @@
       "status": "catalogued",
       "analysisMethod": "json_review",
       "contentExcerpts": [],
+      "metadata": {
+        "title": "Rate the references",
+        "language": "en",
+        "mainLibrary": "H5P.InteractiveBook",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "rate-the-references-13-41dd17e004aa",
+      "folder": "rate-the-references-13-41dd17e004aa",
+      "title": "Rate the references",
+      "mainLibrary": "H5P.InteractiveBook",
+      "type": "H5P.InteractiveBook",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.InteractiveBook: Rate the references. Estrutura: 3 images, 2 chapters, 12 components, 8 hotspots. Conteúdo original extraído: Stack of books in New College Library | Rate the references | Read the following paragraph from an imaginary essay about the historical accuracy of the Bible. Please note: All of the scholars and references are fictional. As you read, consider the following: How would you rate its references? What advice would you give to its author to improve the references?",
+      "topics": [],
+      "structure": {
+        "images": 3,
+        "chapters": 2,
+        "components": 12,
+        "hotspots": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Column 1.16",
+        "H5P.DocumentationTool 1.8",
+        "H5P.Image 1.1",
+        "H5P.ImageHotspots 1.10",
+        "H5P.StandardPage 1.5",
+        "H5P.Text 1.1",
+        "H5P.TextInputField 1.2"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "bookCover.coverMedium.params.alt",
+          "text": "Stack of books in New College Library"
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.taskDescription",
+          "text": "Rate the references"
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.pagesList.0.params.elementList.0.params.text",
+          "text": "Read the following paragraph from an imaginary essay about the historical accuracy of the Bible. Please note: All of the scholars and references are fictional. As you read, consider the following: How would you rate its references? What advice would you give to its author to improve the references?"
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.pagesList.0.metadata.title",
+          "text": "Introduction"
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.1.params.text",
+          "text": "Consider the following questions and add your thoughts to the provided textboxes."
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.2.params.taskDescription",
+          "text": "How would you rate the references?"
+        },
+        {
+          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.3.params.taskDescription",
+          "text": "What advice would you give to the author to improve the references?"
+        },
+        {
+          "path": "chapters.1.params.content.0.content.params.text",
+          "text": "Select each of the following hotspots to read comments on each reference."
+        },
+        {
+          "path": "chapters.1.params.content.1.content.params.hotspots.0.content.0.params.text",
+          "text": "This sentence gives common knowledge, so it does not really need a reference."
+        },
+        {
+          "path": "chapters.1.params.content.1.content.params.hotspots.1.content.0.params.text",
+          "text": "It's great that there is a citation here. Depending on the source, a page reference to the relevant section of Chung's argument might be helpful."
+        },
+        {
+          "path": "chapters.1.params.content.1.content.params.hotspots.2.content.0.params.text",
+          "text": "A reference is needed here. Which scholars oppose this view?"
+        },
+        {
+          "path": "chapters.1.params.content.1.content.params.hotspots.3.content.0.params.text",
+          "text": "Even though this quotation comes from a documentary rather than a written article, it still needs to be referenced fully. The name of the speaker and the title of the documentary aren't enough."
+        }
+      ],
       "metadata": {
         "title": "Rate the references",
         "language": "en",
@@ -36332,6 +36726,41 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "true-false-question-1",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "true-false-question-2",
+      "folder": "true-false-question-2",
+      "title": "True/False Question",
+      "mainLibrary": "H5P.TrueFalse",
+      "type": "Verdadeiro ou falso",
+      "language": "en",
+      "license": "U",
+      "description": "Verdadeiro ou falso: True/False Question. Estrutura: ver JSON original. Conteúdo original extraído: Is Canberra the largest city in Australia?",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question",
+          "text": "Is Canberra the largest city in Australia?"
+        }
+      ],
+      "metadata": {
+        "title": "True/False Question",
+        "language": "en",
+        "mainLibrary": "H5P.TrueFalse",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "true-false-question-22",
       "naoValeAPenaTrabalho": true
     },
@@ -36522,6 +36951,41 @@
       ],
       "metadata": {
         "title": "Understanding movement - multiple choice",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "valence-electron-count-1",
+      "folder": "valence-electron-count-1",
+      "title": "Valence electron count",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Múltipla escolha: Valence electron count. Estrutura: 4 answers. Conteúdo original extraído: What is the valence electron count of X",
+      "topics": [],
+      "structure": {
+        "answers": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question",
+          "text": "What is the valence electron count of X"
+        }
+      ],
+      "metadata": {
+        "title": "Valence electron count",
         "language": "en",
         "mainLibrary": "H5P.MultiChoice",
         "embedTypes": [
@@ -37055,6 +37519,85 @@
       "warnings": []
     },
     {
+      "filename": "what-stage-are-you-at-14",
+      "folder": "what-stage-are-you-at-14",
+      "title": "Where are you now in your career planning?",
+      "mainLibrary": "H5P.PersonalityQuiz",
+      "type": "H5P.PersonalityQuiz",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.PersonalityQuiz: Where are you now in your career planning?. Estrutura: 5 images, 3 questions, 11 answers. Conteúdo original extraído: What stage are you at? | Understanding yourself helps you identify what’s important to you, what you enjoy and why. It also helps work out what you are good at and what suits you. You’ll make much better applications as a result and are more likely to find career fulfillment and satisfaction. https://careers.ed.ac.uk/explore-your-options/understand-yourself | Being curious and exploring different sectors, finding out about different roles, courses, employers and ways of working will help you work out what’s a good fit for you. This will support you in narrowing down the options and making decisions.",
+      "topics": [],
+      "structure": {
+        "images": 5,
+        "questions": 3,
+        "answers": 11
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "titleScreen.title.text",
+          "text": "What stage are you at?"
+        },
+        {
+          "path": "personalities.0.description",
+          "text": "Understanding yourself helps you identify what’s important to you, what you enjoy and why. It also helps work out what you are good at and what suits you. You’ll make much better applications as a result and are more likely to find career fulfillment and satisfaction. https://careers.ed.ac.uk/explore-your-options/understand-yourself"
+        },
+        {
+          "path": "personalities.1.description",
+          "text": "Being curious and exploring different sectors, finding out about different roles, courses, employers and ways of working will help you work out what’s a good fit for you. This will support you in narrowing down the options and making decisions."
+        },
+        {
+          "path": "personalities.2.description",
+          "text": "Building experience can happen in many ways: volunteering, part-time jobs, internships, being a School representative or Ambassador. Experience in an unrelated role, family commitments, employer visits, shadowing, virtual internships….it all counts."
+        },
+        {
+          "path": "personalities.3.description",
+          "text": "Becoming professional is a gradual process - it includes being confident about email etiquette, building or extending networks and developing business awareness. Whatever stage you’re at in your career, there are always ways you can develop."
+        },
+        {
+          "path": "personalities.4.description",
+          "text": "You need a strategy to maximise your chances of success - this is something you have control over. By bringing together all the work you have done using the Careers Compass, you are in a strong position to submit effective applications, do well in interviews and plan ahead."
+        },
+        {
+          "path": "questions.0.answers.0.text",
+          "text": "I have no firm ideas"
+        },
+        {
+          "path": "questions.0.answers.1.text",
+          "text": "I want to use my degree but I don&#039;t know how"
+        },
+        {
+          "path": "questions.0.answers.2.text",
+          "text": "I know exactly what I want to do"
+        },
+        {
+          "path": "questions.0.text",
+          "text": "Have you got ideas about an industry you&#039;d like to work in?"
+        },
+        {
+          "path": "questions.1.answers.0.text",
+          "text": "Yes and they&#039;ve all been unsuccessful!"
+        },
+        {
+          "path": "questions.1.answers.1.text",
+          "text": "Yes - to varying success"
+        }
+      ],
+      "metadata": {
+        "title": "Where are you now in your career planning?",
+        "language": "en",
+        "mainLibrary": "H5P.PersonalityQuiz",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "where-are-we-1",
       "naoValeAPenaTrabalho": true
     },
@@ -37443,17 +37986,17 @@
     }
   ],
   "triage": {
-    "sourceCommit": "9e64a0ac1b37ee12e9d753c3a12871e3f70f8f89",
-    "discarded": 103,
-    "remaining": 584,
+    "sourceCommit": "ae481c1338aa095382a540a6943ca1863d73e928",
+    "discarded": 106,
+    "remaining": 595,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 18,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 22,
+      "emptyOrMediaOnly": 24,
       "testOrPlaceholder": 19,
-      "trivial": 23
+      "trivial": 24
     },
     "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura."
   }
