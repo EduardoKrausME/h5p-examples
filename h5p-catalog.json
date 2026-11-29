@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "ae481c1338aa095382a540a6943ca1863d73e928",
+  "sourceCommit": "cabffd627e40dc0dedab16b8dc6a6eeca211ad46",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 701,
+  "total": 715,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -3170,6 +3170,87 @@
       "status": "catalogued"
     },
     {
+      "filename": "3-steps-to-writing-an-effective-cv-11",
+      "folder": "3-steps-to-writing-an-effective-cv-11",
+      "title": "3 steps to writing an effective CV",
+      "mainLibrary": "H5P.GameMap",
+      "type": "H5P.GameMap",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.GameMap: 3 steps to writing an effective CV. Estrutura: 1 images, 3 elements, 18 answers. Conteúdo original extraído: easy to read, with clear sections and plenty of white space? | no more than two pages?​ | well presented, with spacing and font size used consistently?​",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 3,
+        "answers": 18
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.16"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.0.text",
+          "text": "easy to read, with clear sections and plenty of white space?"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.1.text",
+          "text": "no more than two pages?​"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.2.text",
+          "text": "well presented, with spacing and font size used consistently?​"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.3.text",
+          "text": "using design elements such as bullets, bolding and lines to guide readers’ eyes through the document and highlight important content?&nbsp;"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.4.text",
+          "text": "clearly labelled with sections?​"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.5.text",
+          "text": "listed in reverse chronological order (most recent activity coming first)?"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.6.text",
+          "text": "written in an implied first-person voice with personal pronouns, such as I, me and my, avoided?"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.7.text",
+          "text": "free from additional personal information (e.g. marital status, age, photographs)​?"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.8.text",
+          "text": "free from typos, spelling or grammar issues?"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.question",
+          "text": "Ensure you tick off each item on this list before you move on to Step 2. Is your CV:"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.metadata.title",
+          "text": "Step 1 Checklist"
+        },
+        {
+          "path": "gamemapSteps.gamemap.elements.1.contentsList.0.contentType.params.answers.0.text",
+          "text": "you have provided evidence to support your statements?"
+        }
+      ],
+      "metadata": {
+        "title": "3 steps to writing an effective CV",
+        "language": "en",
+        "mainLibrary": "H5P.GameMap",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "3380-5-summation-1-184",
       "folder": "3380-5-summation-1-184",
       "title": "3380.5 - Summations 1",
@@ -5209,6 +5290,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "744-02-291",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "744-03-292",
@@ -11698,6 +11783,87 @@
       "warnings": []
     },
     {
+      "filename": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
+      "folder": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
+      "title": "Biomedical causes of maternal mortality",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: Biomedical causes of maternal mortality. Estrutura: 10 hotspots, 10 components, 1 images. Conteúdo original extraído: Uterotonics (eg oxytocin, misoprostol, ergometrine) to stimulate uterine contraction Repair of trauma (eg lacerations) | Haemorrhage (25%) | Prophylactic medication (acetylsalicylic acid) Medication to lower blood pressure (eg labetalol) Medication to reduce risk of eclampsia (magnesium sulphate) Deliver baby if worsening",
+      "topics": [],
+      "structure": {
+        "hotspots": 10,
+        "components": 10,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Uterotonics (eg oxytocin, misoprostol, ergometrine) to stimulate uterine contraction Repair of trauma (eg lacerations)"
+        },
+        {
+          "path": "hotspots.0.header",
+          "text": "Haemorrhage (25%)"
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Prophylactic medication (acetylsalicylic acid) Medication to lower blood pressure (eg labetalol) Medication to reduce risk of eclampsia (magnesium sulphate) Deliver baby if worsening"
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "Hypertensive disorders (20%)"
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "Practice good hand hygiene Early recognition of signs of infection Timely and appropriate treatment (eg 'Sepsis 6')"
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Sepsis and other maternal infections (9%)"
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "Access to safe abortion to full extent of the law Post-abortion care Access to effective contraception"
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "Abortion and miscarriage (9%)"
+        },
+        {
+          "path": "hotspots.4.content.0.params.text",
+          "text": "Emergency obstetric care"
+        },
+        {
+          "path": "hotspots.4.header",
+          "text": "Obstructed labour and uterine rupture (6%)"
+        },
+        {
+          "path": "hotspots.5.content.0.params.text",
+          "text": "Anti-coagulant therapy Access to mental health services Multi-disciplinary care"
+        },
+        {
+          "path": "hotspots.5.header",
+          "text": "Other direct causes, eg thrombosis/thromboembolism, suicide (14%)"
+        }
+      ],
+      "metadata": {
+        "title": "Biomedical causes of maternal mortality",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "blog-decision-tree-60",
       "folder": "blog-decision-tree-60",
       "title": "Blog decision tree",
@@ -12030,6 +12196,56 @@
       ],
       "metadata": {
         "title": "BMedSci evening",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "boards-and-committees-membership-remit-23",
+      "folder": "boards-and-committees-membership-remit-23",
+      "title": "Boards and committees: Membership/remit",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: Boards and committees: Membership/remit. Estrutura: 2 slides, 9 elements. Conteúdo original extraído: New College: Boards and committees Use the arrows to move between the various boards and committees within New College to read more about the memberships and remits. | School Management Group | &nbsp; &nbsp; Conveners Head of School Prof J Carrette Director of Postgraduate Studies Prof M Novenson Director of Research Prof H Holtschneider REF Unit of Assessment Co-ordinator &nbsp; Director of Teaching Dr S Parvis Director of Professional Services Ms J Robertson Director of Equality and Diversity Dr S Rahemtulla Teaching and Student Services Manager Ms R O'Fee",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "elements": 9
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Shape 1.0",
+        "H5P.Table 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.text",
+          "text": "New College: Boards and committees Use the arrows to move between the various boards and committees within New College to read more about the memberships and remits."
+        },
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "School Management Group"
+        },
+        {
+          "path": "presentation.slides.1.elements.6.action.params.text",
+          "text": "&nbsp; &nbsp; Conveners Head of School Prof J Carrette Director of Postgraduate Studies Prof M Novenson Director of Research Prof H Holtschneider REF Unit of Assessment Co-ordinator &nbsp; Director of Teaching Dr S Parvis Director of Professional Services Ms J Robertson Director of Equality and Diversity Dr S Rahemtulla Teaching and Student Services Manager Ms R O'Fee"
+        },
+        {
+          "path": "presentation.slides.1.elements.7.action.params.text",
+          "text": "Remit &nbsp; To provide advice and support Head of School and a forum for discussion on issues relating to the structure of the School, finance and HR matters, Health and Safety, risk management, academic policy and co-ordination, development of School’s annual plan and longer-term strategic planning To set agendas for the School Forum"
+        }
+      ],
+      "metadata": {
+        "title": "Boards and committees: Membership/remit",
         "language": "en",
         "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
@@ -17247,6 +17463,34 @@
       "status": "catalogued"
     },
     {
+      "filename": "evaluating-sources-5",
+      "folder": "evaluating-sources-5",
+      "title": "Evaluating sources",
+      "mainLibrary": "H5P.Agamotto",
+      "type": "H5P.Agamotto",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.Agamotto: Evaluating sources. Estrutura: ver JSON original. Requer inspeção do conteúdo original para avaliação temática.",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "Evaluating sources",
+        "language": "en",
+        "mainLibrary": "H5P.Agamotto",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "exacerbating-factors-drag-and-drop-8",
       "folder": "exacerbating-factors-drag-and-drop-8",
       "title": "Exacerbating factors - drag and drop",
@@ -20540,6 +20784,42 @@
       "warnings": []
     },
     {
+      "filename": "fusion-scs-1",
+      "folder": "fusion-scs-1",
+      "title": "Fusion SCS",
+      "mainLibrary": "H5P.ThreeImage",
+      "type": "H5P.ThreeImage",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.ThreeImage: Fusion SCS. Estrutura: 2 images, 1 interactions. Conteúdo original extraído: This is some text info I can add",
+      "topics": [],
+      "structure": {
+        "images": 2,
+        "interactions": 1
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "threeImage.scenes.1.interactions.0.action.params.text",
+          "text": "This is some text info I can add"
+        }
+      ],
+      "metadata": {
+        "title": "Fusion SCS",
+        "language": "en",
+        "mainLibrary": "H5P.ThreeImage",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "game-map-11",
       "folder": "game-map-11",
       "title": "Game Map",
@@ -20773,6 +21053,83 @@
         "title": "Gender determination MCQ",
         "language": "en",
         "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "gender-determination-32",
+      "folder": "gender-determination-32",
+      "title": "Gender determination",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de diálogo",
+      "language": "en",
+      "license": "U",
+      "description": "Cartões de diálogo: Gender determination. Estrutura: 6 images. Conteúdo original extraído: Flip over the card to read more on how to differentiate between males and females of the various species covered in the course.&nbsp; | The two sexes may be easily differentiated by the obvious penis of the male. The testes are intra-abdominal, although the swollen epididymae may be seen at the base of the penis in the autumn, when mating takes place. | Hedeghogs&nbsp;",
+      "topics": [],
+      "structure": {
+        "images": 6
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "description",
+          "text": "Flip over the card to read more on how to differentiate between males and females of the various species covered in the course.&nbsp;"
+        },
+        {
+          "path": "dialogs.0.answer",
+          "text": "The two sexes may be easily differentiated by the obvious penis of the male. The testes are intra-abdominal, although the swollen epididymae may be seen at the base of the penis in the autumn, when mating takes place."
+        },
+        {
+          "path": "dialogs.1.text",
+          "text": "Hedeghogs&nbsp;"
+        },
+        {
+          "path": "dialogs.1.answer",
+          "text": "Male: preputial opening usually mid-ventral abdomen Female: vulva and anus short distance apart. Both sexes have five pairs of teats."
+        },
+        {
+          "path": "dialogs.2.text",
+          "text": "Rodents&nbsp;"
+        },
+        {
+          "path": "dialogs.2.answer",
+          "text": "Mice and rats In order to determine the gender of the animal hold it around shoulders in an upright position alternatively you can lift the rear end off the table using the base of the tail to examine the genitalia. Male: Ano-genital distance is greater in the male. Adult animals have very obvious testicular bulges. Female: Nipples visible in female. Separate vaginal orifice caudal to the urethral orifice in the female Male common dormouse have longer anogenital distance than the female, and sma"
+        },
+        {
+          "path": "dialogs.3.text",
+          "text": "Hares and rabbits"
+        },
+        {
+          "path": "dialogs.3.answer",
+          "text": "Female (doe) has slit-like V-shaped vulval opening. Male (buck) has a round preputial opening. The penis can be extruded by application of gentle digital pressure cranial to the prepuce. In adult male testes obvious in two scrotal sacs caudolateral to the prepuce.&nbsp; Ano-genital distance is slightly greater in the male"
+        },
+        {
+          "path": "dialogs.4.text",
+          "text": "Squirrel&nbsp;"
+        },
+        {
+          "path": "dialogs.4.answer",
+          "text": "The distance between the genital opening and the anus is considerably greater in males, compared to females. Out of breeding season, testes are withdrawn into the abdomen and not visible in the scrotum, although a darker discoloured scrotum may be apparent in males that have previously been reproductively active."
+        },
+        {
+          "path": "dialogs.5.answer",
+          "text": "The males have a larger anogenital distance as demonstrated in this image and a palpable os penis. The vulva is swollen when the females are in oestrus."
+        },
+        {
+          "path": "title",
+          "text": "Gender determination&nbsp;"
+        }
+      ],
+      "metadata": {
+        "title": "Gender determination",
+        "language": "en",
+        "mainLibrary": "H5P.Dialogcards",
         "embedTypes": [
           "div"
         ],
@@ -21984,6 +22341,83 @@
       "warnings": []
     },
     {
+      "filename": "hein110432024-milestones-of-digital-health-key-events-55",
+      "folder": "hein110432024-milestones-of-digital-health-key-events-55",
+      "title": "[HEIN110432024] Milestones of Digital Health: Key events",
+      "mainLibrary": "H5P.Timeline",
+      "type": "Linha do tempo",
+      "language": "en",
+      "license": "U",
+      "description": "Linha do tempo: [HEIN110432024] Milestones of Digital Health: Key events. Estrutura: 1 images. Conteúdo original extraído: The first interactive telemedicine system (MedPhone Corporation ). Diagnosing and treating patients requiring cardiac resuscitation&nbsp; | The Association of Cancer Online Resources (ACOR) launched collection of online cancer communities designed to provide timely and accurate information in a supportive environment&nbsp; | Intuitive Surgical Inc launches the Da Vinci Surgical Robotic System . Minimally invasive care through advances robotic systems.&nbsp;",
+      "topics": [],
+      "structure": {
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "timeline.date.0.text",
+          "text": "The first interactive telemedicine system (MedPhone Corporation ). Diagnosing and treating patients requiring cardiac resuscitation&nbsp;"
+        },
+        {
+          "path": "timeline.date.1.text",
+          "text": "The Association of Cancer Online Resources (ACOR) launched collection of online cancer communities designed to provide timely and accurate information in a supportive environment&nbsp;"
+        },
+        {
+          "path": "timeline.date.2.text",
+          "text": "Intuitive Surgical Inc launches the Da Vinci Surgical Robotic System . Minimally invasive care through advances robotic systems.&nbsp;"
+        },
+        {
+          "path": "timeline.date.3.text",
+          "text": "23andMe , a direct-to-consumer genetic testing company launches in the US. Customers provide a saliva sample hat is laboratory analysed using single nucleotide polymorphism genotyping.&nbsp;"
+        },
+        {
+          "path": "timeline.date.4.text",
+          "text": "The first e-patient White Paper is released by physician Tom Ferguson, MD . He invented and launched the consumerist movement in medicine. The word ‘e-patient’ was invented by him.&nbsp;"
+        },
+        {
+          "path": "timeline.date.5.text",
+          "text": "The launch of first iPhone (Apple Inc.). A touchscreen mobile phone with an iPod, camera and web-browsing capabilities. Fitbit Inc was also founded in the same year, wireless enabled wearable technology, including fitness monitors and activity tracker.&nbsp;"
+        },
+        {
+          "path": "timeline.date.6.text",
+          "text": "Google Flu Trends (GFT) was launched by Google.org to help predict outbreaks of flu. By aggregating Google Search queries, it attempted to male accurate predictions about flu activity.&nbsp;"
+        },
+        {
+          "path": "timeline.date.7.text",
+          "text": "# PatientsIncluded Movement started and created by Lucien Engelen, a health keynote speaker. He wanted to ensure thar patient empowerment and technological advancements, particularly telemedicine solutions had a future platform.&nbsp;"
+        },
+        {
+          "path": "timeline.date.8.text",
+          "text": "FDA approves the first smartphone-connected ECG recorder for personal use, for detecting atrial fibrillation and normal sinus rhythm from AliveCor.&nbsp;"
+        },
+        {
+          "path": "timeline.date.9.text",
+          "text": "IBM’s artificial intelligence supercopmputer system ‘Watson’ begins testing by oncologists to help diagnose lung cancer and recommend treatment.&nbsp;"
+        },
+        {
+          "path": "timeline.date.10.text",
+          "text": "The British Medical Journal (BMJ) becomes the first medical journal to create a Patient Panel advising the editors to ensure better healthcare. They needed to partner with advocacy groups, patients and the public.&nbsp;"
+        },
+        {
+          "path": "timeline.date.11.text",
+          "text": "Digital Health Unit launched by FDA. The heavyweight champions began to get involved, and all things regarding digital health got serious. The FDA is regularly developing new frameworks ad approving new systems in a bid to keep up with new advancements and technologies.&nbsp;"
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN110432024] Milestones of Digital Health: Key events",
+        "language": "en",
+        "mainLibrary": "H5P.Timeline",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "hein11063-week-2-vocabulary-check-56",
       "folder": "hein11063-week-2-vocabulary-check-56",
       "title": "[HEIN11063] Week 2 vocabulary check",
@@ -22084,6 +22518,93 @@
         "title": "HEIN11082 SMART Principles for writing effective goals",
         "language": "en",
         "mainLibrary": "H5P.Dialogcards",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "history-of-art-1a-exam-preparation-q1-4",
+      "folder": "history-of-art-1a-exam-preparation-q1-4",
+      "title": "History of Art 1A - Exam preparation Q1",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: History of Art 1A - Exam preparation Q1. Estrutura: 9 slides, 48 elements, 4 choices, 8 answers, 12 images. Conteúdo original extraído: History of Art Exam - Question 1 practice &nbsp; | Work through the 10 slides in this presentation and complete the interactive tasks.&nbsp; Slide 2 : Check your knowledge - test what you know about the exam. Slide 3 : Example question 1. Slides 4 to 8 : Work through the tasks to help you systematically practice visual analysis of the objects you might be asked to compare in the exam. Slide 9 : Summary slide. Slide 10 : Export your answers to the tasks to a Word document. Navigate through the slides by selecting the arrow or the segments at the  | What do you know about the History of Art 1A exam? &nbsp;",
+      "topics": [],
+      "structure": {
+        "slides": 9,
+        "elements": 48,
+        "choices": 4,
+        "answers": 8,
+        "images": 12
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.ExportableTextArea 1.3",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0",
+        "H5P.SingleChoiceSet 1.11"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.1.action.params.text",
+          "text": "History of Art Exam - Question 1 practice &nbsp;"
+        },
+        {
+          "path": "presentation.slides.0.elements.2.action.params.text",
+          "text": "Work through the 10 slides in this presentation and complete the interactive tasks.&nbsp; Slide 2 : Check your knowledge - test what you know about the exam. Slide 3 : Example question 1. Slides 4 to 8 : Work through the tasks to help you systematically practice visual analysis of the objects you might be asked to compare in the exam. Slide 9 : Summary slide. Slide 10 : Export your answers to the tasks to a Word document. Navigate through the slides by selecting the arrow or the segments at the "
+        },
+        {
+          "path": "presentation.slides.1.elements.1.action.params.text",
+          "text": "What do you know about the History of Art 1A exam? &nbsp;"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.0.question",
+          "text": "How many questions will you need to answer in the exam?"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.1.question",
+          "text": "How many words should you write in total?"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.1.answers.0",
+          "text": "2000 words in total for both questions."
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.1.answers.1",
+          "text": "2000 words for each question."
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.2.question",
+          "text": "Which question is worth the most points?"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.2.answers.0",
+          "text": "Both questions are weighted equally."
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.2.answers.1",
+          "text": "The first question."
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.3.question",
+          "text": "What will you be asked to do in Question 1?"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.choices.3.answers.0",
+          "text": "Compare and contrast two images based on a prompt."
+        }
+      ],
+      "metadata": {
+        "title": "History of Art 1A - Exam preparation Q1",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
           "div"
         ],
@@ -23082,6 +23603,41 @@
       ],
       "metadata": {
         "title": "ICA Week 1 : Activity 2",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "ica-week-1-activity-3-5",
+      "folder": "ica-week-1-activity-3-5",
+      "title": "ICA Week 1 : Activity 3",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Múltipla escolha: ICA Week 1 : Activity 3. Estrutura: 8 answers. Conteúdo original extraído: Which of the following are important international arbitral institutions? Select ALL correct options:",
+      "topics": [],
+      "structure": {
+        "answers": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question",
+          "text": "Which of the following are important international arbitral institutions? Select ALL correct options:"
+        }
+      ],
+      "metadata": {
+        "title": "ICA Week 1 : Activity 3",
         "language": "en",
         "mainLibrary": "H5P.MultiChoice",
         "embedTypes": [
@@ -25467,6 +26023,64 @@
         "title": "Treatment: PR: Joint goal setting",
         "language": "en",
         "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "kaltura-capture-32-5ab63a0c81d9",
+      "folder": "kaltura-capture-32-5ab63a0c81d9",
+      "title": "Kaltura Capture",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: Kaltura Capture. Estrutura: 6 hotspots, 8 components, 3 images. Conteúdo original extraído: This will stop your recording. | This will pause your recording. | This will cancel and delete your recording.",
+      "topics": [],
+      "structure": {
+        "hotspots": 6,
+        "components": 8,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "This will stop your recording."
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "This will pause your recording."
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "This will cancel and delete your recording."
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "This shows the length of time you have been recording."
+        },
+        {
+          "path": "hotspots.4.content.0.params.text",
+          "text": "This allows you to turn your microphone on or off."
+        },
+        {
+          "path": "hotspots.5.content.0.params.text",
+          "text": "This allows you to edit the screen you are recording. You can draw lines, add arrows, or add text. You can also choose to have a pointer visible in your recording or move the area you are recording."
+        }
+      ],
+      "metadata": {
+        "title": "Kaltura Capture",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
         "embedTypes": [
           "div"
         ],
@@ -31206,6 +31820,77 @@
       "warnings": []
     },
     {
+      "filename": "psr-introductions-28-74173cd21de9",
+      "folder": "psr-introductions-28-74173cd21de9",
+      "title": "PSR introductions",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: PSR introductions. Estrutura: 5 slides, 17 elements, 4 images. Conteúdo original extraído: Meet your School of Divinty Philosophy, Science and Religion hub team | I’m Dr Shoaib Ahmed Malik, Lecturer in Science and Religion and Programme Director of the Philosophy, Science and Religion programme. I am happy to discuss course choices, academic pathways, or any questions related to the content of the programme. I hold doctorates in both science and theology, and my work seeks to integrate insights from both disciplines to address contemporary intellectual challenges. My current research centres on theological anthropology, exploring how developments in evolu | Dr Shoaib Ahmed Malik – Lecturer in Science and Religion",
+      "topics": [],
+      "structure": {
+        "slides": 5,
+        "elements": 17,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.1.action.params.text",
+          "text": "Meet your School of Divinty Philosophy, Science and Religion hub team"
+        },
+        {
+          "path": "presentation.slides.1.elements.2.action.params.text",
+          "text": "I’m Dr Shoaib Ahmed Malik, Lecturer in Science and Religion and Programme Director of the Philosophy, Science and Religion programme. I am happy to discuss course choices, academic pathways, or any questions related to the content of the programme. I hold doctorates in both science and theology, and my work seeks to integrate insights from both disciplines to address contemporary intellectual challenges. My current research centres on theological anthropology, exploring how developments in evolu"
+        },
+        {
+          "path": "presentation.slides.1.elements.3.action.params.text",
+          "text": "Dr Shoaib Ahmed Malik – Lecturer in Science and Religion"
+        },
+        {
+          "path": "presentation.slides.2.elements.1.action.params.text",
+          "text": "Karen Duncan – Student Adviser"
+        },
+        {
+          "path": "presentation.slides.2.elements.3.action.params.text",
+          "text": "Hi, I’m Karen the Student Adviser for Post Graduate Taught students. In the School of Divinity, we pride ourselves on the quality of our student support. As your student adviser, I’m your first point of contact for pastoral support, so please do reach out if you have any queries or concerns around your studies. You can contact me Monday to Friday, 9:00am–4:30pm at:&nbsp; div.student.support@ed.ac.uk For more information on Student Support please see the School's Sharepoint site where you can acc"
+        },
+        {
+          "path": "presentation.slides.3.elements.0.action.params.text",
+          "text": "Meghan Clark – Teaching and Student Services Support Officer"
+        },
+        {
+          "path": "presentation.slides.3.elements.2.action.params.text",
+          "text": "Hello! My name is Meghan and I’m the Teaching and Student Services Support Officer at the School of Divinity. You may have received emails from me already during the admissions process, as my role includes programme administrator for the Philosophy, Science and Religion online programme. Please don’t hesitate to get in touch if you have any questions. If I can’t answer them, I’ll be able to direct you to someone who can. You can contact me at Div.TeachingAdmin@ed.ac.uk ."
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.text",
+          "text": "Juli Colaianni – Learning Technologist"
+        },
+        {
+          "path": "presentation.slides.4.elements.3.action.params.text",
+          "text": "Hi everyone! I'm Juli, the Learning Technologist at the School of Divinity. I designed and set up this Philosophy, Science and Religion Hub and my goal is to help you have the best student experience as an online learner. I'm here to help Bethany, Karen, Amy, and Suzanne with all of the technical aspects of your programme, especially in relation to your Learn sites. I'm passionate about online learning, so please feel free to provide any feedback relating to your online learning experience in an"
+        }
+      ],
+      "metadata": {
+        "title": "PSR introductions",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "questions-on-health-and-disease-31",
       "folder": "questions-on-health-and-disease-31",
       "title": "Questions on health and disease",
@@ -36190,6 +36875,83 @@
       "warnings": []
     },
     {
+      "filename": "the-evolution-of-data-standards-40",
+      "folder": "the-evolution-of-data-standards-40",
+      "title": "The evolution of data standards",
+      "mainLibrary": "H5P.Timeline",
+      "type": "Linha do tempo",
+      "language": "en",
+      "license": "U",
+      "description": "Linha do tempo: The evolution of data standards. Estrutura: 1 images. Conteúdo original extraído: ICD (International Classification of Diseases): Initially developed by the World Health Organization (WHO) in the 1940s, the ICD has undergone several revisions. The 9th revision (ICD-9) was widely adopted in the 1970s, providing a standardized system for coding diseases and health conditions. International Classification of Diseases (ICD) ICD-11 | HL7 (Health Level Seven): Founded in 1987, HL7 is an international standards organization that develops frameworks and standards for the exchange, integration, sharing, and retrieval of electronic health information. Health Level Seven International - Homepage | HL7 International | Initial efforts to standardize data in social care began with the development of basic coding systems and standardized forms. These early initiatives aimed to improve the consistency and reliability of data collected by social care providers.",
+      "topics": [],
+      "structure": {
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "timeline.date.0.text",
+          "text": "ICD (International Classification of Diseases): Initially developed by the World Health Organization (WHO) in the 1940s, the ICD has undergone several revisions. The 9th revision (ICD-9) was widely adopted in the 1970s, providing a standardized system for coding diseases and health conditions. International Classification of Diseases (ICD) ICD-11"
+        },
+        {
+          "path": "timeline.date.1.text",
+          "text": "HL7 (Health Level Seven): Founded in 1987, HL7 is an international standards organization that develops frameworks and standards for the exchange, integration, sharing, and retrieval of electronic health information. Health Level Seven International - Homepage | HL7 International"
+        },
+        {
+          "path": "timeline.date.2.text",
+          "text": "Initial efforts to standardize data in social care began with the development of basic coding systems and standardized forms. These early initiatives aimed to improve the consistency and reliability of data collected by social care providers."
+        },
+        {
+          "path": "timeline.date.3.text",
+          "text": "DICOM (Digital Imaging and Communications in Medicine): Established in 1993, DICOM is a standard for handling, storing, printing, and transmitting information in medical imaging. About DICOM: Overview LOINC (Logical Observation Identifiers Names and Codes): Introduced in 1994, LOINC provides a universal standard for identifying health measurements, observations, and documents. About LOINC – LOINC"
+        },
+        {
+          "path": "timeline.date.4.text",
+          "text": "SNOMED CT (Systematized Nomenclature of Medicine - Clinical Terms): Released in 2002, SNOMED CT is a comprehensive clinical terminology that provides a standardized way to represent clinical phrases. SNOMED CT HL7 CDA (Clinical Document Architecture): Published in 2000, CDA is a standard for the structure and semantics of clinical documents for exchange. HL7 Standards Product Brief - HL7 Clinical Document Architecture (CDA®) R2.0 Specification Online Navigation, Edition 2024 | HL7 International"
+        },
+        {
+          "path": "timeline.date.5.text",
+          "text": "The World Health Organization (WHO) introduced the ICF, a framework for measuring health and disability at both individual and population levels. The ICF provided a standardized language and structure for describing health and health-related states, which was crucial for social care services. International Classification of Functioning, Disability and Health (ICF)"
+        },
+        {
+          "path": "timeline.date.6.text",
+          "text": "FHIR (Fast Healthcare Interoperability Resources): Developed by HL7 and released in 2014, FHIR is a standard for exchanging healthcare information electronically. It uses modern web technologies and is designed to be flexible and easy to implement. Health Level 7 (HL7) Fast Healthcare Interoperability Resources (FHIR) | HealthIT.gov ICD-10: The 10th revision of the ICD was adopted by many countries in the 2010s, providing more detailed and comprehensive coding for diseases and health conditions."
+        },
+        {
+          "path": "timeline.date.7.text",
+          "text": "The UK Department of Health introduced ASCOF to measure the outcomes of adult social care services. ASCOF provided a set of standardized indicators to assess the performance of local authorities in delivering social care, focusing on outcomes that matter most to service users. The adult social care outcomes framework 2023 to 2024: handbook of definitions - GOV.UK"
+        },
+        {
+          "path": "timeline.date.8.text",
+          "text": "The Care Act in England mandated the use of standardized data to improve the quality and consistency of social care services. It emphasized the importance of data sharing and interoperability between health and social care systems to ensure coordinated care. Care Act 2014"
+        },
+        {
+          "path": "timeline.date.9.text",
+          "text": "The Social Care Data Standards Project was launched to develop and promote data standards for social care in the UK. This project aimed to create a common framework for data collection and sharing, facilitating better integration of social care services with health services. Care data matters: a roadmap for better adult social care data - GOV.UK"
+        },
+        {
+          "path": "timeline.date.10.text",
+          "text": "The UK introduced the Data Security and Protection Toolkit, a set of standards for data security and protection in health and social care. This toolkit provided guidelines for organizations to ensure the safe handling of personal data, enhancing trust and compliance with data protection regulations. Data Security and Protection Toolkit - NHS England Digital"
+        },
+        {
+          "path": "timeline.date.11.text",
+          "text": "The NMDS-SC was developed to provide a comprehensive dataset for workforce planning and development in social care. It included standardized data on the social care workforce, helping to inform policy decisions and improve service delivery. Adult Social Care Workforce Data"
+        }
+      ],
+      "metadata": {
+        "title": "The evolution of data standards",
+        "language": "en",
+        "mainLibrary": "H5P.Timeline",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "the-five-freedoms-29",
       "folder": "the-five-freedoms-29",
       "title": "The five freedoms",
@@ -37835,6 +38597,43 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "x-ray-drag-and-drop-5",
+      "folder": "x-ray-drag-and-drop-5",
+      "title": "X-ray Drag and Drop",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: X-ray Drag and Drop. Estrutura: 2 images, 5 elements, 8 dropZones. Conteúdo original extraído: Drag and drop the correct text into the boxes below the images",
+      "topics": [],
+      "structure": {
+        "images": 2,
+        "elements": 5,
+        "dropZones": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Drag and drop the correct text into the boxes below the images"
+        }
+      ],
+      "metadata": {
+        "title": "X-ray Drag and Drop",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "year-2-kylie-nutrition-metabolism-369",
       "folder": "year-2-kylie-nutrition-metabolism-369",
       "title": "Year 2: Kylie - Nutrition, Metabolism",
@@ -37986,15 +38785,15 @@
     }
   ],
   "triage": {
-    "sourceCommit": "ae481c1338aa095382a540a6943ca1863d73e928",
-    "discarded": 106,
-    "remaining": 595,
+    "sourceCommit": "cabffd627e40dc0dedab16b8dc6a6eeca211ad46",
+    "discarded": 107,
+    "remaining": 608,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 18,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 24,
+      "emptyOrMediaOnly": 25,
       "testOrPlaceholder": 19,
       "trivial": 24
     },
