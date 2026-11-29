@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "52be715446f82751a07d56b51763036d5f79e299",
+  "sourceCommit": "9e64a0ac1b37ee12e9d753c3a12871e3f70f8f89",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 680,
+  "total": 687,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -284,6 +284,47 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ]
+    },
+    {
+      "filename": "1098-4-276-f1694c3bf667",
+      "folder": "1098-4-276-f1694c3bf667",
+      "title": "1098-4",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1098-4. Estrutura: 1 slides, 1 images. Conteúdo original extraído: Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell | Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors",
+      "topics": [],
+      "structure": {
+        "slides": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors"
+        }
+      ],
+      "metadata": {
+        "title": "1098-4",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
     },
     {
       "filename": "1181-01-becks-pregnancy-intro-189",
@@ -1126,11 +1167,58 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "1207-08-245",
+      "folder": "1207-08-245",
+      "title": "1207-08",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 1207-08. Estrutura: 5 hotspots, 6 images. Requer inspeção do conteúdo visual para avaliação temática.",
+      "topics": [],
+      "structure": {
+        "hotspots": 5,
+        "images": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1207-08",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "1207-12-246",
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "1207-12-246-597e4dd6396f",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "1255-01-301",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1255-01-301-405c1a8e1afd",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1255-02-302",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1255-04-304",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -2457,6 +2545,73 @@
         "title": "1575-05 v2",
         "language": "en",
         "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1575-06-281",
+      "folder": "1575-06-281",
+      "title": "1575-06",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "H5P.DragQuestion",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.DragQuestion: 1575-06. Estrutura: 1 images. Conteúdo original extraído: Trichonomas Vaginalis (TV) | Retained tampon/Foreign body | Bacterial Vaginosis (BV)",
+      "topics": [],
+      "structure": {
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Trichonomas Vaginalis (TV)"
+        },
+        {
+          "path": "question.task.elements.1.type.params.text",
+          "text": "Retained tampon/Foreign body"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Bacterial Vaginosis (BV)"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Cervical cancer"
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Physiological"
+        },
+        {
+          "path": "question.task.elements.7.type.params.text",
+          "text": "Hormonal contraception"
+        },
+        {
+          "path": "question.task.elements.9.type.params.text",
+          "text": "Endometrial polyp"
+        },
+        {
+          "path": "question.task.elements.10.type.params.text",
+          "text": "Cervical polyp"
+        },
+        {
+          "path": "question.task.dropZones.0.label",
+          "text": "Most likely clinical diagnosis"
+        }
+      ],
+      "metadata": {
+        "title": "1575-06",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
         "embedTypes": [
           "div"
         ],
@@ -37288,18 +37443,18 @@
     }
   ],
   "triage": {
-    "sourceCommit": "52be715446f82751a07d56b51763036d5f79e299",
-    "discarded": 99,
-    "remaining": 581,
+    "sourceCommit": "9e64a0ac1b37ee12e9d753c3a12871e3f70f8f89",
+    "discarded": 103,
+    "remaining": 584,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 18,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 18,
+      "emptyOrMediaOnly": 22,
       "testOrPlaceholder": 19,
       "trivial": 23
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura."
   }
 }
