@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "3c579598d58aaf7699f3487b2a4382c6729d95ea",
+  "sourceCommit": "adddead2621bf6c8f28faecadec04764de139e32",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 834,
+  "total": 849,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -3694,6 +3694,56 @@
       "warnings": []
     },
     {
+      "filename": "20mph-course-presentation-test-with-images-3",
+      "folder": "20mph-course-presentation-test-with-images-3",
+      "title": "20mph Course presentation test with images",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de 51 slides e 335 elementos sobre políticas de limite de velocidade de 20 mph, legislação, jurisdições locais, evidências e fiscalização. O título de teste não justifica descarte devido à extensão temática.",
+      "topics": [
+        "Segurança viária",
+        "Políticas públicas",
+        "Trânsito"
+      ],
+      "structure": {
+        "slides": 51,
+        "elements": 335
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.Shape 1.0"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.title",
+          "text": "Background, context and history"
+        },
+        {
+          "path": "presentation.slides.0.elements.1.title",
+          "text": "International bodies and their policy statements and guidance"
+        },
+        {
+          "path": "presentation.slides.0.elements.7.title",
+          "text": "Evidence and data"
+        }
+      ],
+      "metadata": {
+        "title": "20mph Course presentation test with images",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "20mph-course-presentation-test-with-images-37",
       "folder": "20mph-course-presentation-test-with-images-37",
       "title": "20mph Course presentation test with images - now moved over",
@@ -4344,6 +4394,37 @@
             "minorVersion": "1"
           }
         ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "3382-1-251",
+      "folder": "3382-1-251",
+      "title": "3382-1",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de nove slides com 57 elementos de imagem, sem texto temático extraído. Preservada para inspeção visual antes de decidir sobre seu valor didático.",
+      "topics": [],
+      "structure": {
+        "slides": 9,
+        "elements": 57
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3382-1",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
       },
       "warnings": []
     },
@@ -5877,6 +5958,50 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "3678-thyroid-hormone-synthesis-344-10416052b8c1-2",
+      "folder": "3678-thyroid-hormone-synthesis-344-10416052b8c1-2",
+      "title": "3678 - Thyroid hormone synthesis - not used",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Três imagens sobre síntese de hormônios tireoidianos, eixo hipotálamo-hipófise-tireoide e retroalimentação negativa. Preservado apesar da indicação de não utilizado no título.",
+      "topics": [
+        "Endocrinologia",
+        "Tireoide",
+        "Fisiologia"
+      ],
+      "structure": {
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Hypothalamus - Thyrotropin- releasing hormone - Anterior pituitary - Thyroid-stimulating hormone - Thyroid gland - T3/T4 thyroid hormone"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Negative feedback: T3/T4 thyroid hormone - Anterior pituitary/Hypothalamus"
+        }
+      ],
+      "metadata": {
+        "title": "3678 - Thyroid hormone synthesis - not used",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "3712-1-175",
       "folder": "3712-1-175",
       "title": "3712-1",
@@ -6245,6 +6370,10 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "744-14-298",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "745-01-285",
       "naoValeAPenaTrabalho": true
     },
@@ -6258,6 +6387,14 @@
     },
     {
       "filename": "745-04-288",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "745-04-288-f9e20cc813b2",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "745-05-289",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -11571,6 +11708,38 @@
       "warnings": []
     },
     {
+      "filename": "albedo-21",
+      "folder": "albedo-21",
+      "title": "Albedo",
+      "mainLibrary": "H5P.Agamotto",
+      "type": "Comparação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Sequência de seis itens de imagem para comparação visual sobre albedo, segundo o título; sem texto descritivo extraído. A natureza das imagens precisa de inspeção.",
+      "topics": [
+        "Albedo"
+      ],
+      "structure": {
+        "items": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "Albedo",
+        "language": "en",
+        "mainLibrary": "H5P.Agamotto",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "alcohol-overload-and-blood-glucose-370",
       "folder": "alcohol-overload-and-blood-glucose-370",
       "title": "Alcohol overload and blood Glucose",
@@ -12742,6 +12911,53 @@
       "warnings": []
     },
     {
+      "filename": "benefits-of-learn-ultra-2",
+      "folder": "benefits-of-learn-ultra-2",
+      "title": "Benefits of Learn Ultra",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Sete pontos interativos sobre benefícios da plataforma Learn Ultra, incluindo responsividade, acessibilidade, inclusão, integrações e acompanhamento de estudantes.",
+      "topics": [
+        "Tecnologia educacional",
+        "LMS",
+        "Acessibilidade"
+      ],
+      "structure": {
+        "hotspots": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.1.header",
+          "text": "Accessibility"
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Inclusivity"
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "Integrations"
+        }
+      ],
+      "metadata": {
+        "title": "Benefits of Learn Ultra",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "bio-energy-and-ccs-beccs-28",
       "folder": "bio-energy-and-ccs-beccs-28",
       "title": "Bio-Energy and CCS (BECCS)",
@@ -13432,6 +13648,53 @@
         "title": "Boards and committees: Membership/remit",
         "language": "en",
         "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "boards-committees-24",
+      "folder": "boards-committees-24",
+      "title": "Boards & committees",
+      "mainLibrary": "H5P.DocumentationTool",
+      "type": "Ferramenta de documentação",
+      "language": "en",
+      "license": "U",
+      "description": "Três páginas com estrutura de grupos e comitês institucionais, funções e composição dos órgãos. Exemplo de organização navegável de documentação institucional.",
+      "topics": [
+        "Governança",
+        "Gestão acadêmica"
+      ],
+      "structure": {
+        "pages": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1",
+        "H5P.StandardPage 1.5"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "pagesList.0.metadata.title",
+          "text": "School Management Group"
+        },
+        {
+          "path": "pagesList.1.metadata.title",
+          "text": "School Forum"
+        },
+        {
+          "path": "pagesList.2.metadata.title",
+          "text": "Equity and Diversity Committee"
+        }
+      ],
+      "metadata": {
+        "title": "Boards & committees",
+        "language": "en",
+        "mainLibrary": "H5P.DocumentationTool",
         "embedTypes": [
           "div"
         ],
@@ -14885,6 +15148,49 @@
       "status": "catalogued"
     },
     {
+      "filename": "case-3-emotional-eating-disorders-27",
+      "folder": "case-3-emotional-eating-disorders-27",
+      "title": "Case 3: Emotional + Eating Disorders",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Discussão de caso clínico em 16 slides sobre saúde mental e transtornos alimentares em jovens, com objetivos de aprendizagem, anamnese, avaliação, consentimento e encaminhamento.",
+      "topics": [
+        "Saúde mental",
+        "Transtornos alimentares",
+        "Pediatria"
+      ],
+      "structure": {
+        "slides": 16,
+        "elements": 81
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.0",
+        "H5P.AdvancedText 1.1",
+        "H5P.Dialogcards 1.6",
+        "H5P.Link 1.3"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.2.action.params.text",
+          "text": "Emotional and Eating Disorders in young people - a case discussion-"
+        }
+      ],
+      "metadata": {
+        "title": "Case 3: Emotional + Eating Disorders",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "case-study-4",
       "folder": "case-study-4",
       "title": "Case study",
@@ -15046,6 +15352,91 @@
       "warnings": []
     },
     {
+      "filename": "child-protection-and-handling-disclosures-4",
+      "folder": "child-protection-and-handling-disclosures-4",
+      "title": "Child Protection and Handling Disclosures",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício com onze elementos sobre condutas adequadas e inadequadas ao receber relatos de crianças, comunicação com responsáveis institucionais e encaminhamento de incidentes.",
+      "topics": [
+        "Proteção infantil",
+        "Escuta",
+        "Formação de educadores"
+      ],
+      "structure": {
+        "elements": 11
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Tell the pupil what you're going to do next - pass it onto LEAPS staff who will then pass it onto dedicated staff in their school who are trained to help."
+        }
+      ],
+      "metadata": {
+        "title": "Child Protection and Handling Disclosures",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "child-protection-and-handling-disclosures-question-set-5",
+      "folder": "child-protection-and-handling-disclosures-question-set-5",
+      "title": "Question set example",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Oito questões de diferentes tipos aplicadas à proteção infantil e acolhimento de relatos, incluindo arrastar e soltar, verdadeiro ou falso, múltipla escolha, lacunas e resposta dissertativa.",
+      "topics": [
+        "Proteção infantil",
+        "Formação de educadores",
+        "Avaliação"
+      ],
+      "structure": {
+        "questions": 8
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.DragQuestion 1.13",
+        "H5P.TrueFalse 1.6",
+        "H5P.MultiChoice 1.14",
+        "H5P.Blanks 1.12",
+        "H5P.MarkTheWords 1.9",
+        "H5P.Essay 1.2",
+        "H5P.DragText 1.8"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "questions.0.params.question.task.elements.0.type.params.text",
+          "text": "Stay calm and listen carefully"
+        }
+      ],
+      "metadata": {
+        "title": "Question set example",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "chss-test-video-1",
       "folder": "chss-test-video-1",
       "title": "CHSS Test Video",
@@ -15175,6 +15566,49 @@
         "title": "CHSS Test Video",
         "language": "en",
         "mainLibrary": "H5P.InteractiveVideo",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "classroom-tech-36",
+      "folder": "classroom-tech-36",
+      "title": "Classroom tech",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Seis pontos interativos com orientações para utilizar controles e conexões de equipamentos de apresentação em salas de aula, incluindo PC, BYOD, HDMI e VGA.",
+      "topics": [
+        "Tecnologia educacional",
+        "Equipamentos audiovisuais"
+      ],
+      "structure": {
+        "hotspots": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.3.header",
+          "text": "HDMI laptop"
+        },
+        {
+          "path": "hotspots.4.content.1.params.alt",
+          "text": "VGA connections"
+        }
+      ],
+      "metadata": {
+        "title": "Classroom tech",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
         "embedTypes": [
           "div"
         ],
@@ -15801,6 +16235,53 @@
       "warnings": []
     },
     {
+      "filename": "column-example-7",
+      "folder": "column-example-7",
+      "title": "Column - example",
+      "mainLibrary": "H5P.Column",
+      "type": "Coluna",
+      "language": "en",
+      "license": "U",
+      "description": "Demonstração de composição de cinco conteúdos H5P em coluna, com texto, acordeão, preenchimento de lacunas, cartões de expressões francesas e atividade dissertativa.",
+      "topics": [
+        "H5P",
+        "Design instrucional",
+        "Composição de atividades"
+      ],
+      "structure": {
+        "content": 5
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Accordion 1.0",
+        "H5P.Blanks 1.12",
+        "H5P.Dialogcards 1.8",
+        "H5P.Essay 1.2"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "content.0.content.params.text",
+          "text": "Column This is a column, as the name suggests it stacks different H5P content types on top of each other in a page."
+        },
+        {
+          "path": "content.3.content.params.description",
+          "text": "French phrases. Turn for the English translation."
+        }
+      ],
+      "metadata": {
+        "title": "Column - example",
+        "language": "en",
+        "mainLibrary": "H5P.Column",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "column-test-10",
       "naoValeAPenaTrabalho": true
     },
@@ -16403,6 +16884,53 @@
     {
       "filename": "course-presentation-2",
       "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "course-presentation-2-1de2a65dd1eb",
+      "folder": "course-presentation-2-1de2a65dd1eb",
+      "title": "Course Presentation",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de nove slides e vinte elementos com conteúdo sobre frutos, incluindo cloudberries e groselhas, navegação interna, imagens, vídeo e exercícios variados.",
+      "topics": [
+        "Botânica",
+        "Frutas",
+        "Avaliação interativa"
+      ],
+      "structure": {
+        "slides": 9,
+        "elements": 20
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Image 1.1",
+        "H5P.SingleChoiceSet 1.11",
+        "H5P.Blanks 1.14",
+        "H5P.Video 1.6",
+        "H5P.Summary 1.10",
+        "H5P.DragText 1.10",
+        "H5P.MultiChoice 1.16"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.1.elements.0.action.params.choices.0.question",
+          "text": "What color do ripe cloudberries have?"
+        }
+      ],
+      "metadata": {
+        "title": "Course Presentation",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
     },
     {
       "filename": "course-presentation-example-43",
@@ -42338,18 +42866,18 @@
     }
   ],
   "triage": {
-    "sourceCommit": "3c579598d58aaf7699f3487b2a4382c6729d95ea",
-    "discarded": 170,
-    "remaining": 664,
+    "sourceCommit": "adddead2621bf6c8f28faecadec04764de139e32",
+    "discarded": 173,
+    "remaining": 676,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
       "duplicateContent": 70,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 35,
+      "emptyOrMediaOnly": 38,
       "testOrPlaceholder": 20,
       "trivial": 24
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica."
   }
 }
