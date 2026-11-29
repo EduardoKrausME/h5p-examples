@@ -7,109 +7,15 @@
   ],
   "total": 593,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
-  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
     {
       "filename": "003-accordian-3",
-      "folder": "003-accordian-3",
-      "title": "003 - Accordian",
-      "mainLibrary": "H5P.Accordion",
-      "type": "Acordeão",
-      "language": "en",
-      "license": "U",
-      "description": "Acordeão: 003 - Accordian. Estrutura: 3 painéis. Conteúdo original extraído: Arapawa goat | Pukeko | Sebastopol goose | Arapawa goats are found on Arapawa Island, Marlborough, New Zealand.",
-      "topics": [],
-      "structure": {
-        "panels": 3
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "panels.0.title",
-          "text": "Arapawa goat"
-        },
-        {
-          "path": "panels.1.title",
-          "text": "Pukeko"
-        },
-        {
-          "path": "panels.2.title",
-          "text": "Sebastopol goose"
-        },
-        {
-          "path": "panels.0.content.params.text",
-          "text": "Arapawa goats are found on Arapawa Island, Marlborough, New Zealand."
-        },
-        {
-          "path": "panels.1.content.params.text",
-          "text": "The Pukeko bird is found around Australiasia including New Zealand."
-        },
-        {
-          "path": "panels.2.content.params.text",
-          "text": "Cool looking goose with curly feathers from Europe."
-        }
-      ],
-      "metadata": {
-        "title": "003 - Accordian",
-        "language": "en",
-        "mainLibrary": "H5P.Accordion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "004-pie-chart-fruits-4",
-      "folder": "004-pie-chart-fruits-4",
-      "title": "004 - Pie chart - fruits",
-      "mainLibrary": "H5P.Chart",
-      "type": "Gráfico",
-      "language": "en",
-      "license": "U",
-      "description": "Gráfico: 004 - Pie chart - fruits. Conteúdo original extraído: Strawberries | Blueberries | Watermelon | Mango",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "listOfTypes.0.text",
-          "text": "Strawberries"
-        },
-        {
-          "path": "listOfTypes.1.text",
-          "text": "Blueberries"
-        },
-        {
-          "path": "listOfTypes.2.text",
-          "text": "Watermelon"
-        },
-        {
-          "path": "listOfTypes.3.text",
-          "text": "Mango"
-        },
-        {
-          "path": "listOfTypes.4.text",
-          "text": "Apple"
-        }
-      ],
-      "metadata": {
-        "title": "004 - Pie chart - fruits",
-        "language": "en",
-        "mainLibrary": "H5P.Chart",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "005-course-presentation-5",
@@ -2950,23 +2856,7 @@
     },
     {
       "filename": "3391-2-33",
-      "folder": "3391-2-33",
-      "title": "3391.2 Image hotspot",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Gráfico de densidade de probabilidade das distribuições t de Student e comparação com a distribuição normal. Há um ponto interativo central, mas sem conteúdo explicativo associado.",
-      "topics": [
-        "Estatística",
-        "Distribuição t de Student",
-        "Distribuição normal"
-      ],
-      "structure": {
-        "hotspots": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "3678-13-pituitary-gland-104",
@@ -3627,34 +3517,7 @@
     },
     {
       "filename": "775-08-slide-2-advanced-animation-129",
-      "folder": "775-08-slide-2-advanced-animation-129",
-      "title": "775_08",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 775_08. Estrutura: 2 slides, 1 arquivos de vídeo. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 2,
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "775_08",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "775-11-130",
@@ -3873,39 +3736,7 @@
     },
     {
       "filename": "775-24-132",
-      "folder": "775-24-132",
-      "title": "775_24",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Carrossel de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Carrossel de imagens: 775_24. Estrutura: 1 imagens. Conteúdo original extraído: Image",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.1.params.image.params.alt",
-          "text": "Image"
-        }
-      ],
-      "metadata": {
-        "title": "775_24",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "775-25-142",
@@ -4431,51 +4262,7 @@
     },
     {
       "filename": "776-15-159",
-      "folder": "776-15-159",
-      "title": "776-15",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 776-15. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "776-15",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.ImageHotspots",
-            "majorVersion": "1",
-            "minorVersion": "9"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": [
-        "Há pontos interativos sem conteúdo associado."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "776-16-162",
@@ -6698,44 +6485,7 @@
     },
     {
       "filename": "944-15-70",
-      "folder": "944-15-70",
-      "title": "944_15",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 944_15. Estrutura: 1 slides, 1 imagens. Conteúdo original extraído: Click here | Image",
-      "topics": [],
-      "structure": {
-        "slides": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Link 1.3"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.1.action.params.title",
-          "text": "Click here"
-        },
-        {
-          "path": "presentation.slides.0.elements.0.action.params.alt",
-          "text": "Image"
-        }
-      ],
-      "metadata": {
-        "title": "944_15",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-1-77",
@@ -6770,33 +6520,7 @@
     },
     {
       "filename": "945-11-75",
-      "folder": "945-11-75",
-      "title": "945-11",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 945-11. Estrutura: 1 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados. Sem conteúdo associado aos pontos interativos.",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "945-11",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Sem conteúdo associado aos pontos interativos."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-16-81",
@@ -6924,34 +6648,7 @@
     },
     {
       "filename": "945-20-91",
-      "folder": "945-20-91",
-      "title": "945-20",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 945-20. Estrutura: 1 pontos interativos, 1 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados. Sem conteúdo associado aos pontos interativos.",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "945-20",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Sem conteúdo associado aos pontos interativos."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-5-78",
@@ -7439,147 +7136,15 @@
     },
     {
       "filename": "976-10-177",
-      "folder": "976-10-177",
-      "title": "976-10",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 976-10. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "976-10",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.ImageHotspots",
-            "majorVersion": "1",
-            "minorVersion": "9"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": [
-        "Há pontos interativos sem conteúdo associado."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "976-11-178",
-      "folder": "976-11-178",
-      "title": "976-11",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 976-11. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "976-11",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.ImageHotspots",
-            "majorVersion": "1",
-            "minorVersion": "9"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": [
-        "Há pontos interativos sem conteúdo associado."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "976-12-179",
-      "folder": "976-12-179",
-      "title": "976-12",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 976-12. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "976-12",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.ImageHotspots",
-            "majorVersion": "1",
-            "minorVersion": "9"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": [
-        "Há pontos interativos sem conteúdo associado."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "976-16-180",
@@ -8484,136 +8049,7 @@
     },
     {
       "filename": "acute-medicine-1-enid-5",
-      "folder": "acute-medicine-1-enid-5",
-      "title": "Acute Medicine 1 - Enid",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "C",
-      "description": "Cenário ramificado: Acute Medicine 1 - Enid. Estrutura: 70 nós, 27 questões, 34 imagens. Conteúdo original extraído: Choose which of the following tasks that have accrued over last few hours you should do next ... | The phone call The call is from the acute medical ward regarding 75 year old woman Enid Langdale. Enid has been an in-patient for the last 36 hours with an acute exacerbation of COPD, and has become more breathless. You  | Do you ask: | You ask for Enid's history - select what you want to know",
-      "topics": [],
-      "structure": {
-        "nodes": 70,
-        "questions": 27,
-        "images": 34
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.20",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "Choose which of the following tasks that have accrued over last few hours you should do next ..."
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.branchingQuestion.question",
-          "text": "The phone call The call is from the acute medical ward regarding 75 year old woman Enid Langdale. Enid has been an in-patient for the last 36 hours with an acute exacerbation of COPD, and has become more breathless. You are asked to come and see her. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.6.type.params.branchingQuestion.question",
-          "text": "Do you ask:"
-        },
-        {
-          "path": "branchingScenario.content.8.type.params.branchingQuestion.question",
-          "text": "You ask for Enid's history - select what you want to know"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.branchingQuestion.question",
-          "text": "You ask for Enid's vital signs: and are told that her SEWS score is 3. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.10.type.params.branchingQuestion.question",
-          "text": "You walk to the ward to see Enid Langdale. On the way to the ward you notice that you are feeling thirsty and haven't had a drink for hours. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.11.type.params.branchingQuestion.question",
-          "text": "You go to the shop - there is a queue of 5 people in front of you - do you.."
-        },
-        {
-          "path": "branchingScenario.content.14.type.params.branchingQuestion.question",
-          "text": "Do you..."
-        },
-        {
-          "path": "branchingScenario.content.17.type.params.branchingQuestion.question",
-          "text": "You do a targeted clinical exam"
-        },
-        {
-          "path": "branchingScenario.content.18.type.params.branchingQuestion.question",
-          "text": "You start Enid's initial assessment"
-        },
-        {
-          "path": "branchingScenario.content.19.type.params.branchingQuestion.question",
-          "text": "Start Enid's investigations"
-        },
-        {
-          "path": "branchingScenario.content.35.type.params.branchingQuestion.question",
-          "text": "Do you want to..."
-        },
-        {
-          "path": "branchingScenario.content.36.type.params.branchingQuestion.question",
-          "text": "Now there are only three people Do you..."
-        },
-        {
-          "path": "branchingScenario.content.37.type.params.branchingQuestion.question",
-          "text": "Now there are only two people - do you"
-        },
-        {
-          "path": "branchingScenario.content.38.type.params.branchingQuestion.question",
-          "text": "Now there is only one person. Do you.."
-        },
-        {
-          "path": "branchingScenario.content.44.type.params.branchingQuestion.question",
-          "text": "Select which of her specific vital signs you want to check"
-        },
-        {
-          "path": "branchingScenario.content.50.type.params.branchingQuestion.question",
-          "text": "Having got these vital signs what action would you like to take now?"
-        },
-        {
-          "path": "branchingScenario.content.51.type.params.branchingQuestion.question",
-          "text": "Further discussion on the phone What do you ask?"
-        },
-        {
-          "path": "branchingScenario.content.52.type.params.branchingQuestion.question",
-          "text": "You review your other outstanding tasks"
-        },
-        {
-          "path": "branchingScenario.content.54.type.params.branchingQuestion.question",
-          "text": "Do you ask"
-        },
-        {
-          "path": "branchingScenario.content.55.type.params.branchingQuestion.question",
-          "text": "Review her oxygen therapy Do you want to..."
-        },
-        {
-          "path": "branchingScenario.content.56.type.params.branchingQuestion.question",
-          "text": "\"Yes, more than earlier.\" Do you..."
-        },
-        {
-          "path": "branchingScenario.content.57.type.params.branchingQuestion.question",
-          "text": "What do you want to give?"
-        },
-        {
-          "path": "branchingScenario.content.62.type.params.branchingQuestion.question",
-          "text": "Start treatment Do you.."
-        }
-      ],
-      "metadata": {
-        "title": "Acute Medicine 1 - Enid",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "C"
-      },
-      "warnings": [],
-      "duplicateContentOf": "acute-medicine-1-enid-31"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "adv10-adaptations-24",
@@ -9782,37 +9218,7 @@
     },
     {
       "filename": "apple-tree-43",
-      "folder": "apple-tree-43",
-      "title": "Apple tree",
-      "mainLibrary": "H5P.ImageSequencing",
-      "type": "Ordenação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Ordenação de imagens: Apple tree. Estrutura: 6 imagens. Conteúdo original extraído: Drag to arrange the images in the correct sequence",
-      "topics": [],
-      "structure": {
-        "images": 6
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Drag to arrange the images in the correct sequence"
-        }
-      ],
-      "metadata": {
-        "title": "Apple tree",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSequencing",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "apple-tree-42"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "areas-to-target-5",
@@ -10004,50 +9410,7 @@
     },
     {
       "filename": "bar-chart-fruits-8",
-      "folder": "bar-chart-fruits-8",
-      "title": "008 - Bar chart - fruits",
-      "mainLibrary": "H5P.Chart",
-      "type": "Gráfico",
-      "language": "en",
-      "license": "U",
-      "description": "Gráfico: 008 - Bar chart - fruits. Conteúdo original extraído: Blueberries | Apple | Strawberries | Watermelon",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "listOfTypes.0.text",
-          "text": "Blueberries"
-        },
-        {
-          "path": "listOfTypes.1.text",
-          "text": "Apple"
-        },
-        {
-          "path": "listOfTypes.2.text",
-          "text": "Strawberries"
-        },
-        {
-          "path": "listOfTypes.3.text",
-          "text": "Watermelon"
-        },
-        {
-          "path": "listOfTypes.4.text",
-          "text": "Mango"
-        }
-      ],
-      "metadata": {
-        "title": "008 - Bar chart - fruits",
-        "language": "en",
-        "mainLibrary": "H5P.Chart",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "barriers-to-exercise-2",
@@ -10843,49 +10206,11 @@
     },
     {
       "filename": "branching-example-11",
-      "folder": "branching-example-11",
-      "title": "Branching Example",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Demonstração de escolha de cor favorita entre verde, vermelho e amarelo, com feedback específico por alternativa e pergunta sobre o motivo da escolha. Sem pontuação.",
-      "topics": [
-        "Cores",
-        "Tomada de decisão",
-        "Ramificação"
-      ],
-      "structure": {
-        "nodes": 3,
-        "alternatives": 3
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0"
-      ],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "building-content-in-h5p-1",
-      "folder": "building-content-in-h5p-1",
-      "title": "Building content in H5P",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Identificação de um animal em imagem, com quatro opções: girafa, alpaca, marmota e elefante. A resposta configurada é alpaca.",
-      "topics": [
-        "Animais",
-        "Identificação visual"
-      ],
-      "structure": {
-        "questions": 1,
-        "alternatives": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal-1-7-t-distributions-1",
@@ -12918,70 +12243,11 @@
     },
     {
       "filename": "collage-test-001-6",
-      "folder": "collage-test-001-6",
-      "title": "Collage test 001",
-      "mainLibrary": "H5P.Collage",
-      "type": "Colagem",
-      "language": "en",
-      "license": "U",
-      "description": "Colagem: Collage test 001. Estrutura: 3 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "images": 3
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "Collage test 001",
-        "language": "en",
-        "mainLibrary": "H5P.Collage",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "column-test-10",
-      "folder": "column-test-10",
-      "title": "Column test",
-      "mainLibrary": "H5P.Column",
-      "type": "Coluna interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Coluna interativa: Column test. Estrutura: 2 itens. Conteúdo original extraído: For the column you can stack different types of content: Fill in the blanks Collage Drag and drop Drag text Table Text Image Image hotspots Link Multiple choice Single choice set Video | Really useful!",
-      "topics": [],
-      "structure": {
-        "items": 2
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "content.0.content.params.text",
-          "text": "For the column you can stack different types of content: Fill in the blanks Collage Drag and drop Drag text Table Text Image Image hotspots Link Multiple choice Single choice set Video"
-        },
-        {
-          "path": "content.1.content.params.text",
-          "text": "Really useful!"
-        }
-      ],
-      "metadata": {
-        "title": "Column test",
-        "language": "en",
-        "mainLibrary": "H5P.Column",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "column-with-images-and-quiz-7",
@@ -13817,129 +13083,7 @@
     },
     {
       "filename": "crossword-demo-26",
-      "folder": "crossword-demo-26",
-      "title": "Crossword demo",
-      "mainLibrary": "H5P.Crossword",
-      "type": "Palavras cruzadas",
-      "language": "en",
-      "license": "U",
-      "description": "Palavras cruzadas: Crossword demo. Estrutura: 12 itens. Conteúdo original extraído: Cities in the UK. | Edinburgh | City known for the Fringe Festival | A fire broke out in 1666",
-      "topics": [],
-      "structure": {
-        "items": 12
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Cities in the UK."
-        },
-        {
-          "path": "words.0.answer",
-          "text": "Edinburgh"
-        },
-        {
-          "path": "words.0.clue",
-          "text": "City known for the Fringe Festival"
-        },
-        {
-          "path": "words.1.clue",
-          "text": "A fire broke out in 1666"
-        },
-        {
-          "path": "words.1.answer",
-          "text": "London"
-        },
-        {
-          "path": "words.2.clue",
-          "text": "Capital of the Highlands"
-        },
-        {
-          "path": "words.2.answer",
-          "text": "Inverness"
-        },
-        {
-          "path": "words.3.answer",
-          "text": "Bristol"
-        },
-        {
-          "path": "words.3.clue",
-          "text": "Location of BBC Natural History Unit"
-        },
-        {
-          "path": "words.4.clue",
-          "text": "Called St John's Toun in Medieval times"
-        },
-        {
-          "path": "words.4.answer",
-          "text": "Perth"
-        },
-        {
-          "path": "words.5.answer",
-          "text": "Dundee"
-        },
-        {
-          "path": "words.5.clue",
-          "text": "DC Thomson headquarters"
-        },
-        {
-          "path": "words.6.answer",
-          "text": "Birmingham"
-        },
-        {
-          "path": "words.6.clue",
-          "text": "Often referred to as Brum"
-        },
-        {
-          "path": "words.7.clue",
-          "text": "Mungo, patron saint of this city"
-        },
-        {
-          "path": "words.7.answer",
-          "text": "Glasgow"
-        },
-        {
-          "path": "words.8.answer",
-          "text": "Manchester"
-        },
-        {
-          "path": "words.8.clue",
-          "text": "Known as Cottonopolis in Victorian times"
-        },
-        {
-          "path": "words.9.clue",
-          "text": "Headquarters of AstraZeneca"
-        },
-        {
-          "path": "words.9.answer",
-          "text": "Cambridge"
-        },
-        {
-          "path": "words.10.answer",
-          "text": "York"
-        },
-        {
-          "path": "words.10.clue",
-          "text": "Jórvík"
-        },
-        {
-          "path": "words.11.answer",
-          "text": "Bath"
-        }
-      ],
-      "metadata": {
-        "title": "Crossword demo",
-        "language": "en",
-        "mainLibrary": "H5P.Crossword",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "crossword-demo-2-35"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "diabetes-foot-screening-timeline-62",
@@ -14358,100 +13502,7 @@
     },
     {
       "filename": "dlam-memory-game-jackie-stewart-12",
-      "folder": "dlam-memory-game-jackie-stewart-12",
-      "title": "DLAM Memory Game – Jackie & Stewart",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: DLAM Memory Game – Jackie & Stewart. Estrutura: 15 cartões, 16 imagens. Conteúdo original extraído: Karen Howie | Candice Swanepoel | Delia Georgescu | Joe Currie",
-      "topics": [],
-      "structure": {
-        "cards": 15,
-        "images": 16
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.imageAlt",
-          "text": "Karen Howie"
-        },
-        {
-          "path": "cards.1.imageAlt",
-          "text": "Candice Swanepoel"
-        },
-        {
-          "path": "cards.2.imageAlt",
-          "text": "Delia Georgescu"
-        },
-        {
-          "path": "cards.3.imageAlt",
-          "text": "Joe Currie"
-        },
-        {
-          "path": "cards.4.imageAlt",
-          "text": "Liam Duffy"
-        },
-        {
-          "path": "cards.5.imageAlt",
-          "text": "Miki Sun"
-        },
-        {
-          "path": "cards.6.imageAlt",
-          "text": "Liam McCabe"
-        },
-        {
-          "path": "cards.7.imageAlt",
-          "text": "Marc Jennings"
-        },
-        {
-          "path": "cards.8.imageAlt",
-          "text": "Stephen Donnelly"
-        },
-        {
-          "path": "cards.9.imageAlt",
-          "text": "Colin Forrest"
-        },
-        {
-          "path": "cards.10.imageAlt",
-          "text": "Ewan McAndrew"
-        },
-        {
-          "path": "cards.11.imageAlt",
-          "text": "Myles Blaney"
-        },
-        {
-          "path": "cards.12.imageAlt",
-          "text": "Charlie Chu"
-        },
-        {
-          "path": "cards.13.imageAlt",
-          "text": "Jackie Aim"
-        },
-        {
-          "path": "cards.14.imageAlt",
-          "text": "Stewart Lamb Cromar"
-        }
-      ],
-      "metadata": {
-        "title": "DLAM Memory Game – Jackie & Stewart",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "Jackie Aim",
-            "role": "Author"
-          }
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "dlam-memory-game-jackie-11"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "double-printing-6",
@@ -14805,49 +13856,7 @@
     },
     {
       "filename": "dsdsa-4",
-      "folder": "dsdsa-4",
-      "title": "dsdsa",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: dsdsa. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: asdasd | xczczxc | Penile Intraephithelial Neoplasia (PEIN) / Penile carcinoma | Candidal infection",
-      "topics": [],
-      "structure": {
-        "alternatives": 3,
-        "questions": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "asdasd"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "xczczxc"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "Penile Intraephithelial Neoplasia (PEIN) / Penile carcinoma"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "Candidal infection"
-        }
-      ],
-      "metadata": {
-        "title": "dsdsa",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "e-coli-envelope-4",
@@ -15100,29 +14109,7 @@
     },
     {
       "filename": "ecas-002-before-after-28",
-      "folder": "ecas-002-before-after-28",
-      "title": "ECAS 002 - before / after",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: ECAS 002 - before / after. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "ECAS 002 - before / after",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ecce-homo-behold-the-man-10",
@@ -16191,50 +15178,7 @@
     },
     {
       "filename": "exam-board-members-4",
-      "folder": "exam-board-members-4",
-      "title": "Exam Board Members",
-      "mainLibrary": "H5P.Accordion",
-      "type": "Acordeão",
-      "language": "en",
-      "license": "U",
-      "description": "Acordeão: Exam Board Members. Estrutura: 2 painéis. Conteúdo original extraído: Contact | Biochemistry Exam Board | email: biochem.hons@ed.ac.uk | Dr Julia Richardson Programme Director Louise K M Robertson Programme Secretary Professor Paul Barlow Chair of Exam Board Professor James McDonnell External Examiner Institution: King's College London Dr Atlanta Cook Dr ",
-      "topics": [],
-      "structure": {
-        "panels": 2
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "panels.0.title",
-          "text": "Contact"
-        },
-        {
-          "path": "panels.1.title",
-          "text": "Biochemistry Exam Board"
-        },
-        {
-          "path": "panels.0.content.params.text",
-          "text": "email: biochem.hons@ed.ac.uk"
-        },
-        {
-          "path": "panels.1.content.params.text",
-          "text": "Dr Julia Richardson Programme Director Louise K M Robertson Programme Secretary Professor Paul Barlow Chair of Exam Board Professor James McDonnell External Examiner Institution: King's College London Dr Atlanta Cook Dr Sander Granneman Dr Paul McLaughlin Professor Lynne Regan Dr Julie Welburn"
-        }
-      ],
-      "metadata": {
-        "title": "Exam Board Members",
-        "language": "en",
-        "mainLibrary": "H5P.Accordion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-001-simple-matching-game-1",
@@ -19353,26 +18297,7 @@
     },
     {
       "filename": "germinal-author-1",
-      "folder": "germinal-author-1",
-      "title": "Germinal - author",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Pergunta sobre a autoria do romance Germinal, com três alternativas: Émile Zola, Guy de Maupassant e Honoré de Balzac. O gabarito configurado é Émile Zola.",
-      "topics": [
-        "Literatura francesa",
-        "Germinal",
-        "Émile Zola"
-      ],
-      "structure": {
-        "questions": 1,
-        "alternatives": 3
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "gga2-conjugation-activity-new-17",
@@ -19764,75 +18689,11 @@
     },
     {
       "filename": "guess-who-2-4",
-      "folder": "guess-who-2-4",
-      "title": "Guess who",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Adivinhar a resposta: Guess who. Conteúdo original extraído: What kind of berries are these? | Cherries",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "What kind of berries are these?"
-        },
-        {
-          "path": "solutionText",
-          "text": "Cherries"
-        }
-      ],
-      "metadata": {
-        "title": "Guess who",
-        "language": "en",
-        "mainLibrary": "H5P.GuessTheAnswer",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "guess-who-3",
-      "folder": "guess-who-3",
-      "title": "Guess who",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Adivinhar a resposta: Guess who. Estrutura: 1 imagens. Conteúdo original extraído: What kind of berries are these? | Cherries",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "What kind of berries are these?"
-        },
-        {
-          "path": "solutionText",
-          "text": "Cherries"
-        }
-      ],
-      "metadata": {
-        "title": "Guess who",
-        "language": "en",
-        "mainLibrary": "H5P.GuessTheAnswer",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "handling-of-laboratory-mice-and-rats-1",
@@ -20132,50 +18993,7 @@
     },
     {
       "filename": "he05-john-maze-32",
-      "folder": "he05-john-maze-32",
-      "title": "He05 John maze",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: He05 John maze. Estrutura: 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Interactive Video | Subtitles | 0:02 Submit screen",
-      "topics": [],
-      "structure": {
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "0:02 Submit screen"
-        }
-      ],
-      "metadata": {
-        "title": "He05 John maze",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "he05-michal-cardiac-surgeon-return-v3-35",
@@ -20398,50 +19216,7 @@
     },
     {
       "filename": "he06-intro-cases-40",
-      "folder": "he06-intro-cases-40",
-      "title": "He06 intro cases",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: He06 intro cases. Estrutura: 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Interactive Video | Subtitles | 0:14 Submit screen",
-      "topics": [],
-      "structure": {
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "0:14 Submit screen"
-        }
-      ],
-      "metadata": {
-        "title": "He06 intro cases",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "he06-terms-heart-failure-39",
@@ -20725,67 +19500,7 @@
     },
     {
       "filename": "hotspots-13",
-      "folder": "hotspots-13",
-      "title": "013 - Image Hotspots",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: 013 - Image Hotspots. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: Box 1 | Box 2 | Tent | Rations",
-      "topics": [],
-      "structure": {
-        "hotspots": 4,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.header",
-          "text": "Box 1"
-        },
-        {
-          "path": "hotspots.1.header",
-          "text": "Box 2"
-        },
-        {
-          "path": "hotspots.2.header",
-          "text": "Tent"
-        },
-        {
-          "path": "hotspots.3.header",
-          "text": "Rations"
-        },
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Some kind of storage box"
-        },
-        {
-          "path": "hotspots.1.content.0.params.text",
-          "text": "Another storage box"
-        },
-        {
-          "path": "hotspots.2.content.0.params.text",
-          "text": "The Antartic tent"
-        },
-        {
-          "path": "hotspots.3.content.0.params.text",
-          "text": "Various food items"
-        }
-      ],
-      "metadata": {
-        "title": "013 - Image Hotspots",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-31",
@@ -20832,128 +19547,15 @@
     },
     {
       "filename": "human-anatomy-arek-21",
-      "folder": "human-anatomy-arek-21",
-      "title": "Human Anatomy - Arek",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Arek. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Arek | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Arek"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Arek",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-colin-f-19",
-      "folder": "human-anatomy-colin-f-19",
-      "title": "Human Anatomy - Colin F",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Colin F. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Colin F | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Colin F"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Colin F",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-delia-34",
-      "folder": "human-anatomy-delia-34",
-      "title": "Human anatomy Delia",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human anatomy Delia. Estrutura: 2 imagens. Conteúdo original extraído: Illustrationof the human muscular system(torso) | Illustration of the human skeletalsystem(ribcageand gastrointestinaltract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustrationof the human muscular system(torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletalsystem(ribcageand gastrointestinaltract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human anatomy Delia",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-joe-33",
@@ -20979,296 +19581,31 @@
     },
     {
       "filename": "human-anatomy-karen-20",
-      "folder": "human-anatomy-karen-20",
-      "title": "Human Anatomy - Karen",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Karen. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Karen | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Karen"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Karen",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-leopold-38",
-      "folder": "human-anatomy-leopold-38",
-      "title": "Human Anatomy - Leopold",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Leopold. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Leopold | Photo of a human Torso | Human skeleton image",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Leopold"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Photo of a human Torso"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Human skeleton image"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Leopold",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-liam-d-16",
-      "folder": "human-anatomy-liam-d-16",
-      "title": "Human Anatomy - Liam D",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Liam D. Estrutura: 2 imagens. Conteúdo original extraído: An illustration of the musculature of a human body's torso | An illustration of the skeleton and internal organs of a human body's torso",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "An illustration of the musculature of a human body's torso"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "An illustration of the skeleton and internal organs of a human body's torso"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Liam D",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-marc-18",
-      "folder": "human-anatomy-marc-18",
-      "title": "Human Anatomy - Marc",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Marc. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Marc | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Marc"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Marc",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-mf-23",
-      "folder": "human-anatomy-mf-23",
-      "title": "Human Anatomy MF",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy MF. Estrutura: 2 imagens. Conteúdo original extraído: Torso | Skeleton | Human Anatomy MF",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.title",
-          "text": "Torso"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.title",
-          "text": "Skeleton"
-        },
-        {
-          "path": "title",
-          "text": "Human Anatomy MF"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy MF",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-myles-15",
-      "folder": "human-anatomy-myles-15",
-      "title": "Human Anatomy - Myles",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Myles. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Myles | argyle house",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Myles"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "argyle house"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Myles",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-sean-25",
-      "folder": "human-anatomy-sean-25",
-      "title": "Human Anatomy - Sean",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Sean. Estrutura: 2 imagens. Conteúdo original extraído: The headingHuman Anatomy - Sean | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "The headingHuman Anatomy - Sean"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Sean",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-somebody-30",
@@ -21323,46 +19660,7 @@
     },
     {
       "filename": "human-anatomy-stewart-6",
-      "folder": "human-anatomy-stewart-6",
-      "title": "Human Anatomy - Stewart",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Stewart. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Stewart | Illustration of the human muscular system (torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "title",
-          "text": "Human Anatomy - Stewart"
-        },
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Illustration of the human muscular system (torso)"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Illustration of the human skeletal system (ribcage and gastrointestinal tract)"
-        }
-      ],
-      "metadata": {
-        "title": "Human Anatomy - Stewart",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-health-hazards-associated-in-working-with-animals-eu-4-13-15",
@@ -22230,96 +20528,7 @@
     },
     {
       "filename": "ica-week-2-activity-2-concepts-a-2-3",
-      "folder": "ica-week-2-activity-2-concepts-a-2-3",
-      "title": "ICA Week 2 : Activity 2 : Concepts : A",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: ICA Week 2 : Activity 2 : Concepts : A. Estrutura: 14 alternativas, 1 questões. Conteúdo original extraído: Match the following with the correct statements below : UNCITRAL Arbitration Rules | 2010 | 1996 | 1985",
-      "topics": [],
-      "structure": {
-        "alternatives": 14,
-        "questions": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "Match the following with the correct statements below : UNCITRAL Arbitration Rules"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "2010"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "1996"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "1985"
-        },
-        {
-          "path": "answers.3.text",
-          "text": "2006"
-        },
-        {
-          "path": "answers.4.text",
-          "text": "Arbitration rules that can be chosen by the parties"
-        },
-        {
-          "path": "answers.5.text",
-          "text": "Rules that function in ad hoc or institutional arbitrations"
-        },
-        {
-          "path": "answers.6.text",
-          "text": "Rules which prescribe a basic procedural framework for the conduct of an arbitration"
-        },
-        {
-          "path": "answers.7.text",
-          "text": "Enforcement of foreign arbitration awards"
-        },
-        {
-          "path": "answers.8.text",
-          "text": "Enforcement of arbitration agreements"
-        },
-        {
-          "path": "answers.9.text",
-          "text": "1958"
-        },
-        {
-          "path": "answers.10.text",
-          "text": "Designed to assist States in modernising their laws on arbitral procedure"
-        },
-        {
-          "path": "answers.11.text",
-          "text": "Enshrines broadly accepted principles of arbitration"
-        },
-        {
-          "path": "answers.12.text",
-          "text": "National arbitral legislation"
-        },
-        {
-          "path": "answers.13.text",
-          "text": "Arbitrations not conducted under the auspices of an institution such as the ICC or LCIA"
-        }
-      ],
-      "metadata": {
-        "title": "ICA Week 2 : Activity 2 : Concepts : A",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "ica-week-2-activity-2-concepts-a-2"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ica-week-2-activity-3-37",
@@ -22358,35 +20567,7 @@
     },
     {
       "filename": "ica-week-2-activity-5-a-4",
-      "folder": "ica-week-2-activity-5-a-4",
-      "title": "ICA Week 2 : Activity 5 : A",
-      "mainLibrary": "H5P.Essay",
-      "type": "Resposta dissertativa",
-      "language": "en",
-      "license": "U",
-      "description": "Resposta dissertativa: ICA Week 2 : Activity 5 : A. Conteúdo original extraído: TRUE OR FALSE? Give reasons for your views. Please start your answer with either TRUE or FALSE. Then, give a short summary of your reasons. The UNCITRAL Arbitration Rules are not institutional rules.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "TRUE OR FALSE? Give reasons for your views. Please start your answer with either TRUE or FALSE. Then, give a short summary of your reasons. The UNCITRAL Arbitration Rules are not institutional rules."
-        }
-      ],
-      "metadata": {
-        "title": "ICA Week 2 : Activity 5 : A",
-        "language": "en",
-        "mainLibrary": "H5P.Essay",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "ica-activity-4-12"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ica-week-3-activity-1-b-39",
@@ -23645,47 +21826,7 @@
     },
     {
       "filename": "image-slider-1",
-      "folder": "image-slider-1",
-      "title": "Image slider",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Carrossel de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Carrossel de imagens: Image slider. Estrutura: 3 imagens. Conteúdo original extraído: image 1 | squirrel | image 3",
-      "topics": [],
-      "structure": {
-        "images": 3
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.0.params.image.params.alt",
-          "text": "image 1"
-        },
-        {
-          "path": "imageSlides.1.params.image.params.alt",
-          "text": "squirrel"
-        },
-        {
-          "path": "imageSlides.2.params.image.params.alt",
-          "text": "image 3"
-        }
-      ],
-      "metadata": {
-        "title": "Image slider",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "in-80-days-around-the-world-40",
@@ -25509,78 +23650,11 @@
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-2-interactive-video-12",
-      "folder": "management-of-tone-spasticity-after-stroke-clip-2-interactive-video-12",
-      "title": "Management of Tone & Spasticity After Stroke - Muscle position and stretch - Interactive video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo externo sobre posicionamento e alongamento muscular no manejo de tônus e espasticidade após AVC. Não há interações configuradas e o grupo de resumo não contém afirmações.",
-      "topics": [
-        "Fisioterapia",
-        "AVC",
-        "Espasticidade",
-        "Reabilitação"
-      ],
-      "structure": {
-        "videoSources": 1,
-        "interactions": 0,
-        "summaryGroups": 1,
-        "summaryStatements": 0
-      },
-      "embeddedLibraries": [
-        "H5P.Summary 1.7"
-      ],
-      "status": "incomplete"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-3-interactive-video-13",
-      "folder": "management-of-tone-spasticity-after-stroke-clip-3-interactive-video-13",
-      "title": "Management of Tone & Spasticity After Stroke - Reflexes after stroke - Interactive video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: Management of Tone & Spasticity After Stroke - Reflexes after stroke - Interactive video. Conteúdo original extraído: Choose the correct statement. | Interactive Video | PERFECT! | Great!",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [
-        "H5P.Summary 1.7"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scorePerfect.title",
-          "text": "PERFECT!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver70.title",
-          "text": "Great!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver0.title",
-          "text": "A few mistakes."
-        }
-      ],
-      "metadata": {
-        "title": "Management of Tone & Spasticity After Stroke - Reflexes after stroke - Interactive video",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-4-interactive-video-14",
@@ -25788,43 +23862,7 @@
     },
     {
       "filename": "map-hotspot-53",
-      "folder": "map-hotspot-53",
-      "title": "Map hotspot - test",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: Map hotspot - test. Estrutura: 2 pontos interativos, 2 imagens. Conteúdo original extraído: Edinburgh | Sydney",
-      "topics": [],
-      "structure": {
-        "hotspots": 2,
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Edinburgh"
-        },
-        {
-          "path": "hotspots.1.content.0.params.text",
-          "text": "Sydney"
-        }
-      ],
-      "metadata": {
-        "title": "Map hotspot - test",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "marjorie-rackstraw-29",
@@ -26047,76 +24085,11 @@
     },
     {
       "filename": "match-the-stuff-26",
-      "folder": "match-the-stuff-26",
-      "title": "Match the stuff!",
-      "mainLibrary": "H5P.ImagePair",
-      "type": "Associação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Exercício de associação de imagens da esquerda com correspondentes da direita. Contém seis cartões com imagens e textos alternativos, incluindo Liz Truss, Thatcher, burro, lixeira em chamas, Titanic e Earthly Delights, mas não há imagens de correspondência explícitas nos cartões.",
-      "topics": [
-        "Associação visual",
-        "Cultura geral"
-      ],
-      "structure": {
-        "cards": 6,
-        "explicitMatchImages": 0
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "mcq-18",
-      "folder": "mcq-18",
-      "title": "018 - MCQ",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: 018 - MCQ. Estrutura: 3 alternativas, 1 questões, 1 imagens. Conteúdo original extraído: This breed of goose is called a ... | Goose | Chinese goose | Sebastopol goose",
-      "topics": [],
-      "structure": {
-        "alternatives": 3,
-        "questions": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "This breed of goose is called a ..."
-        },
-        {
-          "path": "media.params.title",
-          "text": "Goose"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "Chinese goose"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "Sebastopol goose"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "Suchovy goose"
-        }
-      ],
-      "metadata": {
-        "title": "018 - MCQ",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -26250,46 +24223,7 @@
     },
     {
       "filename": "missus-t-17",
-      "folder": "missus-t-17",
-      "title": "Missus T",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Missus T. Estrutura: 2 imagens. Conteúdo original extraído: Liz Truss dressed as Margaret Thatcher | Margaret Thatcher dressed as Liz Truss | Liz Truss",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.title",
-          "text": "Liz Truss dressed as Margaret Thatcher"
-        },
-        {
-          "path": "imageAfter.imageAfter.params.title",
-          "text": "Margaret Thatcher dressed as Liz Truss"
-        },
-        {
-          "path": "title",
-          "text": "Liz Truss"
-        }
-      ],
-      "metadata": {
-        "title": "Missus T",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "modify-sytle-5",
@@ -26690,56 +24624,7 @@
     },
     {
       "filename": "multiple-choice-example-2",
-      "folder": "multiple-choice-example-2",
-      "title": "Multiple choice example - 'Blackcurrant Quiz'",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: Multiple choice example - 'Blackcurrant Quiz'. Estrutura: 3 alternativas, 1 questões, 1 imagens. Conteúdo original extraído: What color does the blackcurrant berry actually have? | Very dark purple | Blue | Black",
-      "topics": [],
-      "structure": {
-        "alternatives": 3,
-        "questions": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "What color does the blackcurrant berry actually have?"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "Very dark purple"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "Blue"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "Black"
-        },
-        {
-          "path": "media.params.alt",
-          "text": "Blackcurrants"
-        }
-      ],
-      "metadata": {
-        "title": "Multiple choice example - 'Blackcurrant Quiz'",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "mustelid-biology-40",
@@ -27049,69 +24934,7 @@
     },
     {
       "filename": "nasa-space-rockets-9",
-      "folder": "nasa-space-rockets-9",
-      "title": "NASA space rockets - Jackie",
-      "mainLibrary": "H5P.ImageSequencing",
-      "type": "Ordenação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Ordenação de imagens: NASA space rockets - Jackie. Estrutura: 8 imagens. Conteúdo original extraído: Order the rockets from the oldest launch to the newest | Explorer I | Freedom 7 | x-15 #2",
-      "topics": [],
-      "structure": {
-        "images": 8
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Order the rockets from the oldest launch to the newest"
-        },
-        {
-          "path": "sequenceImages.0.imageDescription",
-          "text": "Explorer I"
-        },
-        {
-          "path": "sequenceImages.1.imageDescription",
-          "text": "Freedom 7"
-        },
-        {
-          "path": "sequenceImages.2.imageDescription",
-          "text": "x-15 #2"
-        },
-        {
-          "path": "sequenceImages.3.imageDescription",
-          "text": "Gemini VI"
-        },
-        {
-          "path": "sequenceImages.4.imageDescription",
-          "text": "Apollo 13"
-        },
-        {
-          "path": "sequenceImages.5.imageDescription",
-          "text": "Apollo 17"
-        },
-        {
-          "path": "sequenceImages.6.imageDescription",
-          "text": "Viking I"
-        },
-        {
-          "path": "sequenceImages.7.imageDescription",
-          "text": "STS-85"
-        }
-      ],
-      "metadata": {
-        "title": "NASA space rockets - Jackie",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSequencing",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "nasa-space-rockets-39"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "negative-interference-and-non-reciprocality-2-8",
@@ -27656,32 +25479,7 @@
     },
     {
       "filename": "opening-story-17",
-      "folder": "opening-story-17",
-      "title": "Opening Story",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Opening Story. Estrutura: 1 slides, 1 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "Opening Story",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "orbital-mechanics-introductory-8",
@@ -28428,24 +26226,7 @@
     },
     {
       "filename": "permanence-of-co2-storage-26",
-      "folder": "permanence-of-co2-storage-26",
-      "title": "Permanence of CO2 Storage",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Atividade sobre permanência do armazenamento de CO2, com imagem de fundo e configurações de pontuação. O objeto question.task está vazio, sem elementos arrastáveis ou zonas de destino; não é possível detalhar o conteúdo da imagem apenas pelos JSONs.",
-      "topics": [
-        "Meio ambiente",
-        "CO2",
-        "Armazenamento de carbono"
-      ],
-      "structure": {
-        "draggables": 0,
-        "dropZones": 0
-      },
-      "embeddedLibraries": [],
-      "status": "incomplete"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "photograph-51-15",
@@ -29308,40 +27089,7 @@
     },
     {
       "filename": "presentation-example-3",
-      "folder": "presentation-example-3",
-      "title": "Presentation example",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Presentation example. Estrutura: 1 slides, 1 imagens. Conteúdo original extraído: te5te5t 45y45y",
-      "topics": [],
-      "structure": {
-        "slides": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.text",
-          "text": "te5te5t 45y45y"
-        }
-      ],
-      "metadata": {
-        "title": "Presentation example",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "priority-task-20",
@@ -31529,41 +29277,7 @@
     },
     {
       "filename": "skin-of-colour-resource-2-3",
-      "folder": "skin-of-colour-resource-2-3",
-      "title": "Skin of colour resource",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Skin of colour resource. Estrutura: 1 slides, 1 imagens. Conteúdo original extraído: This is the Skin of colour resource. We have created this resource to fill a gap.",
-      "topics": [],
-      "structure": {
-        "slides": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.ContinuousText 1.2",
-        "H5P.Image 1.1",
-        "H5P.Shape 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.2.action.params.text",
-          "text": "This is the Skin of colour resource. We have created this resource to fill a gap."
-        }
-      ],
-      "metadata": {
-        "title": "Skin of colour resource",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "skin-of-colour-resource-stewart-5",
@@ -31783,36 +29497,7 @@
     },
     {
       "filename": "sort-the-paragraphs-demo-28",
-      "folder": "sort-the-paragraphs-demo-28",
-      "title": "Sort the paragraphs - demo",
-      "mainLibrary": "H5P.SortParagraphs",
-      "type": "Ordenação de parágrafos",
-      "language": "en",
-      "license": "U",
-      "description": "Ordenação de parágrafos: Sort the paragraphs - demo. Estrutura: 7 parágrafos. Conteúdo original extraído: Sort the colours of the rainbow",
-      "topics": [],
-      "structure": {
-        "paragraphs": 7
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Sort the colours of the rainbow"
-        }
-      ],
-      "metadata": {
-        "title": "Sort the paragraphs - demo",
-        "language": "en",
-        "mainLibrary": "H5P.SortParagraphs",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "space-rockets-liam-d-39",
@@ -32605,114 +30290,11 @@
     },
     {
       "filename": "stewart-039-s-branch-test-30",
-      "folder": "stewart-039-s-branch-test-30",
-      "title": "Stewart's Branch Test",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: Stewart's Branch Test. Estrutura: 5 nós, 2 questões, 1 imagens. Conteúdo original extraído: Turn left or right? | What is your favourite colour? 🌈 | This is the end (custom) | Left",
-      "topics": [],
-      "structure": {
-        "nodes": 5,
-        "questions": 2,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.0.type.params.branchingQuestion.question",
-          "text": "Turn left or right?"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.question",
-          "text": "What is your favourite colour? 🌈"
-        },
-        {
-          "path": "branchingScenario.content.1.feedback.title",
-          "text": "This is the end (custom)"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Left"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.branchingQuestion.alternatives.1.text",
-          "text": "Right"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.branchingQuestion.alternatives.2.text",
-          "text": "Stand still"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.text",
-          "text": "Curabitur blandit tempus porttitor. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.text",
-          "text": "Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Cras justo odio, dapibus ac facilisis in, egestas eget quam."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Red 🌹"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.alt",
-          "text": "Camouflage"
-        }
-      ],
-      "metadata": {
-        "title": "Stewart's Branch Test",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "stewart-test-book-7",
-      "folder": "stewart-test-book-7",
-      "title": "Stewart Test Book",
-      "mainLibrary": "H5P.InteractiveBook",
-      "type": "Livro interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Livro interativo: Stewart Test Book. Estrutura: 1 capítulos. Conteúdo original extraído: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo",
-      "topics": [],
-      "structure": {
-        "chapters": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Column 1.13"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "chapters.0.params.content.0.content.params.text",
-          "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-        }
-      ],
-      "metadata": {
-        "title": "Stewart Test Book",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveBook",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "structural-biology-interactive-course-summary-8",
@@ -32995,41 +30577,7 @@
     },
     {
       "filename": "supercytes-memory-game-2-40",
-      "folder": "supercytes-memory-game-2-40",
-      "title": "Supercytes Memory Game",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game. Estrutura: 2 cartões, 1 imagens. Conteúdo original extraído: B-cell | Green immune cell cartoon character",
-      "topics": [],
-      "structure": {
-        "cards": 2,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.description",
-          "text": "B-cell"
-        },
-        {
-          "path": "cards.0.imageAlt",
-          "text": "Green immune cell cartoon character"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-35",
@@ -33413,41 +30961,7 @@
     },
     {
       "filename": "supercytes-memory-game-sean-41",
-      "folder": "supercytes-memory-game-sean-41",
-      "title": "Supercytes Memory Game - Sean",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game - Sean. Estrutura: 2 cartões, 1 imagens. Conteúdo original extraído: Dendritic cell | Green immune cell",
-      "topics": [],
-      "structure": {
-        "cards": 2,
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.description",
-          "text": "Dendritic cell"
-        },
-        {
-          "path": "cards.0.imageAlt",
-          "text": "Green immune cell"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game - Sean",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tap-purification-2-22",
@@ -34146,62 +31660,11 @@
     },
     {
       "filename": "test-001-mark-the-words-1",
-      "folder": "test-001-mark-the-words-1",
-      "title": "Test 001 - Mark the Words",
-      "mainLibrary": "H5P.MarkTheWords",
-      "type": "Marcar palavras",
-      "language": "en",
-      "license": "U",
-      "description": "Marcar palavras: Test 001 - Mark the Words. Conteúdo original extraído: Select all the fruit in my breakfast. | For breakfast I had *mango* and freeze dried *raspberries* with yogurt. This was sprinkled with almond and *raisin* oat meusli.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Select all the fruit in my breakfast."
-        },
-        {
-          "path": "textField",
-          "text": "For breakfast I had *mango* and freeze dried *raspberries* with yogurt. This was sprinkled with almond and *raisin* oat meusli."
-        }
-      ],
-      "metadata": {
-        "title": "Test 001 - Mark the Words",
-        "language": "en",
-        "mainLibrary": "H5P.MarkTheWords",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test-1",
-      "folder": "test-1",
-      "title": "Test",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário de teste com uma apresentação inicial de um slide sem elementos e pergunta baseada na expressão Enney Meany Miny Moh, quatro escolhas com feedback e uma tela final.",
-      "topics": [
-        "Demonstração H5P",
-        "Ramificação"
-      ],
-      "structure": {
-        "nodes": 2,
-        "alternatives": 4,
-        "endScreens": 1
-      },
-      "embeddedLibraries": [
-        "H5P.CoursePresentation 1.25",
-        "H5P.BranchingQuestion 1.0"
-      ],
-      "status": "incomplete"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test-3-6",
@@ -34890,38 +32353,7 @@
     },
     {
       "filename": "test-for-nacho-17",
-      "folder": "test-for-nacho-17",
-      "title": "Test for Nacho",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Adivinhar a resposta: Test for Nacho. Estrutura: 1 arquivos de vídeo. Conteúdo original extraído: Test",
-      "topics": [],
-      "structure": {
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "solutionText",
-          "text": "Test"
-        }
-      ],
-      "metadata": {
-        "title": "Test for Nacho",
-        "language": "en",
-        "mainLibrary": "H5P.GuessTheAnswer",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test-image-juxtaposition-hospital-dave-6",
@@ -34945,32 +32377,7 @@
     },
     {
       "filename": "test-slide-deck-6",
-      "folder": "test-slide-deck-6",
-      "title": "Test Slide Deck",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Test Slide Deck. Estrutura: 9 slides, 9 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 9,
-        "images": 9
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "Test Slide Deck",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "test-video-1",
@@ -35051,36 +32458,7 @@
     },
     {
       "filename": "test1-2",
-      "folder": "test1-2",
-      "title": "Test1",
-      "mainLibrary": "H5P.SingleChoiceSet",
-      "type": "Questões de escolha única",
-      "language": "en",
-      "license": "U",
-      "description": "Questões de escolha única: Test1. Estrutura: 1 questões. Conteúdo original extraído: Can people lock their bikes up on the railings on Buccleuch Place",
-      "topics": [],
-      "structure": {
-        "questions": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "choices.0.question",
-          "text": "Can people lock their bikes up on the railings on Buccleuch Place"
-        }
-      ],
-      "metadata": {
-        "title": "Test1",
-        "language": "en",
-        "mainLibrary": "H5P.SingleChoiceSet",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "testing-branching-for-blog-decision-tree-61",
@@ -35216,29 +32594,7 @@
     },
     {
       "filename": "the-chain-of-survival-in-practice-18",
-      "folder": "the-chain-of-survival-in-practice-18",
-      "title": "The Chain of survival in practice",
-      "mainLibrary": "H5P.IFrameEmbed",
-      "type": "IFrameEmbed",
-      "language": "en",
-      "license": "U",
-      "description": "IFrameEmbed: The Chain of survival in practice. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "The Chain of survival in practice",
-        "language": "en",
-        "mainLibrary": "H5P.IFrameEmbed",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "the-column-quiz-type-54",
@@ -35467,50 +32823,7 @@
     },
     {
       "filename": "this-is-a-test-accordion-4",
-      "folder": "this-is-a-test-accordion-4",
-      "title": "This is a test Accordion",
-      "mainLibrary": "H5P.Accordion",
-      "type": "Acordeão",
-      "language": "en",
-      "license": "U",
-      "description": "Acordeão: This is a test Accordion. Estrutura: 2 painéis. Conteúdo original extraído: Test Title | Test title 2 | Test Text | Test text 2",
-      "topics": [],
-      "structure": {
-        "panels": 2
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "panels.0.title",
-          "text": "Test Title"
-        },
-        {
-          "path": "panels.1.title",
-          "text": "Test title 2"
-        },
-        {
-          "path": "panels.0.content.params.text",
-          "text": "Test Text"
-        },
-        {
-          "path": "panels.1.content.params.text",
-          "text": "Test text 2"
-        }
-      ],
-      "metadata": {
-        "title": "This is a test Accordion",
-        "language": "en",
-        "mainLibrary": "H5P.Accordion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "three-curves-test-34",
@@ -35853,79 +33166,11 @@
     },
     {
       "filename": "tree-2",
-      "folder": "tree-2",
-      "title": "tree",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: tree. Estrutura: 1 pontos interativos, 1 imagens. Conteúdo original extraído: www.bbc.co.uk",
-      "topics": [],
-      "structure": {
-        "hotspots": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "www.bbc.co.uk"
-        }
-      ],
-      "metadata": {
-        "title": "tree",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "true-false-question-22",
-      "folder": "true-false-question-22",
-      "title": "022 - True/false question",
-      "mainLibrary": "H5P.TrueFalse",
-      "type": "Verdadeiro ou falso",
-      "language": "en",
-      "license": "U",
-      "description": "Verdadeiro ou falso: 022 - True/false question. Estrutura: 1 questões, 1 imagens. Conteúdo original extraído: This breed of goat is the Arapawa goat? | Goat",
-      "topics": [],
-      "structure": {
-        "questions": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "This breed of goat is the Arapawa goat?"
-        },
-        {
-          "path": "media.params.title",
-          "text": "Goat"
-        }
-      ],
-      "metadata": {
-        "title": "022 - True/false question",
-        "language": "en",
-        "mainLibrary": "H5P.TrueFalse",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tutorials-and-se-course-outline-2",
@@ -36021,52 +33266,7 @@
     },
     {
       "filename": "tutorials-and-synoptic-exam-course-1",
-      "folder": "tutorials-and-synoptic-exam-course-1",
-      "title": "testing the hotspot thing",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: testing the hotspot thing. Estrutura: 2 pontos interativos, 1 imagens. Conteúdo original extraído: firs beamline | spot 2 | here is where I work | file",
-      "topics": [],
-      "structure": {
-        "hotspots": 2,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.header",
-          "text": "firs beamline"
-        },
-        {
-          "path": "hotspots.1.header",
-          "text": "spot 2"
-        },
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "here is where I work"
-        },
-        {
-          "path": "hotspots.1.content.0.params.alt",
-          "text": "file"
-        }
-      ],
-      "metadata": {
-        "title": "testing the hotspot thing",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "understanding-movement-multiple-choice-7",
@@ -36309,39 +33509,7 @@
     },
     {
       "filename": "week-5-activity-2-7",
-      "folder": "week-5-activity-2-7",
-      "title": "ICA Week 5 : Activity 2 : A",
-      "mainLibrary": "H5P.Blanks",
-      "type": "Preencher lacunas",
-      "language": "en",
-      "license": "U",
-      "description": "Preencher lacunas: ICA Week 5 : Activity 2 : A. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
-      "structure": {
-        "questions": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "text",
-          "text": "Fill in the missing words"
-        }
-      ],
-      "metadata": {
-        "title": "ICA Week 5 : Activity 2 : A",
-        "language": "en",
-        "mainLibrary": "H5P.Blanks",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "ica-week-5-activity-2-a-7"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "what-is-a-laboratory-rodent-4",
@@ -36833,47 +34001,7 @@
     },
     {
       "filename": "would-you-anaesthetise-these-animals-5",
-      "folder": "would-you-anaesthetise-these-animals-5",
-      "title": "Would you anaesthetise these animals?",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Adivinhar a resposta: Would you anaesthetise these animals?. Estrutura: 1 imagens. Conteúdo original extraído: You are handed a cage of mice that are due to undergo a brief inhalation anaesthetic to obtain a skin biopsy. Looking at the image are they suitable candidates for this study and to undergo anaesthesia? | mice with alopecia | In this cage there are four mice with alopecia (fur loss) and one animal with intact fur. This animal has likely been over grooming or barbering the other animals in the cage. The skin appears intact and the inhalation a",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "You are handed a cage of mice that are due to undergo a brief inhalation anaesthetic to obtain a skin biopsy. Looking at the image are they suitable candidates for this study and to undergo anaesthesia?"
-        },
-        {
-          "path": "media.params.title",
-          "text": "mice with alopecia"
-        },
-        {
-          "path": "solutionText",
-          "text": "In this cage there are four mice with alopecia (fur loss) and one animal with intact fur. This animal has likely been over grooming or barbering the other animals in the cage. The skin appears intact and the inhalation anaesthetic itself would not be an issue. You will need to decide if they are suitable candidates for the experimental objectives. There is also the possibility that with any procedural intervention the barbering may progress to fight wounds. It would be worth discussing with your NACWO how to mitigate this."
-        }
-      ],
-      "metadata": {
-        "title": "Would you anaesthetise these animals?",
-        "language": "en",
-        "mainLibrary": "H5P.GuessTheAnswer",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "duplicateContentOf": "would-you-anaesthetise-these-animals-3"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "would-you-anaesthetise-this-animal-2",
@@ -36967,27 +34095,7 @@
     },
     {
       "filename": "would-you-anaesthetise-this-mouse-6",
-      "folder": "would-you-anaesthetise-this-mouse-6",
-      "title": "Would you anaesthetise this mouse?",
-      "mainLibrary": "H5P.GuessTheAnswer",
-      "type": "Adivinhar a resposta",
-      "language": "en",
-      "license": "U",
-      "description": "Caso de avaliação pré-anestésica de camundongo C57BL/6J-Min, com fotografia de patas pálidas e solução sobre suspeita de anemia associada a adenomas intestinais e adequação ao procedimento. O content.json é idêntico ao da pasta would-you-anaesthetise-this-mouse-4.",
-      "topics": [
-        "Medicina veterinária",
-        "Anemia",
-        "Bem-estar animal"
-      ],
-      "structure": {
-        "questions": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "duplicateContentOf": "would-you-anaesthetise-this-mouse-4"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "zebrafish-tank-card-50",
@@ -37105,5 +34213,19 @@
       },
       "warnings": []
     }
-  ]
+  ],
+  "triage": {
+    "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
+    "discarded": 74,
+    "remaining": 519,
+    "skipField": "naoValeAPenaTrabalho",
+    "criteriaCounts": {
+      "incomplete": 11,
+      "duplicateContent": 10,
+      "duplicateImages": 10,
+      "emptyOrMediaOnly": 12,
+      "testOrPlaceholder": 14,
+      "trivial": 17
+    }
+  }
 }
