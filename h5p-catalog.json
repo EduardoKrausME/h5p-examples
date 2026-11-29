@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "4ff0f7ab93e0600abce6bf1e57fb0fb99175bf33",
+  "sourceCommit": "ba5b33a43f859a1639414abd1abaf97674c83505",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 540,
+  "total": 548,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -212,6 +212,602 @@
           "div"
         ],
         "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1061-1-lifestyle-changes-174",
+      "folder": "1061-1-lifestyle-changes-174",
+      "title": "1061.1 - Lifestyle changes",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Múltipla escolha: 1061.1 - Lifestyle changes. Estrutura: alternatives: 10. Conteúdo original extraído: Low fat diet | Low sodium diet | Weight loss | Isometric exercise",
+      "topics": [],
+      "structure": {
+        "alternatives": 10
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "answers.0.text",
+          "text": "Low fat diet"
+        },
+        {
+          "path": "answers.1.text",
+          "text": "Low sodium diet"
+        },
+        {
+          "path": "answers.2.text",
+          "text": "Weight loss"
+        },
+        {
+          "path": "answers.3.text",
+          "text": "Isometric exercise"
+        },
+        {
+          "path": "answers.4.text",
+          "text": "Use of garlic"
+        },
+        {
+          "path": "answers.5.text",
+          "text": "Stop smoking"
+        },
+        {
+          "path": "answers.6.text",
+          "text": "Cut down alcohol consumption"
+        },
+        {
+          "path": "answers.7.text",
+          "text": "Get a haircut"
+        },
+        {
+          "path": "answers.8.text",
+          "text": "Change job"
+        },
+        {
+          "path": "answers.9.text",
+          "text": "Increase fruit & vegetable intake"
+        },
+        {
+          "path": "question",
+          "text": "What aspects of lifestyle modification would you advocate?"
+        }
+      ],
+      "metadata": {
+        "title": "1061.1 - Lifestyle changes",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.MultiChoice",
+            "majorVersion": "1",
+            "minorVersion": "14"
+          },
+          {
+            "machineName": "EmbeddedJS",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Question",
+            "majorVersion": "1",
+            "minorVersion": "4"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-01-becks-pregnancy-intro-189",
+      "folder": "1181-01-becks-pregnancy-intro-189",
+      "title": "1181-01 Becks Pregnancy Intro",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-01 Becks Pregnancy Intro. Estrutura: images: 4. Conteúdo original extraído: Hi remember me? I’m Becks Cann. I’m now 20 years old and my boyfriend Chris and I have just moved in together. I’ve finished my course in childcare and development and I’m working as a childminder. | I’ve just done a home pregnancy test and it was positive. We hadn’t planned to have a baby just yet! I have type 1 diabetes so I know I should have seen my doctor before I became pregnant.",
+      "topics": [],
+      "structure": {
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Hi remember me? I’m Becks Cann. I’m now 20 years old and my boyfriend Chris and I have just moved in together. I’ve finished my course in childcare and development and I’m working as a childminder."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "I’ve just done a home pregnancy test and it was positive. We hadn’t planned to have a baby just yet! I have type 1 diabetes so I know I should have seen my doctor before I became pregnant."
+        }
+      ],
+      "metadata": {
+        "title": "1181-01 Becks Pregnancy Intro",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-04-dr-jaap-190",
+      "folder": "1181-04-dr-jaap-190",
+      "title": "1181-04 Dr Jaap",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-04 Dr Jaap. Estrutura: images: 4. Conteúdo original extraído: Hi I’m Dr Jaap, and I am one of the diabetologists that will be responsible for Becks’ care. | Today I will complete Becks’ diabetes history. What questions do you think are important to ask?",
+      "topics": [],
+      "structure": {
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Hi I’m Dr Jaap, and I am one of the diabetologists that will be responsible for Becks’ care."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Today I will complete Becks’ diabetes history. What questions do you think are important to ask?"
+        }
+      ],
+      "metadata": {
+        "title": "1181-04 Dr Jaap",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-06-becks-meets-dr-jaap-192",
+      "folder": "1181-06-becks-meets-dr-jaap-192",
+      "title": "1181-06 Becks Meets Dr Jaap",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-06 Becks Meets Dr Jaap. Estrutura: images: 14. Conteúdo original extraído: Dr Jaap: Becks, your HBA1c is very high, we need to get this down to 6% as having poor glycaemic control is dangerous for you and your baby. What type of insulin are you currently using? Adjusting these might help to improve your glycaemic control. | Becks: At the moment I’m using Lantus once a day and Novorapid. | Dr Jaap: Lantus is a long acting insulin which provides a background level, and Novorapid is fast acting and is taken before meals. Do you take Lantus daily before you go to bed and Novorapid at the correct times? Do you have a diary? | Becks: Well, it’s such a hassle you know, with working all the time and preparing for the baby now, sometime I forget to take my insulin before I have my meals and sometimes, I just don’t have the time to test my blood glucose, I think I’ve lost my diary.",
+      "topics": [],
+      "structure": {
+        "images": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Dr Jaap: Becks, your HBA1c is very high, we need to get this down to 6% as having poor glycaemic control is dangerous for you and your baby. What type of insulin are you currently using? Adjusting these might help to improve your glycaemic control."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Becks: At the moment I’m using Lantus once a day and Novorapid."
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Dr Jaap: Lantus is a long acting insulin which provides a background level, and Novorapid is fast acting and is taken before meals. Do you take Lantus daily before you go to bed and Novorapid at the correct times? Do you have a diary?"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Becks: Well, it’s such a hassle you know, with working all the time and preparing for the baby now, sometime I forget to take my insulin before I have my meals and sometimes, I just don’t have the time to test my blood glucose, I think I’ve lost my diary."
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Dr Jaap: It’s really important that you take your insulin and monitor your blood glucose. I’m going to give you another diary. This should also remind you to take your insulin. What I’d like you to do is to measure your blood glucose values 4 times a day."
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Dr Jaap: We are trying to aim for a target blood glucose value of 5.5 mmols/l before breakfast and 6.0 mmols/l before other meals. I would like you to come and see me again next week with some values and then we can decide what we should do next."
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Becks: No, everything has been explained clearly, I’ll come and see you again next week."
+        }
+      ],
+      "metadata": {
+        "title": "1181-06 Becks Meets Dr Jaap",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-07-becks-goes-to-see-the-dietician-193",
+      "folder": "1181-07-becks-goes-to-see-the-dietician-193",
+      "title": "1181-07 Becks goes to see the dietician",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 1181-07 Becks goes to see the dietician. Estrutura: hotspots: 8, images: 9. Conteúdo original extraído: Foods which are absorbed into the bloodstream quickly are known as ‘high glycaemic index’ (high GI) foods and these cause a sharp high rise in blood glucose levels. Foods absorbed slowly are known as ‘low GI foods’. In a diabetic pregnancy, low GI foods are recommended as they enable better glycaemic control for the mother. The dietician can give leaflets with advice on GI. | Low GI Foods | Low GI foods | Eat a range of high fibre foods with both soluble and insoluble fibre. Soluble fibre is thought to slow down digestion and absorption of carbohydrates in the intestine, helping to keep blood sugar levels more steady. This includes food such as fruit, vegetables, oats, barley, peas, beans and lentils. Insoluble fibre assists the smooth passage of food through the body by increasing bulk and softness of stools. This includes foods such as wholemeal flour bread, wholegrain breakfast cereals and bran.",
+      "topics": [],
+      "structure": {
+        "hotspots": 8,
+        "images": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Foods which are absorbed into the bloodstream quickly are known as ‘high glycaemic index’ (high GI) foods and these cause a sharp high rise in blood glucose levels. Foods absorbed slowly are known as ‘low GI foods’. In a diabetic pregnancy, low GI foods are recommended as they enable better glycaemic control for the mother. The dietician can give leaflets with advice on GI."
+        },
+        {
+          "path": "hotspots.0.content.1.params.alt",
+          "text": "Low GI Foods"
+        },
+        {
+          "path": "hotspots.0.header",
+          "text": "Low GI foods"
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Eat a range of high fibre foods with both soluble and insoluble fibre. Soluble fibre is thought to slow down digestion and absorption of carbohydrates in the intestine, helping to keep blood sugar levels more steady. This includes food such as fruit, vegetables, oats, barley, peas, beans and lentils. Insoluble fibre assists the smooth passage of food through the body by increasing bulk and softness of stools. This includes foods such as wholemeal flour bread, wholegrain breakfast cereals and bran."
+        },
+        {
+          "path": "hotspots.1.content.1.params.alt",
+          "text": "High Fibre Foods"
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "High fibre foods"
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "A good balanced diet and healthy food, will ensure that Becks will get all the vitamins she needs. She will need to be sure that she gets plenty of: Iron: green vegetables, lean red meat, dried fruits, nuts. Calcium: dairy products, fish, nuts. Vitamin C: citrus fruits, broccoli, blackcurrants. Vitamin D: sunlight, margarine, oily fish Excess vitamins such as vitamin A (found in food such as liver) should be avoided a there is a link with birth defects."
+        },
+        {
+          "path": "hotspots.2.content.1.params.alt",
+          "text": "Vitamins"
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Vitamins"
+        },
+        {
+          "path": "hotspots.3.content.0.params.text",
+          "text": "As with all healthy diets, a low intake of saturated fat is recommended. Foods with high saturated fat and cholesterol may contribute to any macrovascular complications that diabetic women may have. Fried and fatty foods such as full fat milk, cheese and butter should be avoided as they are high in calories and saturated fat."
+        },
+        {
+          "path": "hotspots.3.content.1.params.alt",
+          "text": "Low Saturated Fat"
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "Low saturated fat"
+        },
+        {
+          "path": "hotspots.4.content.0.params.text",
+          "text": "For overall good health, Becks should make sure that she has a low salt diet. She should only use small amounts in cooking and only eat salty foods in moderation."
+        },
+        {
+          "path": "hotspots.4.content.1.params.alt",
+          "text": "Low Salt"
+        },
+        {
+          "path": "hotspots.4.header",
+          "text": "Low salt"
+        },
+        {
+          "path": "hotspots.5.content.0.params.text",
+          "text": "As a precaution it is best for Becks to avoid alcohol, especially during the early stage of pregnancy or she could limit the volume to 1 unit per day."
+        }
+      ],
+      "metadata": {
+        "title": "1181-07 Becks goes to see the dietician",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Text",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-08-becks-comes-back-to-see-dr-jaap-a-week-later-194",
+      "folder": "1181-08-becks-comes-back-to-see-dr-jaap-a-week-later-194",
+      "title": "1181-08 Becks comes back to see Dr Jaap a week later",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-08 Becks comes back to see Dr Jaap a week later. Estrutura: images: 14. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "images": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1181-08 Becks comes back to see Dr Jaap a week later",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-09-how-do-insulin-requirements-change-during-pregnancy-195",
+      "folder": "1181-09-how-do-insulin-requirements-change-during-pregnancy-195",
+      "title": "1181-09 How do insulin requirements change during pregnancy?",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-09 How do insulin requirements change during pregnancy?. Estrutura: images: 8. Conteúdo original extraído: Insulin requirements during pregnancy graph | Trimester 1: insulin requirements remain unchanged | Trimester 2: insulin requirements rise progressively to 2-4 time the pre-pregnant level | Trimester 3: insulin requirements peak at 32-36 weeks. On delivery at approx 40 weeks, the insulin requirements rapidly fall to the pre-pregnant level",
+      "topics": [],
+      "structure": {
+        "images": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Insulin requirements during pregnancy graph"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Trimester 1: insulin requirements remain unchanged"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Trimester 2: insulin requirements rise progressively to 2-4 time the pre-pregnant level"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Trimester 3: insulin requirements peak at 32-36 weeks. On delivery at approx 40 weeks, the insulin requirements rapidly fall to the pre-pregnant level"
+        }
+      ],
+      "metadata": {
+        "title": "1181-09 How do insulin requirements change during pregnancy?",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-10-visit-to-the-clinic-11-weeks-pregnant-196",
+      "folder": "1181-10-visit-to-the-clinic-11-weeks-pregnant-196",
+      "title": "1181-10 Visit to the clinic, 11 weeks pregnant",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-10 Visit to the clinic, 11 weeks pregnant. Estrutura: images: 14. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "images": 14
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1181-10 Visit to the clinic, 11 weeks pregnant",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
       },
       "warnings": []
     },
