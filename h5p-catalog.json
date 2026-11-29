@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 588,
+  "total": 593,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -991,12 +991,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1405.2 - Parameters. Estrutura: images: 1, elements: 13, dropZones: 42. Conteúdo original extraído: Baseline 110-160bpm | Variability &gt; 5 | No decelerations | Accelerations present",
+      "description": "Arrastar e soltar: 1405.2 - Parameters. Estrutura: images: 1, elements: 13, dropZones: 3. Conteúdo original extraído: Baseline 110-160bpm | Variability &gt; 5 | No decelerations | Accelerations present",
       "topics": [],
       "structure": {
         "images": 1,
         "elements": 13,
-        "dropZones": 42
+        "dropZones": 3
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
@@ -7381,6 +7381,256 @@
           "div"
         ],
         "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "976-1-176",
+      "folder": "976-1-176",
+      "title": "976-1",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 976-1. Estrutura: hotspots: 1, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "976-1",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "976-10-177",
+      "folder": "976-10-177",
+      "title": "976-10",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 976-10. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "976-10",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": [
+        "Há pontos interativos sem conteúdo associado."
+      ]
+    },
+    {
+      "filename": "976-11-178",
+      "folder": "976-11-178",
+      "title": "976-11",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 976-11. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "976-11",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": [
+        "Há pontos interativos sem conteúdo associado."
+      ]
+    },
+    {
+      "filename": "976-12-179",
+      "folder": "976-12-179",
+      "title": "976-12",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 976-12. Estrutura: hotspots: 1, images: 1. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "incomplete",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "976-12",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": [
+        "Há pontos interativos sem conteúdo associado."
+      ]
+    },
+    {
+      "filename": "976-16-180",
+      "folder": "976-16-180",
+      "title": "976-16",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: 976-16. Estrutura: hotspots: 1, images: 3. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "hotspots": 1,
+        "images": 3
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "976-16",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageHotspots",
+            "majorVersion": "1",
+            "minorVersion": "9"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
       },
       "warnings": []
     },
