@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "d1959c720b710c1f5f305b20dd5a9ffe67a49c9c",
+  "sourceCommit": "3c579598d58aaf7699f3487b2a4382c6729d95ea",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 798,
+  "total": 834,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -1320,6 +1320,37 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "1207-02-244",
+      "folder": "1207-02-244",
+      "title": "1207-02",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de quatro imagens sem texto temático identificável nos campos examinados. Preservado até inspeção visual.",
+      "topics": [],
+      "structure": {
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1207-02",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "1207-08-245",
       "folder": "1207-08-245",
       "title": "1207-08",
@@ -1359,6 +1390,56 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "1207-11-249",
+      "folder": "1207-11-249",
+      "title": "1207-11",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de identificação de estruturas renais e componentes do néfron por arrastar e soltar rótulos anatômicos.",
+      "topics": [
+        "Anatomia renal",
+        "Néfron"
+      ],
+      "structure": {
+        "elements": 11
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Inner medulla"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Collecting duct"
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Proximal tubule"
+        },
+        {
+          "path": "question.task.elements.7.type.params.text",
+          "text": "Henles' loop"
+        }
+      ],
+      "metadata": {
+        "title": "1207-11",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "1207-12-246",
       "naoValeAPenaTrabalho": true
     },
@@ -1379,7 +1460,19 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "1255-03-303",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1255-03-303-e1791022e6a0",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "1255-04-304",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1255-04-304-c3382da7d71c",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -1628,6 +1721,43 @@
         "title": "1469.10 - Causes of ulcers",
         "language": "en",
         "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1469-12-lizzie-039-s-diagnosis-367",
+      "folder": "1469-12-lizzie-039-s-diagnosis-367",
+      "title": "Managing Lizzie",
+      "mainLibrary": "H5P.MultiChoice",
+      "type": "Múltipla escolha",
+      "language": "en",
+      "license": "U",
+      "description": "Questão de caso clínico sobre a conduta diante da suspeita de infecção por herpes simples e diagnóstico diferencial com sífilis, com seis alternativas e escolha de uma resposta.",
+      "topics": [
+        "Caso clínico",
+        "IST",
+        "Diagnóstico diferencial"
+      ],
+      "structure": {
+        "answers": 6
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question",
+          "text": "How should you proceed to manage Lizzie? Choose the single best answer."
+        }
+      ],
+      "metadata": {
+        "title": "Managing Lizzie",
+        "language": "en",
+        "mainLibrary": "H5P.MultiChoice",
         "embedTypes": [
           "div"
         ],
@@ -1962,6 +2092,57 @@
       ],
       "metadata": {
         "title": "1469.17 - Intimate Examination Procedures",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1469-17-intimate-examination-procedures-v2-375",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1469-17-intimate-examination-procedures-v2-375-c2b64c860905",
+      "folder": "1469-17-intimate-examination-procedures-v2-375-c2b64c860905",
+      "title": "1469.17 v2 - Intimate Examination Procedures",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício com onze elementos sobre procedimentos de exame íntimo, consentimento, explicação ao paciente, acompanhante e documentação. As afirmações são itens do exercício, não recomendações clínicas validadas.",
+      "topics": [
+        "Ética clínica",
+        "Consentimento",
+        "Exame físico"
+      ],
+      "structure": {
+        "elements": 11
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Obtain verbal consent to perform examination."
+        },
+        {
+          "path": "question.task.elements.1.type.params.text",
+          "text": "Explain to the patient what the examination involves."
+        },
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "Offer a chaperone, and document the chaperone's name in your notes (Also document if declined)."
+        }
+      ],
+      "metadata": {
+        "title": "1469.17 v2 - Intimate Examination Procedures",
         "language": "en",
         "mainLibrary": "H5P.DragQuestion",
         "embedTypes": [
@@ -2758,6 +2939,52 @@
       "warnings": []
     },
     {
+      "filename": "1575-03-279",
+      "folder": "1575-03-279",
+      "title": "1575-03",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Exercício de classificação de condições ginecológicas, incluindo pólipos, contracepção hormonal, clamídia e câncer cervical.",
+      "topics": [
+        "Ginecologia",
+        "Diagnóstico diferencial"
+      ],
+      "structure": {
+        "elements": 17
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "Cervical polyp"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Hormonal Contraception"
+        },
+        {
+          "path": "question.task.elements.10.type.params.text",
+          "text": "Cervical cancer"
+        }
+      ],
+      "metadata": {
+        "title": "1575-03",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "1575-05-v2-380",
       "folder": "1575-05-v2-380",
       "title": "1575-05 v2",
@@ -2867,6 +3094,48 @@
       "warnings": []
     },
     {
+      "filename": "1575-07-282",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "1575-07-282-34fc798c8e62",
+      "folder": "1575-07-282-34fc798c8e62",
+      "title": "1575-07",
+      "mainLibrary": "H5P.QuestionSet",
+      "type": "Conjunto de questões",
+      "language": "en",
+      "license": "U",
+      "description": "Cinco questões de verdadeiro ou falso sobre manejo de candidíase vulvovaginal, investigação, opções terapêuticas e parceiros. Não foi realizada revisão de atualidade das orientações clínicas.",
+      "topics": [
+        "Ginecologia",
+        "Candidíase"
+      ],
+      "structure": {
+        "questions": 5
+      },
+      "embeddedLibraries": [
+        "H5P.TrueFalse 1.6"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "introPage.title",
+          "text": "Managing simple vulvovaginal candidiasis infection in the community"
+        }
+      ],
+      "metadata": {
+        "title": "1575-07",
+        "language": "en",
+        "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "1575-10-v2-379",
       "folder": "1575-10-v2-379",
       "title": "1575-10 V2",
@@ -2966,6 +3235,129 @@
         "title": "1575-11",
         "language": "en",
         "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1820-01-265",
+      "folder": "1820-01-265",
+      "title": "1820-01",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa com cinco pontos abordando anamnese em suspeita de uretrite, incluindo sintomas, histórico sexual, antecedentes médicos e medicamentos.",
+      "topics": [
+        "Uretrite",
+        "Anamnese",
+        "IST"
+      ],
+      "structure": {
+        "hotspots": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.3.content.0.params.alt",
+          "text": "Drug History. Clarifiy if the patient is on any regular medications that may change management or if they have any known drug allergies."
+        }
+      ],
+      "metadata": {
+        "title": "1820-01",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1820-04-268",
+      "folder": "1820-04-268",
+      "title": "1820-04",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa com sete pontos sobre investigação laboratorial de uretrite, incluindo swabs, testes urinários, culturas e microscopia.",
+      "topics": [
+        "Uretrite",
+        "Diagnóstico laboratorial"
+      ],
+      "structure": {
+        "hotspots": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.header",
+          "text": "Swabs for ulcers"
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "Urine dipstick"
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Agar plates"
+        },
+        {
+          "path": "hotspots.3.header",
+          "text": "Microscopy"
+        }
+      ],
+      "metadata": {
+        "title": "1820-04",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1820-05-269",
+      "folder": "1820-05-269",
+      "title": "1820-05",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa com quatro pontos sobre condições associadas a infecções sexualmente transmissíveis, como epididimo-orquite, doença inflamatória pélvica, artrite reativa e linfogranuloma venéreo.",
+      "topics": [
+        "IST",
+        "Complicações clínicas"
+      ],
+      "structure": {
+        "hotspots": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1",
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "json_review",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1820-05",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
         "embedTypes": [
           "div"
         ],
@@ -5477,6 +5869,14 @@
       "warnings": []
     },
     {
+      "filename": "3678-thyroid-hormone-synthesis-344",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "3678-thyroid-hormone-synthesis-344-10416052b8c1",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "3712-1-175",
       "folder": "3712-1-175",
       "title": "3712-1",
@@ -5813,11 +6213,19 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "744-03-292-2a543f7ae4d8",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "744-04-293",
       "naoValeAPenaTrabalho": true
     },
     {
       "filename": "744-09-295",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "744-09-295-49f76da0cc63",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -5842,6 +6250,14 @@
     },
     {
       "filename": "745-03-287",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "745-03-287-ce21deb8566d",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "745-04-288",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -8737,6 +9153,10 @@
     },
     {
       "filename": "896-31-250",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "896-31-250-028ffeda3741",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -15981,6 +16401,10 @@
       "warnings": []
     },
     {
+      "filename": "course-presentation-2",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "course-presentation-example-43",
       "folder": "course-presentation-example-43",
       "title": "Course presentation - example",
@@ -20373,6 +20797,10 @@
       "warnings": []
     },
     {
+      "filename": "fantasy-map-1",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "fantasy-map-12",
       "folder": "fantasy-map-12",
       "title": "Fantasy Map",
@@ -24142,6 +24570,14 @@
       "warnings": []
     },
     {
+      "filename": "hein11083-medical-device-regulations-definitions-49",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "hein11083-medical-device-regulations-definitions-49-be5f29b89f2b",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "hein11086-design-brief-1-navigating-care-redefining-the-hospital-journey-27",
       "folder": "hein11086-design-brief-1-navigating-care-redefining-the-hospital-journey-27",
       "title": "[HEIN11086] Design brief 1: Navigating care – Redefining the hospital journey",
@@ -24207,6 +24643,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "hein11086-design-brief-2-embracing-connections-redefining-communications-in-care-homes-28",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "history-of-art-1a-exam-preparation-q1-4",
@@ -27178,6 +27618,10 @@
       "warnings": []
     },
     {
+      "filename": "insectivore-biology-28",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "insulin-039-s-physiological-role-366",
       "folder": "insulin-039-s-physiological-role-366",
       "title": "Insulin's physiological role",
@@ -27696,6 +28140,10 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued"
+    },
+    {
+      "filename": "johnw-h5p-7",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "joint-goal-setting-3",
@@ -31179,6 +31627,14 @@
     },
     {
       "filename": "order-the-planets-from-smallest-to-largest-6",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "order-the-planets-from-smallest-to-largest-6-da6da1a09dc4",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "order-the-planets-from-smallest-to-largest-6-da6da1a09dc4-2",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -35386,6 +35842,10 @@
       "warnings": []
     },
     {
+      "filename": "scenario-5",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "schedule-1-procedures-for-prenatal-rodents-13",
       "folder": "schedule-1-procedures-for-prenatal-rodents-13",
       "title": "Schedule 1 Procedures for Prenatal Rodents",
@@ -35499,6 +35959,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "service-transformation-overview-41",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "setting-up-for-inhalation-anaesthesia-39",
@@ -36855,6 +37319,10 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "stewart-test-1",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "stewart-test-book-7",
       "naoValeAPenaTrabalho": true
     },
@@ -36994,6 +37462,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "student-support-branching-scenario-example-2",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "student-support-image-hotspot-example-1",
@@ -40315,6 +40787,10 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "true-false-question-5",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "tutorials-and-se-course-outline-2",
       "folder": "tutorials-and-se-course-outline-2",
       "title": "Tutorials and SE course outline",
@@ -41568,6 +42044,10 @@
       "warnings": []
     },
     {
+      "filename": "workshop-3-h5p-presentation-1",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "would-you-anaesthetise-these-animals-3",
       "folder": "would-you-anaesthetise-these-animals-3",
       "title": "Would you anaesthetise these animals?",
@@ -41858,18 +42338,18 @@
     }
   ],
   "triage": {
-    "sourceCommit": "d1959c720b710c1f5f305b20dd5a9ffe67a49c9c",
-    "discarded": 143,
-    "remaining": 655,
+    "sourceCommit": "3c579598d58aaf7699f3487b2a4382c6729d95ea",
+    "discarded": 170,
+    "remaining": 664,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
-      "duplicateContent": 44,
+      "duplicateContent": 70,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 34,
+      "emptyOrMediaOnly": 35,
       "testOrPlaceholder": 20,
       "trivial": 24
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico."
   }
 }
