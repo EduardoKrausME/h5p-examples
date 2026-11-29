@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 548,
+  "total": 556,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade.",
   "items": [
@@ -226,7 +226,8 @@
       "description": "Múltipla escolha: 1061.1 - Lifestyle changes. Estrutura: alternatives: 10. Conteúdo original extraído: Low fat diet | Low sodium diet | Weight loss | Isometric exercise",
       "topics": [],
       "structure": {
-        "alternatives": 10
+        "alternatives": 10,
+        "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
@@ -343,10 +344,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-01 Becks Pregnancy Intro. Estrutura: images: 4. Conteúdo original extraído: Hi remember me? I’m Becks Cann. I’m now 20 years old and my boyfriend Chris and I have just moved in together. I’ve finished my course in childcare and development and I’m working as a childminder. | I’ve just done a home pregnancy test and it was positive. We hadn’t planned to have a baby just yet! I have type 1 diabetes so I know I should have seen my doctor before I became pregnant.",
+      "description": "Carrossel de imagens: 1181-01 Becks Pregnancy Intro. Estrutura: images: 2, imageSlides: 2. Conteúdo original extraído: Hi remember me? I’m Becks Cann. I’m now 20 years old and my boyfriend Chris and I have just moved in together. I’ve finished my course in childcare and development and I’m working as a childminder. | I’ve just done a home pregnancy test and it was positive. We hadn’t planned to have a baby just yet! I have type 1 diabetes so I know I should have seen my doctor before I became pregnant.",
       "topics": [],
       "structure": {
-        "images": 4
+        "images": 2,
+        "imageSlides": 2
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -400,10 +402,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-04 Dr Jaap. Estrutura: images: 4. Conteúdo original extraído: Hi I’m Dr Jaap, and I am one of the diabetologists that will be responsible for Becks’ care. | Today I will complete Becks’ diabetes history. What questions do you think are important to ask?",
+      "description": "Carrossel de imagens: 1181-04 Dr Jaap. Estrutura: images: 2, imageSlides: 2. Conteúdo original extraído: Hi I’m Dr Jaap, and I am one of the diabetologists that will be responsible for Becks’ care. | Today I will complete Becks’ diabetes history. What questions do you think are important to ask?",
       "topics": [],
       "structure": {
-        "images": 4
+        "images": 2,
+        "imageSlides": 2
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -457,10 +460,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-06 Becks Meets Dr Jaap. Estrutura: images: 14. Conteúdo original extraído: Dr Jaap: Becks, your HBA1c is very high, we need to get this down to 6% as having poor glycaemic control is dangerous for you and your baby. What type of insulin are you currently using? Adjusting these might help to improve your glycaemic control. | Becks: At the moment I’m using Lantus once a day and Novorapid. | Dr Jaap: Lantus is a long acting insulin which provides a background level, and Novorapid is fast acting and is taken before meals. Do you take Lantus daily before you go to bed and Novorapid at the correct times? Do you have a diary? | Becks: Well, it’s such a hassle you know, with working all the time and preparing for the baby now, sometime I forget to take my insulin before I have my meals and sometimes, I just don’t have the time to test my blood glucose, I think I’ve lost my diary.",
+      "description": "Carrossel de imagens: 1181-06 Becks Meets Dr Jaap. Estrutura: images: 7, imageSlides: 7. Conteúdo original extraído: Dr Jaap: Becks, your HBA1c is very high, we need to get this down to 6% as having poor glycaemic control is dangerous for you and your baby. What type of insulin are you currently using? Adjusting these might help to improve your glycaemic control. | Becks: At the moment I’m using Lantus once a day and Novorapid. | Dr Jaap: Lantus is a long acting insulin which provides a background level, and Novorapid is fast acting and is taken before meals. Do you take Lantus daily before you go to bed and Novorapid at the correct times? Do you have a diary? | Becks: Well, it’s such a hassle you know, with working all the time and preparing for the baby now, sometime I forget to take my insulin before I have my meals and sometimes, I just don’t have the time to test my blood glucose, I think I’ve lost my diary.",
       "topics": [],
       "structure": {
-        "images": 14
+        "images": 7,
+        "imageSlides": 7
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -658,10 +662,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-08 Becks comes back to see Dr Jaap a week later. Estrutura: images: 14. Sem texto temático identificável nos campos analisados.",
+      "description": "Carrossel de imagens: 1181-08 Becks comes back to see Dr Jaap a week later. Estrutura: images: 7, imageSlides: 7. Sem texto temático identificável nos campos analisados.",
       "topics": [],
       "structure": {
-        "images": 14
+        "images": 7,
+        "imageSlides": 7
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -706,10 +711,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-09 How do insulin requirements change during pregnancy?. Estrutura: images: 8. Conteúdo original extraído: Insulin requirements during pregnancy graph | Trimester 1: insulin requirements remain unchanged | Trimester 2: insulin requirements rise progressively to 2-4 time the pre-pregnant level | Trimester 3: insulin requirements peak at 32-36 weeks. On delivery at approx 40 weeks, the insulin requirements rapidly fall to the pre-pregnant level",
+      "description": "Carrossel de imagens: 1181-09 How do insulin requirements change during pregnancy?. Estrutura: images: 4, imageSlides: 4. Conteúdo original extraído: Insulin requirements during pregnancy graph | Trimester 1: insulin requirements remain unchanged | Trimester 2: insulin requirements rise progressively to 2-4 time the pre-pregnant level | Trimester 3: insulin requirements peak at 32-36 weeks. On delivery at approx 40 weeks, the insulin requirements rapidly fall to the pre-pregnant level",
       "topics": [],
       "structure": {
-        "images": 8
+        "images": 4,
+        "imageSlides": 4
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -771,10 +777,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-10 Visit to the clinic, 11 weeks pregnant. Estrutura: images: 14. Sem texto temático identificável nos campos analisados.",
+      "description": "Carrossel de imagens: 1181-10 Visit to the clinic, 11 weeks pregnant. Estrutura: images: 7, imageSlides: 7. Sem texto temático identificável nos campos analisados.",
       "topics": [],
       "structure": {
-        "images": 14
+        "images": 7,
+        "imageSlides": 7
       },
       "embeddedLibraries": [
         "H5P.Image 1.1",
@@ -806,6 +813,308 @@
             "machineName": "H5P.ImageSlider",
             "majorVersion": "1",
             "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-11-chris-039-role-197",
+      "folder": "1181-11-chris-039-role-197",
+      "title": "1181-11 Chris' Role",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-11 Chris' Role. Estrutura: imageSlides: 2, images: 2. Conteúdo original extraído: Alrite? I'm Chris, Becks' boyfriend. Becks has just moved in with me and she's pregnant. I'm not really sure what I think about it yet, cos its not really had a chance to sink in. Still, I'm sure it'll be alright. I've got a job as a personal trainer... | Anyway, I've spoken to the doc and he says theres lots I can do to help Becks. I mean with Becks its not just the pregnancy, she's also diabetic so we have to watch out for hypos and stuff.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Alrite? I'm Chris, Becks' boyfriend. Becks has just moved in with me and she's pregnant. I'm not really sure what I think about it yet, cos its not really had a chance to sink in. Still, I'm sure it'll be alright. I've got a job as a personal trainer..."
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Anyway, I've spoken to the doc and he says theres lots I can do to help Becks. I mean with Becks its not just the pregnancy, she's also diabetic so we have to watch out for hypos and stuff."
+        }
+      ],
+      "metadata": {
+        "title": "1181-11 Chris' Role",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-12-booking-visit-12-weeks-198",
+      "folder": "1181-12-booking-visit-12-weeks-198",
+      "title": "1181-12 Booking Visit, 12 weeks",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-12 Booking Visit, 12 weeks. Estrutura: imageSlides: 2, images: 2. Conteúdo original extraído: Hi I'm Dr Lee. I'm one of the obstetricians that will be treating Becks during her pregnancy. I will see Becks regularly throughout her pregnancy and help her manage all aspects of the pregnancy, birth and after the baby is born. Whenever she comes to the | They will both manage the different aspects of Becks’ care. The obstetrics side of Becks’ care is complex. The next page will give you a summary of what happens in each trimester but I advise you to go to ‘Hannah’ for more information.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Hi I'm Dr Lee. I'm one of the obstetricians that will be treating Becks during her pregnancy. I will see Becks regularly throughout her pregnancy and help her manage all aspects of the pregnancy, birth and after the baby is born. Whenever she comes to the"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "They will both manage the different aspects of Becks’ care. The obstetrics side of Becks’ care is complex. The next page will give you a summary of what happens in each trimester but I advise you to go to ‘Hannah’ for more information."
+        }
+      ],
+      "metadata": {
+        "title": "1181-12 Booking Visit, 12 weeks",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1181-15-revision-of-diabetic-neuropathy-199",
+      "folder": "1181-15-revision-of-diabetic-neuropathy-199",
+      "title": "1181-15 Revision of Diabetic Neuropathy",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1181-15 Revision of Diabetic Neuropathy. Estrutura: imageSlides: 5, images: 5. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 5,
+        "images": 5
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1181-15 Revision of Diabetic Neuropathy",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1405-2-parameters-167",
+      "folder": "1405-2-parameters-167",
+      "title": "1405.2 - Parameters",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: 1405.2 - Parameters. Estrutura: images: 1, elements: 13, dropZones: 42. Conteúdo original extraído: Baseline 110-160bpm | Variability &gt; 5 | No decelerations | Accelerations present",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 13,
+        "dropZones": 42
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.0.type.params.text",
+          "text": "Baseline 110-160bpm"
+        },
+        {
+          "path": "question.task.elements.1.type.params.text",
+          "text": "Variability &gt; 5"
+        },
+        {
+          "path": "question.task.elements.2.type.params.text",
+          "text": "No decelerations"
+        },
+        {
+          "path": "question.task.elements.3.type.params.text",
+          "text": "Accelerations present"
+        },
+        {
+          "path": "question.task.elements.4.type.params.text",
+          "text": "Baseline 100-109bpm or 161-180bpm."
+        },
+        {
+          "path": "question.task.elements.5.type.params.text",
+          "text": "Variability &lt; 5 for 40-90 mins."
+        },
+        {
+          "path": "question.task.elements.6.type.params.text",
+          "text": "Typical variable decelerations with over 50% of contractions, occurring for &gt;90 mins."
+        },
+        {
+          "path": "question.task.elements.7.type.params.text",
+          "text": "Single prolonged deceleration for up to 3 mins."
+        },
+        {
+          "path": "question.task.elements.8.type.params.text",
+          "text": "The absence of accelerations with otherwise normal trace is of uncertain significance."
+        },
+        {
+          "path": "question.task.elements.9.type.params.text",
+          "text": "Baseline &lt;100 or &gt;180 or sinusoidal pattern for &gt;10 mins."
+        },
+        {
+          "path": "question.task.elements.10.type.params.text",
+          "text": "Variability &lt;5 for 90 mins."
+        },
+        {
+          "path": "question.task.elements.11.type.params.text",
+          "text": "Either atypical variable decelerations with over 50% of contractions or late decelerations, both for &gt;30 mins."
+        },
+        {
+          "path": "question.task.elements.12.type.params.text",
+          "text": "Single prolonged deceleration for &gt;3 mins."
+        }
+      ],
+      "metadata": {
+        "title": "1405.2 - Parameters",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.AdvancedText",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.DragQuestion",
+            "majorVersion": "1",
+            "minorVersion": "13"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Question",
+            "majorVersion": "1",
+            "minorVersion": "4"
+          },
+          {
+            "machineName": "jQuery.ui",
+            "majorVersion": "1",
+            "minorVersion": "10"
           }
         ]
       },
@@ -1751,6 +2060,223 @@
       "warnings": []
     },
     {
+      "filename": "1483-01-insulin-secretion-1-160",
+      "folder": "1483-01-insulin-secretion-1-160",
+      "title": "1483-01 Insulin Secretion - 1",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 1483-01 Insulin Secretion - 1. Estrutura: slides: 6, videoSources: 6. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 6,
+        "videoSources": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.Video 1.5"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1483-01 Insulin Secretion - 1",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Video",
+            "majorVersion": "1",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "flowplayer",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1483-04-changes-after-a-meal-157",
+      "folder": "1483-04-changes-after-a-meal-157",
+      "title": "1483-04 Changes after a meal",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação interativa: 1483-04 Changes after a meal. Estrutura: slides: 8, videoSources: 8. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "slides": 8,
+        "videoSources": 8
+      },
+      "embeddedLibraries": [
+        "H5P.Shape 1.0",
+        "H5P.Video 1.5"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1483-04 Changes after a meal",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Video",
+            "majorVersion": "1",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "flowplayer",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Shape",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.CoursePresentation",
+            "majorVersion": "1",
+            "minorVersion": "22"
+          },
+          {
+            "machineName": "FontAwesome",
+            "majorVersion": "4",
+            "minorVersion": "5"
+          },
+          {
+            "machineName": "H5P.FontIcons",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.JoubelUI",
+            "majorVersion": "1",
+            "minorVersion": "3"
+          },
+          {
+            "machineName": "Drop",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "Tether",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          },
+          {
+            "machineName": "H5P.Transition",
+            "majorVersion": "1",
+            "minorVersion": "0"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "filename": "1490-08-163",
+      "folder": "1490-08-163",
+      "title": "1490_08",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 1490_08. Estrutura: imageSlides: 9, images: 9. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 9,
+        "images": 9
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "1490_08",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
       "filename": "2-a-note-on-the-standard-normal-distribution-16",
       "folder": "2-a-note-on-the-standard-normal-distribution-16",
       "title": "A note on the standard Normal distribution - Image slider",
@@ -2091,6 +2617,55 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
+    },
+    {
+      "filename": "3380-5-summation-1-184",
+      "folder": "3380-5-summation-1-184",
+      "title": "3380.5 - Summations 1",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: 3380.5 - Summations 1. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
+      "topics": [],
+      "structure": {
+        "imageSlides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3380.5 - Summations 1",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U",
+        "preloadedDependencies": [
+          {
+            "machineName": "H5P.Image",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlide",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          },
+          {
+            "machineName": "H5P.ImageSlider",
+            "majorVersion": "1",
+            "minorVersion": "1"
+          }
+        ]
+      },
+      "warnings": []
     },
     {
       "filename": "3382-1-hotspots-32",
