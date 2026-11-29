@@ -1,11 +1,11 @@
 {
   "repository": "EduardoKrausME/h5p-examples",
-  "sourceCommit": "066ff32bc7318f412a8f54acd768a0e436263637",
+  "sourceCommit": "de77cc2a05edec7a64b0c484a203e99be2d351a7",
   "sourceFiles": [
     "h5p.json",
     "content/content.json"
   ],
-  "total": 729,
+  "total": 743,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -5358,6 +5358,18 @@
     },
     {
       "filename": "744-03-292",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "744-04-293",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "744-09-295",
+      "naoValeAPenaTrabalho": true
+    },
+    {
+      "filename": "744-10-296",
       "naoValeAPenaTrabalho": true
     },
     {
@@ -11982,6 +11994,10 @@
       "warnings": []
     },
     {
+      "filename": "biomedical-causes-of-maternal-mortality-4",
+      "naoValeAPenaTrabalho": true
+    },
+    {
       "filename": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
       "folder": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
       "title": "Biomedical causes of maternal mortality",
@@ -16330,6 +16346,38 @@
       "warnings": []
     },
     {
+      "filename": "drag-and-drop-1",
+      "folder": "drag-and-drop-1",
+      "title": "Drag and Drop",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: Drag and Drop. Estrutura: 1 images, 3 elements, 4 dropZones. Requer inspeção do conteúdo original para avaliação temática.",
+      "topics": [],
+      "structure": {
+        "images": 1,
+        "elements": 3,
+        "dropZones": 4
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "Drag and Drop",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "drag-and-drop-10",
       "folder": "drag-and-drop-10",
       "title": "010 - Drag and drop",
@@ -17026,6 +17074,10 @@
         "license": "U"
       },
       "warnings": []
+    },
+    {
+      "filename": "endocrine-gland-disorders-functional-effects-360",
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "enhanced-weathering-30",
@@ -20079,6 +20131,57 @@
       "warnings": []
     },
     {
+      "filename": "fieldwork-positionality-access-and-ethics-34",
+      "folder": "fieldwork-positionality-access-and-ethics-34",
+      "title": "Fieldwork: Positionality, access and ethics",
+      "mainLibrary": "H5P.DocumentationTool",
+      "type": "H5P.DocumentationTool",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.DocumentationTool: Fieldwork: Positionality, access and ethics. Estrutura: ver JSON original. Conteúdo original extraído: Documentation tool | In the following textbox, add some of the most relevant identifies for you personally. | Most relevant identifiers",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [
+        "H5P.DocumentExportPage 1.5",
+        "H5P.StandardPage 1.5",
+        "H5P.TextInputField 1.2"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "taskDescription",
+          "text": "Documentation tool"
+        },
+        {
+          "path": "pagesList.0.params.elementList.0.params.taskDescription",
+          "text": "In the following textbox, add some of the most relevant identifies for you personally."
+        },
+        {
+          "path": "pagesList.0.metadata.title",
+          "text": "Most relevant identifiers"
+        },
+        {
+          "path": "pagesList.1.params.description",
+          "text": "On this page you can choose to export your text. Please save this to your device and bring to class ready to participate in the staircase activity and reflection."
+        },
+        {
+          "path": "pagesList.1.metadata.title",
+          "text": "Document export page"
+        }
+      ],
+      "metadata": {
+        "title": "Fieldwork: Positionality, access and ethics",
+        "language": "en",
+        "mainLibrary": "H5P.DocumentationTool",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "fill-in-the-blanks-12",
       "folder": "fill-in-the-blanks-12",
       "title": "012 - Fill in the blanks",
@@ -22756,6 +22859,53 @@
         "title": "HEIN11064 Test your knowledge of organisaitonal change models",
         "language": "en",
         "mainLibrary": "H5P.QuestionSet",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "hein11076-vocabulary-check-health-and-care-interoperability-and-information-exchange-50",
+      "folder": "hein11076-vocabulary-check-health-and-care-interoperability-and-information-exchange-50",
+      "title": "[HEIN11076] Vocabulary check: Health and care interoperability and information exchange",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "Cartões de diálogo",
+      "language": "en",
+      "license": "U",
+      "description": "Cartões de diálogo: [HEIN11076] Vocabulary check: Health and care interoperability and information exchange. Estrutura: ver JSON original. Conteúdo original extraído: Syntactic (also sometimes called structural) interoperability is the ability of two systems to exchange information, typically by applying standardised data formats (syntax). | Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data. It defines a set of rules for encoding documents in a format that is both human-readable and machine-readable. | Structured Query Language (SQL) SQL is a standardised language for defining and manipulating data in a relational database.",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "dialogs.0.answer",
+          "text": "Syntactic (also sometimes called structural) interoperability is the ability of two systems to exchange information, typically by applying standardised data formats (syntax)."
+        },
+        {
+          "path": "dialogs.1.answer",
+          "text": "Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data. It defines a set of rules for encoding documents in a format that is both human-readable and machine-readable."
+        },
+        {
+          "path": "dialogs.2.answer",
+          "text": "Structured Query Language (SQL) SQL is a standardised language for defining and manipulating data in a relational database."
+        },
+        {
+          "path": "dialogs.3.answer",
+          "text": "Logical Observation Identifiers Names and Codes (LOINC) is a common language (set of identifiers, names, and codes) for identifying health measurements, observations, and documents.&nbsp;"
+        },
+        {
+          "path": "dialogs.4.answer",
+          "text": "Systemized Nomenclature of Medicine (SNOMED) is a systematically organized computer-processable collection of medical terms providing codes, terms, synonyms and definitions used in clinical documentation and reporting.&nbsp;"
+        }
+      ],
+      "metadata": {
+        "title": "[HEIN11076] Vocabulary check: Health and care interoperability and information exchange",
+        "language": "en",
+        "mainLibrary": "H5P.Dialogcards",
         "embedTypes": [
           "div"
         ],
@@ -25755,6 +25905,67 @@
         "title": "Información personal (Personal information)",
         "language": "en",
         "mainLibrary": "H5P.Blanks",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "insulin-039-s-physiological-role-366",
+      "folder": "insulin-039-s-physiological-role-366",
+      "title": "Insulin's physiological role",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: Insulin's physiological role. Estrutura: 7 slides, 7 images. Conteúdo original extraído: No alternative text | After a meal, blood glucose is raise | Raised blood glucose stimulates the pancreas to secrete more insulin.",
+      "topics": [],
+      "structure": {
+        "slides": 7,
+        "images": 7
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "No alternative text"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "After a meal, blood glucose is raise"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Raised blood glucose stimulates the pancreas to secrete more insulin."
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Insulin promotes the uptake of glucose by adipocytes, stimulates lipogenesis and inhibits lipolysis."
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Insulin promotes the uptake of glucose by hepatocytes and suppresses gluconeogenesis in the liver. Glucose is stored as glycogen."
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Insulin promotes the uptake of glucose by muscle cells."
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "The overall effect is to lower blood glucose. Glucagon, a hormone secreted by pancreatic alpha cells, is said to have the opposite effect to insulin."
+        }
+      ],
+      "metadata": {
+        "title": "Insulin's physiological role",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
         "embedTypes": [
           "div"
         ],
@@ -33009,6 +33220,75 @@
       "warnings": []
     },
     {
+      "filename": "requirements-of-immunoassays-362",
+      "folder": "requirements-of-immunoassays-362",
+      "title": "Requirements of Immunoassays",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Carrossel de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Carrossel de imagens: Requirements of Immunoassays. Estrutura: 6 slides, 6 images. Conteúdo original extraído: Click through | Small sample volume. Use minimal amounts of body fluids eg plasma to avoid trauma to the patient or to suit special requirements eg. Neonatal sampling or CSF. | Small sample volume",
+      "topics": [],
+      "structure": {
+        "slides": 6,
+        "images": 6
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Click through"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Small sample volume. Use minimal amounts of body fluids eg plasma to avoid trauma to the patient or to suit special requirements eg. Neonatal sampling or CSF."
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "Small sample volume"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "High sensitivity. Hormones often circulate at very low levels (eg. Aldosterone 200.500pM) and in disease states can be much reduced."
+        },
+        {
+          "path": "imageSlides.2.metadata.title",
+          "text": "High sensitivity"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Excellent Precision. Precision is a measure of the reproducibility and reliability of your assay. The error between repeat results should be &lt;10%."
+        },
+        {
+          "path": "imageSlides.3.metadata.title",
+          "text": "Excellent Precision"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Fast. You want the result quickly, in some cases the disease may be life-threatening."
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Specific. The assay must only detect the hormone you are interested in. This depends on the specificity of the antibodies. Do you remember the structure of cortisol? Look at the structure of progesterone - and aldosterone. They are very similar."
+        }
+      ],
+      "metadata": {
+        "title": "Requirements of Immunoassays",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "research-approval-quiz-2",
       "folder": "research-approval-quiz-2",
       "title": "Systematic Review Quiz",
@@ -35032,6 +35312,53 @@
         "title": "Structural Biology Timeline",
         "language": "en",
         "mainLibrary": "H5P.Timeline",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "student-support-image-hotspot-example-1",
+      "folder": "student-support-image-hotspot-example-1",
+      "title": "Student Support - Image Hotspot Example",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: Student Support - Image Hotspot Example. Estrutura: 2 hotspots, 3 components, 1 videos, 1 images. Conteúdo original extraído: Residence Life supports students living in university accommodation. We promote wellbeing, build community, and help our residents thrive. Res Life website | Residence Life | The Chaplaincy is a safe and welcoming service for people of all faiths and none. Chaplaincy website",
+      "topics": [],
+      "structure": {
+        "hotspots": 2,
+        "components": 3,
+        "videos": 1,
+        "images": 1
+      },
+      "embeddedLibraries": [
+        "H5P.Text 1.1",
+        "H5P.Video 1.5"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Residence Life supports students living in university accommodation. We promote wellbeing, build community, and help our residents thrive. Res Life website"
+        },
+        {
+          "path": "hotspots.0.header",
+          "text": "Residence Life"
+        },
+        {
+          "path": "hotspots.1.content.1.params.text",
+          "text": "The Chaplaincy is a safe and welcoming service for people of all faiths and none. Chaplaincy website"
+        }
+      ],
+      "metadata": {
+        "title": "Student Support - Image Hotspot Example",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
         "embedTypes": [
           "div"
         ],
@@ -37446,6 +37773,75 @@
       "naoValeAPenaTrabalho": true
     },
     {
+      "filename": "the-structure-of-a-new-views-article-4",
+      "folder": "the-structure-of-a-new-views-article-4",
+      "title": "The structure of a News & Views article",
+      "mainLibrary": "H5P.DragQuestion",
+      "type": "Arrastar e soltar",
+      "language": "en",
+      "license": "U",
+      "description": "Arrastar e soltar: The structure of a News & Views article. Estrutura: 13 images, 12 elements, 17 dropZones. Conteúdo original extraído: general intro part 1 | specifc intro 1 | General Introduction, Part 1",
+      "topics": [],
+      "structure": {
+        "images": 13,
+        "elements": 12,
+        "dropZones": 17
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "question.task.elements.8.type.params.alt",
+          "text": "general intro part 1"
+        },
+        {
+          "path": "question.task.elements.11.type.params.alt",
+          "text": "specifc intro 1"
+        },
+        {
+          "path": "question.task.dropZones.0.label",
+          "text": "General Introduction, Part 1"
+        },
+        {
+          "path": "question.task.dropZones.1.label",
+          "text": "General Introduction, Part 2"
+        },
+        {
+          "path": "question.task.dropZones.4.label",
+          "text": "Narrowing down to a specific topic, Part 1"
+        },
+        {
+          "path": "question.task.dropZones.5.label",
+          "text": "Aims of the current study"
+        },
+        {
+          "path": "question.task.dropZones.6.label",
+          "text": "Research findings"
+        },
+        {
+          "path": "question.task.dropZones.7.label",
+          "text": "Narrowing down to a specific topic, Part 2"
+        },
+        {
+          "path": "question.task.dropZones.8.label",
+          "text": "general background, Part 2"
+        }
+      ],
+      "metadata": {
+        "title": "The structure of a News & Views article",
+        "language": "en",
+        "mainLibrary": "H5P.DragQuestion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "the-structure-of-a-news-views-article-5",
       "folder": "the-structure-of-a-news-views-article-5",
       "title": "The structure of a News & Views article, Week 8 workshop",
@@ -37810,6 +38206,43 @@
       ],
       "metadata": {
         "title": "Timeline 001",
+        "language": "en",
+        "mainLibrary": "H5P.Timeline",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "timeline-test-9",
+      "folder": "timeline-test-9",
+      "title": "Timeline Test",
+      "mainLibrary": "H5P.Timeline",
+      "type": "Linha do tempo",
+      "language": "en",
+      "license": "U",
+      "description": "Linha do tempo: Timeline Test. Estrutura: 1 images. Conteúdo original extraído: We have been promoting access to higher education since 1996 | LEAPS is a widening participation programme which aims to encourage and advise students who are traditionally under-represented in higher education. We work in schools where the progression rate to higher education is lower than the national average, and with groups of individuals traditionally under-represented in Higher Education. You can find out more about the schools we work with and our eligibility criteria here .",
+      "topics": [],
+      "structure": {
+        "images": 1
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "timeline.date.0.headline",
+          "text": "We have been promoting access to higher education since 1996"
+        },
+        {
+          "path": "timeline.text",
+          "text": "LEAPS is a widening participation programme which aims to encourage and advise students who are traditionally under-represented in higher education. We work in schools where the progression rate to higher education is lower than the national average, and with groups of individuals traditionally under-represented in Higher Education. You can find out more about the schools we work with and our eligibility criteria here ."
+        }
+      ],
+      "metadata": {
+        "title": "Timeline Test",
         "language": "en",
         "mainLibrary": "H5P.Timeline",
         "embedTypes": [
@@ -38744,6 +39177,91 @@
       "warnings": []
     },
     {
+      "filename": "what-is-transactional-distance-2",
+      "folder": "what-is-transactional-distance-2",
+      "title": "What is Transactional Distance?",
+      "mainLibrary": "H5P.InteractiveVideo",
+      "type": "Vídeo interativo",
+      "language": "en",
+      "license": "U",
+      "description": "Vídeo interativo: What is Transactional Distance?. Estrutura: 1 videos, 3 interactions, 8 answers, 2 choices. Conteúdo original extraído: Course material | Administrator | Other students",
+      "topics": [],
+      "structure": {
+        "videos": 1,
+        "interactions": 3,
+        "answers": 8,
+        "choices": 2
+      },
+      "embeddedLibraries": [
+        "H5P.MultiChoice 1.14",
+        "H5P.SingleChoiceSet 1.11",
+        "H5P.Summary 1.10",
+        "H5P.TrueFalse 1.6"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.params.answers.0.text",
+          "text": "Course material"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.params.answers.1.text",
+          "text": "Administrator"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.params.answers.2.text",
+          "text": "Other students"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.params.answers.4.text",
+          "text": "Other material available online"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.params.question",
+          "text": "For an online course to be beneficial and of real added value to its students, they must engage with: (several possible answers):"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.0.action.metadata.title",
+          "text": "Engage students"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.1.action.params.question",
+          "text": "The quality of communication is linked to the notion of transactional distance?"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.1.action.metadata.title",
+          "text": "Communication"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.2.action.params.choices.0.question",
+          "text": "As a teacher, how can you reduce the transactional distance?"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.2.action.params.choices.0.answers.0",
+          "text": "By implementing different communication strategies that will engage your students in their learning process"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.2.action.params.choices.0.answers.1",
+          "text": "By implementing new tools that will engage your students in their learning process &nbsp;"
+        },
+        {
+          "path": "interactiveVideo.assets.interactions.2.action.params.choices.0.answers.2",
+          "text": "By implementing different modes of evaluation that will engage your students in their learning process"
+        }
+      ],
+      "metadata": {
+        "title": "What is Transactional Distance?",
+        "language": "en",
+        "mainLibrary": "H5P.InteractiveVideo",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
       "filename": "what-rhymes-with-victoria-4",
       "folder": "what-rhymes-with-victoria-4",
       "title": "What rhymes with Victoria?",
@@ -39287,15 +39805,15 @@
     }
   ],
   "triage": {
-    "sourceCommit": "066ff32bc7318f412a8f54acd768a0e436263637",
-    "discarded": 111,
-    "remaining": 618,
+    "sourceCommit": "de77cc2a05edec7a64b0c484a203e99be2d351a7",
+    "discarded": 116,
+    "remaining": 627,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
-      "duplicateContent": 21,
+      "duplicateContent": 22,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 26,
+      "emptyOrMediaOnly": 30,
       "testOrPlaceholder": 19,
       "trivial": 24
     },
