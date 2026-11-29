@@ -5,7 +5,7 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 617,
+  "total": 625,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
   "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true foram reduzidos intencionalmente a filename e essa flag e devem ser ignorados nas próximas análises de conteúdo. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
@@ -4004,6 +4004,155 @@
       "contentExcerpts": [],
       "metadata": {
         "title": "3396_4",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3396-6-225",
+      "folder": "3396-6-225",
+      "title": "3396_6",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3396_6. slides: 2, images: 2. Material visual; conteúdo das imagens não inspecionado.",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [],
+      "metadata": {
+        "title": "3396_6",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
+      "filename": "3400-6-227",
+      "folder": "3400-6-227",
+      "title": "3400_6",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: 3400_6. slides: 13, images: 13. Conteúdo original extraído: Zoe asks Sophie a question: &#039;But the sample estimates from each study often differ in value - why is this?&#039; Sophie replies: &#039;We assume that this is purely due to sampling error. This type of variation is called within-study variation&#039; | 1 | Zoe: &#039;So what’s different about a random effects model?&#039; Sophie: &#039;With a random effects model we assume that the variation in sample estimates across studies is too high to be explained simply in terms of sampling error.&#039;",
+      "topics": [],
+      "structure": {
+        "slides": 13,
+        "images": 13
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Zoe asks Sophie a question: &#039;But the sample estimates from each study often differ in value - why is this?&#039; Sophie replies: &#039;We assume that this is purely due to sampling error. This type of variation is called within-study variation&#039;"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "1"
+        },
+        {
+          "path": "imageSlides.1.params.image.params.alt",
+          "text": "Zoe: &#039;So what’s different about a random effects model?&#039; Sophie: &#039;With a random effects model we assume that the variation in sample estimates across studies is too high to be explained simply in terms of sampling error.&#039;"
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "2"
+        },
+        {
+          "path": "imageSlides.2.params.image.params.alt",
+          "text": "Sophie: &#039;There is an additional source of variation – the variation between studies (which we call between- study variation). We can summarize the different components of variation in the two types of model as follows.&#039;"
+        },
+        {
+          "path": "imageSlides.2.metadata.title",
+          "text": "3"
+        },
+        {
+          "path": "imageSlides.3.params.image.params.alt",
+          "text": "Sophie: &#039;The assumption of between-study variation rests on the conviction that the individual studies are not setting out to estimate the same true value. We are assuming therefore that the samples for these studies must have been derived from different"
+        },
+        {
+          "path": "imageSlides.3.metadata.title",
+          "text": "4"
+        },
+        {
+          "path": "imageSlides.4.params.image.params.alt",
+          "text": "Sophie: &#039;Possible answers are provided in Sutton et al. Some of these are summarized here for your convenience. &#039;"
+        },
+        {
+          "path": "imageSlides.4.metadata.title",
+          "text": "5"
+        },
+        {
+          "path": "imageSlides.5.params.image.params.alt",
+          "text": "Zoe: &#039;Why is it important to try to choose between a fixed effects and a random effects model?&#039;"
+        },
+        {
+          "path": "imageSlides.5.metadata.title",
+          "text": "6"
+        },
+        {
+          "path": "imageSlides.6.params.image.params.alt",
+          "text": "Possible consequences you would wish to avoid from wrongly selecting a random effects model The harmful effect of a genuinely unsafe treatment being questioned, leading to an unnecessary delay in its withdrawal The benefit of a genuinely safe treatment"
+        },
+        {
+          "path": "imageSlides.6.metadata.title",
+          "text": "7"
+        },
+        {
+          "path": "imageSlides.7.params.image.params.alt",
+          "text": "Zoe: &#039;Okay, that makes sense, but what if I wrongly opt for a fixed effects model rather than a random effects model?&#039;"
+        },
+        {
+          "path": "imageSlides.7.metadata.title",
+          "text": "8"
+        },
+        {
+          "path": "imageSlides.8.params.image.params.alt",
+          "text": "Possible consequences you would wish to avoid from wrongly selecting a fixed effects model"
+        },
+        {
+          "path": "imageSlides.8.metadata.title",
+          "text": "9"
+        },
+        {
+          "path": "imageSlides.9.params.image.params.alt",
+          "text": "Table showing combined risk difference calculation for glucorticoids in pre-term infants"
+        },
+        {
+          "path": "imageSlides.9.metadata.title",
+          "text": "10"
+        }
+      ],
+      "metadata": {
+        "title": "3400_6",
         "language": "en",
         "mainLibrary": "H5P.ImageSlider",
         "embedTypes": [
@@ -11786,6 +11935,53 @@
       "warnings": []
     },
     {
+      "filename": "cal-979-16-209",
+      "folder": "cal-979-16-209",
+      "title": "CAL 979-16",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: CAL 979-16. slides: 2, images: 2. Conteúdo original extraído: Placeholder | Stages of retinopathy | Treatment of Diabetic Eye Disease",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Placeholder"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "Stages of retinopathy"
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "Treatment of Diabetic Eye Disease"
+        }
+      ],
+      "metadata": {
+        "title": "CAL 979-16",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "cal1469-18-column-18",
       "folder": "cal1469-18-column-18",
       "title": "CAL1469-18 Column True/False",
@@ -13832,6 +14028,129 @@
       "warnings": []
     },
     {
+      "filename": "course-presentation-example-6",
+      "folder": "course-presentation-example-6",
+      "title": "Course presentation - example",
+      "mainLibrary": "H5P.CoursePresentation",
+      "type": "Apresentação de curso",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de curso: Course presentation - example. slides: 9, images: 2. Conteúdo original extraído: As well as being able to add images, video, audio and links you can add other H5P quiz content types within this course presentation: Multiple choice Drag and drop True/false Fill in the blanks Single choice set Drag text Mark the words Dialog cards Interactive video | Plate of fish and chips with peas | Option 1",
+      "topics": [],
+      "structure": {
+        "slides": 9,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.AdvancedText 1.1",
+        "H5P.Blanks 1.12",
+        "H5P.Dialogcards 1.8",
+        "H5P.DragQuestion 1.13",
+        "H5P.DragText 1.8",
+        "H5P.Image 1.1",
+        "H5P.MarkTheWords 1.9",
+        "H5P.MultiChoice 1.14",
+        "H5P.SingleChoiceSet 1.11",
+        "H5P.Summary 1.10"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "presentation.slides.0.elements.0.action.params.text",
+          "text": "As well as being able to add images, video, audio and links you can add other H5P quiz content types within this course presentation: Multiple choice Drag and drop True/false Fill in the blanks Single choice set Drag text Mark the words Dialog cards Interactive video"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.media.type.params.alt",
+          "text": "Plate of fish and chips with peas"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.answers.0.text",
+          "text": "Option 1"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.answers.1.text",
+          "text": "Option 2"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.answers.2.text",
+          "text": "Option 3"
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.params.question",
+          "text": "Multiple choice question . The options below can be randomized (as this is), under 'Behavioural settings'. You can add feedback to each of the options."
+        },
+        {
+          "path": "presentation.slides.1.elements.0.action.metadata.title",
+          "text": "Multiple choice"
+        },
+        {
+          "path": "presentation.slides.2.elements.0.action.params.text",
+          "text": "Fill in the blanks. Again you can edit things such as 'case sensitive' 'minor spelling errors' in 'Behavioural settings'&nbsp; Fill in the missing words:"
+        },
+        {
+          "path": "presentation.slides.2.elements.0.action.metadata.title",
+          "text": "Fill in the Blanks"
+        },
+        {
+          "path": "presentation.slides.3.elements.0.action.params.choices.0.question",
+          "text": "Single Choice Set.&nbsp; I've disabled the sound effects for this.&nbsp;It requires a minimum of 2 questions, but you can add multiple alternative answers. There is only overall feedback for this. Q1. Primary colour?"
+        },
+        {
+          "path": "presentation.slides.3.elements.0.action.params.choices.1.question",
+          "text": "Q2 Primary colour?"
+        },
+        {
+          "path": "presentation.slides.3.elements.0.action.params.overallFeedback.0.feedback",
+          "text": "Feedback for score range, you can add multiple ranges."
+        },
+        {
+          "path": "presentation.slides.3.elements.0.action.metadata.title",
+          "text": "Single Choice Set"
+        },
+        {
+          "path": "presentation.slides.4.elements.0.action.params.text",
+          "text": "Drag the phonetic words on the right to the areas on the left in alphabetical order from the top.&nbsp;"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.0.type.params.text",
+          "text": "Alpha"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.1.type.params.text",
+          "text": "Beta"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.2.type.params.text",
+          "text": "Charlie"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.3.type.params.text",
+          "text": "Delta"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.dropZones.0.label",
+          "text": "A"
+        },
+        {
+          "path": "presentation.slides.4.elements.1.action.params.question.task.dropZones.1.label",
+          "text": "B"
+        }
+      ],
+      "metadata": {
+        "title": "Course presentation - example",
+        "language": "en",
+        "mainLibrary": "H5P.CoursePresentation",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "course-timeline-semester-2-7",
       "folder": "course-timeline-semester-2-7",
       "title": "SE Course Timeline - Semester 2",
@@ -14287,6 +14606,53 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued"
+    },
+    {
+      "filename": "differing-priorities-207",
+      "folder": "differing-priorities-207",
+      "title": "CAL 979-09",
+      "mainLibrary": "H5P.ImageSlider",
+      "type": "Apresentação de imagens",
+      "language": "en",
+      "license": "U",
+      "description": "Apresentação de imagens: CAL 979-09. slides: 2, images: 2. Conteúdo original extraído: Placeholder | Mr Cann&#039;s perspective | Doctor&#039;s perspective",
+      "topics": [],
+      "structure": {
+        "slides": 2,
+        "images": 2
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.ImageSlide 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "imageSlides.0.params.image.params.alt",
+          "text": "Placeholder"
+        },
+        {
+          "path": "imageSlides.0.metadata.title",
+          "text": "Mr Cann&#039;s perspective"
+        },
+        {
+          "path": "imageSlides.1.metadata.title",
+          "text": "Doctor&#039;s perspective"
+        }
+      ],
+      "metadata": {
+        "title": "CAL 979-09",
+        "language": "en",
+        "mainLibrary": "H5P.ImageSlider",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
     },
     {
       "filename": "dilution-2",
@@ -16530,6 +16896,77 @@
       "warnings": []
     },
     {
+      "filename": "example-content-image-hotspots-1",
+      "folder": "example-content-image-hotspots-1",
+      "title": "Example Content - Image hotspots",
+      "mainLibrary": "H5P.ImageHotspots",
+      "type": "Imagem interativa",
+      "language": "en",
+      "license": "U",
+      "description": "Imagem interativa: Example Content - Image hotspots. hotspots: 3, images: 4. Conteúdo original extraído: Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe.&nbsp;It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east by Lake Peipus and Russia. Capital city is Tallinn . | flag | Estonia",
+      "topics": [],
+      "structure": {
+        "hotspots": 3,
+        "images": 4
+      },
+      "embeddedLibraries": [
+        "H5P.Image 1.1",
+        "H5P.Text 1.1"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "hotspots.0.content.0.params.text",
+          "text": "Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe.&nbsp;It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east by Lake Peipus and Russia. Capital city is Tallinn ."
+        },
+        {
+          "path": "hotspots.0.content.1.params.alt",
+          "text": "flag"
+        },
+        {
+          "path": "hotspots.0.header",
+          "text": "Estonia"
+        },
+        {
+          "path": "hotspots.1.content.0.params.text",
+          "text": "Latvia , officially the Republic of Latvia , is a country in the Baltic region of Northern Europe, one of the three Baltic states.&nbsp;It is bordered by Estonia to the north, Lithuania to the south, Russia to the east, and Belarus to the southeast, as well as a maritime border to the west alongside Sweden. Latvia has 1,957,200 inhabitants and a territory of 64,589 km2. Capital city is Riga ."
+        },
+        {
+          "path": "hotspots.1.header",
+          "text": "Latvia"
+        },
+        {
+          "path": "hotspots.2.content.0.params.text",
+          "text": "Lithuania , officially the Republic of Lithuania , is a country in Northern Europe.&nbsp;One of the three Baltic states, it is situated along the southeastern shore of the Baltic Sea, to the east of Sweden and Denmark. It is bordered by Latvia to the north, Belarus to the east and south, Poland to the south, and Kaliningrad Oblast (a Russian exclave) to the southwest. Lithuania has an estimated population of 2.9 million people as of 2015. Capital city is Vilnius .&nbsp;"
+        },
+        {
+          "path": "hotspots.2.content.1.metadata.title",
+          "text": "spain"
+        },
+        {
+          "path": "hotspots.2.header",
+          "text": "Lithuania"
+        },
+        {
+          "path": "image.copyright.title",
+          "text": "europe map"
+        }
+      ],
+      "metadata": {
+        "title": "Example Content - Image hotspots",
+        "language": "en",
+        "mainLibrary": "H5P.ImageHotspots",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
+    },
+    {
       "filename": "example-content-image-hotspots-8",
       "folder": "example-content-image-hotspots-8",
       "title": "Example Content - Image hotspots",
@@ -16967,6 +17404,109 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued"
+    },
+    {
+      "filename": "examples-of-zoonotic-disease-30",
+      "folder": "examples-of-zoonotic-disease-30",
+      "title": "Examples of zoonotic disease and prevention",
+      "mainLibrary": "H5P.Dialogcards",
+      "type": "H5P.Dialogcards",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.Dialogcards: Examples of zoonotic disease and prevention. images: 7. Conteúdo original extraído: Flip the card to see a detailed example of a zoonotic disease for the specified transmission route.&nbsp; | Inhalation&nbsp; | Chlamydophila psittaci in humans: Human infections generally result from the inhalation of an infective aerosol produced with the bird’s faeces. The most common symptoms include chills, cough, fever and headaches. Pneumonia frequently develops. Parrots, pigeons and waterfowl are among the bird species that may carry or become clinically ill with Chlamydia psittaci. https://www.hps.scot.nhs.uk/a-to-z-of-topics/chlamydophila-psittaci/",
+      "topics": [],
+      "structure": {
+        "images": 7
+      },
+      "embeddedLibraries": [],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "description",
+          "text": "Flip the card to see a detailed example of a zoonotic disease for the specified transmission route.&nbsp;"
+        },
+        {
+          "path": "dialogs.0.text",
+          "text": "Inhalation&nbsp;"
+        },
+        {
+          "path": "dialogs.0.answer",
+          "text": "Chlamydophila psittaci in humans: Human infections generally result from the inhalation of an infective aerosol produced with the bird’s faeces. The most common symptoms include chills, cough, fever and headaches. Pneumonia frequently develops. Parrots, pigeons and waterfowl are among the bird species that may carry or become clinically ill with Chlamydia psittaci. https://www.hps.scot.nhs.uk/a-to-z-of-topics/chlamydophila-psittaci/"
+        },
+        {
+          "path": "dialogs.1.text",
+          "text": "Faecal-oral route&nbsp;"
+        },
+        {
+          "path": "dialogs.1.answer",
+          "text": "Salmonella in humans: Children and immune-suppressed individuals are at greater risk. Reptiles, hedgehogs and pigeons are often carriers of Salmonella. Because tests cannot always identify infected animals they are always considered positive. Symptoms in humans include abdominal pain, cramps, diarrhoea, dysentery, nausea, vomiting and fever. https://www.hps.scot.nhs.uk/a-to-z-of-topics/salmonella/"
+        },
+        {
+          "path": "dialogs.2.text",
+          "text": "Skin - scratch or bite"
+        },
+        {
+          "path": "dialogs.2.answer",
+          "text": "Rabies and rabies-related viruses belong to the genus Lyssavirus, of the Rhabdoviridae family. Disease transmission occurs when virus present in the saliva of an infected animal contaminates the tissue cells of the bite victim. The UK is free of terrestrial rabies, but several bat species harbor lyssaviruses that remain a risk to human and animal health. If working with bats vaccination against rabies is recommended. &nbsp;Further advice can be obtained from the Bat Conservation Trust (www.bats.org.uk/) or the UK government's website (www.gov.uk/guidance/rabies-in-bats). &nbsp;"
+        },
+        {
+          "path": "dialogs.3.text",
+          "text": "Skin -contact&nbsp;"
+        },
+        {
+          "path": "dialogs.3.answer",
+          "text": "Dermatophytosis Ringworm (Trichophyton) infection is often asymptomatic in animal (for example squirrels and hedgehogs) and man. Transmission occurs via direct contact with carriers or indirect with contaminated material. In man it is often asymptomatic and self-limiting. It causes scaling, erythema, vesicles and fissures. https://www.nhs.uk/conditions/ringworm/"
+        },
+        {
+          "path": "dialogs.4.answer",
+          "text": "An example of a tick-borne disease in the UK is Lyme’s disease caused by the spirochaeta Borrelia burgdorferi. It is associated with ticks of the genus Ixodes. Among wild vertebrates, many species have been reported as hosts of Ixodes sp. Ticks such as rodents and deer. In humans the early disease is characterised by an expanding annular skin lesion (erythema migrans) that may be accompanied by fever, headache, stiff neck, myalgia, malaise and enlarged lymph nodes."
+        },
+        {
+          "path": "dialogs.4.text",
+          "text": "Vector (tick borne)&nbsp;"
+        },
+        {
+          "path": "dialogs.5.text",
+          "text": "Prevention of tick bites (lyme disease)&nbsp;"
+        },
+        {
+          "path": "dialogs.5.answer",
+          "text": "When walking in a wooded or grassy area, walk always on the trails, and avoid walking against the vegetation overhanging the trail wear light-coloured long trousers and shirts.&nbsp; Use insect repellent products after spending time outdoors in tick-infested areas, check clothing thoroughly; a full body exam would also ensure that any ticks are removed before the 24-48 hours of feeding required for transmission of Borrelia."
+        },
+        {
+          "path": "dialogs.6.text",
+          "text": "Prevention and control"
+        },
+        {
+          "path": "dialogs.6.answer",
+          "text": "Wash your hands with hot soapy water after working within animals or animal products.&nbsp; Wear protective clothing such as gloves and face mask.&nbsp; Up to date vaccination against tetanus (rabies). Isolation/ quarantine for appropriate length of time and laboratory testing/screening for diseases. Footbaths/mats may be placed at the entrance/exit.&nbsp;"
+        },
+        {
+          "path": "answer",
+          "text": "Turn"
+        },
+        {
+          "path": "confirmStartingOver.header",
+          "text": "Start over?"
+        },
+        {
+          "path": "title",
+          "text": "Examples of zoonotic disease and prevention&nbsp;"
+        }
+      ],
+      "metadata": {
+        "title": "Examples of zoonotic disease and prevention",
+        "language": "en",
+        "mainLibrary": "H5P.Dialogcards",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": [
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+      ]
     },
     {
       "filename": "exercise-1-9-how-does-the-sample-standard-deviation-influence-the-width-of-a-confidence-inte-15",
@@ -18061,6 +18601,53 @@
         "title": "FAQs structure of project report",
         "language": "en",
         "mainLibrary": "H5P.Accordion",
+        "embedTypes": [
+          "div"
+        ],
+        "license": "U"
+      },
+      "warnings": []
+    },
+    {
+      "filename": "fieldnotes-and-interviews-35",
+      "folder": "fieldnotes-and-interviews-35",
+      "title": "Fieldnotes and interviews",
+      "mainLibrary": "H5P.DocumentationTool",
+      "type": "H5P.DocumentationTool",
+      "language": "en",
+      "license": "U",
+      "description": "H5P.DocumentationTool: Fieldnotes and interviews. . Conteúdo original extraído: Some questions to start off | Consider the following questions and add your responsed to the textbox. On the next page, you can choose to export and save a copy of your answers for us to discuss in class. What are fieldnotes? What are fieldnotes for? What do fieldnotes offer? What/where is the field? What is reflexivity and when and where does it emerge in the data collection process? Can you be taught how to do fieldnotes/fieldwork? How do you make sense of fieldnotes? | On this page you can choose to export your answers",
+      "topics": [],
+      "structure": {},
+      "embeddedLibraries": [
+        "H5P.DocumentExportPage 1.5",
+        "H5P.StandardPage 1.5",
+        "H5P.TextInputField 1.2"
+      ],
+      "status": "catalogued",
+      "analysisMethod": "automatic_extraction",
+      "contentExcerpts": [
+        {
+          "path": "taskDescription",
+          "text": "Some questions to start off"
+        },
+        {
+          "path": "pagesList.0.params.elementList.0.params.taskDescription",
+          "text": "Consider the following questions and add your responsed to the textbox. On the next page, you can choose to export and save a copy of your answers for us to discuss in class. What are fieldnotes? What are fieldnotes for? What do fieldnotes offer? What/where is the field? What is reflexivity and when and where does it emerge in the data collection process? Can you be taught how to do fieldnotes/fieldwork? How do you make sense of fieldnotes?"
+        },
+        {
+          "path": "pagesList.1.params.description",
+          "text": "On this page you can choose to export your answers"
+        },
+        {
+          "path": "pagesList.1.metadata.title",
+          "text": "Export your answers"
+        }
+      ],
+      "metadata": {
+        "title": "Fieldnotes and interviews",
+        "language": "en",
+        "mainLibrary": "H5P.DocumentationTool",
         "embedTypes": [
           "div"
         ],
@@ -34873,7 +35460,7 @@
   "triage": {
     "sourceCommit": "307eed600d80a95112d71175aeab9bd352ca6909",
     "discarded": 87,
-    "remaining": 530,
+    "remaining": 538,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 11,
