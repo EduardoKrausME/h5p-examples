@@ -11,7 +11,7 @@
 
 ## Descrição visual
 
-Retângulo vermelho uniforme com margem externa que aparece preta na visualização; não afirmar se margem é preta opaca ou transparência. Metadados H5P: alt Red Cursor, título Zone 8 image; elemento arrastável.
+Retângulo vermelho uniforme com margem externa preta opaca. O PNG de 495 × 413 pixels utiliza RGB de 8 bits (tipo de cor 2) e não contém bloco tRNS, confirmando ausência de transparência. Metadados H5P: alt Red Cursor, título Zone 8 image; elemento arrastável.
 
 ## Texto original da imagem
 
@@ -19,7 +19,7 @@ Nenhum texto visível. Red Cursor e Zone 8 image são metadados H5P, não texto 
 
 ## Texto alternativo sugerido
 
-Marcador retangular vermelho.
+Marcador retangular vermelho com borda preta.
 
 ## Finalidade didática
 
@@ -27,7 +27,7 @@ Elemento de arrastar e soltar confirmado em question.task.elements[1]; não infe
 
 ## Recomendação para tradução e acessibilidade
 
-Recriar com CSS ou SVG, preservando geometria, transparência se existente e comportamento. Usar nome acessível e mecanismo equivalente de seleção/atribuição por teclado; não depender apenas da cor e não revelar o gabarito. Validar antes de descartar.
+Recriar com CSS ou SVG, preservando geometria, borda preta opaca e comportamento. Usar nome acessível e mecanismo equivalente de seleção/atribuição por teclado; não depender apenas da cor e não revelar o gabarito. Validar antes de descartar.
 
 ## Preservação
 
