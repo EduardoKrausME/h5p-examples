@@ -1,0 +1,83 @@
+{
+  "source": "being-an-ethical-researcher-25/content/videos/sources-65f07b9aafdf1.mp4",
+  "package": null,
+  "directory": "video-00036",
+  "bytes": 11614991,
+  "duration_seconds": 51.65,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "bit_rate": 1799000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 4.601545,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 9.203091,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 13.804636,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 18.406182,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 23.007727,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 27.609273,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 32.210818,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0009.jpg",
+      "requested_seconds": 36.812364,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0010.jpg",
+      "requested_seconds": 41.413909,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0011.jpg",
+      "requested_seconds": 46.015455,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0012.jpg",
+      "requested_seconds": 50.617,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0012.jpg",
+      "first_frame": 1,
+      "last_frame": 12
+    }
+  ],
+  "errors": []
+}

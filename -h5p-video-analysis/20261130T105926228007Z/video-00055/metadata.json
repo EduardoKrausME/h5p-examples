@@ -1,0 +1,40 @@
+{
+  "source": "what-is-data-research-50/content/videos/files-6402090c48a77.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "what-is-data-research-50/content/videos/files-6402090c48a77.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 28.06,
+    "size": 14886672,
+    "bit_rate": 4244000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1356,
+      "fps": 29.97,
+      "sample_rate": null,
+      "bit_rate": 3908000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1356 [SAR 1:1 DAR 160:113], 3908 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "index": 1,
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "fps": null,
+      "sample_rate": 48000,
+      "bit_rate": 317000,
+      "default": true,
+      "attached_pic": false,
+      "description": "aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)"
+    }
+  ],
+  "duration_source": "container"
+}

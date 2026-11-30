@@ -1,0 +1,40 @@
+{
+  "source": "anaesthesia-of-fish-2-18/content/videos/sources-5f50ee783c876.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "anaesthesia-of-fish-2-18/content/videos/sources-5f50ee783c876.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 10.56,
+    "size": 648293,
+    "bit_rate": 491000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 360,
+      "fps": 30.0,
+      "sample_rate": null,
+      "bit_rate": 370000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 640x360 [SAR 1:1 DAR 16:9], 370 kb/s, 30 fps, 30 tbr, 30k tbn (default)"
+    },
+    {
+      "index": 1,
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "fps": null,
+      "sample_rate": 48000,
+      "bit_rate": 117000,
+      "default": true,
+      "attached_pic": false,
+      "description": "aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 117 kb/s (default)"
+    }
+  ],
+  "duration_source": "container"
+}

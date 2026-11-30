@@ -1,0 +1,19 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'anaesthesia-of-fish-2-18/content/videos/sources-5f50ee783c876.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    creation_time   : 2008-09-16T15:00:31.000000Z
+  Duration: 00:00:10.56, start: 0.000000, bitrate: 491 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 640x360 [SAR 1:1 DAR 16:9], 370 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+      Metadata:
+        creation_time   : 2020-06-19T10:41:10.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 117 kb/s (default)
+      Metadata:
+        creation_time   : 2020-06-19T10:41:10.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+At least one output file must be specified

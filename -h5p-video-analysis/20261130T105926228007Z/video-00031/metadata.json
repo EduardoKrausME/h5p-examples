@@ -1,0 +1,27 @@
+{
+  "source": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98/content/videos/sources-604b9fce5e2b2.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98/content/videos/sources-604b9fce5e2b2.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 5.9,
+    "size": 226463,
+    "bit_rate": 307000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1076,
+      "fps": 30.0,
+      "sample_rate": null,
+      "bit_rate": 302000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1076 [SAR 1:1 DAR 480:269], 302 kb/s, 30 fps, 30 tbr, 90k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

@@ -1,0 +1,40 @@
+{
+  "source": "is-this-normal-3-11/content/videos/sources-5f11c97be6b85.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "is-this-normal-3-11/content/videos/sources-5f11c97be6b85.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 11.48,
+    "size": 7182882,
+    "bit_rate": 5005000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0,
+      "sample_rate": null,
+      "bit_rate": 5008000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 5008 kb/s, 50 fps, 50 tbr, 12800 tbn (default)"
+    },
+    {
+      "index": 1,
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "fps": null,
+      "sample_rate": 44100,
+      "bit_rate": 3000,
+      "default": true,
+      "attached_pic": false,
+      "description": "aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 3 kb/s (default)"
+    }
+  ],
+  "duration_source": "container"
+}

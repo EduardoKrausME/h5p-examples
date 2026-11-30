@@ -1,0 +1,63 @@
+{
+  "source": "workshop-3-h5p-presentation-1-3fe744eaa1a7/content/videos/sources-64ff7e2a1b53d.mp4",
+  "package": null,
+  "directory": "video-00057",
+  "bytes": 13236659,
+  "duration_seconds": 15.25,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "bit_rate": 6942000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 2.135,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 4.27,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 6.405,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 8.54,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 10.675,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 12.81,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 14.945,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0008.jpg",
+      "first_frame": 1,
+      "last_frame": 8
+    }
+  ],
+  "errors": []
+}

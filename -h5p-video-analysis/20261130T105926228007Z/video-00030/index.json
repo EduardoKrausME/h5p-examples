@@ -1,0 +1,63 @@
+{
+  "source": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98/content/videos/sources-604b9fbb7edb4.mp4",
+  "package": null,
+  "directory": "video-00030",
+  "bytes": 241533,
+  "duration_seconds": 5.44,
+  "width": 1920,
+  "height": 1076,
+  "fps": 29.97,
+  "bit_rate": 355000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 0.7616,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 1.5232,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 2.2848,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 3.0464,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 3.808,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 4.5696,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 5.3312,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0008.jpg",
+      "first_frame": 1,
+      "last_frame": 8
+    }
+  ],
+  "errors": []
+}

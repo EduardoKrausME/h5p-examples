@@ -1,0 +1,27 @@
+{
+  "source": "744-10-296-67b748053e5d/content/videos/files-6122706c26c3c.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "744-10-296-67b748053e5d/content/videos/files-6122706c26c3c.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 4.73,
+    "size": 85458,
+    "bit_rate": 144000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1018,
+      "height": 706,
+      "fps": 15.0,
+      "sample_rate": null,
+      "bit_rate": 141000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1018x706 [SAR 1:1 DAR 509:353], 141 kb/s, 15 fps, 15 tbr, 600 tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

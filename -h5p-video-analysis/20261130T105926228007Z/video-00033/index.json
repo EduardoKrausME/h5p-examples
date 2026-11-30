@@ -1,0 +1,148 @@
+{
+  "source": "being-an-ethical-researcher-25/content/videos/sources-65f071c7132bb.mp4",
+  "package": null,
+  "directory": "video-00033",
+  "bytes": 15290288,
+  "duration_seconds": 106.92,
+  "width": 1280,
+  "height": 720,
+  "fps": 25.0,
+  "bit_rate": 1144000,
+  "video_codec": "h264",
+  "video_stream_index": 1,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 0.28,
+      "type": "scene"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 4.7628,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 9.5256,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 14.2884,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 19.0512,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 23.814,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 28.5768,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0009.jpg",
+      "requested_seconds": 33.3396,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0010.jpg",
+      "requested_seconds": 38.1024,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0011.jpg",
+      "requested_seconds": 42.8652,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0012.jpg",
+      "requested_seconds": 47.628,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0013.jpg",
+      "requested_seconds": 52.3908,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0014.jpg",
+      "requested_seconds": 57.1536,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0015.jpg",
+      "requested_seconds": 61.9164,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0016.jpg",
+      "requested_seconds": 66.6792,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0017.jpg",
+      "requested_seconds": 71.442,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0018.jpg",
+      "requested_seconds": 76.2048,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0019.jpg",
+      "requested_seconds": 80.9676,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0020.jpg",
+      "requested_seconds": 85.7304,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0021.jpg",
+      "requested_seconds": 90.4932,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0022.jpg",
+      "requested_seconds": 95.256,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0023.jpg",
+      "requested_seconds": 100.0188,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0024.jpg",
+      "requested_seconds": 104.7816,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0012.jpg",
+      "first_frame": 1,
+      "last_frame": 12
+    },
+    {
+      "file": "sheet-0013-0024.jpg",
+      "first_frame": 13,
+      "last_frame": 24
+    }
+  ],
+  "errors": []
+}

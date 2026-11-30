@@ -1,0 +1,27 @@
+{
+  "source": "777-01-adrenocortical-hormones-84/content/videos/sources-604a878ff0939.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "777-01-adrenocortical-hormones-84/content/videos/sources-604a878ff0939.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 5.6,
+    "size": 421356,
+    "bit_rate": 602000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 966,
+      "height": 896,
+      "fps": 56.42,
+      "sample_rate": null,
+      "bit_rate": 518000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuvj420p(pc, bt709, progressive), 966x896 [SAR 1:1 DAR 69:64], 518 kb/s, 56.42 fps, 60 tbr, 6k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

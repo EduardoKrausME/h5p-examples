@@ -1,0 +1,63 @@
+{
+  "source": "745-02-286/content/videos/files-612266b0452fe.mp4",
+  "package": null,
+  "directory": "video-00015",
+  "bytes": 2063321,
+  "duration_seconds": 5.53,
+  "width": 1068,
+  "height": 772,
+  "fps": 15.0,
+  "bit_rate": 2983000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 0.7742,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 1.5484,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 2.3226,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 3.0968,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 3.871,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 4.6452,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 5.4194,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0008.jpg",
+      "first_frame": 1,
+      "last_frame": 8
+    }
+  ],
+  "errors": []
+}

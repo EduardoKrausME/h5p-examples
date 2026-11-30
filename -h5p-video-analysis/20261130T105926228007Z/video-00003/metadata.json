@@ -1,0 +1,27 @@
+{
+  "source": "1489-1-insulin-secretion-248/content/videos/sources-6065fafce7076.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "1489-1-insulin-secretion-248/content/videos/sources-6065fafce7076.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 6.08,
+    "size": 58410,
+    "bit_rate": 76000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0,
+      "sample_rate": null,
+      "bit_rate": 73000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 73 kb/s, 25 fps, 25 tbr, 90k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

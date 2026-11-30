@@ -1,0 +1,27 @@
+{
+  "source": "protein-purification-tap-tag7-20/content/videos/sources-6501cd33634d3.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "protein-purification-tap-tag7-20/content/videos/sources-6501cd33634d3.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 23.9,
+    "size": 16347085,
+    "bit_rate": 5471000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 448,
+      "fps": 30.0,
+      "sample_rate": null,
+      "bit_rate": 5469000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(tv, smpte170m, progressive), 640x448 [SAR 1:1 DAR 10:7], 5469 kb/s, 30 fps, 30 tbr, 30k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

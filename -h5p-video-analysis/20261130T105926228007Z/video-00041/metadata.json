@@ -1,0 +1,27 @@
+{
+  "source": "he05-cr-nurse-conversation-with-john-34/content/videos/files-5f034ac59d34e.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "he05-cr-nurse-conversation-with-john-34/content/videos/files-5f034ac59d34e.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 3.78,
+    "size": 1794531,
+    "bit_rate": 3794000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1548,
+      "height": 922,
+      "fps": 60.0,
+      "sample_rate": null,
+      "bit_rate": 3787000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1548x922 [SAR 1:1 DAR 774:461], 3787 kb/s, 60 fps, 60 tbr, 90k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

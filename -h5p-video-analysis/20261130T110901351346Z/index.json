@@ -1,0 +1,78 @@
+{
+  "git_commit": "f5f65fde8ff12b9f81c587ae6199c9b549eb8e07",
+  "ffmpeg": "ffmpeg version 7.1.1-tessus  https://evermeet.cx/ffmpeg/  Copyright (c) 2000-2025 the FFmpeg developers",
+  "metadata_source": "ffmpeg -i",
+  "settings": {
+    "interval": 5,
+    "max_frames": 48,
+    "scenes": true,
+    "only": [
+      "745-05-289-7d17df466ae0/content/videos/files-6122674a2a4c1.mp4"
+    ],
+    "zip": false,
+    "max_size": 1280
+  },
+  "videos": [
+    {
+      "source": "745-05-289-7d17df466ae0/content/videos/files-6122674a2a4c1.mp4",
+      "package": null,
+      "directory": "video-00001",
+      "bytes": 613775,
+      "duration_seconds": 2.87,
+      "width": 1032,
+      "height": 748,
+      "fps": 15.0,
+      "bit_rate": 1712000,
+      "video_codec": "h264",
+      "video_stream_index": 0,
+      "frames": [
+        {
+          "file": "frame-0001.jpg",
+          "requested_seconds": 0.0,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0002.jpg",
+          "requested_seconds": 0.456111,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0003.jpg",
+          "requested_seconds": 0.912222,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0004.jpg",
+          "requested_seconds": 1.368333,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0005.jpg",
+          "requested_seconds": 1.824444,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0006.jpg",
+          "requested_seconds": 2.280556,
+          "type": "regular"
+        },
+        {
+          "file": "frame-0007.jpg",
+          "requested_seconds": 2.736667,
+          "type": "regular"
+        }
+      ],
+      "sheets": [
+        {
+          "file": "sheet-0001-0007.jpg",
+          "first_frame": 1,
+          "last_frame": 7
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "packages": [],
+  "failures": [],
+  "skipped": []
+}

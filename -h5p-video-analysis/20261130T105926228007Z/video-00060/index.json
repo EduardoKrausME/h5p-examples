@@ -1,0 +1,73 @@
+{
+  "source": "workshop-3-h5p-presentation-1-3fe744eaa1a7/content/videos/sources-65008662b10ae.mp4",
+  "package": null,
+  "directory": "video-00060",
+  "bytes": 6791108,
+  "duration_seconds": 40.36,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "bit_rate": 1346000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 4.394756,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 8.789511,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 13.184267,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 17.579022,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 21.973778,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 26.368533,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "requested_seconds": 30.763289,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0009.jpg",
+      "requested_seconds": 35.158044,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0010.jpg",
+      "requested_seconds": 39.5528,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0010.jpg",
+      "first_frame": 1,
+      "last_frame": 10
+    }
+  ],
+  "errors": []
+}

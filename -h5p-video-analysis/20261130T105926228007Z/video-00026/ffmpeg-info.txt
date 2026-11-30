@@ -1,0 +1,18 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '777-06-energy-stores-101/content/videos/sources-604bad64d2bae.mp4':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 0
+    compatible_brands: qt  
+    creation_time   : 2021-03-12T17:57:44.000000Z
+    com.apple.quicktime.make: Apple
+    com.apple.quicktime.model: MacBookAir7,2
+    com.apple.quicktime.software: macOS 11.1 (20C69)
+    com.apple.quicktime.creationdate: 2021-03-12T17:52:27+0000
+  Duration: 00:00:01.87, start: 0.000000, bitrate: 1934 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuvj420p(pc, bt709, progressive), 1394x896 [SAR 1:1 DAR 697:448], 1812 kb/s, 58.99 fps, 60 tbr, 6k tbn (default)
+      Metadata:
+        creation_time   : 2021-03-12T17:57:44.000000Z
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+        encoder         : H.264
+At least one output file must be specified

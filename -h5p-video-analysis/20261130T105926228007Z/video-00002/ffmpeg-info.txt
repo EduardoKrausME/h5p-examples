@@ -1,0 +1,13 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '1255-05-305/content/videos/files-612289d07b7de.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 1
+    compatible_brands: isommp41mp42
+    creation_time   : 2021-08-22T17:28:18.000000Z
+  Duration: 00:00:05.20, start: 0.000000, bitrate: 1042 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 884x704 [SAR 1:1 DAR 221:176], 1039 kb/s, 15 fps, 15 tbr, 600 tbn (default)
+      Metadata:
+        creation_time   : 2021-08-22T17:28:18.000000Z
+        handler_name    : Core Media Video
+        vendor_id       : [0][0][0][0]
+At least one output file must be specified

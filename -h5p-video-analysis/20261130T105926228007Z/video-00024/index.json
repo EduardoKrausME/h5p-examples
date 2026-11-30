@@ -1,0 +1,53 @@
+{
+  "source": "777-06-energy-stores-101/content/videos/sources-604bad4a126f4.mp4",
+  "package": null,
+  "directory": "video-00024",
+  "bytes": 584762,
+  "duration_seconds": 2.29,
+  "width": 1394,
+  "height": 896,
+  "fps": 59.58,
+  "bit_rate": 2039000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 0.44884,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 0.89768,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 1.34652,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 1.79536,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 2.2442,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0006.jpg",
+      "first_frame": 1,
+      "last_frame": 6
+    }
+  ],
+  "errors": []
+}

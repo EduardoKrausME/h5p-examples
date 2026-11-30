@@ -1,0 +1,58 @@
+{
+  "source": "1489-1-insulin-secretion-248/content/videos/sources-6065fb4c7a56e.mp4",
+  "package": null,
+  "directory": "video-00004",
+  "bytes": 131727,
+  "duration_seconds": 2.57,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "bit_rate": 410000,
+  "video_codec": "h264",
+  "video_stream_index": 0,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "requested_seconds": 0.0,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "requested_seconds": 0.419767,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "requested_seconds": 0.839533,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "requested_seconds": 1.2593,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "requested_seconds": 1.679067,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "requested_seconds": 2.098833,
+      "type": "regular"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "requested_seconds": 2.5186,
+      "type": "regular"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-0001-0007.jpg",
+      "first_frame": 1,
+      "last_frame": 7
+    }
+  ],
+  "errors": []
+}

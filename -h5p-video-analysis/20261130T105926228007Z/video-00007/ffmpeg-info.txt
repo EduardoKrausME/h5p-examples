@@ -1,0 +1,14 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '1489-1-insulin-secretion-248/content/videos/sources-6065fb6be3835.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 512
+    compatible_brands: mp42iso2avc1mp41
+    creation_time   : 2022-04-20T15:06:23.000000Z
+    encoder         : HandBrake 1.5.1 2022011000
+  Duration: 00:00:05.47, start: 0.000000, bitrate: 116 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 112 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+      Metadata:
+        creation_time   : 2022-04-20T15:06:23.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+At least one output file must be specified

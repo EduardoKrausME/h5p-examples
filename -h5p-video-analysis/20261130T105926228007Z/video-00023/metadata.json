@@ -1,0 +1,27 @@
+{
+  "source": "777-06-energy-stores-101/content/videos/sources-604bad2a477ea.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "777-06-energy-stores-101/content/videos/sources-604bad2a477ea.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 3.03,
+    "size": 863160,
+    "bit_rate": 2281000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1394,
+      "height": 896,
+      "fps": 55.3,
+      "sample_rate": null,
+      "bit_rate": 1900000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Main) (avc1 / 0x31637661), yuvj420p(pc, bt709, progressive), 1394x896 [SAR 1:1 DAR 697:448], 1900 kb/s, 55.30 fps, 60 tbr, 6k tbn (default)"
+    }
+  ],
+  "duration_source": "container"
+}

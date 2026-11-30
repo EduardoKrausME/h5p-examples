@@ -1,0 +1,40 @@
+{
+  "source": "being-an-ethical-researcher-25/content/videos/sources-65f07deaba0c4.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "being-an-ethical-researcher-25/content/videos/sources-65f07deaba0c4.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 94.21000000000001,
+    "size": 22313652,
+    "bit_rate": 1894000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.97,
+      "sample_rate": null,
+      "bit_rate": 1760000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 1760 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "index": 1,
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "fps": null,
+      "sample_rate": 48000,
+      "bit_rate": 127000,
+      "default": true,
+      "attached_pic": false,
+      "description": "aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 127 kb/s (default)"
+    }
+  ],
+  "duration_source": "container"
+}

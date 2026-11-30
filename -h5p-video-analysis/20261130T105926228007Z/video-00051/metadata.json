@@ -1,0 +1,40 @@
+{
+  "source": "tap-purification-3/content/videos/sources-667bee9ab3532.mp4",
+  "metadata_source": "ffmpeg -i",
+  "format": {
+    "filename": "tap-purification-3/content/videos/sources-667bee9ab3532.mp4",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 18.05,
+    "size": 3954407,
+    "bit_rate": 1752000
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97,
+      "sample_rate": null,
+      "bit_rate": 1618000,
+      "default": true,
+      "attached_pic": false,
+      "description": "h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1618 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    },
+    {
+      "index": 1,
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "fps": null,
+      "sample_rate": 48000,
+      "bit_rate": 128000,
+      "default": true,
+      "attached_pic": false,
+      "description": "aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)"
+    }
+  ],
+  "duration_source": "container"
+}
