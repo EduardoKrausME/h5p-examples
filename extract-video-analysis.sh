@@ -2,7 +2,7 @@
 # Run from the repository root: bash extract-video-analysis.sh --scenes --zip
 set -euo pipefail
 
-for cmd in git python3 ffmpeg ffprobe; do
+for cmd in git python3 ffmpeg; do
     command -v "$cmd" >/dev/null 2>&1 || { echo "Missing dependency: $cmd" >&2; exit 1; }
 done
 
@@ -48,7 +48,7 @@ subtitles = {".vtt", ".srt", ".ass", ".ssa", ".ttml"}
 report = {
     "git_commit": run(["git", "rev-parse", "HEAD"]).stdout.strip(),
     "ffmpeg": run(["ffmpeg", "-version"]).stdout.splitlines()[0],
-    "ffprobe": run(["ffprobe", "-version"]).stdout.splitlines()[0],
+    "metadata_source": "ffmpeg -i",
     "settings": vars(args), "videos": [], "packages": [], "failures": [], "skipped": []
 }
 
@@ -72,6 +72,70 @@ def lfs_pointer(path):
         return False
     with path.open("rb") as f:
         return f.read(64).startswith(b"version https://git-lfs.github.com/spec/v1")
+
+def read_video_metadata(path, source):
+    # With no output specified, FFmpeg normally exits with code 1 after
+    # printing the input information. Do not treat that as a probe failure.
+    result = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info", "-i", str(path)],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+        errors="replace", env=dict(os.environ, LC_ALL="C"))
+    raw = result.stderr
+    if not re.search(r"(?m)^Input #0,", raw):
+        raise ValueError("FFmpeg could not read input: " + raw[-3000:])
+    if result.returncode != 0 and not (
+        "At least one output file must be specified" in raw
+        or "Output file #0 does not contain any stream" in raw
+    ):
+        raise ValueError("FFmpeg input inspection failed: " + raw[-3000:])
+    duration_match = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", raw)
+    duration = None
+    if duration_match:
+        hours, minutes, seconds = map(float, duration_match.groups())
+        duration = number(hours * 3600 + minutes * 60 + seconds)
+    bitrate_match = re.search(r"Duration:[^\r\n]*?\bbitrate:\s*(\d+(?:\.\d+)?)\s*kb/s", raw)
+    format_match = re.search(r"(?m)^Input #0,\s*(.*?),\s*from ", raw)
+    streams = []
+    for match in re.finditer(
+        r"(?m)^\s*Stream #0:(\d+)[^:\r\n]*:\s*(Video|Audio|Subtitle|Data|Attachment):\s*([^\r\n]+)",
+        raw
+    ):
+        index, kind, description = match.groups()
+        codec = re.match(r"([\w.-]+)", description)
+        resolution = re.search(r"(?:^|,\s*)(\d+)x(\d+)(?=[\s,]|$)", description)
+        fps = re.search(r"(\d+(?:\.\d+)?)\s+fps\b", description)
+        rate = re.search(r"(\d+)\s+Hz\b", description)
+        bitrate = re.search(r"(\d+(?:\.\d+)?)\s+kb/s\b", description)
+        streams.append({
+            "index": int(index), "codec_type": kind.lower(),
+            "codec_name": codec.group(1) if codec else None,
+            "width": int(resolution.group(1)) if resolution else None,
+            "height": int(resolution.group(2)) if resolution else None,
+            "fps": float(fps.group(1)) if fps else None,
+            "sample_rate": int(rate.group(1)) if rate else None,
+            "bit_rate": round(float(bitrate.group(1)) * 1000) if bitrate else None,
+            "default": "(default)" in description,
+            "attached_pic": "(attached pic)" in description,
+            "description": description
+        })
+    metadata = {
+        "source": source, "metadata_source": "ffmpeg -i",
+        "format": {"filename": source, "format_name": format_match.group(1) if format_match else None,
+                   "duration": duration, "size": path.stat().st_size,
+                   "bit_rate": round(float(bitrate_match.group(1)) * 1000) if bitrate_match else None},
+        "streams": streams
+    }
+    return metadata, raw.replace(str(path), source)
+
+def estimate_duration(path, stream_index):
+    # Some raw or streamed formats do not advertise a container duration.
+    # Decode only the selected video stream to obtain an approximate end time.
+    result = run(["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "error",
+                  "-progress", "pipe:1", "-nostats", "-i", str(path),
+                  "-map", "0:" + str(stream_index), "-an", "-sn", "-dn",
+                  "-f", "null", "-"])
+    values = re.findall(r"(?m)^out_time_us=(\d+)\s*$", result.stdout)
+    return number(max(map(int, values)) / 1000000) if values else None
 
 def scene_times(path, stream_index, duration):
     cmd = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info",
@@ -115,25 +179,31 @@ def contact_sheets(folder, count):
 def analyze(path, source, package=None):
     if lfs_pointer(path):
         raise ValueError("Git LFS pointer instead of video. Run git lfs pull.")
-    probe = json.loads(run(["ffprobe", "-v", "error", "-show_format",
-                            "-show_streams", "-show_chapters", "-of", "json", str(path)]).stdout)
-    streams = [s for s in probe.get("streams", []) if s.get("codec_type") == "video"
-               and not s.get("disposition", {}).get("attached_pic")]
+    metadata, raw = read_video_metadata(path, source)
+    streams = [s for s in metadata["streams"] if s["codec_type"] == "video" and not s["attached_pic"]]
     if not streams:
         report["skipped"].append({"source": source, "reason": "No video stream."})
         return
-    stream = next((s for s in streams if s.get("disposition", {}).get("default")), streams[0])
+    stream = next((s for s in streams if s["default"]), streams[0])
     idx = stream["index"]
-    duration = number(stream.get("duration")) or number(probe.get("format", {}).get("duration"))
+    duration = metadata["format"]["duration"]
+    metadata["duration_source"] = "container" if duration else "unknown"
+    if not duration:
+        try:
+            duration = estimate_duration(path, idx)
+            if duration:
+                metadata["duration_source"] = "decoded estimate"
+        except Exception as exc:
+            failure(source, exc)
+    metadata["format"]["duration"] = duration
     folder = dest / ("video-%05d" % (len(report["videos"]) + 1))
     folder.mkdir()
-    # Avoid recording temporary or machine-specific paths in the metadata.
-    probe.get("format", {}).update({"filename": source})
-    write_json(folder / "ffprobe.json", probe)
+    write_json(folder / "metadata.json", metadata)
+    (folder / "ffmpeg-info.txt").write_text(raw, encoding="utf-8")
     item = {"source": source, "package": package, "directory": folder.name,
             "bytes": path.stat().st_size, "duration_seconds": duration,
             "width": stream.get("width"), "height": stream.get("height"),
-            "fps": stream.get("avg_frame_rate"), "video_codec": stream.get("codec_name"),
+            "fps": stream.get("fps"), "bit_rate": metadata["format"]["bit_rate"], "video_codec": stream.get("codec_name"),
             "video_stream_index": idx, "frames": [], "sheets": [], "errors": []}
     report["videos"].append(item)
     print("VIDEO:", source, flush=True)
@@ -248,7 +318,7 @@ write_json(dest / "index.json", report)
 with (dest / "README.txt").open("w", encoding="utf-8") as f:
     f.write("Video analysis evidence\n")
     f.write("See index.json for original paths, metadata and requested timestamps.\n")
-    f.write("Each video folder contains individual frames, contact sheets and ffprobe.json.\n")
+    f.write("Each video folder contains individual frames, contact sheets, metadata.json and ffmpeg-info.txt.\n")
     f.write("Sheets are ordered left to right and top to bottom. Frame timestamps are requested seek times, not measured PTS.\n")
     f.write("Original videos and audio are not copied. Embedded H5P JSON and subtitles are included when found.\n")
     f.write("Remote URLs, ignored files, symlinks and nested archives are not downloaded or traversed.\n")
