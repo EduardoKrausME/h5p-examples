@@ -5,9 +5,9 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 657,
+  "total": 650,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
-  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes. Limpeza manual adicional: 7 registros e 15 pastas removidos por solicitação explícita; 8 dessas pastas não estavam catalogadas.",
   "items": [
     {
       "filename": "005-course-presentation-5",
@@ -11036,52 +11036,6 @@
       "warnings": []
     },
     {
-      "filename": "agamotto-25",
-      "folder": "agamotto-25",
-      "title": "Agamotto",
-      "mainLibrary": "H5P.Agamotto",
-      "type": "Sequência de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Demonstração de Agamotto com três camadas de um mapa da Europa, apresentando progressivamente água e fronteiras nacionais, com textos explicativos sobre a técnica de sobreposição.",
-      "topics": [
-        "Cartografia",
-        "Camadas de imagem",
-        "Geografia",
-        "Demonstração H5P"
-      ],
-      "structure": {
-        "images": 3
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "items.0.description",
-          "text": "Let's say, you have some content that works with different layers, e.g. blueprints, schematics, or a map."
-        },
-        {
-          "path": "items.1.description",
-          "text": "Using this content type, you could add more layers bit by bit. Here's the water."
-        },
-        {
-          "path": "items.2.description",
-          "text": "Also, you can present a short description of what people are looking at. We just added country borders."
-        }
-      ],
-      "metadata": {
-        "title": "Agamotto",
-        "language": "en",
-        "mainLibrary": "H5P.Agamotto",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
       "filename": "agamotto-example-46",
       "folder": "agamotto-example-46",
       "title": "Agamotto - example",
@@ -15422,73 +15376,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "collage-example-45",
-      "folder": "collage-example-45",
-      "title": "Collage - example",
-      "mainLibrary": "H5P.Collage",
-      "type": "Colagem de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Colagem de três imagens sobre introdução e boas práticas de ordenha manual e preparação para ordenha, em layout de duas imagens mais uma.",
-      "topics": [
-        "Pecuária",
-        "Ordenha",
-        "Produção de leite"
-      ],
-      "structure": {
-        "images": 3
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued"
-    },
-    {
-      "filename": "column-example-7",
-      "folder": "column-example-7",
-      "title": "Column - example",
-      "mainLibrary": "H5P.Column",
-      "type": "Coluna",
-      "language": "en",
-      "license": "U",
-      "description": "Demonstração de composição de cinco conteúdos H5P em coluna, com texto, acordeão, preenchimento de lacunas, cartões de expressões francesas e atividade dissertativa.",
-      "topics": [
-        "H5P",
-        "Design instrucional",
-        "Composição de atividades"
-      ],
-      "structure": {
-        "content": 5
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Accordion 1.0",
-        "H5P.Blanks 1.12",
-        "H5P.Dialogcards 1.8",
-        "H5P.Essay 1.2"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "content.0.content.params.text",
-          "text": "Column This is a column, as the name suggests it stacks different H5P content types on top of each other in a page."
-        },
-        {
-          "path": "content.3.content.params.description",
-          "text": "French phrases. Turn for the English translation."
-        }
-      ],
-      "metadata": {
-        "title": "Column - example",
-        "language": "en",
-        "mainLibrary": "H5P.Column",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
       "filename": "column-with-images-and-quiz-7",
       "folder": "column-with-images-and-quiz-7",
       "title": "007 - Column with images and t/f quiz",
@@ -16072,201 +15959,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "course-presentation-example-43",
-      "folder": "course-presentation-example-43",
-      "title": "Course presentation - example",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação de seis slides com navegação própria sobre pesquisa com dados, direitos de privacidade de crianças e participação na pesquisa, vinculada a ADR Scotland e SCADR.",
-      "topics": [
-        "Proteção de dados",
-        "Direitos da criança",
-        "Pesquisa"
-      ],
-      "structure": {
-        "slides": 6,
-        "images": 5
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.1",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.2.title",
-          "text": "Next"
-        },
-        {
-          "path": "presentation.slides.1.elements.3.title",
-          "text": "Previous"
-        },
-        {
-          "path": "presentation.slides.0.elements.1.action.params.alt",
-          "text": "ADR Scotland + Children's Data Rights"
-        },
-        {
-          "path": "presentation.slides.1.elements.2.action.params.alt",
-          "text": "What is data research?"
-        },
-        {
-          "path": "presentation.slides.2.elements.0.action.params.alt",
-          "text": "Privacy rights"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.alt",
-          "text": "Your views are important"
-        },
-        {
-          "path": "presentation.slides.4.elements.0.action.params.alt",
-          "text": "SCADR details"
-        }
-      ],
-      "metadata": {
-        "title": "Course presentation - example",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Imagens e vídeo não inspecionados."
-      ]
-    },
-    {
-      "filename": "course-presentation-example-6",
-      "folder": "course-presentation-example-6",
-      "title": "Course presentation - example",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação de curso",
-      "language": "en",
-      "license": "U",
-      "description": "Demonstração de nove slides sobre composição de apresentações H5P, com exemplos de múltipla escolha, lacunas, escolha única e outros formatos interativos e instruções de configuração.",
-      "topics": [
-        "Tecnologia educacional",
-        "H5P",
-        "Autoria de atividades"
-      ],
-      "structure": {
-        "slides": 9,
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.12",
-        "H5P.Dialogcards 1.8",
-        "H5P.DragQuestion 1.13",
-        "H5P.DragText 1.8",
-        "H5P.Image 1.1",
-        "H5P.MarkTheWords 1.9",
-        "H5P.MultiChoice 1.14",
-        "H5P.SingleChoiceSet 1.11",
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.text",
-          "text": "As well as being able to add images, video, audio and links you can add other H5P quiz content types within this course presentation: Multiple choice Drag and drop True/false Fill in the blanks Single choice set Drag text Mark the words Dialog cards Interactive video"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.media.type.params.alt",
-          "text": "Plate of fish and chips with peas"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.answers.0.text",
-          "text": "Option 1"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.answers.1.text",
-          "text": "Option 2"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.answers.2.text",
-          "text": "Option 3"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.question",
-          "text": "Multiple choice question . The options below can be randomized (as this is), under 'Behavioural settings'. You can add feedback to each of the options."
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.metadata.title",
-          "text": "Multiple choice"
-        },
-        {
-          "path": "presentation.slides.2.elements.0.action.params.text",
-          "text": "Fill in the blanks. Again you can edit things such as 'case sensitive' 'minor spelling errors' in 'Behavioural settings'&nbsp; Fill in the missing words:"
-        },
-        {
-          "path": "presentation.slides.2.elements.0.action.metadata.title",
-          "text": "Fill in the Blanks"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.choices.0.question",
-          "text": "Single Choice Set.&nbsp; I've disabled the sound effects for this.&nbsp;It requires a minimum of 2 questions, but you can add multiple alternative answers. There is only overall feedback for this. Q1. Primary colour?"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.choices.1.question",
-          "text": "Q2 Primary colour?"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.overallFeedback.0.feedback",
-          "text": "Feedback for score range, you can add multiple ranges."
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.metadata.title",
-          "text": "Single Choice Set"
-        },
-        {
-          "path": "presentation.slides.4.elements.0.action.params.text",
-          "text": "Drag the phonetic words on the right to the areas on the left in alphabetical order from the top.&nbsp;"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.0.type.params.text",
-          "text": "Alpha"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.1.type.params.text",
-          "text": "Beta"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.2.type.params.text",
-          "text": "Charlie"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.elements.3.type.params.text",
-          "text": "Delta"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.dropZones.0.label",
-          "text": "A"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.question.task.dropZones.1.label",
-          "text": "B"
-        }
-      ],
-      "metadata": {
-        "title": "Course presentation - example",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
-      ]
     },
     {
       "filename": "course-timeline-semester-2-7",
@@ -30703,32 +30395,6 @@
       "warnings": []
     },
     {
-      "filename": "new-college-tour-22",
-      "folder": "new-college-tour-22",
-      "title": "New College tour",
-      "mainLibrary": "H5P.IFrameEmbed",
-      "type": "H5P.IFrameEmbed",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.IFrameEmbed: New College tour. Estrutura: ver JSON original. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "New College tour",
-        "language": "en",
-        "mainLibrary": "H5P.IFrameEmbed",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
       "filename": "new-device-capture-31",
       "folder": "new-device-capture-31",
       "title": "New device capture",
@@ -40073,43 +39739,6 @@
       "warnings": []
     },
     {
-      "filename": "timeline-test-9",
-      "folder": "timeline-test-9",
-      "title": "Timeline Test",
-      "mainLibrary": "H5P.Timeline",
-      "type": "Linha do tempo",
-      "language": "en",
-      "license": "U",
-      "description": "Linha do tempo: Timeline Test. Estrutura: 1 images. Conteúdo original extraído: We have been promoting access to higher education since 1996 | LEAPS is a widening participation programme which aims to encourage and advise students who are traditionally under-represented in higher education. We work in schools where the progression rate to higher education is lower than the national average, and with groups of individuals traditionally under-represented in Higher Education. You can find out more about the schools we work with and our eligibility criteria here .",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "timeline.date.0.headline",
-          "text": "We have been promoting access to higher education since 1996"
-        },
-        {
-          "path": "timeline.text",
-          "text": "LEAPS is a widening participation programme which aims to encourage and advise students who are traditionally under-represented in higher education. We work in schools where the progression rate to higher education is lower than the national average, and with groups of individuals traditionally under-represented in Higher Education. You can find out more about the schools we work with and our eligibility criteria here ."
-        }
-      ],
-      "metadata": {
-        "title": "Timeline Test",
-        "language": "en",
-        "mainLibrary": "H5P.Timeline",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
       "filename": "top1b-complex-structure-17",
       "folder": "top1b-complex-structure-17",
       "title": "Top1B complex structure",
@@ -41825,7 +41454,7 @@
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
     "discarded": 4,
-    "remaining": 653,
+    "remaining": 646,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 1,
@@ -41837,8 +41466,8 @@
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos.",
-    "removedFromRepository": 229,
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado.",
+    "removedFromRepository": 236,
     "removedCriteriaCounts": {
       "incomplete": 20,
       "duplicateContent": 88,
@@ -41846,7 +41475,7 @@
       "emptyOrMediaOnly": 45,
       "testOrPlaceholder": 25,
       "trivial": 29,
-      "manualSelection": 10,
+      "manualSelection": 17,
       "restrictedLicense": 1
     }
   }
