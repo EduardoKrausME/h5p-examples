@@ -11,7 +11,7 @@
 
 ## Descrição visual
 
-Retrato quadrado de pessoa com cabelo castanho preso, barba curta, óculos escuros de armação fina, camiseta preta de mangas compridas e jardineira azul-clara, diante de folhagem verde. Desenhos nos antebraços e caracteres brancos nas mangas; pequeno emblema no bolso.
+Retrato quadrado de pessoa com cabelo castanho preso, barba curta, óculos de lentes transparentes e armação escura fina, camiseta preta de mangas compridas e jardineira azul-clara, diante de folhagem verde. Desenhos nos antebraços e caracteres brancos nas mangas; pequeno emblema no bolso.
 
 ## Texto original da imagem
 

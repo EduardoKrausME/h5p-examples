@@ -11,7 +11,7 @@
 
 ## Descrição visual
 
-Captura de duas páginas brancas lado a lado, em fundo cinza, numeradas 20 (esquerda) e 21 (direita). Página 20 com cabeçalho Thesis Hub, parágrafos e listas sobre EndNote, título verde 4.3 e marca de quebra de seção aproximadamente no terço superior; grande espaço em branco abaixo. Página 21 com cabeçalho à direita, título preto grande 5, subtítulos verdes 5.1, 5.1.1 e 5.2, parágrafos e listas; pequeno ícone de menu Object. A última frase continua fora da página. Numeração próxima às bordas internas das páginas e traços verdes verticais junto aos números. Não há marcadores de hotspot gravados no bitmap.
+Captura de duas páginas brancas lado a lado, em fundo cinza, numeradas 20 (esquerda) e 21 (direita). Página 20 com cabeçalho Thesis Hub, parágrafos e listas sobre EndNote, título verde 4.3 e marca de quebra de seção aproximadamente no terço superior; grande espaço em branco abaixo. Página 21 com cabeçalho à direita, título preto grande 5, subtítulos verdes 5.1, 5.1.1 e 5.2, parágrafos e listas; pequeno ícone de menu Object. A última frase continua fora da página. Os números 20 e 21 aparecem na metade direita dos respectivos rodapés, com traços verdes verticais à esquerda de cada número; não estão posicionados simetricamente junto às duas bordas internas. Não há marcadores de hotspot gravados no bitmap.
 
 ## Texto original da imagem
 
@@ -96,7 +96,7 @@ Demonstrar a organização de documentos de tese e a disposição de páginas pa
 
 ## Contexto H5P (somente leitura)
 
-content/content.json, image (1247 × 879); três hotspots com cabeçalhos Section break: Odd page (x14, y41), Mirrored margins (x48, y28), Different odd and even headers and footers (x93, y3). São metadados/interações, não texto impresso na imagem. O bitmap mostra Section Break (Next Page), enquanto o hotspot recomenda Odd Page para impressão frente e verso: manter a distinção e explicitar a diferença. O exemplo de posição de numeração no texto do terceiro hotspot merece revisão editorial quanto à borda interna/externa em encadernação convencional. As normas universitárias e os nomes de menus são afirmações do material original, não verificados como regras atuais.
+content/content.json, image (1247 × 879); três hotspots com cabeçalhos Section break: Odd page (x14, y41), Mirrored margins (x48, y28), Different odd and even headers and footers (x93, y3). São metadados/interações, não texto impresso na imagem. O bitmap mostra Section Break (Next Page), enquanto o hotspot recomenda Odd Page para impressão frente e verso: manter a distinção e explicitar a diferença. O exemplo de posição de numeração no texto do terceiro hotspot merece revisão editorial quanto à borda interna/externa em encadernação convencional; a captura não demonstra numeração espelhada, pois ambos os números estão na metade direita de suas páginas.  As normas universitárias e os nomes de menus são afirmações do material original, não verificados como regras atuais.
 
 ## Recomendação para tradução e acessibilidade
 
