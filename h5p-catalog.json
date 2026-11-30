@@ -90,7 +90,8 @@
       "warnings": [
         "Fotografias atribuídas a Jackie Aim, University of Edinburgh, com indicação CC BY; licença global U."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 86
     },
     {
       "filename": "006-ecce-homo-behold-the-man-6",
@@ -124,7 +125,8 @@
       "warnings": [
         "Ambas as imagens indicam Associated Press (AP), licença C (copyright); não presumir autorização de reutilização."
       ],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 35
     },
     {
       "filename": "1061-1-lifestyle-changes-174",
@@ -252,7 +254,8 @@
       "warnings": [
         "Gabarito não validado clinicamente; revisar contexto e recomendações antes de reutilizar."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 71
     },
     {
       "filename": "1098-2-274",
@@ -293,7 +296,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 49
     },
     {
       "filename": "1098-3-275",
@@ -334,7 +338,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 46
     },
     {
       "filename": "1098-4-276",
@@ -383,7 +388,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Imagem não inspecionada."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 41
     },
     {
       "filename": "1098-5-277",
@@ -424,7 +430,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 46
     },
     {
       "filename": "1181-01-becks-pregnancy-intro-189",
@@ -489,7 +496,8 @@
       "warnings": [
         "Imagens não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 30
     },
     {
       "filename": "1181-03-what-should-beck-039-s-have-done-204",
@@ -544,7 +552,8 @@
       "warnings": [
         "Revisar recomendações clínicas e posologia; imagem não inspecionada."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "1181-04-dr-jaap-190",
@@ -609,7 +618,8 @@
       "warnings": [
         "Imagens não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 47
     },
     {
       "filename": "1181-05-becks-039-glycaemic-control-191",
@@ -643,7 +653,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 42
     },
     {
       "filename": "1181-06-becks-meets-dr-jaap-192",
@@ -729,7 +740,8 @@
       "warnings": [
         "Metas e orientações originais exigem revisão clínica; imagens não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 53
     },
     {
       "filename": "1181-07-becks-goes-to-see-the-dietician-193",
@@ -860,7 +872,8 @@
       "warnings": [
         "Revisar recomendações clínicas e nutricionais; imagens não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "1181-08-becks-comes-back-to-see-dr-jaap-a-week-later-194",
@@ -916,7 +929,8 @@
       "warnings": [
         "Inspeção visual necessária para avaliar conteúdo e acessibilidade."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 57
     },
     {
       "filename": "1181-09-how-do-insulin-requirements-change-during-pregnancy-195",
@@ -989,7 +1003,8 @@
       "warnings": [
         "Valores e afirmações exigem revisão clínica; gráfico não inspecionado."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 53
     },
     {
       "filename": "1181-10-visit-to-the-clinic-11-weeks-pregnant-196",
@@ -1043,7 +1058,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "1181-11-chris-039-role-197",
@@ -1107,7 +1123,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 47
     },
     {
       "filename": "1181-12-booking-visit-12-weeks-198",
@@ -1171,7 +1188,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 47
     },
     {
       "filename": "1181-15-revision-of-diabetic-neuropathy-199",
@@ -1224,7 +1242,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 52
     },
     {
       "filename": "1181-16-macrosomia-200",
@@ -1273,7 +1292,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "1181-17-becks-at-36-weeks-201",
@@ -1322,7 +1342,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "1181-18-becks-goes-into-labour-202",
@@ -1378,7 +1399,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 56
     },
     {
       "filename": "1207-02-244",
@@ -1414,7 +1436,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 57
     },
     {
       "filename": "1207-08-245",
@@ -1450,7 +1473,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "1207-11-249",
@@ -1501,7 +1525,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "1405-2-parameters-167",
@@ -1643,7 +1668,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "1469-1-conditions-116",
@@ -1679,7 +1705,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "1469-10-causes-of-ulcers-122",
@@ -1770,7 +1797,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "1469-12-lizzie-039-s-diagnosis-367",
@@ -1808,7 +1836,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-12-lizzie-diagnosis-123",
@@ -1880,7 +1909,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "1469-13-pregnancy-advice-124",
@@ -1932,7 +1962,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 71
     },
     {
       "filename": "1469-15-patient-039-s-history-125",
@@ -2000,7 +2031,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-16-investigations-for-lucy-126",
@@ -2087,7 +2119,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 86
     },
     {
       "filename": "1469-17-intimate-examination-procedures-v2-375-c2b64c860905",
@@ -2135,7 +2168,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "1469-18-how-to-proceed-134",
@@ -2191,7 +2225,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "1469-19-lizzie-039-s-future-135",
@@ -2273,7 +2308,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 87
     },
     {
       "filename": "1469-20-136",
@@ -2340,7 +2376,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-3-managing-lucy-117",
@@ -2409,7 +2446,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 91
     },
     {
       "filename": "1469-6-james-diagnosis-118",
@@ -2473,7 +2511,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-7-possible-causes-119",
@@ -2541,7 +2580,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-8-important-tests-120",
@@ -2605,7 +2645,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "1469-9-stages-121",
@@ -2668,7 +2709,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "1490-08-163",
@@ -2722,7 +2764,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 52
     },
     {
       "filename": "1575-01-278",
@@ -2805,7 +2848,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "1575-03-279",
@@ -2852,7 +2896,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "1575-05-v2-380",
@@ -2891,7 +2936,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "1575-06-281",
@@ -2965,7 +3011,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "1575-07-282-34fc798c8e62",
@@ -3004,7 +3051,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 90
     },
     {
       "filename": "1575-10-v2-379",
@@ -3087,7 +3135,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "1575-11-284",
@@ -3118,7 +3167,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 77
     },
     {
       "filename": "1820-01-265",
@@ -3158,7 +3208,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "1820-04-268",
@@ -3209,7 +3260,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "1820-05-269",
@@ -3244,7 +3296,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "1820-06-270",
@@ -3309,7 +3362,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 91
     },
     {
       "filename": "1820-07-271",
@@ -3430,7 +3484,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 87
     },
     {
       "filename": "1820-09-272",
@@ -3493,7 +3548,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "2-a-note-on-the-standard-normal-distribution-16",
@@ -3591,7 +3647,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 57
     },
     {
       "filename": "20mph-course-presentation-test-with-images-3",
@@ -3642,7 +3699,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 67
     },
     {
       "filename": "20mph-course-presentation-test-with-images-37",
@@ -3779,7 +3837,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 65
     },
     {
       "filename": "20mph-hotspots-demo-16",
@@ -3882,7 +3941,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 72
     },
     {
       "filename": "20mph-hotspots-demo-v2-2",
@@ -4003,7 +4063,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 69
     },
     {
       "filename": "20mph-logic-model-interactive-book-demo-25",
@@ -4027,7 +4088,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 64
     },
     {
       "filename": "3-steps-to-writing-an-effective-cv-11",
@@ -4114,7 +4176,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 85
     },
     {
       "filename": "3380-5-summation-1-184",
@@ -4168,7 +4231,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 52
     },
     {
       "filename": "3380-6-summations-2-185",
@@ -4222,7 +4286,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 52
     },
     {
       "filename": "3380-7-summations-3-186",
@@ -4276,7 +4341,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 52
     },
     {
       "filename": "3380-8-summations-4-187",
@@ -4330,7 +4396,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 52
     },
     {
       "filename": "3382-1-251",
@@ -4366,7 +4433,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "3382-1-beta-252",
@@ -4441,7 +4509,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 66
     },
     {
       "filename": "3382-1-hotspots-32",
@@ -4510,7 +4579,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 77
     },
     {
       "filename": "3384-2-mean-188",
@@ -4586,7 +4656,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 60
     },
     {
       "filename": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
@@ -4649,7 +4720,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 71
     },
     {
       "filename": "3391-1-confidence-interval-212",
@@ -4684,7 +4756,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 60
     },
     {
       "filename": "3391-10-zoe-216",
@@ -4727,7 +4800,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 69
     },
     {
       "filename": "3391-3-standard-normal-curve-peaks-239",
@@ -4771,7 +4845,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 61
     },
     {
       "filename": "3391-4-fatter-tails-213",
@@ -4810,7 +4885,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 56
     },
     {
       "filename": "3391-7-t-distribution-215",
@@ -4848,7 +4924,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 54
     },
     {
       "filename": "3392-1-228",
@@ -4886,7 +4963,8 @@
       "warnings": [
         "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 70
     },
     {
       "filename": "3392-3-229",
@@ -4942,7 +5020,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 59
     },
     {
       "filename": "3392-4-234",
@@ -4980,7 +5059,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 67
     },
     {
       "filename": "3392-6-235",
@@ -5014,7 +5094,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 67
     },
     {
       "filename": "3392-8-236",
@@ -5047,7 +5128,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 69
     },
     {
       "filename": "3393-2-under-relative-risk-219",
@@ -5095,7 +5177,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 56
     },
     {
       "filename": "3394-1-unexpected-risk-220",
@@ -5166,7 +5249,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "3396-1-221",
@@ -5226,7 +5310,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 61
     },
     {
       "filename": "3396-2-222",
@@ -5306,7 +5391,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 61
     },
     {
       "filename": "3396-3-223",
@@ -5374,7 +5460,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 61
     },
     {
       "filename": "3396-4-224",
@@ -5413,7 +5500,8 @@
       "warnings": [
         "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 64
     },
     {
       "filename": "3396-6-225",
@@ -5452,7 +5540,8 @@
       "warnings": [
         "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 56
     },
     {
       "filename": "3400-6-227",
@@ -5573,7 +5662,8 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 57
     },
     {
       "filename": "3678-13-pituitary-gland-104",
@@ -5609,7 +5699,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "3678-15-thyroid-hormone-synthesis-105",
@@ -5645,7 +5736,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 57
     },
     {
       "filename": "3678-17-pituitary-gland-106",
@@ -5716,7 +5808,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "3678-18-blood-supply-and-drainage-107",
@@ -5806,7 +5899,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "3678-19-blood-supply-drainage-108",
@@ -5876,7 +5970,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "3678-thyroid-hormone-synthesis-344-10416052b8c1-2",
@@ -5921,7 +6016,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "3712-1-175",
@@ -5999,7 +6095,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 62
     },
     {
       "filename": "626-01-the-wedding-party-152",
@@ -6117,7 +6214,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 45
     },
     {
       "filename": "627-13-hepatocyte-137",
@@ -6153,7 +6251,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 72
     },
     {
       "filename": "627-16-alcohol-induced-coma-138",
@@ -6189,7 +6288,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "775-06-128",
@@ -6247,7 +6347,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "775-11-130",
@@ -6289,7 +6390,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 64
     },
     {
       "filename": "775-12-131",
@@ -6330,7 +6432,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "775-16-140",
@@ -6389,7 +6492,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "775-20-141",
@@ -6482,7 +6586,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 66
     },
     {
       "filename": "775-25-142",
@@ -6585,7 +6690,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 66
     },
     {
       "filename": "776-1-144",
@@ -6651,7 +6757,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 68
     },
     {
       "filename": "776-10-153",
@@ -6734,7 +6841,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 62
     },
     {
       "filename": "776-11-154",
@@ -6835,7 +6943,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "776-12-155",
@@ -6902,7 +7011,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "776-13-156",
@@ -6960,7 +7070,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "776-14-158",
@@ -7038,7 +7149,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "776-16-162",
@@ -7133,7 +7245,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 62
     },
     {
       "filename": "776-17-164",
@@ -7209,7 +7322,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "776-18-165",
@@ -7287,7 +7401,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 62
     },
     {
       "filename": "776-19-166",
@@ -7365,7 +7480,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "776-2-145",
@@ -7432,7 +7548,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "776-21-168",
@@ -7547,7 +7664,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "776-23-169",
@@ -7625,7 +7743,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "776-24-170",
@@ -7724,7 +7843,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 66
     },
     {
       "filename": "776-25-171",
@@ -7825,7 +7945,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 71
     },
     {
       "filename": "776-26-172",
@@ -7948,7 +8069,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "776-27-173",
@@ -8071,7 +8193,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "776-3-146",
@@ -8134,7 +8257,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "776-7-149",
@@ -8201,7 +8325,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "776-8-150",
@@ -8268,7 +8393,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "776-9-151",
@@ -8336,7 +8462,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "777-01-adrenocortical-hormones-84",
@@ -8450,7 +8577,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 66
     },
     {
       "filename": "777-02-sites-of-actions-of-adrenocorticoid-homones-85",
@@ -8527,7 +8655,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 55
     },
     {
       "filename": "777-05-glucocorticoids-1-metabolic-homeostasis-102",
@@ -8573,7 +8702,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "777-06-energy-stores-101",
@@ -8628,7 +8758,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 76
     },
     {
       "filename": "777-11-glucocorticoids-3-immunosuppression-87",
@@ -8678,7 +8809,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98",
@@ -8732,7 +8864,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 66
     },
     {
       "filename": "777-15-mineralocorticoids-1-kidney-function-88",
@@ -8773,7 +8906,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "777-17-mineralocorticoid-actions-90",
@@ -8822,7 +8956,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 57
     },
     {
       "filename": "858-20-statistics-intro-53",
@@ -8862,7 +8997,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 84
     },
     {
       "filename": "895-05-147",
@@ -8949,7 +9085,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 55
     },
     {
       "filename": "895-09-49",
@@ -9012,7 +9149,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 71
     },
     {
       "filename": "895-10-46",
@@ -9036,7 +9174,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "895-11-50",
@@ -9071,7 +9210,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "895-13-52",
@@ -9118,7 +9258,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "895-3-48",
@@ -9141,7 +9282,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "928-12-will-039-s-father-161",
@@ -9194,7 +9336,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 47
     },
     {
       "filename": "944-04-63",
@@ -9280,7 +9423,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "945-17-82",
@@ -9321,7 +9465,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "945-18-83",
@@ -9378,7 +9523,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 61
     },
     {
       "filename": "945-5-78",
@@ -9418,7 +9564,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "945-6-tom-039-s-history-79",
@@ -9458,7 +9605,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "945-8-80",
@@ -9499,7 +9647,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "946-04-this-is-tom-039-s-karyotyping-28",
@@ -9540,7 +9689,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "946-13-visual-pathways-27",
@@ -9564,7 +9714,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "946-14-visual-field-test-29",
@@ -9613,7 +9764,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "946-17-hypothalamus-pituitary-overview-30",
@@ -9680,7 +9832,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "946-19-pituitary-surgery-31",
@@ -9725,7 +9878,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "946-20-hypopit-symptoms-32",
@@ -9787,7 +9941,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "974-11-glucometer-110",
@@ -9823,7 +9978,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "974-5-blood-109",
@@ -9858,7 +10014,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "977-11-the-oral-glucose-tolerance-test-133",
@@ -9911,7 +10068,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "978-6-aims-of-treatment-in-diabetes-111",
@@ -9946,7 +10104,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "978-7-registrar-039-s-dilema-112",
@@ -10008,7 +10167,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 73
     },
     {
       "filename": "978-8-action-profiles-113",
@@ -10043,7 +10203,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 55
     },
     {
       "filename": "978-9-insulin-pen-114",
@@ -10096,7 +10257,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "979-04-139",
@@ -10174,7 +10336,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "a-1",
@@ -10309,7 +10472,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 55
     },
     {
       "filename": "a-brief-and-incomplete-timeline-of-healthcare-and-social-care-support-in-scotland-the-uk-and-6",
@@ -10392,7 +10556,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 63
     },
     {
       "filename": "a-few-days-later-365",
@@ -10428,7 +10593,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 49
     },
     {
       "filename": "a-framework-of-accountability-answers-35",
@@ -10505,7 +10671,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 63
     },
     {
       "filename": "a-note-on-the-standard-normal-distribution-course-presentation-17",
@@ -10611,7 +10778,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 75
     },
     {
       "filename": "activity-classification-mcguire-leisure-26",
@@ -10660,7 +10828,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "adv10-adaptations-24",
@@ -10706,7 +10875,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "adv10-assessment-centre-v2-23",
@@ -10806,7 +10976,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "adv10-flora-concerns-22",
@@ -10872,7 +11043,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "adv10-mcguire-driving-leisure-25",
@@ -10915,7 +11087,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "advent-calendar-beta-15",
@@ -10995,7 +11168,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 67
     },
     {
       "filename": "afforestation-and-reforestation-29",
@@ -11089,7 +11263,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 82
     },
     {
       "filename": "agamotto-example-46",
@@ -11112,7 +11287,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 64
     },
     {
       "filename": "agamotto-test-6",
@@ -11154,7 +11330,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 53
     },
     {
       "filename": "albedo-21",
@@ -11187,7 +11364,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 65
     },
     {
       "filename": "alcohol-overload-and-blood-glucose-370",
@@ -11235,7 +11413,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "amine-carbon-capture-plant-25",
@@ -11354,7 +11533,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 83
     },
     {
       "filename": "anaesthesia-definitions-2",
@@ -11442,7 +11622,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "anaesthesia-of-fish-2-18",
@@ -11518,7 +11699,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 66
     },
     {
       "filename": "anaesthesia-record-6",
@@ -11641,7 +11823,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "anaesthetic-triad-14",
@@ -11680,7 +11863,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 84
     },
     {
       "filename": "appearance-and-behaviour-mania-19",
@@ -11737,7 +11921,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "appearance-and-behaviour-schizophrenia-16",
@@ -11817,7 +12002,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "areas-to-target-5",
@@ -11894,7 +12080,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 75
     },
     {
       "filename": "aspiring-protocol-training-assessment-v2-58",
@@ -11919,7 +12106,8 @@
         "H5P.TrueFalse 1.8"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 91
     },
     {
       "filename": "assemble-the-permease-subunits-to-create-a-circle-in-the-middle-6",
@@ -11943,7 +12131,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 78
     },
     {
       "filename": "assessment-and-underlying-pathology-of-laboratory-and-farm-animals-2-20",
@@ -12019,7 +12208,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 64
     },
     {
       "filename": "bacterial-vaginosis-management-353",
@@ -12059,7 +12249,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 73
     },
     {
       "filename": "barriers-to-exercise-2",
@@ -12160,7 +12351,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "bat-biology-24",
@@ -12300,7 +12492,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 91
     },
     {
       "filename": "beck-039-s-shot-game-363",
@@ -12358,7 +12551,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "benefits-of-learn-ultra-2",
@@ -12406,7 +12600,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 72
     },
     {
       "filename": "bio-energy-and-ccs-beccs-28",
@@ -12509,7 +12704,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 73
     },
     {
       "filename": "biochemistry-programme-2-6",
@@ -12532,7 +12728,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
@@ -12619,7 +12816,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 74
     },
     {
       "filename": "blog-decision-tree-60",
@@ -12753,7 +12951,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 82
     },
     {
       "filename": "blood-sampling-sites-36",
@@ -12886,7 +13085,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 76
     },
     {
       "filename": "blood-volume-14",
@@ -12932,7 +13132,8 @@
       "warnings": [
         "Não constitui protocolo de coleta."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 68
     },
     {
       "filename": "bmedsci-evening-20",
@@ -12986,7 +13187,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 66
     },
     {
       "filename": "boards-and-committees-membership-remit-23",
@@ -13041,7 +13243,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 64
     },
     {
       "filename": "boards-committees-24",
@@ -13089,7 +13292,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 74
     },
     {
       "filename": "branching-scenario-example-8",
@@ -13175,7 +13379,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 88
     },
     {
       "filename": "cal-1-7-t-distributions-1",
@@ -13236,7 +13441,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 62
     },
     {
       "filename": "cal-1-7-t-distributions-formula-for-se-2",
@@ -13301,7 +13507,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 69
     },
     {
       "filename": "cal-2-5-confidence-level-4",
@@ -13402,7 +13609,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 84
     },
     {
       "filename": "cal-3-5-exploring-the-inverse-relationship-3",
@@ -13476,7 +13684,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "cal-3-all-cause-mortality-22",
@@ -13528,7 +13737,8 @@
       "warnings": [
         "Gráfico não inspecionado, conferir valores e rótulos."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 77
     },
     {
       "filename": "cal-3-comparing-post-operative-outcomes-for-different-procedures-18",
@@ -13581,7 +13791,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 77
     },
     {
       "filename": "cal-3-how-do-i-obtain-a-single-odds-value-19",
@@ -13606,7 +13817,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "cal-790-pregnancy-wheel-38",
@@ -13656,7 +13868,8 @@
       "warnings": [
         "Exercício histórico não validado clinicamente."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 80
     },
     {
       "filename": "cal-979-16-209",
@@ -13709,7 +13922,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Imagens não inspecionadas e textos alternativos genéricos."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "cal-979-20-242",
@@ -13754,7 +13968,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 55
     },
     {
       "filename": "cal1469-18-column-18",
@@ -13823,7 +14038,8 @@
       "warnings": [
         "Gabarito e orientações clínicas não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 86
     },
     {
       "filename": "cal1469-18-column-true-false-23",
@@ -13892,7 +14108,8 @@
       "warnings": [
         "Nome da pasta sugere verdadeiro/falso, mas contém múltipla escolha. Recomendações não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "cal1469-18-course-presentation-19",
@@ -13920,7 +14137,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 85
     },
     {
       "filename": "cal1469-18-question-set-true-false-22",
@@ -13974,7 +14192,8 @@
       "warnings": [
         "Variante de navegação de questionário. Recomendações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 87
     },
     {
       "filename": "calculating-blood-volume-for-blood-sampling-35",
@@ -14031,7 +14250,8 @@
       "warnings": [
         "Parâmetros de coleta dependem de protocolo e avaliação veterinária."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 75
     },
     {
       "filename": "calculating-measures-of-central-tendency-in-hospital-costs-for-open-repair-of-aaas-11",
@@ -14052,7 +14272,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 87
     },
     {
       "filename": "calculating-medetomidine-dose-for-a-rabbit-step-1-37",
@@ -14074,7 +14295,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 75
     },
     {
       "filename": "calculating-medetomidine-dose-for-a-rabbit-step-2-38",
@@ -14135,7 +14357,8 @@
       "warnings": [
         "Exercício aritmético, não valida dose ou administração."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "carbon-capture-storage-27",
@@ -14235,7 +14458,8 @@
       "warnings": [
         "Oito zonas sem elementos corretos. Finalidade gráfica exige inspeção do fundo e elementos."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 81
     },
     {
       "filename": "carbon-footprint-activity-2-10",
@@ -14305,7 +14529,8 @@
       "warnings": [
         "Ordem e estimativas de emissões não verificadas."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 77
     },
     {
       "filename": "career-compass-1",
@@ -14382,7 +14607,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 77
     },
     {
       "filename": "case-01-non-contrast-ct-head-5",
@@ -14410,7 +14636,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 82
     },
     {
       "filename": "case-3-emotional-eating-disorders-27",
@@ -14454,7 +14681,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "cell-beater-13",
@@ -14497,7 +14725,8 @@
       "warnings": [
         "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "child-protection-and-handling-disclosures-4",
@@ -14537,7 +14766,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 83
     },
     {
       "filename": "child-protection-and-handling-disclosures-question-set-5",
@@ -14584,7 +14814,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 96
     },
     {
       "filename": "classroom-tech-36",
@@ -14628,7 +14859,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 75
     },
     {
       "filename": "clinical-journey-3",
@@ -14763,7 +14995,8 @@
       "warnings": [
         "Versão de arquivo com descrições provisórias em parte dos pontos."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 60
     },
     {
       "filename": "clinical-practice-es-4",
@@ -14898,7 +15131,8 @@
       "warnings": [
         "Versão de arquivo com textos resumidos, mantida como variante linguística."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "clinical-practice-es-v2-7",
@@ -15033,7 +15267,8 @@
       "warnings": [
         "Quatro pontos iniciais têm textos abreviados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "clinical-practice-v2-5",
@@ -15056,7 +15291,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "clinical-practice-v3-6",
@@ -15191,7 +15427,8 @@
       "warnings": [
         "Marcado como não utilizado no título original. Perguntas contextuais diferem da versão v2."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "cognition-and-insight-15",
@@ -15221,7 +15458,8 @@
         "H5P.Summary 1.8"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "column-with-images-and-quiz-7",
@@ -15247,7 +15485,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 80
     },
     {
       "filename": "combining-risk-13",
@@ -15300,7 +15539,8 @@
       "warnings": [
         "Origem do erro depende de exercício anterior não incluído."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 83
     },
     {
       "filename": "complex-case-tutorial-2-the-teen-years-25",
@@ -15394,7 +15634,8 @@
       "warnings": [
         "Material para formação profissional, conteúdo clínico e vídeos não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "confidence-interval-21",
@@ -15417,7 +15658,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 75
     },
     {
       "filename": "confidence-interval-calculator-introduction-40",
@@ -15516,7 +15758,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "consumer-behaviour-theories-8",
@@ -15597,7 +15840,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 75
     },
     {
       "filename": "course-presentation-2-1de2a65dd1eb",
@@ -15645,7 +15889,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 83
     },
     {
       "filename": "course-timeline-semester-2-7",
@@ -15691,7 +15936,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 71
     },
     {
       "filename": "critical-friends-11",
@@ -15783,7 +16029,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 83
     },
     {
       "filename": "critical-thinking-21",
@@ -15917,7 +16164,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 88
     },
     {
       "filename": "crossword-31",
@@ -16010,7 +16258,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 82
     },
     {
       "filename": "crossword-demo-2-35",
@@ -16140,7 +16389,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 80
     },
     {
       "filename": "ct-pause-for-thought-15",
@@ -16184,7 +16434,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "ct-stop-and-think-21",
@@ -16222,7 +16473,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "cv-layout-sorter-5",
@@ -16255,7 +16507,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 81
     },
     {
       "filename": "cv-steps-to-success-6",
@@ -16296,7 +16549,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 84
     },
     {
       "filename": "demystifying-the-recruitment-process-10",
@@ -16354,7 +16608,8 @@
       "warnings": [
         "Contexto britânico, verificar legislação e dados institucionais antes de adaptar."
       ],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 89
     },
     {
       "filename": "detailed-history-356",
@@ -16391,7 +16646,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 73
     },
     {
       "filename": "diabetes-foot-screening-timeline-62",
@@ -16446,7 +16702,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 58
     },
     {
       "filename": "dialog-cards-9",
@@ -16467,7 +16724,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "differing-priorities-207",
@@ -16519,7 +16777,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Imagens não inspecionadas e textos alternativos genéricos."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 46
     },
     {
       "filename": "dilution-2",
@@ -16658,7 +16917,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 87
     },
     {
       "filename": "direct-air-capture-dac-31",
@@ -16758,7 +17018,8 @@
       "warnings": [
         "Zonas sem respostas e múltiplos destinos exigem inspeção do diagrama."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 81
     },
     {
       "filename": "divinity-theology-and-religious-studies-1",
@@ -16794,7 +17055,8 @@
       "warnings": [
         "Tema específico depende de inspeção visual."
       ],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 63
     },
     {
       "filename": "diy-film-school-storyboard-26",
@@ -16818,7 +17080,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 68
     },
     {
       "filename": "dlam-memory-game-jackie-11",
@@ -16919,7 +17182,8 @@
       "warnings": [
         "Metadados e textos alternativos discordantes. Não é possível confirmar o assunto das imagens sem inspeção."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "double-printing-6",
@@ -16942,7 +17206,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 72
     },
     {
       "filename": "double-sided-printing-9",
@@ -17005,7 +17270,8 @@
       "warnings": [
         "Exigências institucionais devem ser verificadas antes da adaptação."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 75
     },
     {
       "filename": "drag-and-drop-10",
@@ -17055,7 +17321,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 83
     },
     {
       "filename": "drag-and-drop-test-14",
@@ -17080,7 +17347,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 85
     },
     {
       "filename": "drag-and-drop-text-boxes-to-assign-a-prospective-severity-to-each-of-these-images-3",
@@ -17154,7 +17422,8 @@
       "warnings": [
         "Uma zona também aceita um elemento de imagem. Revisar gabarito e parâmetros regulatórios antes de reutilizar."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 83
     },
     {
       "filename": "drag-text-11",
@@ -17198,7 +17467,8 @@
       "warnings": [
         "Stornoway aparece grafado Stornaway no original."
       ],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 86
     },
     {
       "filename": "drivers-changes-impacts-15",
@@ -17259,7 +17529,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 72
     },
     {
       "filename": "e-coli-envelope-4",
@@ -17369,7 +17640,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 81
     },
     {
       "filename": "eating-practices-health-vs-sustainability-2-11",
@@ -17453,7 +17725,8 @@
       "warnings": [
         "Alegações nutricionais e ambientais não verificadas."
       ],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 81
     },
     {
       "filename": "eating-true-false-quiz-5",
@@ -17527,7 +17800,8 @@
       "warnings": [
         "Gabarito e recomendações clínicas não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 91
     },
     {
       "filename": "ecori-dna-surface-wire-2-2",
@@ -17583,7 +17857,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 53
     },
     {
       "filename": "edinburgh-model-module-2-teacher-presence-1",
@@ -17656,7 +17931,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 94
     },
     {
       "filename": "endnote-citation-7",
@@ -17709,7 +17985,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 75
     },
     {
       "filename": "enhanced-weathering-30",
@@ -17809,7 +18086,8 @@
       "warnings": [
         "Fundo diferente da variante DAC, conteúdo visual não inspecionado e várias zonas sem resposta."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 78
     },
     {
       "filename": "environmental-enrichment-1",
@@ -17934,7 +18212,8 @@
       "warnings": [
         "Práticas e requisitos regulatórios não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 84
     },
     {
       "filename": "environmental-enrichment-in-zebrafish-52",
@@ -18050,7 +18329,8 @@
       "warnings": [
         "Práticas de manejo não validadas."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 81
     },
     {
       "filename": "ethics-v001-2",
@@ -18095,7 +18375,8 @@
       "warnings": [
         "Datas 0001 e 0002 funcionam como ordenação conceitual, não cronologia histórica."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 71
     },
     {
       "filename": "ethics-v002-1",
@@ -18229,7 +18510,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 74
     },
     {
       "filename": "ethics-v002-3",
@@ -18364,7 +18646,8 @@
       "warnings": [
         "Variante de navegação mais compacta que Research journey, com títulos diferentes."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 77
     },
     {
       "filename": "europe-map-1",
@@ -18452,7 +18735,8 @@
       "warnings": [
         "Projetos e planos descritos são históricos e não foram atualizados."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 74
     },
     {
       "filename": "europe-map-strategyccus-32",
@@ -18476,7 +18760,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 71
     },
     {
       "filename": "exacerbating-factors-drag-and-drop-8",
@@ -18588,7 +18873,8 @@
       "warnings": [
         "Condição clínica de referência não explicitada no exercício."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "example-003-simple-drag-and-drop-3",
@@ -18638,7 +18924,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 83
     },
     {
       "filename": "example-content-arts-of-europe-10",
@@ -18781,7 +19068,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 85
     },
     {
       "filename": "example-content-drag-and-drop-4",
@@ -18813,7 +19101,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 84
     },
     {
       "filename": "example-content-image-hotspots-1",
@@ -18890,7 +19179,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Metadado de uma imagem menciona Espanha em ponto da Lituânia. Conferir bandeira antes de publicar."
       ],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 69
     },
     {
       "filename": "example-drag-and-drop-hypopit-symptoms-5",
@@ -18978,7 +19268,8 @@
       "warnings": [
         "Sintomas no fundo não inspecionados e gabarito não validado clinicamente."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "example-image-hotspots-insulin-aims-2-7",
@@ -19002,7 +19293,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "example-image-hotspots-insulin-aims-6",
@@ -19026,7 +19318,8 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 57
     },
     {
       "filename": "example-image-slider-3",
@@ -19071,7 +19364,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 57
     },
     {
       "filename": "example-quiz-question-set-genital-ulceration-8",
@@ -19095,7 +19389,8 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 90
     },
     {
       "filename": "examples-of-deforestation-influencing-zoonotic-disease-transmission-2",
@@ -19127,7 +19422,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 67
     },
     {
       "filename": "examples-of-zoonotic-disease-30",
@@ -19237,7 +19533,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Orientações sanitárias não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "exercise-1-9-how-does-the-sample-standard-deviation-influence-the-width-of-a-confidence-inte-15",
@@ -19288,7 +19585,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 78
     },
     {
       "filename": "expresiones-utiles-2-28",
@@ -19362,7 +19660,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 78
     },
     {
       "filename": "expresiones-utiles-27",
@@ -19436,7 +19735,8 @@
       "warnings": [
         "Variante com avaliação de resposta digitada, distinta dos cartões de diálogo."
       ],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 81
     },
     {
       "filename": "fac-3-2-2-classification-of-cubics-1",
@@ -19546,7 +19846,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 83
     },
     {
       "filename": "fac-3-2-2-classification-of-quadratics-2",
@@ -19656,7 +19957,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 83
     },
     {
       "filename": "factors-promoting-user-engagement-14",
@@ -19698,7 +20000,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 62
     },
     {
       "filename": "faq-referencing-24",
@@ -19750,7 +20053,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 66
     },
     {
       "filename": "faq-rgp-assessment-26",
@@ -19773,7 +20077,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 66
     },
     {
       "filename": "faq-rgp-equipment-and-access-charges-27",
@@ -19875,7 +20180,8 @@
       "warnings": [
         "Orientações específicas de uma proposta acadêmica hipotética."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 60
     },
     {
       "filename": "faq-rgp-experimental-planning-and-preliminary-data-25",
@@ -19951,7 +20257,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 65
     },
     {
       "filename": "faq-rgp-referencing-28",
@@ -20003,7 +20310,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 63
     },
     {
       "filename": "faq-word-limits-23",
@@ -20089,7 +20397,8 @@
       "warnings": [
         "Limites específicos do curso de origem."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 65
     },
     {
       "filename": "faqs-structure-of-project-report-22",
@@ -20173,7 +20482,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 65
     },
     {
       "filename": "fieldnotes-and-interviews-35",
@@ -20225,7 +20535,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 78
     },
     {
       "filename": "fieldwork-positionality-access-and-ethics-34",
@@ -20281,7 +20592,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 81
     },
     {
       "filename": "fill-in-the-blanks-12",
@@ -20319,7 +20631,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 79
     },
     {
       "filename": "find-multiple-hotspots-1",
@@ -20361,7 +20674,8 @@
       "warnings": [
         "Distinção culinária e botânica exige contextualização."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 85
     },
     {
       "filename": "find-the-hotspot-1",
@@ -20401,7 +20715,8 @@
       "warnings": [
         "Afirmação etimológica não verificada."
       ],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 87
     },
     {
       "filename": "find-the-hotspot-14",
@@ -20441,7 +20756,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 84
     },
     {
       "filename": "finding-the-limits-for-a-95-confidence-interval-12",
@@ -20480,7 +20796,8 @@
       "warnings": [
         "Dados de média e erro padrão dependem de contexto anterior não incluído."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 77
     },
     {
       "filename": "flora-driving-husband-19",
@@ -20554,7 +20871,8 @@
       "warnings": [
         "Referências à DVLA são específicas do Reino Unido. Condutas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 82
     },
     {
       "filename": "focal-mechanisms-and-rake-7",
@@ -20661,7 +20979,8 @@
       "warnings": [
         "Diagramas não inspecionados."
       ],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 93
     },
     {
       "filename": "frame-dorsalis-pedis-test-course-presentation-6",
@@ -20748,7 +21067,8 @@
       "warnings": [
         "Localizações e orientações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "frame-neurological-screening-4",
@@ -20828,7 +21148,8 @@
       "warnings": [
         "Inspecionar fundo e pontuação. Todos os marcadores são aceitos em cada região, por serem visualmente intercambiáveis."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 80
     },
     {
       "filename": "frame-neurological-screening-nhs-england-9",
@@ -20892,7 +21213,8 @@
       "warnings": [
         "Há referência duplicada e índice de destino fora do intervalo nos elementos. Revisar funcionamento e adequação clínica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "frame-posterior-tibial-10",
@@ -20987,7 +21309,8 @@
       "warnings": [
         "Textos de pergunta ainda mencionam a artéria dorsal do pé. Corrigir antes de reutilizar."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 77
     },
     {
       "filename": "frame-risk-stratification-and-triage-summary-hotspots-3",
@@ -21090,7 +21413,8 @@
       "warnings": [
         "Protocolo escocês de origem, não validado clinicamente."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "frame-risk-stratification-and-triage-summary-nhs-england-8",
@@ -21201,7 +21525,8 @@
       "warnings": [
         "Protocolo inglês distinto da variante escocesa. Revisar vigência antes de reutilizar."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "game-map-11",
@@ -21343,7 +21668,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 87
     },
     {
       "filename": "game-map-test-52",
@@ -21406,7 +21732,8 @@
       "warnings": [
         "Reutiliza temas de diagramas clínicos já catalogados, com modalidade de navegação diferente e sem avaliação pontuada."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "gender-determination-2-33",
@@ -21463,7 +21790,8 @@
       "warnings": [
         "Generalizações dependem da espécie."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 80
     },
     {
       "filename": "gender-determination-32",
@@ -21548,7 +21876,8 @@
       "warnings": [
         "Técnicas de exame e manejo devem ser avaliadas por profissional habilitado."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 76
     },
     {
       "filename": "gga2-conjugation-activity-new-17",
@@ -21690,7 +22019,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 84
     },
     {
       "filename": "graduate-attributes-29",
@@ -21774,7 +22104,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 68
     },
     {
       "filename": "guess-the-answer-15",
@@ -21818,7 +22149,8 @@
       "warnings": [
         "Fotografia está configurada como imagem da solução, não como estímulo inicial. Revisar apresentação."
       ],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 73
     },
     {
       "filename": "handling-of-laboratory-mice-and-rats-1",
@@ -21889,7 +22221,8 @@
       "warnings": [
         "Orientações de manejo não validadas."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "he05-cr-nurse-conversation-with-john-34",
@@ -21949,7 +22282,8 @@
       "warnings": [
         "Vídeo sem interações configuradas, preservado pelo material complementar. Transcrição visual e mídia não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 61
     },
     {
       "filename": "he05-intro-cr-bacpr-comp-28",
@@ -22012,7 +22346,8 @@
       "warnings": [
         "Diretrizes clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "he05-intro-referral-to-cardiac-rehabilitation-cr-30",
@@ -22098,7 +22433,8 @@
       "warnings": [
         "Gabarito depende de diretrizes e contexto assistencial."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 88
     },
     {
       "filename": "he05-intro-to-cases-31",
@@ -22147,7 +22483,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "he05-michal-cardiac-surgeon-return-v3-35",
@@ -22202,7 +22539,8 @@
       "warnings": [
         "Detalhes das cenas dependem de inspeção visual."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "he05-michal-s-follow-up-36",
@@ -22261,7 +22599,8 @@
       "warnings": [
         "Conteúdo das ilustrações não inspecionado."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "he05-what-is-cr-29",
@@ -22335,7 +22674,8 @@
       "warnings": [
         "Gabarito não validado clinicamente."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 82
     },
     {
       "filename": "he05-what-is-happening-to-john-33",
@@ -22394,7 +22734,8 @@
       "warnings": [
         "Conteúdo clínico não validado."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "he06-terms-heart-failure-39",
@@ -22449,7 +22790,8 @@
       "warnings": [
         "Explicações estão nas imagens, não inspecionadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "health-challenges-13",
@@ -22511,7 +22853,8 @@
       "warnings": [
         "Estatísticas e atualidade clínica não verificadas."
       ],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 70
     },
     {
       "filename": "hedgehog-biology-26",
@@ -22652,7 +22995,8 @@
       "warnings": [
         "Dados biológicos e orientações de manejo não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 76
     },
     {
       "filename": "hein110432024-milestones-of-digital-health-key-events-55",
@@ -22736,7 +23080,8 @@
       "warnings": [
         "Datas e alegações de pioneirismo não verificadas."
       ],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 63
     },
     {
       "filename": "hein11063-defining-evaluation-2-54",
@@ -22782,7 +23127,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 71
     },
     {
       "filename": "hein11063-defining-evaluation-53",
@@ -22823,7 +23169,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 70
     },
     {
       "filename": "hein11063-week-2-vocabulary-check-56",
@@ -22859,7 +23206,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 67
     },
     {
       "filename": "hein110632024-drag-and-drop-57",
@@ -22897,7 +23245,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 81
     },
     {
       "filename": "hein11064-communication-tools-37",
@@ -23005,7 +23354,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 79
     },
     {
       "filename": "hein11064-test-your-knowledge-of-organisaitonal-change-models-38",
@@ -23037,7 +23387,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 85
     },
     {
       "filename": "hein11076-vocabulary-check-health-and-care-interoperability-and-information-exchange-50",
@@ -23092,7 +23443,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 71
     },
     {
       "filename": "hein11082-selection-bias-32",
@@ -23172,7 +23524,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 72
     },
     {
       "filename": "hein11082-three-types-of-measurement-of-service-transformation-31",
@@ -23214,7 +23567,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 69
     },
     {
       "filename": "hein110822024-smart-principles-for-writing-effective-goals-29",
@@ -23257,7 +23611,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 75
     },
     {
       "filename": "hein11083-medical-device-regulations-definitions-49-be5f29b89f2b-2",
@@ -23295,7 +23650,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 69
     },
     {
       "filename": "hein11086-design-brief-1-navigating-care-redefining-the-hospital-journey-27",
@@ -23367,7 +23723,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 63
     },
     {
       "filename": "hein11086-design-brief-2-embracing-connections-redefining-communications-in-care-homes-28-0d7f92ba4ab4",
@@ -23415,7 +23772,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 63
     },
     {
       "filename": "highlighting-46",
@@ -23461,7 +23819,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 74
     },
     {
       "filename": "history-of-art-1a-exam-preparation-q1-4",
@@ -23556,7 +23915,8 @@
       "warnings": [
         "Instrução original menciona dez slides, mas o JSON contém nove."
       ],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 76
     },
     {
       "filename": "human-anatomy-2-3",
@@ -23592,7 +23952,8 @@
       "warnings": [
         "Estruturas específicas dependem da inspeção visual. Metadados das imagens indicam CC BY-NC-SA 4.0."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 49
     },
     {
       "filename": "human-anatomy-31",
@@ -23643,7 +24004,8 @@
       "warnings": [
         "Metadados das imagens indicam CC BY-SA 4.0. Arquivos não inspecionados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "human-anatomy-joe-33",
@@ -23666,7 +24028,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "human-anatomy-somebody-30",
@@ -23724,7 +24087,8 @@
       "warnings": [
         "Variante com imagens de dimensões, rótulos e metadados distintos. CC BY-NC-SA 4.0 nas imagens."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "human-health-hazards-associated-in-working-with-animals-eu-4-13-15",
@@ -23860,7 +24224,8 @@
       "warnings": [
         "Orientações de prevenção não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 81
     },
     {
       "filename": "humane-endpoints-8",
@@ -23931,7 +24296,8 @@
       "warnings": [
         "Critérios regulatórios e científicos não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 86
     },
     {
       "filename": "humane-endpoints-zf-48",
@@ -24003,7 +24369,8 @@
       "warnings": [
         "Variante com conteúdo específico de peixe-zebra. Requisitos regulatórios não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 86
     },
     {
       "filename": "husbandry-envrionment-conditions-15",
@@ -24121,7 +24488,8 @@
       "warnings": [
         "Parâmetros de instalação dependem de espécie, protocolo e regulamentação."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 85
     },
     {
       "filename": "ica-activity-2-1-5",
@@ -24220,7 +24588,8 @@
       "warnings": [
         "Referências jurídicas não atualizadas."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 68
     },
     {
       "filename": "ica-activity-2-concepts-b-8",
@@ -24319,7 +24688,8 @@
       "warnings": [
         "Referências jurídicas não atualizadas."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 68
     },
     {
       "filename": "ica-activity-4-12",
@@ -24357,7 +24727,8 @@
       "warnings": [
         "Avaliação automática verifica somente a palavra TRUE, não a qualidade da justificativa."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 67
     },
     {
       "filename": "ica-week-1-activity-1-2-31",
@@ -24412,7 +24783,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 78
     },
     {
       "filename": "ica-week-1-activity-1-3-32",
@@ -24467,7 +24839,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 78
     },
     {
       "filename": "ica-week-1-activity-1-4-33",
@@ -24489,7 +24862,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 75
     },
     {
       "filename": "ica-week-1-activity-1-5-34",
@@ -24544,7 +24918,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 78
     },
     {
       "filename": "ica-week-1-activity-2-35",
@@ -24605,7 +24980,8 @@
       "warnings": [
         "Todas as alternativas estão marcadas como corretas. Verificar variações conforme a jurisdição."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 72
     },
     {
       "filename": "ica-week-1-activity-3-5",
@@ -24649,7 +25025,8 @@
       "warnings": [
         "Referências institucionais não atualizadas."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 71
     },
     {
       "filename": "ica-week-2-activity-2-48",
@@ -24694,7 +25071,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 70
     },
     {
       "filename": "ica-week-2-activity-2-concepts-a-2",
@@ -24718,7 +25096,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 67
     },
     {
       "filename": "ica-week-2-activity-3-37",
@@ -24760,7 +25139,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 81
     },
     {
       "filename": "ica-week-3-activity-1-b-39",
@@ -24811,7 +25191,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 72
     },
     {
       "filename": "ica-week-3-activity-1-c-40",
@@ -24862,7 +25243,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 71
     },
     {
       "filename": "ica-week-3-activity-1-d-41",
@@ -24913,7 +25295,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 72
     },
     {
       "filename": "ica-week-4-activity-2-21",
@@ -24978,7 +25361,8 @@
       "warnings": [
         "Gabarito jurídico não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-2-22",
@@ -25043,7 +25427,8 @@
       "warnings": [
         "Gabarito jurídico não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-3-23",
@@ -25108,7 +25493,8 @@
       "warnings": [
         "Gabarito e jurisprudência não atualizados."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-5-activity-1-a-24",
@@ -25181,7 +25567,8 @@
       "warnings": [
         "Todas as alternativas estão marcadas como corretas. Normas e prazos não atualizados."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-5-activity-1-b-25",
@@ -25250,7 +25637,8 @@
       "warnings": [
         "Gabarito e diretrizes da IBA não atualizados."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 68
     },
     {
       "filename": "ica-week-5-activity-1-c-26",
@@ -25289,7 +25677,8 @@
       "warnings": [
         "A avaliação automática por palavras-chave não substitui a correção da argumentação."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 72
     },
     {
       "filename": "ica-week-5-activity-2-29",
@@ -25331,7 +25720,8 @@
       "warnings": [
         "Numeração e edição das diretrizes não verificadas."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 70
     },
     {
       "filename": "ica-week-5-activity-2-a-7",
@@ -25373,7 +25763,8 @@
       "warnings": [
         "Instrução menciona lista amarela, mas o sistema de listas IBA exige conferência na edição aplicável."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 74
     },
     {
       "filename": "ica-week-5-activity-2-b-27",
@@ -25415,7 +25806,8 @@
       "warnings": [
         "Numeração e gabarito das diretrizes não verificados."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 70
     },
     {
       "filename": "ica-week-5-activity-2-c-28",
@@ -25458,7 +25850,8 @@
       "warnings": [
         "Diretrizes da IBA não atualizadas."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 70
     },
     {
       "filename": "ica-week-7-activity-1-42",
@@ -25523,7 +25916,8 @@
       "warnings": [
         "Enunciado remete a caso anterior não incluído. Direito inglês não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 71
     },
     {
       "filename": "ica-week-7-activity-1-b-43",
@@ -25588,7 +25982,8 @@
       "warnings": [
         "Depende de contexto anterior. Direito aplicável não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 68
     },
     {
       "filename": "ica-week-7-activity-2-a-44",
@@ -25610,7 +26005,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 74
     },
     {
       "filename": "ica-week-7-activity-2-b-45",
@@ -25650,7 +26046,8 @@
       "warnings": [
         "Gabarito jurídico não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-7-activity-2-d-47",
@@ -25690,7 +26087,8 @@
       "warnings": [
         "Gabarito jurídico não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 64
     },
     {
       "filename": "ica-week-8-activity-1-49",
@@ -25747,7 +26145,8 @@
       "warnings": [
         "Legislação e gabarito não atualizados."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 71
     },
     {
       "filename": "ica-week-8-activity-2-50",
@@ -25804,7 +26203,8 @@
       "warnings": [
         "Gabarito jurídico não atualizado."
       ],
-      "Categoria": "Direito e legislação"
+      "Categoria": "Direito e legislação",
+      "notaConversao": 68
     },
     {
       "filename": "identification-of-zebrafish-46",
@@ -25898,7 +26298,8 @@
       "warnings": [
         "Métodos invasivos e requisitos regulatórios exigem avaliação especializada."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 64
     },
     {
       "filename": "identify-different-types-of-writing-25",
@@ -25964,7 +26365,8 @@
       "warnings": [
         "Seis atividades repetem o título Number of references. Inspecionar fundos para confirmar critérios."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 93
     },
     {
       "filename": "image-choice-30",
@@ -25988,7 +26390,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 81
     },
     {
       "filename": "image-hotspots-3",
@@ -26034,7 +26437,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 70
     },
     {
       "filename": "image-hotspots-front-view-003-4",
@@ -26121,7 +26525,8 @@
       "warnings": [
         "Orientações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "image-hotspots-side-view-9",
@@ -26208,7 +26613,8 @@
       "warnings": [
         "Orientações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "image-sequencing-example-planets-quiz-1",
@@ -26229,7 +26635,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 75
     },
     {
       "filename": "image-slider-demo-4",
@@ -26350,7 +26757,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Um slide não contém arquivo de imagem, mas possui texto alternativo. Variante de carrossel com conteúdo substancial."
       ],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 52
     },
     {
       "filename": "in-80-days-around-the-world-40",
@@ -26377,7 +26785,8 @@
         "H5P.Audio 1.5"
       ],
       "status": "catalogued",
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 65
     },
     {
       "filename": "influences-10",
@@ -26443,7 +26852,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 84
     },
     {
       "filename": "influencing-factors-2",
@@ -26559,7 +26969,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 75
     },
     {
       "filename": "informacion-personal-26",
@@ -26600,7 +27011,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 91
     },
     {
       "filename": "insectivore-biology-28-e6d5ad8fb7e3",
@@ -26650,7 +27062,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 86
     },
     {
       "filename": "insulin-039-s-physiological-role-366",
@@ -26719,7 +27132,8 @@
       "warnings": [
         "Imagens não inspecionadas e explicações fisiológicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 59
     },
     {
       "filename": "interactive-book-2-7f1dd2d9a265",
@@ -26776,7 +27190,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 86
     },
     {
       "filename": "intraoperative-supportive-care-1",
@@ -26827,7 +27242,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 75
     },
     {
       "filename": "is-this-normal-1-10",
@@ -26874,7 +27290,8 @@
       "warnings": [
         "Vídeo não inspecionado."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 68
     },
     {
       "filename": "is-this-normal-3-11",
@@ -26898,7 +27315,8 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 61
     },
     {
       "filename": "joint-goal-setting-3",
@@ -26994,7 +27412,8 @@
       "warnings": [
         "Gabarito classifica alguns objetivos funcionais como tratamento. Revisar antes de reutilizar."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "kaltura-capture-32-5ab63a0c81d9",
@@ -27059,7 +27478,8 @@
       "warnings": [
         "Interface histórica, não conferida na versão atual."
       ],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 79
     },
     {
       "filename": "key-principles-3",
@@ -27143,7 +27563,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 65
     },
     {
       "filename": "kinship-care-v1-55",
@@ -27243,7 +27664,8 @@
       "warnings": [
         "Vídeo marcado com copyright C nos metadados de mídia, apesar da licença global U. Verificar autorização antes de reutilizar."
       ],
-      "Categoria": "Ciências sociais e cidadania"
+      "Categoria": "Ciências sociais e cidadania",
+      "notaConversao": 35
     },
     {
       "filename": "lab-book-variation-31",
@@ -27267,7 +27689,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 88
     },
     {
       "filename": "learning-activity-about-b-subtilis-sporulation-11",
@@ -27396,7 +27819,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 81
     },
     {
       "filename": "learning-types-16",
@@ -27419,7 +27843,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 77
     },
     {
       "filename": "lectures-01-07-quiz-2-7ea3bedc378b-2",
@@ -27507,7 +27932,8 @@
       "warnings": [
         "Normas e versões mencionadas não atualizadas."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 89
     },
     {
       "filename": "leisure-important-27",
@@ -27562,7 +27988,8 @@
       "warnings": [
         "Referências e alegações clínicas não verificadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "m-xanthus-kin-recognition-and-communication-2-13",
@@ -27697,7 +28124,8 @@
       "warnings": [
         "Diagramas e explicações científicas não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 84
     },
     {
       "filename": "maintaining-records-7",
@@ -27806,7 +28234,8 @@
       "warnings": [
         "Requisitos legais britânicos não atualizados."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 70
     },
     {
       "filename": "making-notes-in-lectures-2-20",
@@ -27847,7 +28276,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 70
     },
     {
       "filename": "making-notes-in-lectures-4",
@@ -27907,7 +28337,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 63
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-1-interactive-video-11",
@@ -27979,7 +28410,8 @@
       "warnings": [
         "Vídeo externo não reproduzido. Mídia CC BY-NC-SA 4.0, orientações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-4-interactive-video-14",
@@ -28055,7 +28487,8 @@
       "warnings": [
         "Vídeo externo não reproduzido. Mídia CC BY-NC-SA 4.0."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-5-interactive-video-15",
@@ -28127,7 +28560,8 @@
       "warnings": [
         "Vídeo externo não reproduzido. Mídia CC BY-NC-SA 4.0."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-6-interactive-video-16",
@@ -28207,7 +28641,8 @@
       "warnings": [
         "Vídeo externo não reproduzido. Mídia CC BY-NC-SA 4.0."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 80
     },
     {
       "filename": "marjorie-rackstraw-29",
@@ -28242,7 +28677,8 @@
       "warnings": [
         "A segunda imagem não tem descrição, finalidade comparativa depende de inspeção visual."
       ],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 53
     },
     {
       "filename": "mary-039-s-experiments-activity-1",
@@ -28306,7 +28742,8 @@
       "warnings": [
         "Depende integralmente de quatro sites de experimentos e formulário externo, não verificados. Adaptar coleta de respostas."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 77
     },
     {
       "filename": "mass-and-density-2-4",
@@ -28346,7 +28783,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 84
     },
     {
       "filename": "materials-required-to-carry-out-an-elisa-364",
@@ -28415,7 +28853,8 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Procedimentos e reagentes não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "med-ush-bpdshsc-choose-your-programming-enviornment-52",
@@ -28452,7 +28891,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Computação e ciência de dados"
+      "Categoria": "Computação e ciência de dados",
+      "notaConversao": 80
     },
     {
       "filename": "med-ush-bpdshsc-tidy-data-51",
@@ -28497,7 +28937,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Computação e ciência de dados"
+      "Categoria": "Computação e ciência de dados",
+      "notaConversao": 62
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -28634,7 +29075,8 @@
       "warnings": [
         "Afirmações de eficácia não verificadas."
       ],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 92
     },
     {
       "filename": "milestones-of-digital-health-23",
@@ -28704,7 +29146,8 @@
       "warnings": [
         "Variante de livro com atualização até 2025. Datas, estatísticas e alegações de desempenho não verificadas."
       ],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 74
     },
     {
       "filename": "mini-recfective-cycle-8",
@@ -28738,7 +29181,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 75
     },
     {
       "filename": "modify-sytle-5",
@@ -28783,7 +29227,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 75
     },
     {
       "filename": "module-outlines-2",
@@ -28831,7 +29276,8 @@
       "warnings": [
         "Inclui objetivos de módulo e não apenas lista de competências. Requisitos legais não atualizados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 66
     },
     {
       "filename": "module-outlines-with-ilos-12",
@@ -28943,7 +29389,8 @@
       "warnings": [
         "Referências regulatórias e condições da avaliação específicas do curso de origem."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "monitoring-anaesthetic-depth-2-10",
@@ -29061,7 +29508,8 @@
       "warnings": [
         "Parâmetros e condutas exigem revisão especializada."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 68
     },
     {
       "filename": "monitoring-and-audit-week-2-accordion-6",
@@ -29140,7 +29588,8 @@
       "warnings": [
         "Parte do caso depende de contexto anterior. Requisitos regulatórios não atualizados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 59
     },
     {
       "filename": "mood-depression-22",
@@ -29248,7 +29697,8 @@
       "warnings": [
         "Vídeo externo e gabarito clínico não verificados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "mustelid-biology-40",
@@ -29392,7 +29842,8 @@
       "warnings": [
         "Dados biológicos, manejo e legislação não verificados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 91
     },
     {
       "filename": "my-diabetes-my-way-quotes-45",
@@ -29446,7 +29897,8 @@
       "warnings": [
         "Estatísticas e resultados de estudos não verificados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "named-persons-53",
@@ -29554,7 +30006,8 @@
       "warnings": [
         "Regulamentação britânica não atualizada."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 77
     },
     {
       "filename": "nasa-space-rockets-39",
@@ -29575,7 +30028,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 75
     },
     {
       "filename": "negative-interference-and-non-reciprocality-2-8",
@@ -29599,7 +30053,8 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 78
     },
     {
       "filename": "neurological-screening-2-43",
@@ -29668,7 +30123,8 @@
       "warnings": [
         "Modelo não renderizado. Três pontos não constituem protocolo completo de avaliação."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 68
     },
     {
       "filename": "new-college-rooms-technical-facilities-2-17",
@@ -29702,7 +30158,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 70
     },
     {
       "filename": "new-device-capture-31",
@@ -29745,7 +30202,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 72
     },
     {
       "filename": "non-communicable-diseases-ncds-12",
@@ -29807,7 +30265,8 @@
       "warnings": [
         "Estatísticas e afirmações clínicas não atualizadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "normal-movement-multiple-choice-17",
@@ -29889,7 +30348,8 @@
       "warnings": [
         "Formulações clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 76
     },
     {
       "filename": "note-taking-in-the-field-22",
@@ -29985,7 +30445,8 @@
       "warnings": [
         "Requisitos legais e práticas de manejo não atualizados."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 87
     },
     {
       "filename": "observing-the-patient-accordion-10",
@@ -30105,7 +30566,8 @@
       "warnings": [
         "Condutas clínicas não validadas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 58
     },
     {
       "filename": "ocean-fertilisation-32",
@@ -30217,7 +30679,8 @@
       "warnings": [
         "Fundo e símbolos não inspecionados. Várias zonas não possuem resposta correta, verificar funcionamento."
       ],
-      "Categoria": "Meio ambiente e sustentabilidade"
+      "Categoria": "Meio ambiente e sustentabilidade",
+      "notaConversao": 78
     },
     {
       "filename": "online-case-discussion-1-the-early-years-23",
@@ -30243,7 +30706,8 @@
         "H5P.Video 1.3"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 64
     },
     {
       "filename": "orbital-mechanics-introductory-8",
@@ -30298,7 +30762,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 77
     },
     {
       "filename": "other-transport-options-flora-20",
@@ -30399,7 +30864,8 @@
       "warnings": [
         "Serviços e critérios de acesso escoceses não atualizados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "pain-management-3-13",
@@ -30514,7 +30980,8 @@
       "warnings": [
         "Condutas farmacológicas e gabarito não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 85
     },
     {
       "filename": "pain-management-in-fish-51",
@@ -30617,7 +31084,8 @@
       "warnings": [
         "Condutas farmacológicas e gabarito não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 85
     },
     {
       "filename": "perception-and-mood-14",
@@ -30762,7 +31230,8 @@
       "warnings": [
         "Definições, diagnósticos diferenciais e gabaritos não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 84
     },
     {
       "filename": "perception-and-mood-schizophrenia-17",
@@ -30843,7 +31312,8 @@
       "warnings": [
         "Vídeo externo não reproduzido e gabarito clínico não validado."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 76
     },
     {
       "filename": "photograph-51-15",
@@ -30866,7 +31336,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "plagiarism-definition-15",
@@ -30906,7 +31377,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 77
     },
     {
       "filename": "planning-and-conducting-a-small-scale-practitioner-enquiry-2-22",
@@ -30958,7 +31430,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 66
     },
     {
       "filename": "planning-the-transportation-of-golden-eagle-juvenile-chicks-21",
@@ -31099,7 +31572,8 @@
       "warnings": [
         "Protocolos de manejo e requisitos regulatórios não verificados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 67
     },
     {
       "filename": "portein-purification-tap-tap-2",
@@ -31219,7 +31693,8 @@
       "warnings": [
         "Contém nota editorial provisória e feedback incompleto em uma alternativa. Revisar fluxo e conteúdo científico."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 82
     },
     {
       "filename": "positioning-before-and-after-image-juxtaposition-5",
@@ -31276,7 +31751,8 @@
       "warnings": [
         "Detalhes das fotografias não inspecionados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 49
     },
     {
       "filename": "positioning-quiz-side-view-3",
@@ -31360,7 +31836,8 @@
       "warnings": [
         "Imagem e gabarito não validados clinicamente."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 79
     },
     {
       "filename": "post-surgery-check-cage-card-5",
@@ -31420,7 +31897,8 @@
       "warnings": [
         "Práticas e requisitos regulatórios não validados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "posterior-tibial-pulse-41",
@@ -31493,7 +31971,8 @@
       "warnings": [
         "Modelo não renderizado. Rótulo adicional sem conteúdo e localização clínica não validada."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 77
     },
     {
       "filename": "pre-mortem-42",
@@ -31613,7 +32092,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 79
     },
     {
       "filename": "pre-panel-33",
@@ -31672,7 +32152,8 @@
       "warnings": [
         "Painéis identificados apenas pelas letras A a E, dependem do contexto de uma atividade anterior."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 60
     },
     {
       "filename": "preanaesthetic-agents-or-premedication-21-3-21-4-8",
@@ -31766,7 +32247,8 @@
       "warnings": [
         "Condutas e afirmações farmacológicas não validadas."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 81
     },
     {
       "filename": "procedural-barrier-pathogens-45",
@@ -31871,7 +32353,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 70
     },
     {
       "filename": "project-course-timeline-semester-1-12",
@@ -31931,7 +32414,8 @@
       "warnings": [
         "Cronograma e prazos específicos do curso de origem."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 71
     },
     {
       "filename": "project-course-timeline-semester-2-13",
@@ -31979,7 +32463,8 @@
       "warnings": [
         "Cronograma e prazos específicos do curso de origem."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 71
     },
     {
       "filename": "promoting-user-engagement-early-13",
@@ -32021,7 +32506,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 67
     },
     {
       "filename": "protein-purification-tap-tag3-4",
@@ -32160,7 +32646,8 @@
       "warnings": [
         "Versão curta com ramificação adicional sobre EDTA. Fluxo e fundamentos científicos não testados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 91
     },
     {
       "filename": "protein-purification-tap-tag7-20",
@@ -32302,7 +32789,8 @@
       "warnings": [
         "Versão revisada do grafo da variante TAP-TAG6. Arquivos de mídia, fluxo de execução e conteúdo científico não verificados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 80
     },
     {
       "filename": "protocol-training-assessment-57",
@@ -32440,7 +32928,8 @@
       "warnings": [
         "Material específico do estudo original. Não utilizar como orientação clínica ou protocolo atualizado sem revisão."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 91
     },
     {
       "filename": "questions-on-health-and-disease-31",
@@ -32501,7 +32990,8 @@
       "warnings": [
         "Gabarito e epidemiologia não verificados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 75
     },
     {
       "filename": "quiz-question-set-2",
@@ -32534,7 +33024,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 85
     },
     {
       "filename": "rabbit-and-hare-biology-25",
@@ -32674,7 +33165,8 @@
       "warnings": [
         "Dados biológicos e manejo não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 89
     },
     {
       "filename": "rake-exercises-6",
@@ -32713,7 +33205,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 84
     },
     {
       "filename": "rate-the-references-13",
@@ -32752,7 +33245,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 72
     },
     {
       "filename": "recombinant-frequencies-and-interference-6",
@@ -32891,7 +33385,8 @@
       "warnings": [
         "Diagramas e cálculos não executados no player."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 75
     },
     {
       "filename": "refinement-49",
@@ -32965,7 +33460,8 @@
       "warnings": [
         "Práticas e orientações veterinárias não validadas."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 73
     },
     {
       "filename": "refinement-7",
@@ -32986,7 +33482,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 69
     },
     {
       "filename": "remote-asthma-reviews-dr-omer-hamour-interviewed-by-viv-marsh-1",
@@ -33120,7 +33617,8 @@
       "warnings": [
         "Resultados da pesquisa, dados quantitativos e disponibilidade das plataformas não verificados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 67
     },
     {
       "filename": "requirements-of-immunoassays-362",
@@ -33196,7 +33694,8 @@
       "warnings": [
         "Parâmetros analíticos específicos não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 61
     },
     {
       "filename": "research-approval-quiz-2",
@@ -33229,7 +33728,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 84
     },
     {
       "filename": "research-journey-es-2",
@@ -33363,7 +33863,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 69
     },
     {
       "filename": "research-project-components-11",
@@ -33442,7 +33943,8 @@
       "warnings": [
         "Distribuição de créditos específica do curso original."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 77
     },
     {
       "filename": "revision-of-the-male-cycle-25",
@@ -33466,7 +33968,8 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 69
     },
     {
       "filename": "rodent-biology-27",
@@ -33611,7 +34114,8 @@
       "warnings": [
         "Dados taxonômicos, biológicos e de manejo não validados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 84
     },
     {
       "filename": "rodent-sensory-world-3",
@@ -33681,7 +34185,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 74
     },
     {
       "filename": "saludar-24",
@@ -33780,7 +34285,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 79
     },
     {
       "filename": "scenario-5-8fee34bcec87",
@@ -33816,7 +34322,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 72
     },
     {
       "filename": "schedule-1-procedures-for-prenatal-rodents-13",
@@ -33837,7 +34344,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "seismometer-2",
@@ -33884,7 +34392,8 @@
       "warnings": [
         "Dois pontos repetem o mesmo rótulo. Fundo não inspecionado."
       ],
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 75
     },
     {
       "filename": "service-improvement-introduction-the-quality-cycle-21",
@@ -33946,7 +34455,8 @@
       "warnings": [
         "Referências institucionais escocesas e gabarito não atualizados."
       ],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 90
     },
     {
       "filename": "service-transformation-overview-41-c06a363fd553",
@@ -33989,7 +34499,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 69
     },
     {
       "filename": "setting-up-for-inhalation-anaesthesia-39",
@@ -34027,7 +34538,8 @@
       "warnings": [
         "Orientações de segurança, nomenclatura e gabarito exigem revisão especializada."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 75
     },
     {
       "filename": "severity-classification-2-44",
@@ -34120,7 +34632,8 @@
       "warnings": [
         "Critérios regulatórios e gabaritos não atualizados."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 83
     },
     {
       "filename": "single-choice-set-19",
@@ -34141,7 +34654,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 83
     },
     {
       "filename": "single-choice-set-4",
@@ -34180,7 +34694,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 79
     },
     {
       "filename": "skin-of-colour-resource-stewart-5",
@@ -34325,7 +34840,8 @@
       "warnings": [
         "Imagens, licenças, generalizações e gabaritos clínicos não verificados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 83
     },
     {
       "filename": "smart-vs-non-smart-30",
@@ -34424,7 +34940,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 94
     },
     {
       "filename": "solenoid-model-18",
@@ -34475,7 +34992,8 @@
       "warnings": [
         "Modelo estrutural apresentado como hipótese didática, não como descrição universal da cromatina."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 72
     },
     {
       "filename": "sort-the-paragraphs-29",
@@ -34514,7 +35032,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 82
     },
     {
       "filename": "space-rockets-liam-d-39",
@@ -34574,7 +35093,8 @@
       "warnings": [
         "Imagens não inspecionadas."
       ],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 77
     },
     {
       "filename": "space-rockets-marc-32",
@@ -34594,7 +35114,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 82
     },
     {
       "filename": "spasticity-quiz-2",
@@ -34676,7 +35197,8 @@
       "warnings": [
         "Gabarito e recomendações clínicas não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 73
     },
     {
       "filename": "specific-recognition-of-an-adenine-base-16",
@@ -34725,7 +35247,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 72
     },
     {
       "filename": "speech-and-thought-2-13",
@@ -34871,7 +35394,8 @@
       "warnings": [
         "Definições e gabaritos clínicos não validados."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 84
     },
     {
       "filename": "speech-and-thought-depression-21",
@@ -34930,7 +35454,8 @@
       "warnings": [
         "Vídeo externo não reproduzido. Avaliação clínica não validada."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "squirrel-biology-23",
@@ -35074,7 +35599,8 @@
       "warnings": [
         "Mapas, legislação e dados biológicos não atualizados."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 84
     },
     {
       "filename": "srnas-5",
@@ -35170,7 +35696,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "stars-end-of-life-care-case-study-ina-mccrory-1",
@@ -35271,7 +35798,8 @@
       "warnings": [
         "Vídeo HTTP externo não reproduzido. Condutas e informações de prognóstico exigem revisão clínica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 77
     },
     {
       "filename": "stereotyping-patients-36",
@@ -35294,7 +35822,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 58
     },
     {
       "filename": "structural-biology-interactive-course-summary-8",
@@ -35355,7 +35884,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 72
     },
     {
       "filename": "structural-biology-timeline-21",
@@ -35443,7 +35973,8 @@
       "warnings": [
         "Cronograma específico do curso de origem."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 68
     },
     {
       "filename": "summary-20",
@@ -35465,7 +35996,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Geografia e geologia"
+      "Categoria": "Geografia e geologia",
+      "notaConversao": 84
     },
     {
       "filename": "supercytes-how-to-play-the-standard-game-24",
@@ -35593,7 +36125,8 @@
       "warnings": [
         "Depende do baralho e materiais complementares do jogo original."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "supercytes-memory-game-35",
@@ -35614,7 +36147,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 77
     },
     {
       "filename": "supercytes-memory-game-karen-36",
@@ -35691,7 +36225,8 @@
       "warnings": [
         "Versão com maior cobertura de tipos celulares. Primeiro cartão rotulado B Cell contém descrição conflitante Dendritic cell. Corrigir após inspeção visual."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 75
     },
     {
       "filename": "tap-purification-3",
@@ -35849,7 +36384,8 @@
       "warnings": [
         "Estrutura didática distinta da série TAP-TAG. Mídias e gabaritos não executados ou validados cientificamente."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 85
     },
     {
       "filename": "tap-tagprotocolklg-lab-calmodulin-column-theory-and-practice-16",
@@ -35892,7 +36428,8 @@
       "warnings": [
         "Detalhes dependem de inspeção das imagens."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "tap-tagprotocolklg-lab-igg-theory-and-practice-11",
@@ -35935,7 +36472,8 @@
       "warnings": [
         "Detalhes dependem de inspeção das imagens."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "tap-tagprotocolklg-lab-tev-protease-step-15",
@@ -35978,7 +36516,8 @@
       "warnings": [
         "Detalhes dependem de inspeção das imagens."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "tdc-lecture-10-part-1-dna-base-14",
@@ -36045,7 +36584,8 @@
       "warnings": [
         "Conferir o rótulo amina com o diagrama."
       ],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 71
     },
     {
       "filename": "teaching-pcs-senate-oldham-and-porteous-18",
@@ -36112,7 +36652,8 @@
       "warnings": [
         "Instruções específicas das salas Senate, Oldham e Porteous; requer adaptação."
       ],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 76
     },
     {
       "filename": "teaching-technology-before-and-after-39",
@@ -36146,7 +36687,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 63
     },
     {
       "filename": "terminology-2-42",
@@ -36232,7 +36774,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 75
     },
     {
       "filename": "test-2-26",
@@ -36311,7 +36854,8 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 91
     },
     {
       "filename": "test-3-6",
@@ -36444,7 +36988,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 89
     },
     {
       "filename": "test-37",
@@ -36496,7 +37041,8 @@
       "warnings": [
         "Contextualizar generalizações sobre latitude e estação de observação."
       ],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 86
     },
     {
       "filename": "test-4-7",
@@ -36629,7 +37175,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 89
     },
     {
       "filename": "test-5-8",
@@ -36762,7 +37309,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 89
     },
     {
       "filename": "test-6-9",
@@ -36897,7 +37445,8 @@
       "warnings": [
         "A definição de bloqueio do pensamento no gabarito usa o termo intencional; requer revisão clínica."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 85
     },
     {
       "filename": "test-7-10",
@@ -37032,7 +37581,8 @@
       "warnings": [
         "Uma questão contém alternativa repetida; revisar os gabaritos."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 80
     },
     {
       "filename": "test-image-juxtaposition-hospital-dave-6",
@@ -37053,7 +37603,8 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 51
     },
     {
       "filename": "test-your-knowledge-of-communication-models-and-traditions-35",
@@ -37093,7 +37644,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 90
     },
     {
       "filename": "the-confidence-interval-for-the-population-mean-20",
@@ -37181,7 +37733,8 @@
       "warnings": [
         "Guia visual, não calculadora funcional; preservado pela modalidade de hotspots e instruções explícitas."
       ],
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 77
     },
     {
       "filename": "the-evolution-of-data-standards-40",
@@ -37265,7 +37818,8 @@
       "warnings": [
         "Datas e referências normativas não verificadas externamente."
       ],
-      "Categoria": "Saúde digital e gestão em saúde"
+      "Categoria": "Saúde digital e gestão em saúde",
+      "notaConversao": 66
     },
     {
       "filename": "the-five-freedoms-29",
@@ -37307,7 +37861,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 86
     },
     {
       "filename": "the-question-is-in-the-answer-30",
@@ -37339,7 +37894,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 74
     },
     {
       "filename": "the-structure-of-a-news-views-article-5",
@@ -37370,7 +37926,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 84
     },
     {
       "filename": "three-curves-test-34",
@@ -37395,7 +37952,8 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Matemática e estatística"
+      "Categoria": "Matemática e estatística",
+      "notaConversao": 74
     },
     {
       "filename": "timeline-21",
@@ -37450,7 +38008,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Artes, cultura e história"
+      "Categoria": "Artes, cultura e história",
+      "notaConversao": 70
     },
     {
       "filename": "timeline-example-1",
@@ -37524,7 +38083,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 70
     },
     {
       "filename": "top1b-complex-structure-17",
@@ -37573,7 +38133,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     },
     {
       "filename": "transcript-accordion-3",
@@ -37615,7 +38176,8 @@
       "warnings": [
         "Instruções específicas do Learn; adaptar à plataforma utilizada."
       ],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 63
     },
     {
       "filename": "tutorials-and-se-course-outline-2",
@@ -37667,7 +38229,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 70
     },
     {
       "filename": "two-platforms-3",
@@ -37702,7 +38265,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 65
     },
     {
       "filename": "understanding-movement-multiple-choice-7",
@@ -37773,7 +38337,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 72
     },
     {
       "filename": "vision-loss-interactive-1",
@@ -37839,7 +38404,8 @@
       "warnings": [
         "Simulação ilustrativa, não representa todas as experiências de deficiência visual."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 54
     },
     {
       "filename": "week-2-teamwork-strengths-belbin-matching-game-7",
@@ -37906,7 +38472,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 78
     },
     {
       "filename": "week-3-a-timeline-of-healthcare-and-social-care-support-16",
@@ -38005,7 +38572,8 @@
       "warnings": [
         "Revisar atualidade das referências legislativas."
       ],
-      "Categoria": "Medicina e saúde"
+      "Categoria": "Medicina e saúde",
+      "notaConversao": 70
     },
     {
       "filename": "what-is-a-laboratory-rodent-4",
@@ -38031,7 +38599,8 @@
         "H5P.ImageHotspots 1.8"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 66
     },
     {
       "filename": "what-is-a-point-9",
@@ -38098,7 +38667,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 79
     },
     {
       "filename": "what-is-animal-welfare-module-7-9",
@@ -38173,7 +38743,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 86
     },
     {
       "filename": "what-is-animal-welfare-module-7-zf-47",
@@ -38248,7 +38819,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 86
     },
     {
       "filename": "what-is-data-research-50",
@@ -38330,7 +38902,8 @@
       "warnings": [
         "Vídeo local referenciado; links externos e mídia não verificados."
       ],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 79
     },
     {
       "filename": "what-is-transactional-distance-2",
@@ -38420,7 +38993,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "Categoria": "Educação e tecnologia educacional",
+      "notaConversao": 78
     },
     {
       "filename": "what-rhymes-with-victoria-4",
@@ -38468,7 +39042,8 @@
       "warnings": [
         "Alguns feedbacks usam humor depreciativo; adaptar antes de reutilizar."
       ],
-      "Categoria": "Idiomas e literatura"
+      "Categoria": "Idiomas e literatura",
+      "notaConversao": 80
     },
     {
       "filename": "what-stage-are-you-at-14",
@@ -38554,7 +39129,8 @@
       "warnings": [
         "Não é teste psicométrico validado."
       ],
-      "Categoria": "Gestão, carreira e comunicação"
+      "Categoria": "Gestão, carreira e comunicação",
+      "notaConversao": 83
     },
     {
       "filename": "which-pipette-3",
@@ -38690,7 +39266,8 @@
         "defaultLanguage": "en"
       },
       "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "Categoria": "Pesquisa e escrita acadêmica",
+      "notaConversao": 92
     },
     {
       "filename": "workshop-3-h5p-presentation-1-3fe744eaa1a7",
@@ -38735,7 +39312,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 81
     },
     {
       "filename": "would-you-anaesthetise-these-animals-3",
@@ -38785,7 +39363,8 @@
       "warnings": [
         "Material didático original, não orientação clínica validada."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 68
     },
     {
       "filename": "would-you-anaesthetise-this-animal-2",
@@ -38810,7 +39389,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 71
     },
     {
       "filename": "would-you-anaesthetise-this-mouse-4",
@@ -38834,7 +39414,8 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 64
     },
     {
       "filename": "x-ray-drag-and-drop-5",
@@ -38878,7 +39459,8 @@
       "warnings": [
         "Conferir correspondência visual e rótulo Pattern."
       ],
-      "Categoria": "Física, química e astronomia"
+      "Categoria": "Física, química e astronomia",
+      "notaConversao": 85
     },
     {
       "filename": "year-2-kylie-nutrition-metabolism-369",
@@ -38913,7 +39495,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Alimentação e nutrição"
+      "Categoria": "Alimentação e nutrição",
+      "notaConversao": 57
     },
     {
       "filename": "zebrafish-tank-card-50",
@@ -38992,7 +39575,8 @@
       "warnings": [
         "Referências regulatórias britânicas requerem conferência local."
       ],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "Categoria": "Medicina veterinária e bem-estar animal",
+      "notaConversao": 72
     },
     {
       "filename": "zigzag-model-19",
@@ -39041,7 +39625,8 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "Categoria": "Biologia e bioquímica",
+      "notaConversao": 69
     }
   ],
   "triage": {
@@ -39071,5 +39656,49 @@
       "manualSelection": 38,
       "restrictedLicense": 1
     }
+  },
+  "conversionScoring": {
+    "field": "notaConversao",
+    "version": 1,
+    "scale": {
+      "min": 0,
+      "max": 100
+    },
+    "purpose": "Prioridade estimada para converter ou recriar o conteúdo como material pedagógico interativo reutilizável, independentemente da tecnologia de destino.",
+    "method": "Heurística editorial reproduzível aplicada individualmente aos metadados, descrições, tópicos, tipo H5P, estrutura, bibliotecas incorporadas e alertas já registrados. Não é uma avaliação manual integral nem uma certificação de qualidade, funcionamento, exatidão ou direitos.",
+    "weights": {
+      "pedagogicalValue": 35,
+      "interaction": 30,
+      "reusability": 20,
+      "conversionFeasibility": 15
+    },
+    "adjustments": "Reduções por direitos indefinidos ou restritos, conteúdo dependente de contexto institucional, fragmentos, redundância, erros e necessidade de revisão clínica/jurídica, dependências externas e incerteza visual; esforço cresce com mídias, 3D, vídeo, navegação complexa e volume. Copyright explícito limita a nota a 35; registros marcados para descarte recebem 0. Licença U não implica autorização de uso. Pontuação não substitui verificação de direitos, acessibilidade, atualização científica ou execução no player.",
+    "bands": [
+      {
+        "min": 90,
+        "max": 100,
+        "label": "Prioridade excepcional"
+      },
+      {
+        "min": 75,
+        "max": 89,
+        "label": "Alta prioridade"
+      },
+      {
+        "min": 60,
+        "max": 74,
+        "label": "Vale converter"
+      },
+      {
+        "min": 40,
+        "max": 59,
+        "label": "Prioridade baixa / avaliar"
+      },
+      {
+        "min": 0,
+        "max": 39,
+        "label": "Não priorizar / bloqueios relevantes"
+      }
+    ]
   }
 }
