@@ -5,9 +5,9 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 642,
+  "total": 625,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
-  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes. Limpeza manual adicional: 7 registros e 15 pastas removidos por solicitação explícita; 8 dessas pastas não estavam catalogadas. Nova limpeza aprovada: 171 pastas (162 duplicatas exatas e nove conteúdos selecionados) e 8 registros removidos; 163 pastas não estavam catalogadas.",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes. Limpeza manual adicional: 7 registros e 15 pastas removidos por solicitação explícita; 8 dessas pastas não estavam catalogadas. Nova limpeza aprovada: 171 pastas (162 duplicatas exatas e nove conteúdos selecionados) e 8 registros removidos; 163 pastas não estavam catalogadas. Limpeza complementar aprovada: 19 pastas e 17 registros removidos, incluindo 2 pastas não catalogadas.",
   "items": [
     {
       "filename": "005-course-presentation-5",
@@ -8446,50 +8446,6 @@
       "Categoria": "Medicina e saúde"
     },
     {
-      "filename": "777-04-how-does-a-steroid-cause-a-physiological-action-86",
-      "folder": "777-04-how-does-a-steroid-cause-a-physiological-action-86",
-      "title": "777-04 How does a steroid cause a physiological action?",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação de seis slides sobre como esteroides produzem ações fisiológicas, com quatro vídeos e duas imagens. Não contém questões ou navegação temática personalizada; preservada pelo potencial didático das imagens, ainda não inspecionadas.",
-      "topics": [
-        "Hormônios esteroides",
-        "Mecanismos de ação",
-        "Fisiologia"
-      ],
-      "structure": {
-        "slides": 6,
-        "video": 4,
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Shape 1.0",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.2.elements.0.action.params.alt",
-          "text": "image"
-        }
-      ],
-      "metadata": {
-        "title": "777-04 How does a steroid cause a physiological action?",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Medicina e saúde"
-    },
-    {
       "filename": "777-05-glucocorticoids-1-metabolic-homeostasis-102",
       "folder": "777-05-glucocorticoids-1-metabolic-homeostasis-102",
       "title": "777-05 Glucocorticoids 1: metabolic homeostasis",
@@ -8776,50 +8732,6 @@
         "title": "777-17 Mineralocorticoid Actions",
         "language": "en",
         "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Medicina e saúde"
-    },
-    {
-      "filename": "777-9-glucocorticoids-2-how-do-glucocorticoids-influence-bone-cells-100",
-      "folder": "777-9-glucocorticoids-2-how-do-glucocorticoids-influence-bone-cells-100",
-      "title": "777-09 Glucocorticoids 2: How do glucocorticoids influence bone cells?",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação de cinco slides sobre influência dos glicocorticoides nas células ósseas, com quatro vídeos, formas gráficas e uma imagem final identificada pelo tema. Não há questões configuradas; preservada pelo potencial didático da imagem, pendente de inspeção visual.",
-      "topics": [
-        "Glicocorticoides",
-        "Células ósseas",
-        "Metabolismo ósseo"
-      ],
-      "structure": {
-        "slides": 5,
-        "video": 4,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Shape 1.0",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.4.elements.0.action.params.alt",
-          "text": "Glucocorticoids 2: How do glucocorticoids influence bone cells?"
-        }
-      ],
-      "metadata": {
-        "title": "777-09 Glucocorticoids 2: How do glucocorticoids influence bone cells?",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
         "embedTypes": [
           "div"
         ],
@@ -12694,64 +12606,6 @@
       "Categoria": "Biologia e bioquímica"
     },
     {
-      "filename": "biochemistry-programme-5",
-      "folder": "biochemistry-programme-5",
-      "title": "Biochemistry Programme",
-      "mainLibrary": "H5P.Chart",
-      "type": "Gráfico",
-      "language": "en",
-      "license": "U",
-      "description": "Gráfico de setores com seis componentes curriculares de bioquímica, incluindo projeto de pesquisa, tutoriais e exame, técnicas bioquímicas, biologia estrutural, expressão gênica e optativas. Os valores totalizam 120, sem unidade explicitada no JSON.",
-      "topics": [
-        "Bioquímica",
-        "Organização curricular",
-        "Visualização de dados"
-      ],
-      "structure": {
-        "categories": 6
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "listOfTypes.0.text",
-          "text": "Research Project"
-        },
-        {
-          "path": "listOfTypes.1.text",
-          "text": "Tutorials and Synoptic Exam"
-        },
-        {
-          "path": "listOfTypes.2.text",
-          "text": "Biochemical Techniques"
-        },
-        {
-          "path": "listOfTypes.3.text",
-          "text": "Structural Biology"
-        },
-        {
-          "path": "listOfTypes.4.text",
-          "text": "Gene Expression/Membrane Biology"
-        },
-        {
-          "path": "listOfTypes.5.text",
-          "text": "Other Elective"
-        }
-      ],
-      "metadata": {
-        "title": "Biochemistry Programme",
-        "language": "en",
-        "mainLibrary": "H5P.Chart",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
-    },
-    {
       "filename": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
       "folder": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
       "title": "Biomedical causes of maternal mortality",
@@ -15811,175 +15665,6 @@
       },
       "warnings": [],
       "Categoria": "Gestão, carreira e comunicação"
-    },
-    {
-      "filename": "course-presentation-1-a398210a8567",
-      "folder": "course-presentation-1-a398210a8567",
-      "title": "Course Presentation",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação sobre frutas silvestres, incluindo cloudberries, groselhas e mirtilos, com nove slides, navegação interna, imagens, vídeo e exercícios de escolha, preenchimento de lacunas, resumo e arrastar palavras.",
-      "topics": [
-        "botânica",
-        "frutas",
-        "apresentação interativa"
-      ],
-      "structure": {
-        "slides": 9,
-        "questions": 5,
-        "images": 10,
-        "videos": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.14",
-        "H5P.DragText 1.10",
-        "H5P.Image 1.1",
-        "H5P.MultiChoice 1.16",
-        "H5P.SingleChoiceSet 1.11",
-        "H5P.Summary 1.10",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.text",
-          "text": "Jump to redcurrant"
-        },
-        {
-          "path": "presentation.slides.0.elements.1.action.params.text",
-          "text": "Cloudberries Cloudberries grow in alpine and arctic tundra. The cloudberry is also known as bakeapple, knotberry and averin, and is part of the Rose family. Each fruit is initially pale red, ripening into an amber color in early autumn. Scandinavia has strict rules for harvesting cloudberries. Sweden even has a section for regulating this in their Ministry o"
-        },
-        {
-          "path": "presentation.slides.0.elements.2.action.params.alt",
-          "text": "Photo of red currants"
-        },
-        {
-          "path": "presentation.slides.0.elements.2.action.params.title",
-          "text": "Red currants"
-        },
-        {
-          "path": "presentation.slides.0.elements.3.title",
-          "text": "Skip to redcurrant"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.choices.0.question",
-          "text": "What color do ripe cloudberries have?"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.choices.1.question",
-          "text": "What country has a special section of cloudberry diplomacy in their Ministry of Foreign Affairs"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.choices.2.question",
-          "text": "What family of plants does cloudberry belong to ?"
-        },
-        {
-          "path": "presentation.slides.2.elements.0.action.params.text",
-          "text": "Fill in the blanks"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.alt",
-          "text": "A photo of blueberries"
-        }
-      ],
-      "metadata": {
-        "title": "Course Presentation",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.AdvancedText",
-            "majorVersion": "1",
-            "minorVersion": "1"
-          },
-          {
-            "machineName": "H5P.Image",
-            "majorVersion": "1",
-            "minorVersion": "1"
-          },
-          {
-            "machineName": "H5P.SingleChoiceSet",
-            "majorVersion": "1",
-            "minorVersion": "11"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.JoubelUI",
-            "majorVersion": "1",
-            "minorVersion": "3"
-          },
-          {
-            "machineName": "H5P.FontIcons",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Question",
-            "majorVersion": "1",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.Blanks",
-            "majorVersion": "1",
-            "minorVersion": "14"
-          },
-          {
-            "machineName": "H5P.TextUtilities",
-            "majorVersion": "1",
-            "minorVersion": "3"
-          },
-          {
-            "machineName": "H5P.Video",
-            "majorVersion": "1",
-            "minorVersion": "6"
-          },
-          {
-            "machineName": "H5P.Summary",
-            "majorVersion": "1",
-            "minorVersion": "10"
-          },
-          {
-            "machineName": "H5P.DragText",
-            "majorVersion": "1",
-            "minorVersion": "10"
-          },
-          {
-            "machineName": "jQuery.ui",
-            "majorVersion": "1",
-            "minorVersion": "10"
-          },
-          {
-            "machineName": "H5P.MultiChoice",
-            "majorVersion": "1",
-            "minorVersion": "16"
-          },
-          {
-            "machineName": "H5P.CoursePresentation",
-            "majorVersion": "1",
-            "minorVersion": "25"
-          }
-        ]
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "course-presentation-2-1de2a65dd1eb",
@@ -20986,11 +20671,6 @@
       "Categoria": "Biologia e bioquímica"
     },
     {
-      "filename": "find-the-promoter-4",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
-    },
-    {
       "filename": "finding-the-limits-for-a-95-confidence-interval-12",
       "folder": "finding-the-limits-for-a-95-confidence-interval-12",
       "title": "Finding the limits for a 95% confidence interval",
@@ -21808,11 +21488,6 @@
       "Categoria": "Medicina e saúde"
     },
     {
-      "filename": "fusion-scs-1",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
-    },
-    {
       "filename": "game-map-11",
       "folder": "game-map-11",
       "title": "Game Map",
@@ -22300,11 +21975,6 @@
       },
       "warnings": [],
       "Categoria": "Biologia e bioquímica"
-    },
-    {
-      "filename": "gga2-conjugation-activity-new-2-22",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
     },
     {
       "filename": "graduate-attributes-29",
@@ -23126,11 +22796,6 @@
         "Estatísticas e atualidade clínica não verificadas."
       ],
       "Categoria": "Alimentação e nutrição"
-    },
-    {
-      "filename": "heart-failure-matters-videos-38",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
     },
     {
       "filename": "hedgehog-biology-26",
@@ -26656,30 +26321,6 @@
       "Categoria": "Alimentação e nutrição"
     },
     {
-      "filename": "image-hotspots-38",
-      "folder": "image-hotspots-38",
-      "title": "Image Hotspots",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem com quatro pontos sobre morangos, mirtilos, framboesas e amoras. Combina vídeos e textos sobre frutas, nutrientes e alegados benefícios à saúde.",
-      "topics": [
-        "Alimentação",
-        "Frutas vermelhas",
-        "Nutrição"
-      ],
-      "structure": {
-        "hotspots": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Video 1.6",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "Categoria": "Alimentação e nutrição"
-    },
-    {
       "filename": "image-hotspots-front-view-003-4",
       "folder": "image-hotspots-front-view-003-4",
       "title": "Image hotspots - Front view - 003",
@@ -27365,11 +27006,6 @@
       "Categoria": "Medicina e saúde"
     },
     {
-      "filename": "interactive-book-2",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
-    },
-    {
       "filename": "interactive-book-2-7f1dd2d9a265",
       "folder": "interactive-book-2-7f1dd2d9a265",
       "title": "Interactive Book",
@@ -27517,11 +27153,6 @@
         "Relato histórico de versão beta, não representa recursos atuais."
       ],
       "Categoria": "Educação e tecnologia educacional"
-    },
-    {
-      "filename": "interactive-video-16",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
     },
     {
       "filename": "interactive-video-example-12",
@@ -27934,11 +27565,6 @@
       "Categoria": "Meio ambiente e sustentabilidade"
     },
     {
-      "filename": "kinship-care-in-scotland-56",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
-    },
-    {
       "filename": "kinship-care-v1-55",
       "folder": "kinship-care-v1-55",
       "title": "Kinship Care",
@@ -28037,11 +27663,6 @@
         "Vídeo marcado com copyright C nos metadados de mídia, apesar da licença global U. Verificar autorização antes de reutilizar."
       ],
       "Categoria": "Ciências sociais e cidadania"
-    },
-    {
-      "filename": "lab-book-variation-2-32",
-      "naoValeAPenaTrabalho": true,
-      "Categoria": "Marcado para descarte"
     },
     {
       "filename": "lab-book-variation-31",
@@ -36818,54 +36439,6 @@
       "Categoria": "Biologia e bioquímica"
     },
     {
-      "filename": "student-support-image-hotspot-example-1",
-      "folder": "student-support-image-hotspot-example-1",
-      "title": "Student Support - Image Hotspot Example",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: Student Support - Image Hotspot Example. Estrutura: 2 hotspots, 3 components, 1 videos, 1 images. Conteúdo original extraído: Residence Life supports students living in university accommodation. We promote wellbeing, build community, and help our residents thrive. Res Life website | Residence Life | The Chaplaincy is a safe and welcoming service for people of all faiths and none. Chaplaincy website",
-      "topics": [],
-      "structure": {
-        "hotspots": 2,
-        "components": 3,
-        "videos": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Text 1.1",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Residence Life supports students living in university accommodation. We promote wellbeing, build community, and help our residents thrive. Res Life website"
-        },
-        {
-          "path": "hotspots.0.header",
-          "text": "Residence Life"
-        },
-        {
-          "path": "hotspots.1.content.1.params.text",
-          "text": "The Chaplaincy is a safe and welcoming service for people of all faiths and none. Chaplaincy website"
-        }
-      ],
-      "metadata": {
-        "title": "Student Support - Image Hotspot Example",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
-    },
-    {
       "filename": "summary-20",
       "folder": "summary-20",
       "title": "020 - Summary",
@@ -37391,306 +36964,6 @@
         "embedTypes": [
           "div"
         ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
-    },
-    {
-      "filename": "tap-purification-2-22",
-      "folder": "tap-purification-2-22",
-      "title": "TAP PURIFICATION",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: TAP PURIFICATION. Estrutura: 16 nós, 16 questões, 29 imagens, 10 arquivos de vídeo. Conteúdo original extraído: As we delve into the mechanical intricacies of cell lysis using Zirconia beads, it’s crucial to appreciate not just the chemical but the physical aspects that contribute to the efficiency of this process. Why do you thin | As you are adding Zirconia beads to your sample during the Tandem Affinity Purification process, you should also add protease inhibitors to prevent protein degradation. | Why do you think it is it crucial to perform two centrifugation steps, one being at a lower speed (e.g., 4,000 rpm) before conducting a second centrifugation at a higher speed (e.g., 10,000 rpm)? | The optimal pH for your TAP purification process is known to be neutral. Your current lysate pH stands at 6. Would you adjust the pH of your lysate in this situation, or do you think that it won't affect the process ? Co",
-      "topics": [],
-      "structure": {
-        "nodes": 16,
-        "questions": 16,
-        "images": 29,
-        "video": 10
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.14",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.25",
-        "H5P.DragQuestion 1.14",
-        "H5P.DragText 1.10",
-        "H5P.Image 1.1",
-        "H5P.ImageHotspots 1.10",
-        "H5P.MultiChoice 1.16",
-        "H5P.MultiMediaChoice 0.3",
-        "H5P.Text 1.1",
-        "H5P.TrueFalse 1.8",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "As we delve into the mechanical intricacies of cell lysis using Zirconia beads, it’s crucial to appreciate not just the chemical but the physical aspects that contribute to the efficiency of this process. Why do you think the size of Zirconia beads is important/ not important in the cell lysis process?"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.4.elements.0.action.params.question",
-          "text": "As you are adding Zirconia beads to your sample during the Tandem Affinity Purification process, you should also add protease inhibitors to prevent protein degradation."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.7.elements.0.action.params.question",
-          "text": "Why do you think it is it crucial to perform two centrifugation steps, one being at a lower speed (e.g., 4,000 rpm) before conducting a second centrifugation at a higher speed (e.g., 10,000 rpm)?"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.9.elements.0.action.params.question",
-          "text": "The optimal pH for your TAP purification process is known to be neutral. Your current lysate pH stands at 6. Would you adjust the pH of your lysate in this situation, or do you think that it won't affect the process ? Consider the potential impact on protein stability, enzymatic activity, and the overall success of your purification process."
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.1.elements.0.action.params.question",
-          "text": "Which image do you think depicts the correct way of the TAP tag binding to IgG beads?"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "In the TAP experiment, the protein is incubated with IgG sepharose beads. Why do you think they are called 'IgG Sepharose beads', and what do these beads do in the purification process?"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.6.elements.0.action.params.question",
-          "text": "When incubating the lysate with the IgG beads on a rocking platform at 4 degrees Celsius for 1.5-2 hours, it is recommended that you do not exceed this time. Why do you think it's not recommended to exceed this incubation period?"
-        },
-        {
-          "path": "branchingScenario.content.6.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "Protease inhibitors should be continued during the incubation with TEV protease to ensure the stability and integrity of the protein complex."
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "In the video we mention that EGTA buffer removes Calmodulin beads as it is a Calcium chelator. What do we mean when we say that EGTA buffer is a Calcium chelator?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "Which of the following is NOT a benefit of using the TAP purification method?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "Why is the calmodulin-binding peptide important in the TAP purification process?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.4.elements.0.action.params.question",
-          "text": "Why does the TAP tag include two ProtA binding domains?"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.7.elements.0.action.params.question",
-          "text": "Preparing 1M Tris Buffer (pH 7.5) You're tasked with preparing a 1-liter stock solution of 1M Tris buffer at pH 7.5. The molecular weight of Tris is 121.14 g/mol. Calculate the amount of Tris needed to make this buffer solution. Choose the correct answer from the options below:"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.8.elements.0.action.params.question",
-          "text": "Based on its molecular structure shown on the right, Tris is an acidic buffer. True or False?"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.9.elements.0.action.params.question",
-          "text": "Adjusting the pH of the 1M Tris Buffer Solution Now that you have dissolved Tris to prepare a 1M solution, the next step is to adjust its pH to 7.5. It's important to remember that the buffering capacity of Tris changes with pH, so this adjustment should be done after the Tris is fully dissolved. How do you correctly adjust the pH of your Tris buffer solution to 7.5? Choose the correct method from the options below:"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.12.elements.0.action.params.taskDescription",
-          "text": "🤓 Quick Knowledge Test 🤓 Your task is to drag the correct words into the blanks to complete the explanation."
-        },
-        {
-          "path": "branchingScenario.content.13.type.params.branchingQuestion.question",
-          "text": "You have reached the final analysis phase of your experiment. Which staining method will you choose to analyze your purified protein sample on the gel?"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.text",
-          "text": "🥽🧪🔬Welcome to the Tandem Affinity Purification Game!🥽🧪🔬 In this interactive game, you'll embark on a fascinating journey through the world of molecular biology, specifically exploring the process of Tandem Affinity Purification. To make your experience both educational and enjoyable, we will first go though a couple of some key instructions on how to navigate the game: Navigating the Game To proceed to the next section or question, simply click the \"Next\" button. This will take you forward in the game. If you need to review previous information or questions, use the \"Back\" button. This allows you to go back and check past content. In some instances you can scroll. It is also advised that the"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.text",
-          "text": "Remember, this simulation is designed to be both informative and enjoyable. Take your time to explore and absorb the information. Your curiosity and engagement are the keys to a rewarding experience! Good luck, and enjoy the Tandem Affinity Purification adventure!"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.0.elements.0.action.params.text",
-          "text": "🎮Welcome to the TAP Game!🎮 Let's dive into the world of Tandem Affinity Purification and understand its significance. Work through all slides in this section by moving the arrows below."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.1.elements.0.action.params.text",
-          "text": "What is Tandem Affinity Purification? Many large macromolecular complexes are too sizable for traditional crystallography and often occur in small amounts, making structural studies a real challenge. To identify the components of these biological complexes, we need to purify them thoroughly. That's where the Tandem Affinity Purification (TAP) method comes in. This innovative tool enables the rapid and efficient purification of complexes under their natural conditions, ensuring high yield even at their natural expression levels. With TAP, researchers can overcome the hurdles of size and scarcity, opening up new possibilities in structural biology."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.3.elements.0.action.params.text",
-          "text": "The TAP Tag"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.4.elements.0.action.params.text",
-          "text": "Build-A-Tag Challenge Ready to become a protein purification expert? Dive into our interactive lab and assemble the TAP Tag in a fun, engaging way. You’ll find three components jumbled together Protein A (ProtA) from Staphylococcus aureus - Known for its strong binding with IgG antibodies. Tobacco Etch Virus protease (TEV) - Important for cleaving between components to separate them after purification. Calmodulin-Binding Domain (CBP) - Used to bind calcium-dependent proteins and facilitate the final purification step. Each of these plays a critical role in the TAP purification process, and it’s your job to place them correctly. Can you figure out which component belongs in each box? Drag eac"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.5.elements.1.action.params.text",
-          "text": "The red circle represents the target protein. The three green shapes represent the TEV cleavage site, ProtA and CBP respectively. Drag and drop each item into a zone, and scroll down and press check."
-        }
-      ],
-      "metadata": {
-        "title": "TAP PURIFICATION",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "aallkoci",
-            "role": "Author"
-          }
-        ],
-        "source": "https://html5.is.ed.ac.uk/aallkoci/",
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
-    },
-    {
-      "filename": "tap-purification-21",
-      "folder": "tap-purification-21",
-      "title": "TAP PURIFICATION",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: TAP PURIFICATION. Estrutura: 16 nós, 16 questões, 29 imagens, 10 arquivos de vídeo. Conteúdo original extraído: As we delve into the mechanical intricacies of cell lysis using Zirconia beads, it’s crucial to appreciate not just the chemical but the physical aspects that contribute to the efficiency of this process. Why do you thin | As you are adding Zirconia beads to your sample during the Tandem Affinity Purification process, you should also add protease inhibitors to prevent protein degradation. | Why do you think it is it crucial to perform two centrifugation steps, one being at a lower speed (e.g., 4,000 rpm) before conducting a second centrifugation at a higher speed (e.g., 10,000 rpm)? | The optimal pH for your TAP purification process is known to be neutral. Your current lysate pH stands at 6. Would you adjust the pH of your lysate in this situation, or do you think that it won't affect the process ? Co",
-      "topics": [],
-      "structure": {
-        "nodes": 16,
-        "questions": 16,
-        "images": 29,
-        "video": 10
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.14",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.25",
-        "H5P.DragQuestion 1.14",
-        "H5P.DragText 1.10",
-        "H5P.Image 1.1",
-        "H5P.ImageHotspots 1.10",
-        "H5P.MultiChoice 1.16",
-        "H5P.MultiMediaChoice 0.3",
-        "H5P.Text 1.1",
-        "H5P.TrueFalse 1.8",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "As we delve into the mechanical intricacies of cell lysis using Zirconia beads, it’s crucial to appreciate not just the chemical but the physical aspects that contribute to the efficiency of this process. Why do you think the size of Zirconia beads is important/ not important in the cell lysis process?"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.4.elements.0.action.params.question",
-          "text": "As you are adding Zirconia beads to your sample during the Tandem Affinity Purification process, you should also add protease inhibitors to prevent protein degradation."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.7.elements.0.action.params.question",
-          "text": "Why do you think it is it crucial to perform two centrifugation steps, one being at a lower speed (e.g., 4,000 rpm) before conducting a second centrifugation at a higher speed (e.g., 10,000 rpm)?"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.presentation.slides.9.elements.0.action.params.question",
-          "text": "The optimal pH for your TAP purification process is known to be neutral. Your current lysate pH stands at 6. Would you adjust the pH of your lysate in this situation, or do you think that it won't affect the process ? Consider the potential impact on protein stability, enzymatic activity, and the overall success of your purification process."
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.1.elements.0.action.params.question",
-          "text": "Which image do you think depicts the correct way of the TAP tag binding to IgG beads?"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "In the TAP experiment, the protein is incubated with IgG sepharose beads. Why do you think they are called 'IgG Sepharose beads', and what do these beads do in the purification process?"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.presentation.slides.6.elements.0.action.params.question",
-          "text": "When incubating the lysate with the IgG beads on a rocking platform at 4 degrees Celsius for 1.5-2 hours, it is recommended that you do not exceed this time. Why do you think it's not recommended to exceed this incubation period?"
-        },
-        {
-          "path": "branchingScenario.content.6.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "Protease inhibitors should be continued during the incubation with TEV protease to ensure the stability and integrity of the protein complex."
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "In the video we mention that EGTA buffer removes Calmodulin beads as it is a Calcium chelator. What do we mean when we say that EGTA buffer is a Calcium chelator?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.2.elements.0.action.params.question",
-          "text": "Which of the following is NOT a benefit of using the TAP purification method?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.3.elements.0.action.params.question",
-          "text": "Why is the calmodulin-binding peptide important in the TAP purification process?"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.presentation.slides.4.elements.0.action.params.question",
-          "text": "Why does the TAP tag include two ProtA binding domains?"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.7.elements.0.action.params.question",
-          "text": "Preparing 1M Tris Buffer (pH 7.5) You're tasked with preparing a 1-liter stock solution of 1M Tris buffer at pH 7.5. The molecular weight of Tris is 121.14 g/mol. Calculate the amount of Tris needed to make this buffer solution. Choose the correct answer from the options below:"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.8.elements.0.action.params.question",
-          "text": "Based on its molecular structure shown on the right, Tris is an acidic buffer. True or False?"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.9.elements.0.action.params.question",
-          "text": "Adjusting the pH of the 1M Tris Buffer Solution Now that you have dissolved Tris to prepare a 1M solution, the next step is to adjust its pH to 7.5. It's important to remember that the buffering capacity of Tris changes with pH, so this adjustment should be done after the Tris is fully dissolved. How do you correctly adjust the pH of your Tris buffer solution to 7.5? Choose the correct method from the options below:"
-        },
-        {
-          "path": "branchingScenario.content.12.type.params.presentation.slides.12.elements.0.action.params.taskDescription",
-          "text": "🤓 Quick Knowledge Test 🤓 Your task is to drag the correct words into the blanks to complete the explanation."
-        },
-        {
-          "path": "branchingScenario.content.13.type.params.branchingQuestion.question",
-          "text": "You have reached the final analysis phase of your experiment. Which staining method will you choose to analyze your purified protein sample on the gel?"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.text",
-          "text": "🥽🧪🔬Welcome to the Tandem Affinity Purification Game!🥽🧪🔬 In this interactive game, you'll embark on a fascinating journey through the world of molecular biology, specifically exploring the process of Tandem Affinity Purification. To make your experience both educational and enjoyable, we will first go though a couple of some key instructions on how to navigate the game: Navigating the Game To proceed to the next section or question, simply click the \"Next\" button. This will take you forward in the game. If you need to review previous information or questions, use the \"Back\" button. This allows you to go back and check past content. In some instances you can scroll. It is also advised that the"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.text",
-          "text": "Remember, this simulation is designed to be both informative and enjoyable. Take your time to explore and absorb the information. Your curiosity and engagement are the keys to a rewarding experience! Good luck, and enjoy the Tandem Affinity Purification adventure!"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.0.elements.0.action.params.text",
-          "text": "🎮Welcome to the TAP Game!🎮 Let's dive into the world of Tandem Affinity Purification and understand its significance. Work through all slides in this section by moving the arrows below."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.1.elements.0.action.params.text",
-          "text": "What is Tandem Affinity Purification? Many large macromolecular complexes are too sizable for traditional crystallography and often occur in small amounts, making structural studies a real challenge. To identify the components of these biological complexes, we need to purify them thoroughly. That's where the Tandem Affinity Purification (TAP) method comes in. This innovative tool enables the rapid and efficient purification of complexes under their natural conditions, ensuring high yield even at their natural expression levels. With TAP, researchers can overcome the hurdles of size and scarcity, opening up new possibilities in structural biology."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.3.elements.0.action.params.text",
-          "text": "The TAP Tag"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.4.elements.0.action.params.text",
-          "text": "Build-A-Tag Challenge Ready to become a protein purification expert? Dive into our interactive lab and assemble the TAP Tag in a fun, engaging way. You’ll find three components jumbled together Protein A (ProtA) from Staphylococcus aureus - Known for its strong binding with IgG antibodies. Tobacco Etch Virus protease (TEV) - Important for cleaving between components to separate them after purification. Calmodulin-Binding Domain (CBP) - Used to bind calcium-dependent proteins and facilitate the final purification step. Each of these plays a critical role in the TAP purification process, and it’s your job to place them correctly. Can you figure out which component belongs in each box? Drag eac"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.presentation.slides.5.elements.1.action.params.text",
-          "text": "The red circle represents the target protein. The three green shapes represent the TEV cleavage site, ProtA and CBP respectively. Drag and drop each item into a zone, and scroll down and press check."
-        }
-      ],
-      "metadata": {
-        "title": "TAP PURIFICATION",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "aallkoci",
-            "role": "Author"
-          }
-        ],
-        "source": "https://html5.is.ed.ac.uk/aallkoci/",
         "license": "U"
       },
       "warnings": [],
@@ -40778,81 +40051,6 @@
       "Categoria": "Pesquisa e escrita acadêmica"
     },
     {
-      "filename": "what-is-data-research-with-music-51",
-      "folder": "what-is-data-research-with-music-51",
-      "title": "What is data research? (with music)",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: What is data research? (with music). Estrutura: 7 interações, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | ADR Scotland and Children's Data Rights | What is admin data? Watch our video on YouTube | What is ADR UK? Watch our videos on YouTube",
-      "topics": [],
-      "structure": {
-        "interactions": 7,
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.IVHotspot 1.2",
-        "H5P.Link 1.3",
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "ADR Scotland and Children's Data Rights"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.action.params.title",
-          "text": "What is admin data? Watch our video on YouTube"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.title",
-          "text": "What is ADR UK? Watch our videos on YouTube"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.texts.label",
-          "text": "Visit page 2"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.texts.label",
-          "text": "Visit page 3"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.action.params.texts.label",
-          "text": "Visit page 4"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.texts.label",
-          "text": "Visit page 5"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "0:28 Submit screen"
-        }
-      ],
-      "metadata": {
-        "title": "What is data research? (with music)",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
-    },
-    {
       "filename": "what-is-transactional-distance-2",
       "folder": "what-is-transactional-distance-2",
       "title": "What is Transactional Distance?",
@@ -41522,29 +40720,29 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 8,
-    "remaining": 634,
+    "discarded": 0,
+    "remaining": 625,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 1,
-      "duplicateContent": 3,
+      "incomplete": 0,
+      "duplicateContent": 0,
       "duplicateImages": 0,
-      "emptyOrMediaOnly": 1,
-      "testOrPlaceholder": 1,
-      "trivial": 2,
+      "emptyOrMediaOnly": 0,
+      "testOrPlaceholder": 0,
+      "trivial": 0,
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota.",
-    "removedFromRepository": 244,
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros.",
+    "removedFromRepository": 261,
     "removedCriteriaCounts": {
-      "incomplete": 20,
-      "duplicateContent": 88,
+      "incomplete": 23,
+      "duplicateContent": 94,
       "duplicateImages": 11,
-      "emptyOrMediaOnly": 45,
-      "testOrPlaceholder": 26,
-      "trivial": 30,
-      "manualSelection": 23,
+      "emptyOrMediaOnly": 48,
+      "testOrPlaceholder": 27,
+      "trivial": 32,
+      "manualSelection": 25,
       "restrictedLicense": 1
     }
   }
