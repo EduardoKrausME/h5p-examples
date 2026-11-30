@@ -5,9 +5,9 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 650,
+  "total": 642,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
-  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes. Limpeza manual adicional: 7 registros e 15 pastas removidos por solicitação explícita; 8 dessas pastas não estavam catalogadas.",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes. Limpeza manual adicional: 7 registros e 15 pastas removidos por solicitação explícita; 8 dessas pastas não estavam catalogadas. Nova limpeza aprovada: 171 pastas (162 duplicatas exatas e nove conteúdos selecionados) e 8 registros removidos; 163 pastas não estavam catalogadas.",
   "items": [
     {
       "filename": "005-course-presentation-5",
@@ -14293,48 +14293,6 @@
       ]
     },
     {
-      "filename": "carbon-footprint-activity-9",
-      "folder": "carbon-footprint-activity-9",
-      "title": "Carbon footprint activity",
-      "mainLibrary": "H5P.ImageSequencing",
-      "type": "Ordenação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Ordenação de três imagens por pegada de carbono, incluindo erupção do Etna. As demais comparações dependem de inspeção visual.",
-      "topics": [
-        "Mudanças climáticas",
-        "Pegada de carbono"
-      ],
-      "structure": {
-        "images": 3
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Drag to arrange the images from the highest to the lowest carbon footprint"
-        },
-        {
-          "path": "sequenceImages.0.imageDescription",
-          "text": "Mt Etna volcanic eruption"
-        }
-      ],
-      "metadata": {
-        "title": "Carbon footprint activity",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSequencing",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Imagens e ordem não validadas."
-      ]
-    },
-    {
       "filename": "career-compass-1",
       "folder": "career-compass-1",
       "title": "Career Compass",
@@ -14596,148 +14554,6 @@
         "title": "Question set example",
         "language": "en",
         "mainLibrary": "H5P.QuestionSet",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
-      "filename": "chss-test-video-1",
-      "folder": "chss-test-video-1",
-      "title": "CHSS Test Video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo sobre preparo de smoothie de frutas vermelhas, com lista de ingredientes, identificação de frutas, lacunas e seleção dos ingredientes usados, demonstrando diferentes interações H5P.",
-      "topics": [
-        "Alimentação",
-        "Vocabulário",
-        "Tecnologia educacional",
-        "Vídeo interativo"
-      ],
-      "structure": {
-        "interactions": 6,
-        "questions": 1,
-        "video": 2,
-        "images": 6
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.7",
-        "H5P.DragQuestion 1.10",
-        "H5P.Image 1.0",
-        "H5P.MarkTheWords 1.6",
-        "H5P.MultiChoice 1.9",
-        "H5P.Summary 1.7",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.question",
-          "text": "What kind of berry is this?"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.taskDescription",
-          "text": "Highlight the ingredients that have been added so far."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scorePerfect.title",
-          "text": "PERFECT!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver70.title",
-          "text": "Great!"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.response.scoreOver0.title",
-          "text": "Not good"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.0.type.params.title",
-          "text": "Smoothie"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.1.type.params.title",
-          "text": "Blueberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.2.type.params.title",
-          "text": "Strawberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.3.type.params.title",
-          "text": "Blackberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.4.type.params.title",
-          "text": "Raspberry"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.text",
-          "text": "The ingredients for this delicious smoothie is: 1 cup milk 100g blueberries 200g strawberries 2 tablespoons condensed milk, sweetened 4 oatmeal cookies"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.action.params.text",
-          "text": "Fill in the correct ingredients"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.question.task.elements.5.type.params.text",
-          "text": "Drag & drop the berries used in this recipe on the picture!"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.action.params.text",
-          "text": "Add a few berries on top of the glass and serve immediately!"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.textField",
-          "text": "*Strawberries* Cookies *Blueberries* Milk"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.label",
-          "text": "Ingredients list"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.label",
-          "text": "Multiple choice quiz"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.label",
-          "text": "Fill in the blanks"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.label",
-          "text": "Drag & drop quiz"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.label",
-          "text": "Serving tips"
-        },
-        {
-          "path": "interactiveVideo.assets.bookmarks.0.label",
-          "text": "Recipe"
-        },
-        {
-          "path": "interactiveVideo.assets.bookmarks.1.label",
-          "text": "Preparing"
-        }
-      ],
-      "metadata": {
-        "title": "CHSS Test Video",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
         "embedTypes": [
           "div"
         ],
@@ -27316,79 +27132,6 @@
       ]
     },
     {
-      "filename": "interactive-video-example-2-42",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "interactive-video-example-4-49",
-      "folder": "interactive-video-example-4-49",
-      "title": "Interactive video - example 2",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo com quatro pontos de navegação entre páginas e dois links externos para materiais da SCADR e ADR UK, demonstrando navegação não linear por conteúdo audiovisual.",
-      "topics": [
-        "Tecnologia educacional",
-        "H5P",
-        "Vídeo interativo",
-        "Pesquisa de dados"
-      ],
-      "structure": {
-        "interactions": 6,
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.IVHotspot 1.2",
-        "H5P.Link 1.3",
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.action.params.title",
-          "text": "Visit the SCADR website"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.5.action.params.title",
-          "text": "View the ADR UK video on YouTube"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.texts.label",
-          "text": "Next page"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "0:30 Submit Screen"
-        }
-      ],
-      "metadata": {
-        "title": "Interactive video - example 2",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Conteúdo do vídeo não inspecionado."
-      ]
-    },
-    {
       "filename": "intraoperative-supportive-care-1",
       "folder": "intraoperative-supportive-care-1",
       "title": "Intraoperative supportive care",
@@ -27851,10 +27594,6 @@
       "warnings": [
         "Vídeo marcado com copyright C nos metadados de mídia, apesar da licença global U. Verificar autorização antes de reutilizar."
       ]
-    },
-    {
-      "filename": "knowledge-transfer-fruit-example-43",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "lab-book-variation-2-32",
@@ -31672,53 +31411,6 @@
       ],
       "metadata": {
         "title": "Planning and conducting a small scale practitioner enquiry",
-        "language": "en",
-        "mainLibrary": "H5P.Accordion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
-      "filename": "planning-and-conducting-a-small-scale-practitioner-enquiry-accordion-20",
-      "folder": "planning-and-conducting-a-small-scale-practitioner-enquiry-accordion-20",
-      "title": "Planning and conducting a small scale practitioner enquiry Accordion",
-      "mainLibrary": "H5P.Accordion",
-      "type": "Acordeão",
-      "language": "en",
-      "license": "U",
-      "description": "Acordeão: Planning and conducting a small scale practitioner enquiry Accordion. Estrutura: 2 painéis. Conteúdo original extraído: Issue - Purpose of the research | Issue - Function of the research | Question - Why am I doing this? | Question - What am I doing?",
-      "topics": [],
-      "structure": {
-        "panels": 2
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "panels.0.title",
-          "text": "Issue - Purpose of the research"
-        },
-        {
-          "path": "panels.1.title",
-          "text": "Issue - Function of the research"
-        },
-        {
-          "path": "panels.0.content.params.text",
-          "text": "Question - Why am I doing this?"
-        },
-        {
-          "path": "panels.1.content.params.text",
-          "text": "Question - What am I doing?"
-        }
-      ],
-      "metadata": {
-        "title": "Planning and conducting a small scale practitioner enquiry Accordion",
         "language": "en",
         "mainLibrary": "H5P.Accordion",
         "embedTypes": [
@@ -38678,37 +38370,6 @@
       "warnings": []
     },
     {
-      "filename": "test-for-rise-24",
-      "folder": "test-for-rise-24",
-      "title": "[TEST] Test for Rise",
-      "mainLibrary": "H5P.QuestionSet",
-      "type": "Conjunto de questões",
-      "language": "en",
-      "license": "U",
-      "description": "Conjunto de questões: [TEST] Test for Rise. Estrutura: 1 questions, 3 answers. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
-      "structure": {
-        "questions": 1,
-        "answers": 3
-      },
-      "embeddedLibraries": [
-        "H5P.MultiChoice 1.16"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "[TEST] Test for Rise",
-        "language": "en",
-        "mainLibrary": "H5P.QuestionSet",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
       "filename": "test-image-juxtaposition-hospital-dave-6",
       "folder": "test-image-juxtaposition-hospital-dave-6",
       "title": "Test image juxtaposition: Hospital Dave",
@@ -39497,113 +39158,6 @@
         "title": "[TEMPLATE] Timeline template",
         "language": "en",
         "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
-    },
-    {
-      "filename": "timeline-test-001-1",
-      "folder": "timeline-test-001-1",
-      "title": "Timeline 001",
-      "mainLibrary": "H5P.Timeline",
-      "type": "Linha do tempo",
-      "language": "en",
-      "license": "U",
-      "description": "Linha do tempo: Timeline 001. Conteúdo original extraído: Our George Square birthday We opened our doors in September 1967 - making it the university's 2nd purpose-built library (after the Georgian Playfair Library in Old College). This library was inspired by stateside librari | Filmed in 1968, this welcome film was used to introduce students in the late sixties to the new library and its services. Directed by pioneering filmmaker - Eric C.A. Lucey of the Research Film Unit in the university's D | My recollection is that the toilets were at the western and eastern ends of the building and the facilities alternated their gender orientation depending which floor you were on. I once exited a cubicle to be confronted  | \"My first impression was complete wonder at the size of the library building and the large volume of books old and new. Previously I shared one text book between several pupils and copied notes from the blackboard in my ",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "timeline.date.0.text",
-          "text": "Our George Square birthday We opened our doors in September 1967 - making it the university's 2nd purpose-built library (after the Georgian Playfair Library in Old College). This library was inspired by stateside libraries during this time and was influenced by Japanese architecure. It was designed and built by Edinburgh-based architecture firm - Spence, Glover & Ferguon - which was internationally-renowned Scottish architect Sir Basil Spence. Our library provided one acre of space per floor to ensure it met the building's current and future demands and needs from visitors and our collections."
-        },
-        {
-          "path": "timeline.date.1.text",
-          "text": "Filmed in 1968, this welcome film was used to introduce students in the late sixties to the new library and its services. Directed by pioneering filmmaker - Eric C.A. Lucey of the Research Film Unit in the university's Department of Animal Genetics."
-        },
-        {
-          "path": "timeline.date.2.text",
-          "text": "My recollection is that the toilets were at the western and eastern ends of the building and the facilities alternated their gender orientation depending which floor you were on. I once exited a cubicle to be confronted by a woman washing her hands. An enquiry established I was on the fourth floor, not the fifth as I thought. The person concerned was stunningly attractive but casual flirtation whilst loitering in the wrong loo seemed inappropriate at the time - a decision I regret to this day. Another memory is roller skating in the library which had good floors for that activity. Other library users sitting at desks couldn't see my feet so I appeared to be moving by levitation. Their looks "
-        },
-        {
-          "path": "timeline.date.3.text",
-          "text": "\"My first impression was complete wonder at the size of the library building and the large volume of books old and new. Previously I shared one text book between several pupils and copied notes from the blackboard in my school in Kenya. Here, I was also introduced to computers, which was a whole new world given that I was / still am BBC - 'born before computers'.\""
-        },
-        {
-          "path": "timeline.date.4.text",
-          "text": "I started working in Edinburgh University Main Library in December 1987, as a part time worker, in the days long before computerisation, as we know it now. This was as part of a Manpower Services Commission retro-conversion project transferring the old catalogue and paper book records onto the first library computerised system called GEAC. This before I transferred to what was then called the “Reading Room” as a full time library assistant in April 1988. I arrived in the library at a time when most standard loan books were, or had been, still going out on hand written paper slips. Once a year, just before summer vacation, the Library held what was called “the annual turnaround”. During this "
-        },
-        {
-          "path": "timeline.date.5.text",
-          "text": "\"I remember coming for an interview back in 1993 when I was just out of college. I was overwhelmed by the vast councourse area, all dark wood, chrome, glass, slate and portraits of serious looking men from another time. Luckily I got the job and spent the next 20 years working in various bits of the beautiful building that I've grown to love. Even after all these years I still spot new wee angles and features that I've not noticed before and I'm forever defending the Main Library to anyone who proclaims it to be ugly. Internally it looks quite different now from the way it looked back in 1993 when the Service Desk was in the middle of the concourse and there was a beautiful boardroom where t"
-        },
-        {
-          "path": "timeline.date.6.text",
-          "text": "\"I did my degree course in 1999 just before the Main Library Redevelopment Project began. I remember the reception desk used to be in the middle of the concourse and you could walk round it. Probably felt like a goldfish bowl to the staff working there! I loved the wooden study 'booths' on the 3rd and 4th floor, they were a good place to study, fairly quiet at the end of the stacks. When I became a member of staff we had a fantastic staff room on the first floor of the library... It was a great place to meet ones colleagues from different departments and a welcome break if it was a particularly busy day. It was great to catch up and exchange ideas, good fun!\""
-        },
-        {
-          "path": "timeline.date.7.text",
-          "text": "\"I remember silently swooning over unattainable crushes and writing their names on the desk. Sorry!\""
-        },
-        {
-          "path": "timeline.date.8.text",
-          "text": "\"The Main Building of the University of Edinburgh and I have a love affair! It was love at first sight! From the moment I walked into that building, I said to myself that, \"This IS the right place to study!\" From that moment moment and onwards, the Main Library has contributed to numerous aspects of my years here! Its Library Cafe and Cat are integral to the UoE Community!!!!!\"\""
-        },
-        {
-          "path": "timeline.date.9.text",
-          "text": "\"Looking out the meadows and day dreaming.\""
-        },
-        {
-          "path": "timeline.date.10.text",
-          "text": "Our first 50th year celebratory exhibition showcased the move from Old College to George Square. Held August - November 2017. Library 50: From Old College to George Square 1967-2017 Opened in September 1967, the Main Library building was the University’s second purpose-built library. It was commissioned to replace the Playfair Library, sited in Old College, which no longer had the capacity to serve the expanding university. With a Project Committee established in 1950, the impetus for change preceded the 1960s expansion of the higher education sector. The architect had already been chosen - Spence Glover & Ferguson. Librarian ERS Fifoot and architect JH Glover visited a number of libraries i"
-        },
-        {
-          "path": "timeline.date.11.text",
-          "text": "Andrew Merrylees, Architect of our library in conversation with Rachel Hosker, our Archives Manager and Deputy Head of Special Collections. In November 2017, we held a talk at our library with the project architect of our Main Library on George Square to commemorate our 50th anniversary. While the event has passed, you can still watch the recorded talk below. As part of Sir Basil Spence's architecture firm, Andrew Merrylees oversaw the design and construction of the library 50 years ago. Find out his inspiration behind the design and more in this insightful video from our November 2017 talk."
-        },
-        {
-          "path": "timeline.date.12.text",
-          "text": "To coincide with the 50th anniversary of the Main Library at George Square, artist Nathan Coley has created a new site-specific sculpture for the building. The Basic Material Is Not The Word But The Letter is a phrase found in the Archives at the Centre for Research Collections, where Coley conducted research for the sculpture. The exact meaning of the phrase, and therefore the art work itself, is open to the interpretation of those viewing it. Sited within the Main Library, the work clearly resonates with the function of the building; but is this a celebration or an interrogation? Nathan Coley is based in Glasgow and was nominated for the Turner Prize in 2007. His work has been exhibited al"
-        },
-        {
-          "path": "timeline.date.13.text",
-          "text": "Educational illustrations from University Collections Filled with illustrated school texts, how-to-guides, scientific diagrams and children’s picture books, How? Why? What? explores the many ways in which drawn and painted images were used to enhance different forms and stages of learning in the mid-20th century. Cost: Free Times: Monday – Saturday 10am -5pm Dates: 30 March – 30 June 2018 Location: Ground floor of Main Library (George Square)"
-        },
-        {
-          "path": "timeline.date.14.text",
-          "text": "Take the lift all the way to the Main Library's 6th floor to view some beautifully illustrated Venetian books from our collections - running from mid-April until mid-June 2018. During the Renaissance, Venice was one most important European centres for book production and trade. Writers, scholars and artists worked there in collaboration with specialised artisans and craftsmen to produce perfected editions, which were often lavishly illustrated. In this small display we present three of the most interesting Venetian illustrated books preserved in our collections and trace the paths they took in their travels from Venice to our own institution. Cost: Free Times: Monday – Friday 9am-5pm Dates: "
-        },
-        {
-          "path": "timeline.date.15.text",
-          "text": "An exhibition celebrating 70 years of the NHS running from mid-April until mid-August 2018. On 5 July 2018, the National Health Service will be 70 years old. Celebrating this landmark birthday, this exhibition charts its early origins, through to birth, early services, medical breakthroughs, challenges and new practices in hospitals today. The display is drawn from the collections of Lothian Health Services Archive (LHSA), one of the largest medical archives in the UK. Cost: Free Times: Monday – Friday 9am -5pm Dates: 13 April- 15 August 2018 Location: Binks Trust Wall, 6th floor of Main Library (George Square)"
-        },
-        {
-          "path": "timeline.date.16.text",
-          "text": "An exhibition focusing on outer space from end of July until end of October 2018. Humans have been fascinated by space for millennia. With objects spanning Copernicus’ 1543 On the Revolutions of Heavenly Spheres, a revolutionary work on the movements of the planets, to Katie Paterson’s contemporary artwork Timepieces, this exhibition charts our fascination with, exploration of, and responses to, outer space. Cost: Free Times: Monday – Saturday 10am -5pm Dates: 29 July – 27 October 2018 Location: Main Gallery near entrance of ground floor, Main Library"
-        },
-        {
-          "path": "timeline.text",
-          "text": "A selection of memories from our staff and students - past and present - including events and exhibitions held during our 50th birthday year (September 2017-August 2018)."
-        },
-        {
-          "path": "timeline.date.0.asset.caption",
-          "text": "Students entering into the new library in 1968."
-        },
-        {
-          "path": "timeline.date.9.asset.caption",
-          "text": "Doodle by Celina"
-        }
-      ],
-      "metadata": {
-        "title": "Timeline 001",
-        "language": "en",
-        "mainLibrary": "H5P.Timeline",
         "embedTypes": [
           "div"
         ],
@@ -41326,29 +40880,29 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 10,
-    "remaining": 640,
+    "discarded": 8,
+    "remaining": 634,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 1,
       "duplicateContent": 3,
       "duplicateImages": 0,
       "emptyOrMediaOnly": 1,
-      "testOrPlaceholder": 2,
-      "trivial": 3,
+      "testOrPlaceholder": 1,
+      "trivial": 2,
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos.",
-    "removedFromRepository": 236,
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota.",
+    "removedFromRepository": 244,
     "removedCriteriaCounts": {
       "incomplete": 20,
       "duplicateContent": 88,
       "duplicateImages": 11,
       "emptyOrMediaOnly": 45,
-      "testOrPlaceholder": 25,
-      "trivial": 29,
-      "manualSelection": 17,
+      "testOrPlaceholder": 26,
+      "trivial": 30,
+      "manualSelection": 23,
       "restrictedLicense": 1
     }
   }
