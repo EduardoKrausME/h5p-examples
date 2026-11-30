@@ -36,7 +36,7 @@ def run(cmd):
 
 root = Path(run(["git", "rev-parse", "--show-toplevel"]).stdout.strip())
 os.chdir(root)
-output = root / "video-analysis"
+output = root / "-h5p-video-analysis"
 output.mkdir(exist_ok=True)
 stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 dest = output / stamp
@@ -313,7 +313,7 @@ if args.only:
     candidates &= requested
 for rel in sorted(candidates):
     path = root / rel
-    if rel == "video-analysis" or rel.startswith("video-analysis/") or path.is_symlink():
+    if rel.split("/", 1)[0] in {"video-analysis", "-h5p-video-analysis"} or path.is_symlink():
         continue
     if path.suffix.lower() not in videos | archives | subtitles:
         continue
