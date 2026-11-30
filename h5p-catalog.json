@@ -2698,87 +2698,7 @@
     },
     {
       "filename": "1483-04-changes-after-a-meal-157",
-      "folder": "1483-04-changes-after-a-meal-157",
-      "title": "1483-04 Changes after a meal",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 1483-04 Changes after a meal. Estrutura: slides: 8, videoSources: 8. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 8,
-        "videoSources": 8
-      },
-      "embeddedLibraries": [
-        "H5P.Shape 1.0",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "1483-04 Changes after a meal",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.Video",
-            "majorVersion": "1",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "flowplayer",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Shape",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.CoursePresentation",
-            "majorVersion": "1",
-            "minorVersion": "22"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.FontIcons",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.JoubelUI",
-            "majorVersion": "1",
-            "minorVersion": "3"
-          },
-          {
-            "machineName": "Drop",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "Tether",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1490-08-163",
@@ -2788,7 +2708,7 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1490_08. Estrutura: imageSlides: 9, images: 9. Sem texto temático identificável nos campos analisados.",
+      "description": "Carrossel de nove imagens com título numérico e sem textos alternativos temáticos. Preservado para inspeção visual; não foi possível identificar o assunto pelo JSON.",
       "topics": [],
       "structure": {
         "imageSlides": 9,
@@ -2799,7 +2719,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1490_08",
@@ -3007,16 +2927,22 @@
       "type": "H5P.DragQuestion",
       "language": "en",
       "license": "U",
-      "description": "H5P.DragQuestion: 1575-06. Estrutura: 1 images. Conteúdo original extraído: Trichonomas Vaginalis (TV) | Retained tampon/Foreign body | Bacterial Vaginosis (BV)",
-      "topics": [],
+      "description": "Exercício de classificação de 12 possíveis diagnósticos em duas zonas, distinguindo a hipótese mais provável das demais. O gabarito aponta candidíase; inclui causas infecciosas e não infecciosas de sintomas ginecológicos.",
+      "topics": [
+        "Ginecologia",
+        "Candidíase",
+        "Diagnóstico diferencial"
+      ],
       "structure": {
-        "images": 1
+        "images": 1,
+        "elements": 12,
+        "dropZones": 2
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -3116,18 +3042,23 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1575-10 V2. Estrutura: 1 images, 15 elements, 26 dropZones. Conteúdo original extraído: Trichonomas Vaginalis (TV) | Retained tampon/Foreign body | Bacterial Vaginosis (BV)",
-      "topics": [],
+      "description": "Exercício de diagnóstico diferencial no caso de Tilda, com 12 hipóteses arrastáveis, três textos de instrução e duas zonas de destino. O gabarito identifica vaginose bacteriana como hipótese mais provável.",
+      "topics": [
+        "Vaginose bacteriana",
+        "Ginecologia",
+        "Diagnóstico diferencial"
+      ],
       "structure": {
         "images": 1,
         "elements": 15,
-        "dropZones": 26
+        "dropZones": 2,
+        "draggables": 12
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -3346,8 +3277,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: 1820-06. questions: 6. Conteúdo original extraído: 1. Further culture plates should be obtained for Chlamydia trachomatis | From the options below choose the correct statements | 2. Asithromycin 1g oral stat should be used to treat Mark's Chlamydia",
-      "topics": [],
+      "description": "Questionário de seis afirmações de verdadeiro ou falso sobre manejo de infecções sexualmente transmissíveis no caso de Mark, incluindo exames, tratamento, controle de cura, comunicação aos parceiros e abstinência temporária. Requer atualização clínica antes de reutilização.",
+      "topics": [
+        "Clamídia",
+        "Gonorreia",
+        "Saúde sexual",
+        "Tratamento"
+      ],
       "structure": {
         "questions": 6
       },
@@ -3355,7 +3291,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -3525,18 +3461,23 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1820-09. Estrutura: 1 images, 6 elements, 14 dropZones. Conteúdo original extraído: Allergic contact dermatitis | Herpes Simplex Virus (HSV) | Genital Warts",
-      "topics": [],
+      "description": "Exercício de arrastar e soltar com seis hipóteses e duas zonas de classificação, distinguindo o diagnóstico mais provável das alternativas menos prováveis. Compara gonorreia, clamídia, sífilis, herpes, verrugas genitais e dermatite de contato.",
+      "topics": [
+        "Gonorreia",
+        "Infecções sexualmente transmissíveis",
+        "Diagnóstico diferencial"
+      ],
       "structure": {
         "images": 1,
         "elements": 6,
-        "dropZones": 14
+        "dropZones": 2,
+        "draggables": 6
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -3582,8 +3523,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: A note on the standard Normal distribution - Image slider. Estrutura: 8 imagens. Conteúdo original extraído: Normal distribution | symmetric | area under the distribution | standard error",
-      "topics": [],
+      "description": "Carrossel de oito imagens sobre a distribuição normal padrão, sua simetria, concentração da área entre valores de z e intervalos centrais de 68%, 90%, 95% e 99%. O texto original emprega a expressão erro-padrão da média para caracterizar a escala unitária, o que merece revisão terminológica.",
+      "topics": [
+        "Distribuição normal",
+        "Estatística",
+        "Probabilidade",
+        "Escore z"
+      ],
       "structure": {
         "images": 8
       },
@@ -3592,7 +3538,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.title",
@@ -3724,11 +3670,17 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 20mph Course presentation test with images - now moved over. Estrutura: 51 slides, 9 imagens. Conteúdo original extraído: Background, context and history | International bodies and their policy statements and guidance | Background legislation and policy | Local jurisdictions",
-      "topics": [],
+      "description": "Apresentação de 51 slides e 309 elementos sobre o modelo lógico de políticas de limite de velocidade de 20 mph em Edimburgo e Belfast, com navegação por tópicos, textos e imagens sobre contexto, legislação, fiscalização, comportamento, trânsito e saúde. Variante estrutural da apresentação de 335 elementos já catalogada; preservada por não apresentar equivalência integral de conteúdo.",
+      "topics": [
+        "Segurança viária",
+        "Políticas públicas",
+        "Mobilidade urbana",
+        "Saúde pública"
+      ],
       "structure": {
         "slides": 51,
-        "images": 9
+        "images": 9,
+        "elements": 309
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1",
@@ -3736,7 +3688,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.title",
@@ -3854,8 +3806,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 20mph hotspots demo. Estrutura: 8 pontos interativos, 9 imagens. Conteúdo original extraído: Background, context and history | Proximal factors | 20mph activities | Intermediate attitudinal and behavioural outcomes",
-      "topics": [],
+      "description": "Imagem interativa com oito pontos que organizam o modelo lógico de limites de velocidade de 20 mph em grupos temáticos. Cada ponto abre uma imagem e um texto sobre contexto, implementação, comportamento, tráfego e resultados de saúde em Edimburgo e Belfast.",
+      "topics": [
+        "Segurança viária",
+        "Mobilidade urbana",
+        "Políticas públicas",
+        "Avaliação de impacto"
+      ],
       "structure": {
         "hotspots": 8,
         "images": 9
@@ -3865,7 +3822,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -3951,8 +3908,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 20mph hotspots demo V2 - not used. hotspots: 50, images: 9. Conteúdo original extraído: Background, context and history | International bodies and their policy statements and guidance Background legislation and policy Local jurisdictions Local histories Politics ­Government and local authority officers Evidence and data Enforcement and the police services The public | A number of high-level policies on transport and health have been produced by international agencies such as the World Health Organization (WHO) and the European Union (EU). These policies provide a general policy direction for national governments to follow.",
-      "topics": [],
+      "description": "Imagem interativa com 50 pontos de exploração granular do modelo lógico de limites de velocidade de 20 mph, incluindo legislação, evidências, atores políticos, fiscalização, atitudes, circulação e saúde. Embora o título indique versão não utilizada, apresenta navegação distinta da versão de oito pontos e conteúdo substancial.",
+      "topics": [
+        "Segurança viária",
+        "Mobilidade urbana",
+        "Políticas públicas",
+        "Saúde pública"
+      ],
       "structure": {
         "hotspots": 50,
         "images": 9
@@ -3962,7 +3924,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -4101,8 +4063,13 @@
       "type": "H5P.GameMap",
       "language": "en",
       "license": "U",
-      "description": "H5P.GameMap: 3 steps to writing an effective CV. Estrutura: 1 images, 3 elements, 18 answers. Conteúdo original extraído: easy to read, with clear sections and plenty of white space? | no more than two pages?​ | well presented, with spacing and font size used consistently?​",
-      "topics": [],
+      "description": "Mapa gamificado de três etapas para elaborar um currículo profissional: construir, melhorar e adaptar. Contém 18 itens de checklist sobre apresentação, clareza, resultados mensuráveis, verbos de ação e adequação à vaga.",
+      "topics": [
+        "Currículo profissional",
+        "Empregabilidade",
+        "Carreira",
+        "Comunicação escrita"
+      ],
       "structure": {
         "images": 1,
         "elements": 3,
@@ -4112,7 +4079,7 @@
         "H5P.MultiChoice 1.16"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answers.0.text",
@@ -4182,8 +4149,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3380.5 - Summations 1. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como primeira parte de uma série sobre somatórios. As imagens não têm descrição temática textual; os exemplos matemáticos precisam de inspeção visual.",
+      "topics": [
+        "Somatórios",
+        "Matemática",
+        "Estatística"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -4193,7 +4164,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3380.5 - Summations 1",
@@ -4231,8 +4202,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3380.6 - Summations 2. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como segunda parte da série sobre somatórios. Preservado para análise visual dos exemplos e da notação matemática.",
+      "topics": [
+        "Somatórios",
+        "Matemática",
+        "Estatística"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -4242,7 +4217,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3380.6 - Summations 2",
@@ -4280,8 +4255,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3380.7 - Summations 3. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como terceira parte da série sobre somatórios. O JSON não descreve os cálculos representados.",
+      "topics": [
+        "Somatórios",
+        "Matemática",
+        "Estatística"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -4291,7 +4270,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3380.7 - Summations 3",
@@ -4329,8 +4308,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3380.8 - Summations 4. Estrutura: imageSlides: 2, images: 2. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como quarta parte da série sobre somatórios. A interpretação dos exemplos depende da inspeção das imagens.",
+      "topics": [
+        "Somatórios",
+        "Matemática",
+        "Estatística"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -4340,7 +4323,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3380.8 - Summations 4",
@@ -4409,8 +4392,12 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de curso: 3382-1 beta. slides: 2, images: 3. Conteúdo original extraído: (a) 95% confidence level; (b) 99% confidence level | (a) -7.2 | (a) 0",
-      "topics": [],
+      "description": "Apresentação beta de dois slides com gráficos de níveis de confiança de 95% e 99% e oito elementos de navegação identificados por valores numéricos. Preservada pela exploração visual dos intervalos; a funcionalidade dos destinos requer teste no player.",
+      "topics": [
+        "Intervalos de confiança",
+        "Inferência estatística",
+        "Teste de hipóteses"
+      ],
       "structure": {
         "slides": 2,
         "images": 3
@@ -4419,7 +4406,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -4487,8 +4474,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 3382-1 Hotspots. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: (a) 95% confidence level: -7.2 | (a) 95% confidence level: 0 | (a) 95% confidence level: 1.5 | (a) 95% confidence level: 2.5",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos que explicam a posição dos valores -7,2, 0, 1,5 e 2,5 em relação a um intervalo de confiança de 95%, relacionando a observação à rejeição ou não rejeição da hipótese nula.",
+      "topics": [
+        "Intervalos de confiança",
+        "Hipótese nula",
+        "Inferência estatística"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -4497,7 +4488,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -4551,8 +4542,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3384.2 - Mean. Estrutura: imageSlides: 11, images: 11. Conteúdo original extraído: Being true to the data: Why the mean is not universally the best choice. | The method for calculating an arithmetic mean can explain why extremes in our data can be so influential. Let's have a look again at the morphine data we met earlier in the module. | Mean = 567/32 = 17.72 | Adding only one value which is markedly different from the others will pull the mean towards that value, thus misrepresenting what is typical of the data as a whole.",
-      "topics": [],
+      "description": "Carrossel de 11 imagens sobre limitações da média aritmética como medida de tendência central, com exemplos de dados de morfina e do escore de Parsonnet e explicação da influência de valores extremos.",
+      "topics": [
+        "Média aritmética",
+        "Valores extremos",
+        "Estatística descritiva",
+        "Bioestatística"
+      ],
       "structure": {
         "imageSlides": 11,
         "images": 11
@@ -4562,7 +4558,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -4615,58 +4611,7 @@
     },
     {
       "filename": "3385-01-a-note-on-the-standard-normal-distribution-206",
-      "folder": "3385-01-a-note-on-the-standard-normal-distribution-206",
-      "title": "3385-01 A note on the standard Normal distribution",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Apresentação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação de imagens: 3385-01 A note on the standard Normal distribution. slides: 5, images: 5. Conteúdo original extraído: 1: The standard error of the mean (SE) is 1. It is symmetric about the line z=0. Most of the area under the distribution lies between -3 and 3. | 2: 68% of the area under the distribution lies between -1 and 1. | 3: 90% of the area under the distribution lies between -1.64 and 1.64.",
-      "topics": [],
-      "structure": {
-        "slides": 5,
-        "images": 5
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.0.params.image.params.alt",
-          "text": "1: The standard error of the mean (SE) is 1. It is symmetric about the line z=0. Most of the area under the distribution lies between -3 and 3."
-        },
-        {
-          "path": "imageSlides.1.params.image.params.alt",
-          "text": "2: 68% of the area under the distribution lies between -1 and 1."
-        },
-        {
-          "path": "imageSlides.2.params.image.params.alt",
-          "text": "3: 90% of the area under the distribution lies between -1.64 and 1.64."
-        },
-        {
-          "path": "imageSlides.3.params.image.params.alt",
-          "text": "4: 95% of the area under the distribution lies between -1.96 and 1.96."
-        },
-        {
-          "path": "imageSlides.4.params.image.params.alt",
-          "text": "5: 99% of the area under the distribution lies between -2.58 and 2.58."
-        }
-      ],
-      "metadata": {
-        "title": "3385-01 A note on the standard Normal distribution",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
-      ]
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
@@ -4676,8 +4621,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 3389-01 An introduction to the confidence interval calculator. hotspots: 6, images: 7. Conteúdo original extraído: 1 | 2 | 3",
-      "topics": [],
+      "description": "Imagem interativa com seis pontos que revelam imagens sobre o uso de uma calculadora de intervalos de confiança, conforme o título. Os textos alternativos são numerados; as instruções específicas requerem inspeção visual.",
+      "topics": [
+        "Intervalos de confiança",
+        "Bioestatística",
+        "Calculadora estatística"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 7
@@ -4686,7 +4635,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -4768,8 +4717,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 3391.10 - Zoe. hotspots: 1, images: 2. Conteúdo original extraído: The formula for the standard error of the mean is as follows: &#039;SE=s over √n&#039; where ‘s’ and ‘n’ denote the sample standard deviation and sample size, respectively.",
-      "topics": [],
+      "description": "Imagem interativa com um ponto que apresenta a fórmula do erro-padrão da média, relacionando desvio-padrão amostral, tamanho da amostra e largura do intervalo de confiança.",
+      "topics": [
+        "Erro-padrão",
+        "Tamanho amostral",
+        "Intervalos de confiança"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 2
@@ -4778,7 +4731,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -4810,8 +4763,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3391.3 - Standard Normal Curve Peaks. slides: 4, images: 4. Conteúdo original extraído: t-distributions tend to have greater area under their tails than the Standard Normal curve",
-      "topics": [],
+      "description": "Carrossel de quatro imagens que compara as caudas das distribuições t com a curva normal padrão. Os textos alternativos repetem a mesma observação; a evolução gráfica precisa de inspeção visual.",
+      "topics": [
+        "Distribuição t de Student",
+        "Distribuição normal",
+        "Probabilidade"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -4821,7 +4778,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -4853,8 +4810,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3391.4 - Fatter Tails. slides: 2, images: 2. Material visual sobre distribuição estatística; conteúdo das imagens não inspecionado.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como exemplo de caudas mais pesadas em uma sequência sobre distribuições estatísticas. Não há descrição textual dos gráficos; preservado para análise visual.",
+      "topics": [
+        "Distribuições estatísticas",
+        "Caudas de distribuição",
+        "Bioestatística"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -4864,7 +4825,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3391.4 - Fatter Tails",
@@ -4887,8 +4848,11 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3391.7 - T distribution. slides: 2, images: 2. Material visual sobre distribuição estatística; conteúdo das imagens não inspecionado.",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificado como material sobre distribuição t de Student. As explicações gráficas não são recuperáveis do JSON.",
+      "topics": [
+        "Distribuição t de Student",
+        "Inferência estatística"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -4898,7 +4862,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3391.7 - T distribution",
@@ -4921,7 +4885,7 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de curso: 3392-2. slides: 5, images: 9. Material visual; conteúdo das imagens não inspecionado.",
+      "description": "Apresentação de cinco slides com nove imagens, incluindo GIF, e quatro elementos de navegação por slide. Não há títulos ou textos alternativos temáticos que permitam identificar o assunto com segurança; preservada para análise visual.",
       "topics": [],
       "structure": {
         "slides": 5,
@@ -4931,7 +4895,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3392-2",
@@ -4954,8 +4918,13 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de curso: 3392-3. slides: 3, images: 14. Conteúdo original extraído: No of open repair patients who had at least one post-operative complication | No of open repair patients who had no post-operative complication | No of endovascular patients who had at least one post-operative complication",
-      "topics": [],
+      "description": "Apresentação de três slides com 14 imagens e elementos de navegação sobre pacientes submetidos a reparo aberto ou endovascular, organizados conforme ocorrência de complicações pós-operatórias. Os valores e cálculos das imagens não foram inspecionados.",
+      "topics": [
+        "Complicações pós-operatórias",
+        "Cirurgia vascular",
+        "Reparo endovascular",
+        "Bioestatística"
+      ],
       "structure": {
         "slides": 3,
         "images": 14
@@ -4964,7 +4933,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.title",
@@ -5098,8 +5067,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3393.2 - Under Relative Risk. slides: 2, images: 2. Conteúdo original extraído: Notice that as the odds ratio increases from 0.1 to 1, the maximum % underestimation of relative risk gradually decreases from just over 90% to 0%. | So, if the odds ratio happens to be between 0 and 1, the closer to 1 the better if we want to minimize the error in estimating the relative risk.",
-      "topics": [],
+      "description": "Carrossel de duas imagens sobre a subestimação do risco relativo pela razão de chances quando esta é inferior a 1 e sobre a redução da diferença à medida que a razão se aproxima de 1, conforme o modelo apresentado.",
+      "topics": [
+        "Risco relativo",
+        "Razão de chances",
+        "Epidemiologia"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -5109,7 +5082,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -5141,8 +5114,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 3394.1 - Unexpected Risk. hotspots: 4, images: 1. Conteúdo original extraído: No. of exposed persons who experienced the specific adverse event. | a | No. of exposed persons who did not experience the specified adverse event.",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos sobre uma tabela de contingência 2 por 2, explicando as combinações entre exposição a um fator de risco e presença ou ausência de um evento adverso.",
+      "topics": [
+        "Tabela de contingência",
+        "Epidemiologia",
+        "Fatores de risco"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -5151,7 +5128,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -5207,8 +5184,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3396_1. slides: 5, images: 5. Conteúdo original extraído: Illustration of student reading book | Book cover &#039;Spotlight on the Number Needed to Treat&#039; | Book pages 1-2",
-      "topics": [],
+      "description": "Carrossel de cinco imagens que apresenta um livro ilustrado sobre o número necessário para tratar (NNT), com capa e três pares de páginas. Os textos das páginas precisam de inspeção visual.",
+      "topics": [
+        "Número necessário para tratar",
+        "Medicina baseada em evidências",
+        "Bioestatística"
+      ],
       "structure": {
         "slides": 5,
         "images": 5
@@ -5218,7 +5199,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -5262,8 +5243,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3396_2. slides: 5, images: 5. Conteúdo original extraído: Graph showing NNT over ARR(%); 1: Note that for an ARR of 50% or more, the NNT remains fixed at 2, unless that is, the ARR is 100%, in which case the NNT is only 1! | 1 | 2: Thus, for an ARR of at least 50% but less than 100%, it is expected that the first, or failing that, the second person to receive the intervention will be prevented from having the adverse effect.",
-      "topics": [],
+      "description": "Carrossel de cinco imagens sobre a relação entre número necessário para tratar (NNT) e redução absoluta do risco, incluindo o caso de redução negativa e a transição para número necessário para causar dano (NNH). A interpretação do NNT como previsão individual precisa de revisão.",
+      "topics": [
+        "Número necessário para tratar",
+        "Redução absoluta do risco",
+        "Número necessário para causar dano"
+      ],
       "structure": {
         "slides": 5,
         "images": 5
@@ -5273,7 +5258,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -5337,8 +5322,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3396_3. slides: 7, images: 7. Conteúdo original extraído: Illustration of student on rug with book deep in thought | Spotlight on the Number Need to Harm | Pages 1 and 2",
-      "topics": [],
+      "description": "Carrossel de sete imagens com um livro ilustrado sobre número necessário para causar dano (NNH), incluindo capa e cinco pares de páginas. Os exemplos e explicações das páginas dependem de inspeção visual.",
+      "topics": [
+        "Número necessário para causar dano",
+        "Medicina baseada em evidências",
+        "Bioestatística"
+      ],
       "structure": {
         "slides": 7,
         "images": 7
@@ -5348,7 +5337,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -5400,7 +5389,7 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3396_4. slides: 4, images: 4. Material visual; conteúdo das imagens não inspecionado.",
+      "description": "Carrossel de quatro imagens com título numérico e sem descrições temáticas. Integra a sequência de recursos 3396, mas o assunto específico não pode ser confirmado sem inspeção visual.",
       "topics": [],
       "structure": {
         "slides": 4,
@@ -5411,7 +5400,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3396_4",
@@ -5434,7 +5423,7 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3396_6. slides: 2, images: 2. Material visual; conteúdo das imagens não inspecionado.",
+      "description": "Carrossel de duas imagens com título numérico e sem descrições temáticas. Integra a sequência de recursos 3396; preservado para inspeção visual antes da classificação temática.",
       "topics": [],
       "structure": {
         "slides": 2,
@@ -5445,7 +5434,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3396_6",
@@ -5468,8 +5457,13 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 3400_6. slides: 13, images: 13. Conteúdo original extraído: Zoe asks Sophie a question: &#039;But the sample estimates from each study often differ in value - why is this?&#039; Sophie replies: &#039;We assume that this is purely due to sampling error. This type of variation is called within-study variation&#039; | 1 | Zoe: &#039;So what’s different about a random effects model?&#039; Sophie: &#039;With a random effects model we assume that the variation in sample estimates across studies is too high to be explained simply in terms of sampling error.&#039;",
-      "topics": [],
+      "description": "Carrossel de 13 imagens com diálogo didático sobre modelos de efeitos fixos e aleatórios em metanálise, variação dentro e entre estudos, heterogeneidade e consequências de escolher um modelo inadequado. Inclui exemplo de glucocorticoides em prematuros.",
+      "topics": [
+        "Metanálise",
+        "Efeitos fixos",
+        "Efeitos aleatórios",
+        "Heterogeneidade"
+      ],
       "structure": {
         "slides": 13,
         "images": 13
@@ -5479,7 +5473,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -5583,8 +5577,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 3678.11 - Pituitary Gland. Estrutura: 10 pontos interativos, 11 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Imagem interativa sobre a hipófise, conforme o título, com dez pontos que revelam imagens adicionais. A anatomia ou fisiologia representada em cada ponto depende de inspeção visual.",
+      "topics": [
+        "Hipófise",
+        "Endocrinologia",
+        "Anatomia"
+      ],
       "structure": {
         "hotspots": 10,
         "images": 11
@@ -5593,7 +5591,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3678.11 - Pituitary Gland",
@@ -5614,8 +5612,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 3678.15 - Thyroid Hormone Synthesis. Estrutura: 3 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de três imagens identificado como síntese dos hormônios tireoidianos. As etapas bioquímicas estão nas imagens e não são descritas nos campos textuais do JSON.",
+      "topics": [
+        "Tireoide",
+        "Hormônios tireoidianos",
+        "Endocrinologia"
+      ],
       "structure": {
         "images": 3
       },
@@ -5624,7 +5626,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3678.15 - Thyroid Hormone Synthesis",
@@ -5645,8 +5647,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 3678.17 - Pituitary Gland. Estrutura: 8 elementos arrastáveis, 8 zonas de destino, 1 imagens. Conteúdo original extraído: Paraventricular nucleus | Hypothalamus | Optic chiasm | Supraoptic nucleus",
-      "topics": [],
+      "description": "Exercício de identificação anatômica com oito rótulos e oito zonas de destino, abordando hipotálamo, núcleos paraventricular e supraóptico, quiasma óptico, eminência mediana, vasos portais e células secretoras.",
+      "topics": [
+        "Hipófise",
+        "Hipotálamo",
+        "Neuroendocrinologia",
+        "Anatomia"
+      ],
       "structure": {
         "draggables": 8,
         "dropZones": 8,
@@ -5656,7 +5663,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -5710,8 +5717,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 3678.18 - Blood Supply & Drainage. Estrutura: 11 elementos arrastáveis, 11 zonas de destino, 1 imagens. Conteúdo original extraído: External carotid artery | Superior thyroid artery | Inferior thyroid artery | Thyrocervical trunk",
-      "topics": [],
+      "description": "Exercício de identificação de 11 estruturas em diagrama da irrigação arterial da tireoide, incluindo artérias tireoidianas, carótidas, subclávias, troncos arteriais, arco aórtico e istmo.",
+      "topics": [
+        "Tireoide",
+        "Irrigação arterial",
+        "Anatomia cardiovascular"
+      ],
       "structure": {
         "draggables": 11,
         "dropZones": 11,
@@ -5721,7 +5732,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -5795,8 +5806,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 3678.19 - Blood Supply & Drainage 2. Estrutura: 8 elementos arrastáveis, 8 zonas de destino, 1 imagens. Conteúdo original extraído: Thyroid plexus of veins | Right brachiocephalic vein | Superior vena cava | Superior thyroid vein",
-      "topics": [],
+      "description": "Exercício de identificação de oito estruturas da drenagem venosa da tireoide, incluindo plexo tireoidiano, veias tireoidianas, jugular interna, braquiocefálicas e veia cava superior.",
+      "topics": [
+        "Tireoide",
+        "Drenagem venosa",
+        "Anatomia cardiovascular"
+      ],
       "structure": {
         "draggables": 8,
         "dropZones": 8,
@@ -5806,7 +5821,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -5912,7 +5927,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 3712-1. Estrutura: slides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
+      "description": "Apresentação de três slides com três GIFs e elementos de navegação entre slides. O título numérico e a ausência de texto temático impedem identificar o assunto; preservada para inspeção visual.",
       "topics": [],
       "structure": {
         "slides": 3,
@@ -5922,7 +5937,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "3712-1",
@@ -5985,11 +6000,18 @@
       "type": "ThreeDImageHotspots",
       "language": "en",
       "license": "CC0 1.0",
-      "description": "ThreeDImageHotspots: 3D Image Hotspots (Demo). Estrutura: 2 imagens, 1 arquivos de áudio. Conteúdo original extraído: What did you think this is? It's the eye of a duck! | Yes, as in Image Hotspots, you can mix media | Ducks have a tail. That's multiple tails. Or are those duck tales?!? | Yes, that was a lame pun as an excuse to embed a Duck Tales video, of course. :-D So, what's left? Yes, images!",
-      "topics": [],
+      "description": "Demonstração de exploração de um modelo 3D de pato de borracha, com três pontos identificados como olho, bico e cauda. Combina texto, áudio, imagem e vídeo externo em pop-ups; preservada pelo valor técnico como exemplo de composição multimídia em objetos 3D.",
+      "topics": [
+        "Modelagem 3D",
+        "Multimídia",
+        "Interatividade",
+        "Demonstração H5P"
+      ],
       "structure": {
         "images": 2,
-        "audio": 1
+        "audio": 1,
+        "hotspots": 3,
+        "videoSources": 1
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1",
@@ -5998,7 +6020,7 @@
         "H5P.Video 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.hotspots.0.contents.0.action.params.text",
@@ -6064,8 +6086,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 626-01 The wedding party. Estrutura: imageSlides: 16, images: 16. Conteúdo original extraído: One Saturday in Edinburgh a wedding was held | Will Archer, 19 medical student and waiter at the wedding. &quot;Hi, I'm Will. I'm in my second year at Edinburgh doing medicine. This is a picture of me and my dad, the surgeon Dr Francis Archer - a man who works, drinks and plays hard. | Bobby Deuchar, 38 stand up comedian, raconteur, and best man | Harry Black, 26 Stella's next door neighbour",
-      "topics": [],
+      "description": "Carrossel narrativo de 16 imagens que apresenta personagens e relações familiares e sociais em uma festa de casamento em Edimburgo, incluindo estudantes de medicina e familiares. Serve como contextualização de uma narrativa de casos; não inclui perguntas avaliativas no JSON.",
+      "topics": [
+        "Narrativa didática",
+        "Contextualização de casos"
+      ],
       "structure": {
         "imageSlides": 16,
         "images": 16
@@ -6075,7 +6100,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -6178,8 +6203,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 627.13 - Hepatocyte. Estrutura: 2 pontos interativos, 3 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Imagem interativa identificada como hepatócito, com dois pontos que revelam imagens adicionais. As estruturas celulares ou processos representados requerem inspeção visual.",
+      "topics": [
+        "Hepatócito",
+        "Fígado",
+        "Biologia celular"
+      ],
       "structure": {
         "hotspots": 2,
         "images": 3
@@ -6188,7 +6217,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "627.13 - Hepatocyte",
@@ -6209,8 +6238,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 627.16 - Alcohol-Induced Coma. Estrutura: 4 pontos interativos, 5 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Imagem interativa identificada como coma induzido por álcool, com quatro pontos que revelam imagens adicionais. O conteúdo fisiopatológico específico não pode ser confirmado sem inspeção visual.",
+      "topics": [
+        "Coma",
+        "Álcool",
+        "Fisiopatologia"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 5
@@ -6219,7 +6252,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "627.16 - Alcohol-Induced Coma",
@@ -6308,8 +6341,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 775_06. Estrutura: 5 pontos interativos, 6 imagens. Conteúdo original extraído: Small sample volume | High sensitivity | Excellent precision | Fast",
-      "topics": [],
+      "description": "Imagem interativa com cinco pontos que apresentam características de métodos analíticos: baixo volume de amostra, sensibilidade, precisão, rapidez e especificidade. As explicações complementares estão nas imagens.",
+      "topics": [
+        "Métodos analíticos",
+        "Sensibilidade",
+        "Precisão",
+        "Especificidade"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 6
@@ -6318,7 +6356,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -6364,7 +6402,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 775_11. Estrutura: 3 slides, 5 imagens. Conteúdo original extraído: Image",
+      "description": "Apresentação de três slides com cinco imagens e formas gráficas, sem textos alternativos temáticos. O assunto específico requer inspeção visual; preservada pelo potencial de integrar uma sequência didática.",
       "topics": [],
       "structure": {
         "slides": 3,
@@ -6375,7 +6413,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -6401,7 +6439,7 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 775_12. Estrutura: 6 pontos interativos, 7 imagens. Conteúdo original extraído: Image",
+      "description": "Imagem interativa com seis pontos que revelam imagens, sem legendas temáticas recuperáveis. Preservada para inspeção visual e identificação do assunto.",
       "topics": [],
       "structure": {
         "hotspots": 6,
@@ -6411,7 +6449,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -6437,8 +6475,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 775_16. Estrutura: 5 slides, 7 imagens. Conteúdo original extraído: Close up of one of the wells. | Add incubation buffer - create correct pH environment | Principles of ELISA | Image",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre princípios do ensaio ELISA, com imagens de poços de microplaca, ampliação de um poço e indicação de adição de tampão de incubação para ajustar o pH.",
+      "topics": [
+        "ELISA",
+        "Imunoensaios",
+        "Bioquímica laboratorial"
+      ],
       "structure": {
         "slides": 5,
         "images": 7
@@ -6449,7 +6491,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.3.action.params.text",
@@ -6491,8 +6533,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 775_20. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Add enzyme conjugate | Competition between enzyme conjugate and varying plasma cortisol concentrations",
-      "topics": [],
+      "description": "Apresentação de dois slides sobre adição de conjugado enzimático e competição entre esse conjugado e diferentes concentrações de cortisol plasmático em um ensaio competitivo.",
+      "topics": [
+        "ELISA competitivo",
+        "Cortisol",
+        "Imunoensaios"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -6502,7 +6548,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.text",
@@ -6583,8 +6629,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 775_24. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Image | After wash | After enzyme substrate",
-      "topics": [],
+      "description": "Apresentação de dois slides ilustrando etapas após lavagem e após adição de substrato enzimático, em sequência de recursos sobre imunoensaios. Os detalhes da reação precisam de inspeção visual.",
+      "topics": [
+        "Imunoensaios",
+        "ELISA",
+        "Bioquímica laboratorial"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -6595,7 +6645,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -43600,17 +43650,17 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 193,
-    "remaining": 691,
+    "discarded": 195,
+    "remaining": 689,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 13,
-      "duplicateContent": 77,
+      "duplicateContent": 78,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 42,
+      "emptyOrMediaOnly": 43,
       "testOrPlaceholder": 24,
       "trivial": 27
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos."
   }
 }
