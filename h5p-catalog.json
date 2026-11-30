@@ -31757,8 +31757,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: A framework of accountability. Estrutura: 5 painéis. Conteúdo original extraído: Can have different meanings. It encompasses the nurse’s personal accountability to comply with relevant legislation, and the nurse’s employer’s accountability to comply with human rights law. Personal legal accountabilit | Describes the nurse’s ability to defend their decisions underpinned by ethical principles - autonomy, non-maleficence, beneficence and justice (Page 2012). | Is integral to nurses’ practice, particularly around decision making in complex situations using professional knowledge, judgement, skills and evidence whilst considering patient’s interests and preferences. (NMC (2009a) | Refers to the accountability of the nurse to their employer to perform expected duties and responsibilities as a safe and effective practitioner according to their contracts of employment.",
-      "topics": [],
+      "description": "Acordeão com cinco definições de responsabilidade profissional na enfermagem, abrangendo dimensões legal, ética, profissional, contratual e pública.",
+      "topics": [
+        "Enfermagem",
+        "Ética profissional",
+        "Responsabilidade"
+      ],
       "structure": {
         "panels": 5
       },
@@ -31766,7 +31770,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.content.params.text",
@@ -31799,7 +31803,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Painéis identificados apenas pelas letras A a E, dependem do contexto de uma atividade anterior."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -31810,8 +31816,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Preanaesthetic agents or premedication 21.3-21.4. Estrutura: 8 slides, 2 questões, 7 imagens. Conteúdo original extraído: What is the definition of a tranquilizer? | What is the definition of a sedative? | Bull | Azaperone, the active ingredient of STRESNIL (azaperone) injection, is a sedative-tranquilizer of the butyrophenone series, a major class of tranquilizers.",
-      "topics": [],
+      "description": "Apresentação de oito slides sobre pré-medicação anestésica veterinária, com distinção entre sedativos e tranquilizantes, analgesia preemptiva e controle de secreções, exemplos e questões de revisão.",
+      "topics": [
+        "Medicina veterinária",
+        "Anestesia",
+        "Farmacologia"
+      ],
       "structure": {
         "slides": 8,
         "questions": 2,
@@ -31823,7 +31833,7 @@
         "H5P.SingleChoiceSet 1.11"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.0.action.params.choices.0.question",
@@ -31887,75 +31897,14 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Condutas e afirmações farmacológicas não validadas."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
       "filename": "priority-task-20",
-      "folder": "priority-task-20",
-      "title": "Priority Task",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Priority Task. Estrutura: 8 elementos arrastáveis, 8 zonas de destino, 9 imagens. Conteúdo original extraído: Cooperative Learning | Growth Mindset | Emotional Regulation | Self-Calibration",
-      "topics": [],
-      "structure": {
-        "draggables": 8,
-        "dropZones": 8,
-        "images": 9
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.alt",
-          "text": "Cooperative Learning"
-        },
-        {
-          "path": "question.task.elements.1.type.params.alt",
-          "text": "Growth Mindset"
-        },
-        {
-          "path": "question.task.elements.2.type.params.alt",
-          "text": "Emotional Regulation"
-        },
-        {
-          "path": "question.task.elements.3.type.params.alt",
-          "text": "Self-Calibration"
-        },
-        {
-          "path": "question.task.elements.4.type.params.alt",
-          "text": "Note-Taking Strategies"
-        },
-        {
-          "path": "question.task.elements.5.type.params.alt",
-          "text": "Disrupted & Retrieval Practice"
-        },
-        {
-          "path": "question.task.elements.6.type.params.alt",
-          "text": "Student Posed Questions"
-        },
-        {
-          "path": "question.task.elements.7.type.params.alt",
-          "text": "Zone of Proximal Development"
-        }
-      ],
-      "metadata": {
-        "title": "Priority Task",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": [],
-      "Categoria": "Educação e tecnologia educacional"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "procedural-barrier-pathogens-45",
@@ -32070,14 +32019,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Project - course timeline - semester 1. Estrutura: 1 imagens. Conteúdo original extraído: Biochemistry-specific session in the morning to introduce the reflective portfolio | Presentation on choosing a research project and the project allocation process | Consider your prefered projects and talk to supervisors about their projects. | Select and rank your projects and submit your choices to the database.",
-      "topics": [],
+      "description": "Linha do tempo de planejamento do projeto de pesquisa em bioquímica no primeiro semestre, incluindo portfólio reflexivo, seleção e alocação de projetos, contato com orientadores e formação em segurança.",
+      "topics": [
+        "Educação superior",
+        "Gestão acadêmica",
+        "Pesquisa científica"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -32113,7 +32066,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Cronograma e prazos específicos do curso de origem."
+      ],
       "Categoria": "Pesquisa e escrita acadêmica"
     },
     {
@@ -32124,14 +32079,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Project - course timeline - semester 2. Estrutura: 1 imagens. Conteúdo original extraído: Discussion of safety, ethics, note-keeping, lab-books and progress on the grant proposal. | Submit a draft of your grant proposal to your supervisor by this week, so that they have time to read it and you have time to act on their feedback | Student research project practice presentations.",
-      "topics": [],
+      "description": "Linha do tempo do segundo semestre do projeto de pesquisa, com desenvolvimento do trabalho, proposta de financiamento, apresentações, redação da dissertação, tarefas de portfólio e entrega final.",
+      "topics": [
+        "Educação superior",
+        "Gestão acadêmica",
+        "Pesquisa científica"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.1.text",
@@ -32155,7 +32114,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Cronograma e prazos específicos do curso de origem."
+      ],
       "Categoria": "Pesquisa e escrita acadêmica"
     },
     {
@@ -32202,137 +32163,7 @@
     },
     {
       "filename": "protein-purification-tap-tag2-3",
-      "folder": "protein-purification-tap-tag2-3",
-      "title": "Protein Purification TAP-TAG2",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: Protein Purification TAP-TAG2. Estrutura: 9 nós, 4 questões, 1 imagens. Conteúdo original extraído: What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene. | The next step is to break open yeast cells in a grinder using glass beads. The beads are removed, the mixture is centrifuged and the supernatant taken. When you first break open cells you can release proteases from intra | What sort of technique are you going to use to see that you have purified your complex? | (Protease Inhibitors) What sort of technique are you going to use to see that you have purified your complex?",
-      "topics": [],
-      "structure": {
-        "nodes": 9,
-        "questions": 4,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.25",
-        "H5P.Image 1.1",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.question",
-          "text": "The next step is to break open yeast cells in a grinder using glass beads. The beads are removed, the mixture is centrifuged and the supernatant taken. When you first break open cells you can release proteases from intracellular compartments. So doing can cause the proteins in your complex to be degraded. Thus your tagged protein, and the complex, may be degraded before you can purify it away from the proteases. Also, because proteases are enzymes, just a trace amount left can work to degrade your complex. You can add a cocktail of protease inibitors, which inhibit serine and cysteine proteases Example of the contents: AEBSF hydrochloride serine protease inhibitor (100mM) Aprotinin (bovine l"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.question",
-          "text": "What sort of technique are you going to use to see that you have purified your complex?"
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.branchingQuestion.question",
-          "text": "(Protease Inhibitors) What sort of technique are you going to use to see that you have purified your complex?"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.0.action.params.title",
-          "text": "Scheme showing steps in TAP Tagging. rom Fugure 1 B Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnology"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "CPT - is not best."
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "CTP - is the best configuration"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "PTC - is not best."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "Western Blot - Ok, but not the best."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Native Gel Electrophoresis - there are better."
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "Correct Choice"
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "TEV Protease - Inhibitor prevents working."
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Native Gel Electrophoresis - there are better - and TEV Inhibited"
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "SDS Gel electrophoresis good but TEV protease Inhibited."
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.2.action.params.text",
-          "text": "Watch the movie above for the TAP Tag Protocol. Note: This is not quite the protocol we use - perhaps better to make our own."
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.text",
-          "text": "CPT"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.text",
-          "text": "CTP"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.2.text",
-          "text": "PTC"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.0.text",
-          "text": "No, I do not want to add protease inhibitors"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.text",
-          "text": "Yes, I do want to add protease inhibitors."
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.presentation.slides.0.elements.0.action.params.text",
-          "text": "You add IgG beads to the extracted cell supernatant and incubate on a tube-roller at 4°C for 1 hr (to ensure that all binding that can occur does so). You centrifuge to pellet the beads (hopefuly with bound TAP-Tag and your protein). You discard the supernatant and resuspend the beads in a minimal volume of buffer. You load this slurry into a stoppered column and let the bead slurry settle..Then you unstopper the column and flow through ten column volumes of buffer, to remove contaminating proteins, leaving your complex bound to the beads. Next you add TEV protease in to the buffer and incubate the cells. Then you elute. Bind to Calmodulin beads. Elute EGTA More details here . We could have "
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Western Blot"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.1.text",
-          "text": "Native Gel Electrophoresis"
-        },
-        {
-          "path": "branchingScenario.content.4.type.params.branchingQuestion.alternatives.2.text",
-          "text": "SDS Gel electrophoresis"
-        }
-      ],
-      "metadata": {
-        "title": "Protein Purification TAP-TAG2",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "protein-purification-tap-tag3-4",
@@ -32342,8 +32173,12 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Protein Purification TAP-TAG3. Estrutura: 9 nós, 4 questões, 3 imagens. Conteúdo original extraído: What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene. | The next step is to break open yeast cells in a grinder using glass beads. The beads are removed, the mixture is centrifuged and the supernatant taken. When you first break open cells you can release proteases from intra | What sort of technique are you going to use to see that you have purified your complex? | (Protease Inhibitors) What sort of technique are you going to use to see that you have purified your complex?",
-      "topics": [],
+      "description": "Cenário ramificado compacto de nove nós e quatro questões sobre purificação por afinidade em tandem, com escolhas de configuração da etiqueta proteica, inibidores de protease, EDTA e avaliação do complexo por eletroforese.",
+      "topics": [
+        "Bioquímica",
+        "Proteômica",
+        "Purificação de proteínas"
+      ],
       "structure": {
         "nodes": 9,
         "questions": 4,
@@ -32356,7 +32191,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
@@ -32464,229 +32299,18 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Versão curta com ramificação adicional sobre EDTA. Fluxo e fundamentos científicos não testados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "protein-purification-tap-tag4-7",
-      "folder": "protein-purification-tap-tag4-7",
-      "title": "Protein Purification TAP-TAG4",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: Protein Purification TAP-TAG4. Estrutura: 25 components, 29 slides, 11 elements, 26 images. Conteúdo original extraído: Scheme showing steps in TAP Tagging. From Figure 1B. Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnolog | Scheme showing steps in TAP Tagging. rom Fugure 1 B Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnology | This exercise about using T andem A ffinity P urification (TAP) protocol to purify a protein complex(also conainimg RNA), knowing only the gene sequence of one member of the complex.&nbsp; The next step tells the story behind the biology we are interested in, and introduces the complex we wish to purify. Click \" Proceed \" in the top right. &nbsp;",
-      "topics": [],
-      "structure": {
-        "components": 25,
-        "slides": 29,
-        "elements": 11,
-        "images": 26
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.25",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.0.action.params.alt",
-          "text": "Scheme showing steps in TAP Tagging. From Figure 1B. Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnolog"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.0.action.params.title",
-          "text": "Scheme showing steps in TAP Tagging. rom Fugure 1 B Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnology"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.1.action.params.text",
-          "text": "This exercise about using T andem A ffinity P urification (TAP) protocol to purify a protein complex(also conainimg RNA), knowing only the gene sequence of one member of the complex.&nbsp; The next step tells the story behind the biology we are interested in, and introduces the complex we wish to purify. Click \" Proceed \" in the top right. &nbsp;"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.1.action.metadata.title",
-          "text": "TAP - Tag Purification"
-        },
-        {
-          "path": "branchingScenario.content.0.type.metadata.title",
-          "text": "Knowing only one member, purify a complex"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "CPT - is not best."
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "CTP - is the best configuration"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "PTC - is not best."
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Yes, I do want to add protease inhibitors."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Do add protease inhibitors"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.text",
-          "text": "No, I do not want to add protease inhibitors"
-        }
-      ],
-      "metadata": {
-        "title": "Protein Purification TAP-TAG4",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "protein-purification-tap-tag6-19",
-      "folder": "protein-purification-tap-tag6-19",
-      "title": "Protein Purification TAP-TAG6",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: Protein Purification TAP-TAG6. Estrutura: 97 nós, 26 questões, 33 imagens, 1 arquivos de vídeo. Conteúdo original extraído: What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene. | Chose whether you want to add protease inhibitors | What sort of technique are you going to use to see that you have purified your complex? | Do you want to continue to use Protease Inhibitors at the TEV step?",
-      "topics": [],
-      "structure": {
-        "nodes": 97,
-        "questions": 26,
-        "images": 33,
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.25",
-        "H5P.Image 1.1",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "What order should these domains (C,P,T) be organised, 5'-3', when you design the oligo nucleotides to make your fusion construct that will replace the wild-type gene."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.question",
-          "text": "Chose whether you want to add protease inhibitors"
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.branchingQuestion.question",
-          "text": "What sort of technique are you going to use to see that you have purified your complex?"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.branchingQuestion.question",
-          "text": "Do you want to continue to use Protease Inhibitors at the TEV step?"
-        },
-        {
-          "path": "branchingScenario.content.7.type.params.branchingQuestion.question",
-          "text": "Some protease require divalent metal ions for their activity. We can stop them working by adding EDTA, which is a metal chelating reagent. EDTA competes with teh proteases fro metal ions and by his means reduces their activity."
-        },
-        {
-          "path": "branchingScenario.content.21.type.params.branchingQuestion.question",
-          "text": "What would be the best buffer to elute your complex from the calmodulin column?"
-        },
-        {
-          "path": "branchingScenario.content.24.type.params.branchingQuestion.question",
-          "text": "Choose the next strategy."
-        },
-        {
-          "path": "branchingScenario.content.96.type.params.branchingQuestion.question",
-          "text": "Continue or Stop"
-        },
-        {
-          "path": "branchingScenario.content.0.type.params.presentation.slides.0.elements.0.action.params.title",
-          "text": "Scheme showing steps in TAP Tagging. rom Fugure 1 B Rigaut, G., Shevchenko, A., Rutz, B., Wilm, M., Mann, M. and Séraphin, B. (1999). A generic protein purification method for protein complex characterization and proteome exploration. Nature Biotechnology"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "CPT - is not best."
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "CTP - is the best configuration"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "PTC - is not best."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "Yes, protease inhibitors are a good idea at this stage."
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Do add protease inhibitors"
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "Western Blot - Protein A antibody would not work.."
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Native Gel Electrophoresis - there are better."
-        },
-        {
-          "path": "branchingScenario.content.3.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "Correct Choice"
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "Good. TEV Protease - Inhibitor prevents working."
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "No - using protease inhibitors will stop TEV protease from working."
-        },
-        {
-          "path": "branchingScenario.content.21.type.params.branchingQuestion.alternatives.0.feedback.title",
-          "text": "Yes, this is the best strategy."
-        },
-        {
-          "path": "branchingScenario.content.21.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "Not necessary to remove EDTA."
-        },
-        {
-          "path": "branchingScenario.content.21.type.params.branchingQuestion.alternatives.2.feedback.title",
-          "text": "Not calmodulin."
-        },
-        {
-          "path": "branchingScenario.content.21.type.params.branchingQuestion.alternatives.3.feedback.title",
-          "text": "Possible but too expensive"
-        },
-        {
-          "path": "branchingScenario.content.24.type.params.branchingQuestion.alternatives.1.feedback.title",
-          "text": "FLAG tag less likely"
-        }
-      ],
-      "metadata": {
-        "title": "Protein Purification TAP-TAG6",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "protein-purification-tap-tag7-20",
@@ -32696,8 +32320,13 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Protein Purification TAP-TAG7. Estrutura: 97 nós, 26 questões, 33 imagens, 1 arquivos de vídeo. Conteúdo original extraído: What order should these domains (C,P,T) be organised, 5'-3', when you design the oligonucleotides to make your fusion construct that will replace the wild-type gene. | Choose whether you want to add protease inhibitors | What sort of technique are you going to use to see that you have purified your complex? | Do you want to continue to use Protease Inhibitors at the TEV step?",
-      "topics": [],
+      "description": "Simulação ramificada extensa de 97 nós e 26 questões sobre purificação de complexo proteína-RNA de levedura por afinidade em tandem, com decisões, feedback, apresentações, diagramas e vídeo sobre desenho da etiqueta, ligação a IgG, clivagem TEV, calmodulina e análise de proteínas.",
+      "topics": [
+        "Bioquímica",
+        "Biologia molecular",
+        "Proteômica",
+        "Purificação de proteínas"
+      ],
       "structure": {
         "nodes": 97,
         "questions": 26,
@@ -32712,7 +32341,7 @@
         "H5P.Video 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
@@ -32820,7 +32449,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Versão revisada do grafo da variante TAP-TAG6. Arquivos de mídia, fluxo de execução e conteúdo científico não verificados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -32831,8 +32462,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Aspiring - Protocol training assessment. Estrutura: 10 questões. Conteúdo original extraído: Once you have viewed the videos, you’ll find this 10-question assessment easy. You must score 100% (no pressure!) to become an ASPIRING investigator. Select the “Check” button under each question to check that your answe | Q1. In the REstart or STop Antithrombotics Randomised Trial (RESTART), involving 537 survivors of intracerebral haemorrhage (ICH), was starting antiplatelet therapy safe compared with avoiding antiplatelet therapy? | Q2. What is the condition that makes people eligible for ASPIRING? | Q3. A doctor must confirm a potential participant’s eligibility for ASPIRING",
-      "topics": [],
+      "description": "Avaliação de dez questões para formação de investigadores do estudo ASPIRING sobre antiagregantes após hemorragia intracerebral, abordando elegibilidade, randomização, consentimento, prescrição, participação simultânea em estudos e notificação de eventos.",
+      "topics": [
+        "Pesquisa clínica",
+        "AVC hemorrágico",
+        "Ensaios clínicos",
+        "Protocolos"
+      ],
       "structure": {
         "questions": 10
       },
@@ -32842,7 +32478,7 @@
         "H5P.TrueFalse 1.8"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "introPage.introduction",
@@ -32951,7 +32587,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Material específico do estudo original. Não utilizar como orientação clínica ou protocolo atualizado sem revisão."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -32995,15 +32633,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Questions on health and disease. Estrutura: 5 alternativas, 1 questões. Conteúdo original extraído: Which of the following diseases can a hedgehog be a carrier of (tick all that apply)? | Salmonella | Trichophyton | Rabies",
-      "topics": [],
+      "description": "Questão de cinco alternativas com múltiplas respostas sobre agentes zoonóticos associados a ouriços no Reino Unido, acompanhada de feedback sobre doenças transmissíveis.",
+      "topics": [
+        "Zoologia",
+        "Ouriços",
+        "Zoonoses"
+      ],
       "structure": {
         "alternatives": 5,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -33039,7 +32681,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Gabarito e epidemiologia não verificados."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
@@ -33083,8 +32727,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Rabbit and hare biology. Estrutura: 8 capítulos, 2 questões, 11 imagens. Conteúdo original extraído: Which of the following is native to the UK? | How do rabbits or hares differ from rodents? | Start over? | Rabbit skull lateral view Xray -RDSVS",
-      "topics": [],
+      "description": "Livro de oito capítulos sobre biologia de coelhos e lebres, incluindo identificação de espécies, anatomia, fisiologia, ecologia, reprodução, dieta, alojamento e duas questões de revisão.",
+      "topics": [
+        "Zoologia",
+        "Lagomorfos",
+        "Bem-estar animal"
+      ],
       "structure": {
         "chapters": 8,
         "questions": 2,
@@ -33098,7 +32746,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.7.params.content.0.content.params.question",
@@ -33206,7 +32854,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Dados biológicos e manejo não validados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -33217,14 +32867,19 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: Rake exercises. Estrutura: 1 questões. Conteúdo original extraído: Describe the following events, e.g. Thrust left lateral. Think about what the block diagram would look like.",
-      "topics": [],
+      "description": "Exercício de três lacunas para interpretar ângulos rake de movimentos de falhas geológicas e classificá-los quanto a componentes normal, inversa e lateral.",
+      "topics": [
+        "Geologia",
+        "Sismologia",
+        "Tectônica"
+      ],
       "structure": {
-        "questions": 1
+        "questions": 1,
+        "blanks": 3
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -33290,8 +32945,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Recombinant frequencies and interference. Estrutura: 22 slides, 2 questões, 21 imagens. Conteúdo original extraído: Using the recombination frequencies you have already calculated for this example, the coefficient of coincidence (S) is | Using the the coefficient of coincidence (S) you have already calculated for this example, is there any intereference (I) between these genetic factors? | Fill in the gap | lower than 1.",
-      "topics": [],
+      "description": "Apresentação de 22 slides com diagramas e cálculos sobre cruzamentos de dois e três fatores, frequências de recombinação, duplos recombinantes esperados e observados, coeficiente de coincidência e interferência genética.",
+      "topics": [
+        "Genética",
+        "Recombinação",
+        "Mapeamento genético"
+      ],
       "structure": {
         "slides": 22,
         "questions": 2,
@@ -33303,7 +32962,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.18.elements.1.action.params.question",
@@ -33412,7 +33071,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Diagramas e cálculos não executados no player."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -33423,12 +33084,19 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Refinement. Conteúdo original extraído: Start over? | HOW CAN PAIN, SUFFERING AND DISTRESS BE MANAGED? | AVOID | ALLEVIATE",
-      "topics": [],
-      "structure": {},
+      "description": "Três cartões de diálogo sobre os princípios evitar, aliviar e avaliar dor, sofrimento e estresse em peixes utilizados em pesquisa, com exemplos de refinamento de práticas e avaliação comportamental.",
+      "topics": [
+        "Bem-estar animal",
+        "Peixes",
+        "Ética em pesquisa",
+        "3Rs"
+      ],
+      "structure": {
+        "cards": 3
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -33477,7 +33145,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Práticas e orientações veterinárias não validadas."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
@@ -33509,8 +33179,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Remote Asthma Reviews - Dr. Omer Hamour - Interviewed by Viv Marsh. Estrutura: 11 slides, 12 imagens. Conteúdo original extraído: Remote Asthma Reviews via Screen Sharing: Dr. Omer Hamour - Interviewed by Viv Marsh | Q: Could you give an overview of your study in completing asthma action plans with patients remotely? There are 3.5 million people with asthma globally, but only 1/3 have action plans, in part due to limited time, staff  | Q: What systems did you use to share the screen with patients? We used Attend Anywhere (Near Me), which is like a virtual clinic software and Zoom with in-app features such as recording, file transfer and remote control. | Q: What issues or problems did you encounter? Attend Anywhere (Near Me) was only compatible with Google Chrome. People found the one time download for Zoom off-putting. Voice Over, a screen reading feature used by a visu",
-      "topics": [],
+      "description": "Apresentação de onze slides em formato de entrevista sobre uso de compartilhamento de tela em consultas remotas para elaboração de planos de ação de asma, com discussão de acessibilidade, limitações técnicas e benefícios percebidos.",
+      "topics": [
+        "Saúde digital",
+        "Telemedicina",
+        "Asma",
+        "Autogestão"
+      ],
       "structure": {
         "slides": 11,
         "images": 12
@@ -33521,7 +33196,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.text",
@@ -33625,7 +33300,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Resultados da pesquisa, dados quantitativos e disponibilidade das plataformas não verificados."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -33636,8 +33313,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: Requirements of Immunoassays. Estrutura: 6 slides, 6 images. Conteúdo original extraído: Click through | Small sample volume. Use minimal amounts of body fluids eg plasma to avoid trauma to the patient or to suit special requirements eg. Neonatal sampling or CSF. | Small sample volume",
-      "topics": [],
+      "description": "Carrossel de seis imagens com explicações sobre requisitos de imunoensaios, incluindo pequeno volume amostral, sensibilidade, precisão, rapidez e especificidade de anticorpos.",
+      "topics": [
+        "Bioquímica",
+        "Imunologia",
+        "Diagnóstico laboratorial"
+      ],
       "structure": {
         "slides": 6,
         "images": 6
@@ -33647,7 +33328,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -33695,7 +33376,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Parâmetros analíticos específicos não validados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -33739,8 +33422,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Research journey-es. Estrutura: 21 pontos interativos, 2 imagens. Conteúdo original extraído: 0. Cultura de Investigación | 1. Idea de investigación | 2. Desarrollo del Equipo | 3. Desarrollo de Colaboraciones",
-      "topics": [],
+      "description": "Diagrama interativo em espanhol de 21 pontos sobre trajetória ética de pesquisa, da cultura institucional e formulação da ideia ao financiamento, aprovação ética, coleta, análise, divulgação, aplicação e impacto, com reflexão sobre lugar, pessoas, princípios e precedentes.",
+      "topics": [
+        "Metodologia científica",
+        "Ética em pesquisa",
+        "Colaboração",
+        "Espanhol"
+      ],
       "structure": {
         "hotspots": 21,
         "images": 2
@@ -33749,7 +33437,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -33868,8 +33556,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Research Project Components. Estrutura: 5 pontos interativos, 1 imagens. Conteúdo original extraído: Dissertation - 30 credits | Grant Proposal - 12 credits | Talk - 6 credits | Portfolio - 6 credits",
-      "topics": [],
+      "description": "Imagem de cinco pontos sobre componentes avaliativos de um projeto de pesquisa de graduação, incluindo dissertação, proposta de financiamento, apresentação oral, portfólio e desempenho supervisionado, com respectivos créditos.",
+      "topics": [
+        "Educação superior",
+        "Avaliação",
+        "Pesquisa científica"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 1
@@ -33878,7 +33570,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -33930,7 +33622,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Distribuição de créditos específica do curso original."
+      ],
       "Categoria": "Pesquisa e escrita acadêmica"
     },
     {
@@ -33965,8 +33659,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Rodent biology. Estrutura: 8 capítulos, 2 questões, 16 imagens. Conteúdo original extraído: Which if the following species is NOT native to the UK? | Which of the gestation ranges matches that of rodents? | Yellow necked mouse | British mammals - mammal societies web page",
-      "topics": [],
+      "description": "Livro de oito capítulos sobre biologia de roedores, incluindo ratos, camundongos, arganazes e outros pequenos mamíferos da ordem Rodentia, com tabelas comparativas, anatomia, ecologia, reprodução, dieta, alojamento e revisão.",
+      "topics": [
+        "Zoologia",
+        "Roedores",
+        "Bem-estar animal"
+      ],
       "structure": {
         "chapters": 8,
         "questions": 2,
@@ -33984,7 +33682,7 @@
         "H5P.Table 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.7.params.content.0.content.params.question",
@@ -34093,7 +33791,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Dados taxonômicos, biológicos e de manejo não validados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -34104,8 +33804,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Rodent Sensory World. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: Hearing | Olfaction | Tactile (Vibrissae) | Eyesight",
-      "topics": [],
+      "description": "Imagem de quatro pontos que explica audição e vocalizações, olfato e comunicação química, vibrissas e visão de roedores.",
+      "topics": [
+        "Zoologia",
+        "Roedores",
+        "Fisiologia sensorial",
+        "Etologia"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -34114,7 +33819,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -34169,14 +33874,19 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Saludar (Greetings). Estrutura: 7 imagens. Conteúdo original extraído: Start over? | Hello, how are you? | Very well, thanks. | Well, thanks.",
-      "topics": [],
+      "description": "Sete cartões ilustrados de vocabulário inglês-espanhol para saudar, perguntar como alguém está e responder com diferentes expressões de bem-estar.",
+      "topics": [
+        "Espanhol",
+        "Vocabulário",
+        "Comunicação cotidiana"
+      ],
       "structure": {
-        "images": 7
+        "images": 7,
+        "cards": 7
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -34320,8 +34030,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Seismometer. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Rotating drum | Mass",
-      "topics": [],
+      "description": "Imagem interativa com três pontos de identificação de componentes de um sismômetro, incluindo massa e tambor rotativo.",
+      "topics": [
+        "Geologia",
+        "Sismologia",
+        "Instrumentação"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -34330,7 +34044,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -34350,7 +34064,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Dois pontos repetem o mesmo rótulo. Fundo não inspecionado."
+      ],
       "Categoria": "Geografia e geologia"
     },
     {
@@ -34361,8 +34077,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Service Improvement: Introduction: The Quality Cycle. Estrutura: 6 questões. Conteúdo original extraído: 1. The results of audit can show whether treatments are effective or not? | 2. Research shows whether your service is meeting national clinical standards? | 3. Evidence based guidelines take account of the results of good quality research and systematic reviews of relevant randomised trials? | 4. The Scottish Stroke Care Audit monitors the performance of all acute stroke services in Scotland with respect to NHSQIS standards?",
-      "topics": [],
+      "description": "Questionário de seis afirmações de verdadeiro ou falso sobre diferenças entre pesquisa e auditoria clínica, diretrizes baseadas em evidências, monitoramento da assistência ao AVC e desenho de ensaios randomizados.",
+      "topics": [
+        "Qualidade assistencial",
+        "Auditoria clínica",
+        "Medicina baseada em evidências"
+      ],
       "structure": {
         "questions": 6
       },
@@ -34370,7 +34090,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -34406,7 +34126,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Referências institucionais escocesas e gabarito não atualizados."
+      ],
       "Categoria": "Gestão, carreira e comunicação"
     },
     {
@@ -34460,12 +34182,16 @@
       "type": "Arrastar palavras",
       "language": "en",
       "license": "U",
-      "description": "Arrastar palavras: Setting up for inhalation anaesthesia. Estrutura: ver JSON original. Conteúdo original extraído: Drag the words into the correct boxes",
-      "topics": [],
+      "description": "Exercício de arrastar palavras para lacunas sobre preparação de equipamento de anestesia inalatória veterinária e identificação de componentes e suprimentos.",
+      "topics": [
+        "Medicina veterinária",
+        "Anestesia",
+        "Equipamentos"
+      ],
       "structure": {},
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -34481,7 +34207,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Orientações de segurança, nomenclatura e gabarito exigem revisão especializada."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
@@ -34492,8 +34220,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Severity classification. Estrutura: 4 questões, 4 imagens. Conteúdo original extraído: What severity would you assign fin clipping for genotyping? | What severity would you assign a melanoma tumour induction protocol? | Breeding of genetically altered animals under project licence authority but without a harmful phenotype. | A surgcial procedure with a mortality rate of 25%.",
-      "topics": [],
+      "description": "Questionário de quatro casos ilustrados sobre classificação de gravidade de procedimentos em pesquisa com peixes-zebra, considerando genotipagem, modelos tumorais, fenótipos e mortalidade cirúrgica.",
+      "topics": [
+        "Bem-estar animal",
+        "Ética em pesquisa",
+        "Peixe-zebra",
+        "Classificação de severidade"
+      ],
       "structure": {
         "questions": 4,
         "images": 4
@@ -34503,7 +34236,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -34567,70 +34300,14 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Critérios regulatórios e gabaritos não atualizados."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
       "filename": "severity-classification-43",
-      "folder": "severity-classification-43",
-      "title": "Severity classification",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: Severity classification. Estrutura: 5 alternativas, 1 questões, 1 imagens. Conteúdo original extraído: What severity would you assign a melanoma tumour induction protocol? | Image of two zebrafish one with a melanoma | Mild | Moderate",
-      "topics": [],
-      "structure": {
-        "alternatives": 5,
-        "questions": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "What severity would you assign a melanoma tumour induction protocol?"
-        },
-        {
-          "path": "media.type.params.title",
-          "text": "Image of two zebrafish one with a melanoma"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "Mild"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "Moderate"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "Severe"
-        },
-        {
-          "path": "answers.3.text",
-          "text": "Non-recovery"
-        },
-        {
-          "path": "answers.4.text",
-          "text": "Sub-threshold"
-        }
-      ],
-      "metadata": {
-        "title": "Severity classification",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Medicina veterinária e bem-estar animal"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "single-choice-set-19",
@@ -34700,8 +34377,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Skin of colour resource (Stewart). Estrutura: 20 capítulos, 9 questões, 52 imagens. Conteúdo original extraído: How confident do you feel treating skin conditions in darker skin? | Pheomelanin is highest in people with darker skin. | There are more fibroblasts in the dermis of darker skin. | The stratum corneum of white skin is more compact than that of black skin.",
-      "topics": [],
+      "description": "Livro interativo de vinte capítulos sobre dermatologia em peles negras e pardas, incluindo diferenças estruturais, apresentação de acne, rosácea, eczema, psoríase, câncer de pele, queloides, alterações de pigmentação e cabelo, com imagens clínicas e exercícios.",
+      "topics": [
+        "Dermatologia",
+        "Diversidade clínica",
+        "Educação médica"
+      ],
       "structure": {
         "chapters": 20,
         "questions": 9,
@@ -34720,7 +34401,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.1.params.content.0.content.params.question",
@@ -34828,7 +34509,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Imagens, licenças, generalizações e gabaritos clínicos não verificados."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -34938,8 +34621,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: solenoid model. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Nucleosome disks pack in a spiral fashion round a central axis with about 6 nucleosome core particles per turn, to form a superhelix. | In this \"one start\" helix, a nucleosome in the fibre interacts with the adjacent and its 5th and 6th neighbour nucleosome in the superhelix (mediated by histone tails). | The linker DNA circles around (but does not cross) the centre of the superhelix. The DNA is bent and can be short. The entry and exit points of individual nucleosomes are buried deep in the fibre and are inaccessible.",
-      "topics": [],
+      "description": "Imagem de três pontos sobre modelo solenoide de organização da cromatina, descrevendo disposição helicoidal dos nucleossomos, interações entre partículas e trajetória do DNA de ligação.",
+      "topics": [
+        "Biologia molecular",
+        "Cromatina",
+        "Nucleossomos"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -34948,7 +34635,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -34972,7 +34659,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Modelo estrutural apresentado como hipótese didática, não como descrição universal da cromatina."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -34983,14 +34672,18 @@
       "type": "Ordenação de parágrafos",
       "language": "en",
       "license": "U",
-      "description": "Ordenação de parágrafos: Sort the Paragraphs. Estrutura: 5 parágrafos. Conteúdo original extraído: My morning routine:",
-      "topics": [],
+      "description": "Exercício de ordenar cinco frases em inglês sobre rotina matinal, praticando sequência cronológica e conectores como first, next, then, afterward e finally.",
+      "topics": [
+        "Inglês",
+        "Sequência textual",
+        "Rotina cotidiana"
+      ],
       "structure": {
         "paragraphs": 5
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -35018,14 +34711,18 @@
       "type": "Ordenação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Ordenação de imagens: Space Rockets – Liam D. Estrutura: 5 imagens. Conteúdo original extraído: Drag to arrange the images in the correct order of Apollo mission patches | Apollo 7 | Apollo 8 | Apollo 12",
-      "topics": [],
+      "description": "Atividade de sequenciamento de cinco imagens de emblemas das missões Apollo 7, 8, 12, 14 e 17 em ordem cronológica.",
+      "topics": [
+        "Astronáutica",
+        "História espacial",
+        "Programa Apollo"
+      ],
       "structure": {
         "images": 5
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -35061,7 +34758,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Imagens não inspecionadas."
+      ],
       "Categoria": "Física, química e astronomia"
     },
     {
@@ -35092,15 +34791,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "CC BY-NC-SA",
-      "description": "Múltipla escolha: Spasticity - 001. Estrutura: 8 alternativas, 1 questões. Conteúdo original extraído: Please select four of the following statements which you think are true about spasticity | Spasticity is the overactivity of muscle when stretched quickly | May happen regardless of anything which is done | Is the responsibility of the physiotherapist",
-      "topics": [],
+      "description": "Questão de oito afirmações com quatro respostas corretas e feedback individual sobre definição de espasticidade, variabilidade, responsabilidades da equipe, posicionamento e estratégias de prevenção após AVC.",
+      "topics": [
+        "Fisioterapia",
+        "AVC",
+        "Espasticidade"
+      ],
       "structure": {
         "alternatives": 8,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -35157,75 +34860,14 @@
         "licenseVersion": "4.0",
         "yearFrom": "2017"
       },
-      "warnings": [],
+      "warnings": [
+        "Gabarito e recomendações clínicas não validados."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
       "filename": "spasticity-quiz-23",
-      "folder": "spasticity-quiz-23",
-      "title": "Spasticity quiz",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: Spasticity quiz. Estrutura: 8 alternativas, 1 questões. Conteúdo original extraído: Please select three of the following statements which you think are true about spasticity | Spasticity is the overactivity of muscle when stretched quickly | Will happen regardless of anything which is done | Is the responsibility of the physiotherapist",
-      "topics": [],
-      "structure": {
-        "alternatives": 8,
-        "questions": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "Please select three of the following statements which you think are true about spasticity"
-        },
-        {
-          "path": "answers.0.text",
-          "text": "Spasticity is the overactivity of muscle when stretched quickly"
-        },
-        {
-          "path": "answers.1.text",
-          "text": "Will happen regardless of anything which is done"
-        },
-        {
-          "path": "answers.2.text",
-          "text": "Is the responsibility of the physiotherapist"
-        },
-        {
-          "path": "answers.3.text",
-          "text": "Only affects the arm"
-        },
-        {
-          "path": "answers.4.text",
-          "text": "Can be managed with good positioning"
-        },
-        {
-          "path": "answers.5.text",
-          "text": "Should only be addressed when it has happened"
-        },
-        {
-          "path": "answers.6.text",
-          "text": "Stretches and positioning are not the only preventative measures"
-        },
-        {
-          "path": "answers.7.text",
-          "text": "Splints are the only way to manage spasticity once it has developed"
-        }
-      ],
-      "metadata": {
-        "title": "Spasticity quiz",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "specific-recognition-of-an-adenine-base-16",
@@ -35235,8 +34877,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Specific recognition of an adenine base. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: The side chain of glutamine contains a terminal amide group. A hydrogen attached to this amide N can be donated to form a hydrogen bond with the N7 of the adenine ring. The same interaction could also occur with asparagi | The side-chain carbonyl of glutamine can accept a hydrogen bond donated from the NH2 group of adenine. This interaction could not occur with a guanine base, which has a carbonyl (a hydrogen bond acceptor) at the same pos | Here the hydrogen bonds between the amino acid side-chain and the adenine base are on the major groove side of the base pair.",
-      "topics": [],
+      "description": "Imagem interativa de três pontos sobre reconhecimento específico da adenina por resíduos de aminoácidos, explicando ligações de hidrogênio, grupo amida da glutamina e reconhecimento pelo sulco maior do DNA.",
+      "topics": [
+        "Bioquímica",
+        "Biologia molecular",
+        "Interações proteína-DNA"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -35245,7 +34891,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -35280,8 +34926,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Speech and Thought. Estrutura: 25 slides, 5 questões, 9 imagens. Conteúdo original extraído: Drag the words into the correct boxes | Echolalia This is when an initially correct response is inappropriately repeated, for example, unnecessarily repeating a previously expressed word or phrase. | Perseveration This is when patients senselessly repeat words or phrases spoken around them by others – like a parrot. | Which statement about delusion is true? (There is more than one right answer)",
-      "topics": [],
+      "description": "Apresentação de 25 slides sobre avaliação da fala e do pensamento no exame do estado mental, com cartões, exercícios e questões sobre volume, ritmo, latência, forma e conteúdo do pensamento.",
+      "topics": [
+        "Psiquiatria",
+        "Exame do estado mental",
+        "Fala",
+        "Pensamento"
+      ],
       "structure": {
         "slides": 25,
         "questions": 5,
@@ -35300,7 +34951,7 @@
         "H5P.TrueFalse 1.2"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.9.elements.0.action.params.taskDescription",
@@ -35408,7 +35059,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Definições e gabaritos clínicos não validados."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -35419,8 +35072,12 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: Speech and Thought (Depression). Estrutura: 2 interações. Conteúdo original extraído: Choose the correct statement. | Interactive Video | The patient's speech is of low volume, rate and monotonous rhythm, with reduced latency. There is no evidence of formal thought disorder, however she seems to have an overvalued idea of guilt with regards to forgetting a | Watch this video and consider the patient's MSE, especially concentrating on her speech and thought. Compare your answer by clicking the button at the end of the video.",
-      "topics": [],
+      "description": "Vídeo com duas intervenções textuais que propõem observar fala e pensamento em uma entrevista clínica e comparar a análise com uma descrição-modelo de características do estado mental.",
+      "topics": [
+        "Psiquiatria",
+        "Depressão",
+        "Exame do estado mental"
+      ],
       "structure": {
         "interactions": 2
       },
@@ -35429,7 +35086,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -35461,7 +35118,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Vídeo externo não reproduzido. Avaliação clínica não validada."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -35472,8 +35131,13 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Squirrel biology. Estrutura: 8 capítulos, 1 questões, 6 imagens. Conteúdo original extraído: Red squirrels | Red Squirrel P. Lurz | Figure 3. Maps of red (Sciurus vulgaris) (a) and grey squirrel (Sciurus carolinensis) (b) distribution in the United Kingdom in 1945 and 2010. (Distribution maps © Red Squirrel Survival Trust, red squirrel photograph © S | Link to source publication of the map shown above",
-      "topics": [],
+      "description": "Livro de oito capítulos sobre esquilos-vermelhos e cinzentos, com comparação anatômica, ecologia, distribuição histórica, conservação, reprodução, dieta, alojamento e atividade de revisão.",
+      "topics": [
+        "Zoologia",
+        "Esquilos",
+        "Conservação",
+        "Bem-estar animal"
+      ],
       "structure": {
         "chapters": 8,
         "questions": 1,
@@ -35489,7 +35153,7 @@
         "H5P.Table 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.7.params.content.0.content.params.question",
@@ -35598,7 +35262,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": [],
+      "warnings": [
+        "Mapas, legislação e dados biológicos não atualizados."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35609,8 +35275,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: sRNAs. Estrutura: 8 slides, 9 imagens. Conteúdo original extraído: Choose the correct statement. | The sRNA/Hfq complex can prevent the expression of a protein by sequestering the ribosome binding site (RBS) present on its mRNA, so that translation is inhibited. | sRNAs can prevent the expression of a protein by promoting degradation of its mRNA. The sRNA/Hfq complex binds to the mRNA, increasing RNase activity on this mRNA, so less proteins are synthetised. | The presence of a secondary structure on an mRNA can sequester the ribosome binding site (RBS). The sRNA/Hfq complex can bind to the mRNA and free the RBS, permitting protein translation.",
-      "topics": [],
+      "description": "Apresentação de oito slides sobre pequenos RNAs reguladores bacterianos e complexo sRNA/Hfq, ilustrando repressão e ativação da tradução por acesso ao sítio de ligação ribossomal e alterações na estabilidade do RNA mensageiro.",
+      "topics": [
+        "Biologia molecular",
+        "RNA regulador",
+        "Expressão gênica"
+      ],
       "structure": {
         "slides": 8,
         "images": 9
@@ -35621,7 +35291,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.7.elements.1.action.params.intro",
@@ -35701,8 +35371,13 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: STARs end-of-life care. Case Study – Ina McCrory. Estrutura: 10 interações, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Interactive Video | PERFECT! | Great!",
-      "topics": [],
+      "description": "Vídeo de estudo de caso sobre comunicação com familiares e decisões individualizadas em cuidados de fim de vida após AVC, com dez intervenções textuais sobre alimentação, hidratação, prognóstico e acolhimento.",
+      "topics": [
+        "Cuidados paliativos",
+        "AVC",
+        "Comunicação clínica",
+        "Ética"
+      ],
       "structure": {
         "interactions": 10,
         "video": 1
@@ -35712,7 +35387,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -35784,7 +35459,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Vídeo HTTP externo não reproduzido. Condutas e informações de prognóstico exigem revisão clínica."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -35818,8 +35495,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Structural Biology - Interactive course summary. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: DNA | Protein | Post-translation | We start with a revision session, covering DNA and protein structures. This will recap and build on your knowledge of structural and molecular biology from SFP3.Then we will consider protein evolution, domain conservatio",
-      "topics": [],
+      "description": "Imagem de três pontos que apresenta a sequência temática de um curso de biologia estrutural, abrangendo DNA, estruturas proteicas, dobramento, proteínas desordenadas e interações moleculares pós-traducionais.",
+      "topics": [
+        "Biologia estrutural",
+        "Bioquímica",
+        "Currículo"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -35828,7 +35509,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -35875,14 +35556,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Structural Biology Timeline. Estrutura: 1 imagens. Conteúdo original extraído: Introduction to the course Julia Richardson Protein structure revision Julia Richardson Nucleic acid structure revision Atlanta Cook | Firbush no class | Protein Evolution Julia Richardson DNA transposition Julia Richardson | DNA damage and DNA repair Raquel Arribas",
-      "topics": [],
+      "description": "Linha do tempo de dez semanas de ensino de biologia estrutural, incluindo evolução proteica, transposição e reparo de DNA, helicases, transcrição, tradução, PyMOL, dobramento e espectrometria de massas, além de avaliações.",
+      "topics": [
+        "Biologia estrutural",
+        "Educação superior",
+        "Planejamento acadêmico"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -35946,7 +35631,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Cronograma específico do curso de origem."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35979,8 +35666,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Supercytes - How to play - The standard game. Estrutura: 10 slides, 11 imagens. Conteúdo original extraído: Supercytes This game is designed to be played after watching the Supercytes cartoons. This is a game for 2 - 6 players (ideally 4 players). | Advanced game only | Set up: Separate the purple-backed \"Treatment\" cards from the pack. Remove the \"Combine\" cards from these (\"Combine\" cards are only for use in the ADVANCED game). Shuffle the remaining \"Treatment\" cards together (\"Block\" | Set up continued: Players may look at their \"Treatment\" cards - these can be played in any round.",
-      "topics": [],
+      "description": "Apresentação ilustrada de dez slides com regras do jogo educativo Supercytes para dois a seis participantes, detalhando preparação dos baralhos, escolha de categorias, cartas de tratamento, comparação de pontuação, empates e vitória.",
+      "topics": [
+        "Imunologia",
+        "Gamificação",
+        "Jogos educativos"
+      ],
       "structure": {
         "slides": 10,
         "images": 11
@@ -35990,7 +35681,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.action.params.text",
@@ -36090,7 +35781,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Depende do baralho e materiais complementares do jogo original."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -36116,172 +35809,15 @@
     },
     {
       "filename": "supercytes-memory-game-arek-37",
-      "folder": "supercytes-memory-game-arek-37",
-      "title": "Supercytes Memory Game - Arek",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game - Arek. Estrutura: 8 cartões, 8 imagens. Conteúdo original extraído: Green immune cell cartoon character | dendritic-cel | eosinophil | mast-cell",
-      "topics": [],
-      "structure": {
-        "cards": 8,
-        "images": 8
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.description",
-          "text": "Green immune cell cartoon character"
-        },
-        {
-          "path": "cards.2.description",
-          "text": "dendritic-cel"
-        },
-        {
-          "path": "cards.3.description",
-          "text": "eosinophil"
-        },
-        {
-          "path": "cards.5.description",
-          "text": "mast-cell"
-        },
-        {
-          "path": "cards.6.description",
-          "text": "natural-killer-cell"
-        },
-        {
-          "path": "cards.7.description",
-          "text": "neutrophil"
-        },
-        {
-          "path": "cards.0.imageAlt",
-          "text": "B Cell"
-        },
-        {
-          "path": "cards.1.imageAlt",
-          "text": "cytotoxic-t-cell"
-        },
-        {
-          "path": "cards.4.imageAlt",
-          "text": "macrophage"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game - Arek",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-colin-f-29",
-      "folder": "supercytes-memory-game-colin-f-29",
-      "title": "‘Supercytes Memory Game - Colin F",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: ‘Supercytes Memory Game - Colin F. Estrutura: 8 cartões, 9 imagens. Conteúdo original extraído: Dendritic cell | Green immune cell cartoon character",
-      "topics": [],
-      "structure": {
-        "cards": 8,
-        "images": 9
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.description",
-          "text": "Dendritic cell"
-        },
-        {
-          "path": "cards.0.imageAlt",
-          "text": "Green immune cell cartoon character"
-        }
-      ],
-      "metadata": {
-        "title": "‘Supercytes Memory Game - Colin F",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-jackie-8",
-      "folder": "supercytes-memory-game-jackie-8",
-      "title": "Supercytes Memory Game – Jackie",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game – Jackie. Estrutura: 8 cartões, 9 imagens. Conteúdo original extraído: B cell | Cytoxic T cell | Dendritic cell | Eosinophil",
-      "topics": [],
-      "structure": {
-        "cards": 8,
-        "images": 9
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.imageAlt",
-          "text": "B cell"
-        },
-        {
-          "path": "cards.1.imageAlt",
-          "text": "Cytoxic T cell"
-        },
-        {
-          "path": "cards.2.imageAlt",
-          "text": "Dendritic cell"
-        },
-        {
-          "path": "cards.3.imageAlt",
-          "text": "Eosinophil"
-        },
-        {
-          "path": "cards.4.imageAlt",
-          "text": "Macrophage"
-        },
-        {
-          "path": "cards.5.imageAlt",
-          "text": "Mast cell"
-        },
-        {
-          "path": "cards.6.imageAlt",
-          "text": "Natural killer"
-        },
-        {
-          "path": "cards.7.imageAlt",
-          "text": "Neutrophil"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game – Jackie",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-karen-36",
@@ -36291,15 +35827,19 @@
       "type": "Jogo da memória",
       "language": "en",
       "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game - Karen. Estrutura: 9 cartões, 10 imagens. Conteúdo original extraído: ‘Dendritic cell | B Cell | Cytotoxic T cell | Dendritic cell",
-      "topics": [],
+      "description": "Jogo da memória com nove personagens ilustrados de células imunes, incluindo linfócitos B e T citotóxicos e auxiliares, células dendríticas, eosinófilos, macrófagos, mastócitos, células NK e neutrófilos.",
+      "topics": [
+        "Imunologia",
+        "Células imunes",
+        "Jogo da memória"
+      ],
       "structure": {
         "cards": 9,
         "images": 10
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "cards.0.description",
@@ -36351,134 +35891,18 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Versão com maior cobertura de tipos celulares. Primeiro cartão rotulado B Cell contém descrição conflitante Dendritic cell. Corrigir após inspeção visual."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "supercytes-memory-game-liam-d-27",
-      "folder": "supercytes-memory-game-liam-d-27",
-      "title": "Supercytes Memory Game - Liam D",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game - Liam D. Estrutura: 8 cartões, 9 imagens. Conteúdo original extraído: A green cell | A blue cell | A pink cell | An orange cell",
-      "topics": [],
-      "structure": {
-        "cards": 8,
-        "images": 9
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.imageAlt",
-          "text": "A green cell"
-        },
-        {
-          "path": "cards.1.imageAlt",
-          "text": "A blue cell"
-        },
-        {
-          "path": "cards.2.imageAlt",
-          "text": "A pink cell"
-        },
-        {
-          "path": "cards.3.imageAlt",
-          "text": "An orange cell"
-        },
-        {
-          "path": "cards.4.imageAlt",
-          "text": "A purple cell"
-        },
-        {
-          "path": "cards.5.imageAlt",
-          "text": "A green and blue cell"
-        },
-        {
-          "path": "cards.6.imageAlt",
-          "text": "A pink and purple cell"
-        },
-        {
-          "path": "cards.7.imageAlt",
-          "text": "A light blue cell"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game - Liam D",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-marc-24",
-      "folder": "supercytes-memory-game-marc-24",
-      "title": "Supercytes Memory Game - Marc",
-      "mainLibrary": "H5P.MemoryGame",
-      "type": "Jogo da memória",
-      "language": "en",
-      "license": "U",
-      "description": "Jogo da memória: Supercytes Memory Game - Marc. Estrutura: 8 cartões, 9 imagens. Conteúdo original extraído: cytotoxic T cell | dendritic cell | eosinophil | macrophage",
-      "topics": [],
-      "structure": {
-        "cards": 8,
-        "images": 9
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "cards.0.imageAlt",
-          "text": "cytotoxic T cell"
-        },
-        {
-          "path": "cards.1.imageAlt",
-          "text": "dendritic cell"
-        },
-        {
-          "path": "cards.2.imageAlt",
-          "text": "eosinophil"
-        },
-        {
-          "path": "cards.3.imageAlt",
-          "text": "macrophage"
-        },
-        {
-          "path": "cards.4.imageAlt",
-          "text": "mast cell"
-        },
-        {
-          "path": "cards.5.imageAlt",
-          "text": "natural killer cell"
-        },
-        {
-          "path": "cards.6.imageAlt",
-          "text": "neutrophil"
-        },
-        {
-          "path": "cards.7.imageAlt",
-          "text": "t helper cell"
-        }
-      ],
-      "metadata": {
-        "title": "Supercytes Memory Game - Marc",
-        "language": "en",
-        "mainLibrary": "H5P.MemoryGame",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tap-purification-3",
@@ -36488,8 +35912,13 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "CC BY",
-      "description": "Cenário ramificado: TAP PURIFICATION. Estrutura: 16 nós, 16 questões, 29 imagens, 10 arquivos de vídeo. Conteúdo original extraído: As we delve into the mechanical intricacies of cell lysis using Zirconia beads, it’s crucial to appreciate not just the chemical but the physical aspects that contribute to the efficiency of this process. Why do you thin | As you are adding Zirconia beads to your sample during the Tandem Affinity Purification process, you should also add protease inhibitors to prevent protein degradation. | Why do you think it is it crucial to perform two centrifugation steps, one being at a lower speed (e.g., 4,000 rpm) before conducting a second centrifugation at a higher speed (e.g., 10,000 rpm)? | The optimal pH for your TAP purification process is known to be neutral. Your current lysate pH stands at 6. Would you adjust the pH of your lysate in this situation, or do you think that it won't affect the process ? Co",
-      "topics": [],
+      "description": "Simulação gamificada ramificada de 16 nós sobre purificação por afinidade em tandem, com apresentações, exercícios de montagem da etiqueta, preparo de células, etapas de separação, interpretação de géis e decisão final sobre método de análise.",
+      "topics": [
+        "Bioquímica",
+        "Proteômica",
+        "Purificação de proteínas",
+        "Gamificação"
+      ],
       "structure": {
         "nodes": 16,
         "questions": 16,
@@ -36512,7 +35941,7 @@
         "H5P.Video 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.4.type.params.presentation.slides.3.elements.0.action.params.question",
@@ -36628,7 +36057,9 @@
         "license": "CC BY",
         "licenseVersion": "4.0"
       },
-      "warnings": [],
+      "warnings": [
+        "Estrutura didática distinta da série TAP-TAG. Mídias e gabaritos não executados ou validados cientificamente."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -39991,12 +39422,12 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 7,
-    "remaining": 610,
+    "discarded": 18,
+    "remaining": 599,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 3,
-      "duplicateContent": 2,
+      "incomplete": 4,
+      "duplicateContent": 12,
       "duplicateImages": 0,
       "emptyOrMediaOnly": 1,
       "testOrPlaceholder": 1,
@@ -40004,7 +39435,7 @@
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player.",
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player. Revisão semântica de 50 registros (pre-panel-33 a tap-purification-3): 39 preservados e 11 descartados. priority-task-20 apresenta oito zonas sem respostas corretas configuradas; protein-purification-tap-tag2-3 é versão anterior à variante compacta TAP-TAG3 com escolhas adicionais sobre EDTA; protein-purification-tap-tag4-7 é versão intermediária de 25 nós cuja temática e principais decisões são desenvolvidas na versão de 97 nós TAP-TAG7; protein-purification-tap-tag6-19 tem grafo de navegação e número de questões idênticos à versão TAP-TAG7, que contém revisão editorial e explicações mais claras. Preservada a versão compacta TAP-TAG3 e a simulação gamificada distinta tap-purification-3. severity-classification-43 repete a segunda questão do questionário severity-classification-2-44; spasticity-quiz-23 repete sete das oito afirmações de spasticity-quiz-2 e altera uma afirmação de possibilidade para inevitabilidade e respectivo gabarito, sem ampliar o escopo. Variantes do jogo Supercytes de Arek, Colin F, Jackie, Liam D e Marc são redundantes em modalidade e cobertura de tipos celulares quando comparadas ao conjunto de nove cartões de Karen, que foi preservado com ressalva de descrição conflitante no primeiro cartão; não houve comparação binária das imagens. Registros anteriores, histórico e alterações paralelas preservados. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos.",
     "removedFromRepository": 269,
     "removedCriteriaCounts": {
       "incomplete": 24,
