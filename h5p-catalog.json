@@ -1388,8 +1388,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de quatro imagens sem texto temático identificável nos campos examinados. Preservado até inspeção visual.",
-      "topics": [],
+      "description": "Carrossel de quatro imagens sobre a investigação clínica da hipertensão arterial, organizado em sintomas sugestivos de causas secundárias, antecedentes médicos, histórico de medicamentos e história social. A imagem inicial exemplifica sinais associados a feocromocitoma, síndrome de Cushing e acromegalia.",
+      "topics": [
+        "Hipertensão arterial",
+        "Anamnese",
+        "Endocrinologia"
+      ],
       "structure": {
         "images": 4
       },
@@ -1410,7 +1414,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "1207-08-245",
@@ -1420,8 +1424,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa com cinco pontos que revelam imagens adicionais. O título é numérico e os textos alternativos não identificam o assunto; preservada pela estrutura de exploração visual, com classificação temática pendente de inspeção das imagens.",
-      "topics": [],
+      "description": "Imagem interativa com cinco pontos de escolha sobre a alteração hormonal possivelmente responsável pela hipocalemia. Apresenta tiroxina, paratormônio, aldosterona, estrogênio e ADH, com imagens de feedback reveladas ao selecionar as alternativas.",
+      "topics": [
+        "Hipocalemia",
+        "Aldosterona",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 6
@@ -1442,7 +1450,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "1207-11-249",
@@ -2670,8 +2678,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de nove imagens com título numérico e sem textos alternativos temáticos. Preservado para inspeção visual; não foi possível identificar o assunto pelo JSON.",
-      "topics": [],
+      "description": "Carrossel de nove imagens sobre a resposta fisiológica à hipoglicemia, com diagrama dos órgãos envolvidos e indicadores visuais de glicose, insulina, glicogênio, adrenalina e glucagon em relação ao estado basal.",
+      "topics": [
+        "Hipoglicemia",
+        "Regulação hormonal",
+        "Metabolismo da glicose"
+      ],
       "structure": {
         "imageSlides": 9,
         "images": 9
@@ -2710,7 +2722,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "1575-01-278",
@@ -4328,8 +4340,12 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de nove slides com 57 elementos de imagem, sem texto temático extraído. Preservada para inspeção visual antes de decidir sobre seu valor didático.",
-      "topics": [],
+      "description": "Apresentação de nove slides e 57 elementos gráficos sobre intervalos de confiança para a diferença entre médias, comparando visualmente níveis de confiança de 95% e 99% e suas respectivas larguras.",
+      "topics": [
+        "Intervalos de confiança",
+        "Estatística inferencial",
+        "Diferença de médias"
+      ],
       "structure": {
         "slides": 9,
         "elements": 57
@@ -4350,7 +4366,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3382-1-beta-252",
@@ -4842,8 +4858,12 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de cinco slides com nove imagens, incluindo GIF, e quatro elementos de navegação por slide. Não há títulos ou textos alternativos temáticos que permitam identificar o assunto com segurança; preservada para análise visual.",
-      "topics": [],
+      "description": "Apresentação de cinco slides com nove imagens, incluindo GIF, e navegação personalizada sobre tabelas de contingência 2 × 2. Utiliza complicações pós-operatórias de reparos abertos e endovasculares para explicar a organização de preditores, desfechos, frequências e totais.",
+      "topics": [
+        "Tabela de contingência",
+        "Bioestatística",
+        "Risco cirúrgico"
+      ],
       "structure": {
         "slides": 5,
         "images": 9
@@ -4864,9 +4884,9 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3392-3-229",
@@ -4970,8 +4990,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação predominantemente visual com imagens e formas; conteúdo semântico requer inspeção das imagens.",
-      "topics": [],
+      "description": "Apresentação visual com uma tabela de contingência e duas animações GIF, permitindo explorar os dados de complicações pós-operatórias conforme a modalidade de reparo cirúrgico aberto ou endovascular.",
+      "topics": [
+        "Tabela de contingência",
+        "Bioestatística",
+        "Complicações pós-operatórias"
+      ],
       "structure": {},
       "embeddedLibraries": [
         "H5P.Shape 1.0",
@@ -4990,7 +5014,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3392-8-236",
@@ -5000,8 +5024,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação visual com imagens; conteúdo semântico requer inspeção das imagens.",
-      "topics": [],
+      "description": "Apresentação visual com duas imagens sobre o cálculo do risco relativo de complicações pós-operatórias, a partir das frequências de eventos e dos totais de pacientes submetidos a reparo aberto ou endovascular.",
+      "topics": [
+        "Risco relativo",
+        "Tabela de contingência",
+        "Bioestatística"
+      ],
       "structure": {},
       "embeddedLibraries": [
         "H5P.Image 1.1"
@@ -5019,7 +5047,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3393-2-under-relative-risk-219",
@@ -5356,8 +5384,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de quatro imagens com título numérico e sem descrições temáticas. Integra a sequência de recursos 3396, mas o assunto específico não pode ser confirmado sem inspeção visual.",
-      "topics": [],
+      "description": "Carrossel de quatro imagens com gráficos que ilustram a relação inversa entre o aumento absoluto do risco (ARI) e o número necessário para causar dano (NNH), incluindo o efeito do arredondamento apresentado no material.",
+      "topics": [
+        "Número necessário para causar dano",
+        "Aumento absoluto do risco",
+        "Bioestatística"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -5379,9 +5411,9 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3396-6-225",
@@ -5391,8 +5423,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de duas imagens com título numérico e sem descrições temáticas. Integra a sequência de recursos 3396; preservado para inspeção visual antes da classificação temática.",
-      "topics": [],
+      "description": "Carrossel de duas imagens sobre ajuste do número necessário para tratar (NNT) conforme o risco basal individual. Utiliza um caso de paciente imunocomprometida com mordida de cão e uma revisão de ensaios clínicos como exemplo didático de interpretação de evidências.",
+      "topics": [
+        "Número necessário para tratar",
+        "Risco basal",
+        "Medicina baseada em evidências"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -5414,9 +5450,9 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Não classificado"
+      "Categoria": "Matemática e estatística"
     },
     {
       "filename": "3400-6-227",
@@ -5895,8 +5931,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de três slides com três GIFs e elementos de navegação entre slides. O título numérico e a ausência de texto temático impedem identificar o assunto; preservada para inspeção visual.",
-      "topics": [],
+      "description": "Apresentação de três slides com GIFs e controles de navegação para explorar a evolução temporal dos níveis de TSH e hormônios tireoidianos durante as fases tireotóxica, eutireoidiana, hipotireoidiana e de recuperação da tireoidite.",
+      "topics": [
+        "Tireoidite",
+        "TSH",
+        "Hormônios tireoidianos"
+      ],
       "structure": {
         "slides": 3,
         "images": 3
@@ -5959,7 +5999,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "626-01-the-wedding-party-152",
@@ -6217,8 +6257,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de três slides com cinco imagens e formas gráficas, sem textos alternativos temáticos. O assunto específico requer inspeção visual; preservada pelo potencial de integrar uma sequência didática.",
-      "topics": [],
+      "description": "Apresentação de três slides com cinco imagens e animações sobre os princípios do ELISA, comparando o uso de antígeno conjugado a enzima com a marcação radioativa de um radioimunoensaio e ilustrando a interação entre cortisol e anticorpos.",
+      "topics": [
+        "ELISA",
+        "Imunoensaios",
+        "Cortisol"
+      ],
       "structure": {
         "slides": 3,
         "images": 5
@@ -6245,7 +6289,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "775-12-131",
@@ -6255,8 +6299,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa com seis pontos que revelam imagens, sem legendas temáticas recuperáveis. Preservada para inspeção visual e identificação do assunto.",
-      "topics": [],
+      "description": "Imagem interativa com seis pontos e sete imagens sobre os materiais necessários ao ensaio ELISA de cortisol. Entre os elementos identificados estão tampão de lavagem, placa de 96 poços revestidos com anticorpos anticortisol e tetrametilbenzidina como substrato enzimático.",
+      "topics": [
+        "ELISA",
+        "Reagentes laboratoriais",
+        "Cortisol"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 7
@@ -6282,7 +6330,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "775-16-140",
@@ -6864,8 +6912,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa com dois pontos que revelam imagens adicionais. Integra a sequência 776, mas não apresenta texto temático que permita identificar seu assunto específico; preservada para inspeção visual.",
-      "topics": [],
+      "description": "Imagem interativa com dois pontos que revelam detalhes da hipófise e do hipotálamo. O diagrama diferencia as porções anterior e posterior e apresenta hormônios como ACTH, FSH, LH, TSH, GH, prolactina, ocitocina e vasopressina.",
+      "topics": [
+        "Hipófise",
+        "Hipotálamo",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 2,
         "images": 3
@@ -6908,7 +6960,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-14-158",
@@ -6918,8 +6970,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de 11 slides com imagens e extensa navegação por áreas clicáveis. Não há texto temático recuperável; preservada pela estrutura de exploração não linear, pendente de identificação do assunto nas imagens.",
-      "topics": [],
+      "description": "Apresentação de 11 slides com navegação por áreas clicáveis para explorar a anatomia detalhada da hipófise, núcleos hipotalâmicos, eminência mediana, células secretoras, irrigação arterial e veias do sistema porta.",
+      "topics": [
+        "Anatomia da hipófise",
+        "Sistema porta hipofisário",
+        "Neuroendocrinologia"
+      ],
       "structure": {
         "slides": 11,
         "images": 11
@@ -6982,7 +7038,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-16-162",
@@ -6992,8 +7048,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de três slides, com uma imagem inicial, dois GIFs, áreas clicáveis e comando de retorno. O assunto não é identificável pelo texto do JSON; requer inspeção visual.",
-      "topics": [],
+      "description": "Apresentação de três slides com dois GIFs, áreas clicáveis e retorno, sobre a síntese de glicocorticoides e a relação funcional entre hipotálamo, hipófise anterior e glândulas suprarrenais.",
+      "topics": [
+        "Glicocorticoides",
+        "Eixo hipotálamo-hipófise-suprarrenal",
+        "Endocrinologia"
+      ],
       "structure": {
         "slides": 3,
         "images": 3
@@ -7073,7 +7133,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-17-164",
@@ -7159,8 +7219,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de três slides com imagem inicial e dois GIFs acessados por áreas clicáveis, com navegação de retorno. O assunto específico não foi identificado nos campos textuais.",
-      "topics": [],
+      "description": "Apresentação de três slides com duas animações acessíveis por áreas clicáveis sobre fatores tróficos das glândulas suprarrenais, incluindo angiotensina II, baixa ingestão de sódio e elevação do potássio plasmático.",
+      "topics": [
+        "Suprarrenais",
+        "Secreção hormonal",
+        "Angiotensina II"
+      ],
       "structure": {
         "slides": 3,
         "images": 3
@@ -7223,7 +7287,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-19-166",
@@ -7233,8 +7297,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de quatro slides com imagens e navegação por três áreas clicáveis na tela inicial e controles nos detalhes. Preservada para inspeção visual e classificação temática.",
-      "topics": [],
+      "description": "Apresentação de quatro slides com áreas clicáveis sobre o sistema renina-angiotensina, mostrando a conversão do angiotensinogênio em angiotensina I pela renina e em angiotensina II pela enzima conversora de angiotensina.",
+      "topics": [
+        "Sistema renina-angiotensina",
+        "Endocrinologia",
+        "Pressão arterial"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -7297,7 +7365,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-2-145",
@@ -7374,8 +7442,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de sete slides com seis áreas de exploração na imagem inicial, formas gráficas e telas de detalhe com retorno. Não há texto temático além das instruções de navegação; requer inspeção das imagens.",
-      "topics": [],
+      "description": "Apresentação de sete slides com seis áreas de exploração na imagem inicial e telas de detalhe com retorno, sobre a cápsula de Bowman e a anatomia do corpúsculo renal.",
+      "topics": [
+        "Cápsula de Bowman",
+        "Néfron",
+        "Anatomia renal"
+      ],
       "structure": {
         "slides": 7,
         "images": 7
@@ -7475,7 +7547,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-23-169",
@@ -7485,8 +7557,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de sete slides com imagens e dois destinos de navegação na tela inicial, seguidos por telas com um destino cada. O tema específico não é recuperável dos campos textuais.",
-      "topics": [],
+      "description": "Apresentação de sete slides com imagens animadas sobre a produção de renina no corpúsculo renal, com dois caminhos para explorar respostas a baixa concentração de sódio ou baixa pressão arterial.",
+      "topics": [
+        "Renina",
+        "Fisiologia renal",
+        "Pressão arterial"
+      ],
       "structure": {
         "slides": 7,
         "images": 7
@@ -7549,7 +7625,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-24-170",
@@ -7559,8 +7635,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de 23 slides com navegação não linear por imagens, duas telas com nove áreas de escolha e mensagens para tentar novamente. A estrutura sugere exercício visual com caminhos distintos; o assunto e a validade das escolhas exigem inspeção visual.",
-      "topics": [],
+      "description": "Apresentação ramificada de 23 slides sobre a regulação da síntese de aldosterona, com percursos iniciais para baixa concentração de sódio e pressão arterial elevada, telas com nove áreas de escolha e mensagens para tentar novamente.",
+      "topics": [
+        "Aldosterona",
+        "Homeostase do sódio",
+        "Pressão arterial"
+      ],
       "structure": {
         "slides": 23,
         "images": 23
@@ -7644,7 +7724,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-25-171",
@@ -7654,8 +7734,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de 49 slides com quatro caminhos iniciais, telas com dez áreas de escolha e mensagens de nova tentativa. Preservada pela estrutura de exploração e exercício ramificado em imagens; o conteúdo temático e o comportamento precisam de inspeção e teste.",
-      "topics": [],
+      "description": "Apresentação ramificada de 49 slides sobre mecanismos de ação de medicamentos no controle da pressão arterial. Oferece quatro caminhos iniciais: inibidores da ECA, antagonistas do receptor AT1 da angiotensina II, espironolactona e diuréticos de alça ou tiazídicos, com escolhas e mensagens de nova tentativa.",
+      "topics": [
+        "Aldosterona",
+        "Farmacologia cardiovascular",
+        "Hipertensão arterial"
+      ],
       "structure": {
         "slides": 49,
         "images": 49
@@ -7741,7 +7825,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "776-26-172",
@@ -8788,8 +8872,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de oito imagens com pergunta inicial sobre quais situações causariam preocupação. Os demais textos alternativos são genéricos; o tema específico e os exemplos devem ser identificados visualmente.",
-      "topics": [],
+      "description": "Carrossel de oito imagens com reflexão sobre sinais de preocupação em uma consulta pré-natal, incluindo pressão arterial, proteinúria, altura uterina, indicadores fetais, cansaço e edema nos tornozelos.",
+      "topics": [
+        "Pré-natal",
+        "Proteinúria",
+        "Raciocínio clínico"
+      ],
       "structure": {
         "imageSlides": 8,
         "images": 8
@@ -8861,7 +8949,7 @@
         ]
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "895-09-49",
@@ -9202,8 +9290,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de quatro slides com imagens e navegação por áreas clicáveis. Usa as mesmas quatro imagens da variante 945-16-81, mas ativa a superfície de navegação personalizada, oculta o resumo e modifica um destino de navegação; preservada como representante da variante visual.",
-      "topics": [],
+      "description": "Apresentação de quatro slides com navegação personalizada sobre exames de investigação da fertilidade masculina, incluindo análise seminal. Preserva a variante com superfície ativa, resumo oculto e destino de navegação alterado em relação à versão 945-16-81.",
+      "topics": [
+        "Infertilidade masculina",
+        "Análise seminal",
+        "Diagnóstico"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -9229,7 +9321,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "945-18-83",
@@ -9239,8 +9331,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de oito slides com 13 imagens, incluindo quatro GIFs identificados nos textos alternativos, e sete áreas de escolha na tela inicial. Não há descrição temática suficiente para identificar o assunto; preservada pela exploração multimídia.",
-      "topics": [],
+      "description": "Apresentação de oito slides com 13 imagens, quatro GIFs e sete áreas de escolha sobre alterações seminais, incluindo azoospermia, oligozoospermia, astenozoospermia, teratozoospermia, alterações combinadas, necrospermia e leucocitospermia. Os limiares laboratoriais históricos requerem revisão clínica antes de reutilização.",
+      "topics": [
+        "Análise seminal",
+        "Infertilidade masculina",
+        "Alterações espermáticas"
+      ],
       "structure": {
         "slides": 8,
         "images": 13
@@ -9282,7 +9378,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "945-5-78",
@@ -9372,8 +9468,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de quatro slides com imagens e navegação por três destinos em cada tela. Textos alternativos numéricos não permitem identificar o assunto específico; preservada para inspeção visual.",
-      "topics": [],
+      "description": "Apresentação de quatro slides com navegação por áreas clicáveis sobre investigação da infertilidade feminina, incluindo avaliação da ovulação e progesterona, condição das tubas uterinas, exame cervical e imunidade à rubéola. Condutas históricas devem ser revisadas antes de reutilização.",
+      "topics": [
+        "Infertilidade feminina",
+        "Ovulação",
+        "Investigação clínica"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -9399,7 +9499,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "946-04-this-is-tom-039-s-karyotyping-28",
@@ -10302,8 +10402,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Sequência de quatro imagens, com narrativa visual indicada pelo título; requer inspeção para avaliar conteúdo.",
-      "topics": [],
+      "description": "Carrossel de quatro imagens sobre os objetivos do tratamento do diabetes: restaurar o equilíbrio metabólico, prevenir ou retardar complicações e educar o paciente. A imagem inicial apresenta os mesmos três princípios de 978-6-aims-of-treatment-in-diabetes-111, em formato distinto; possível redundância temática, preservada nesta revisão.",
+      "topics": [
+        "Diabetes",
+        "Objetivos terapêuticos",
+        "Educação em saúde"
+      ],
       "structure": {
         "images": 4
       },
@@ -10324,7 +10428,7 @@
         "license": "U"
       },
       "warnings": [],
-      "Categoria": "Não classificado"
+      "Categoria": "Medicina e saúde"
     },
     {
       "filename": "a-framework-of-accountability-answers-35",
@@ -14360,8 +14464,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de quatro slides com instrução para percorrer toda a sequência e três referências de imagem. O título Cell Beater não permite determinar com segurança o assunto das ilustrações.",
-      "topics": [],
+      "description": "Apresentação de quatro slides com três imagens de fundo sobre cultivo de leveduras e lise celular mecânica por agitação com esferas de vidro (bead beater), abordando o princípio do equipamento, preparo de amostras, centrifugação e separação do sobrenadante.",
+      "topics": [
+        "Lise celular",
+        "Leveduras",
+        "Técnicas laboratoriais"
+      ],
       "structure": {
         "slides": 4,
         "images": 3
@@ -14387,9 +14495,9 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado, tema indeterminado."
+        "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
-      "Categoria": "Não classificado"
+      "Categoria": "Biologia e bioquímica"
     },
     {
       "filename": "child-protection-and-handling-disclosures-4",
@@ -38971,7 +39079,7 @@
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player. Revisão semântica de 50 registros (pre-panel-33 a tap-purification-3): 39 preservados e 11 descartados. priority-task-20 apresenta oito zonas sem respostas corretas configuradas; protein-purification-tap-tag2-3 é versão anterior à variante compacta TAP-TAG3 com escolhas adicionais sobre EDTA; protein-purification-tap-tag4-7 é versão intermediária de 25 nós cuja temática e principais decisões são desenvolvidas na versão de 97 nós TAP-TAG7; protein-purification-tap-tag6-19 tem grafo de navegação e número de questões idênticos à versão TAP-TAG7, que contém revisão editorial e explicações mais claras. Preservada a versão compacta TAP-TAG3 e a simulação gamificada distinta tap-purification-3. severity-classification-43 repete a segunda questão do questionário severity-classification-2-44; spasticity-quiz-23 repete sete das oito afirmações de spasticity-quiz-2 e altera uma afirmação de possibilidade para inevitabilidade e respectivo gabarito, sem ampliar o escopo. Variantes do jogo Supercytes de Arek, Colin F, Jackie, Liam D e Marc são redundantes em modalidade e cobertura de tipos celulares quando comparadas ao conjunto de nove cartões de Karen, que foi preservado com ressalva de descrição conflitante no primeiro cartão; não houve comparação binária das imagens. Registros anteriores, histórico e alterações paralelas preservados. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Limpeza manual aprovada: seis pastas e seis registros anteriormente não classificados removidos (945-1-77, 976-1-176, 976-16-180, althaus-reid-37, posters-4, translated-versions-map-hotspots-5), por fragmentos narrativos, baixa utilidade independente ou seleção expressa após revisão. Inspeção visual representativa, sem execução do player; fotografias de althaus-reid-37 não recuperadas. Preservado o manifesto histórico, demais registros e marcações. Limpeza aprovada de 29/11/2026 após revisão de 14 pastas com demo, sample, template, untitled, draft, introduction ou welcome no nome: 4 pastas e 3 registros catalogados removidos; 1 pastas não catalogadas (20mph-hotspots-demo-1). Preservado 20mph-hotspots-demo-16, com os mesmos textos, posições de hotspots e nove mídias de 20mph-hotspots-demo-1; diferenças restritas a oito propriedades decorative no content.json. Descartados material de apresentação institucional, linha do tempo com dois slides provisórios e orientação de curso sem os cenários. Preservadas marcações pendentes fora do escopo, manifesto e demais registros. Análise dos JSONs e hashes, sem inspeção visual ou execução do player. Revisão semântica final de 41 registros (tap-tagprotocolklg-lab-calmodulin-column-theory-and-practice-16 a zigzag-model-19): 36 preservados e 5 descartados. the-structure-of-a-new-views-article-4: Onze zonas, dez sem gabarito; apenas Strapline aceita elemento correto. thesis-hub-image-8: Seis pontos contêm somente links para unidades de um curso específico no Blackboard institucional, sem conteúdo autônomo. true-false-question-2: Questão isolada sobre Canberra ser a maior cidade australiana, com feedback simples, sem desenvolvimento temático. tutorials-and-seminar-course-timeline-semester-1-3: Calendário institucional de onze eventos de 2022, majoritariamente nomes de tutorias e seminários; preservado o acordeão com orientações pedagógicas. valence-electron-count-1: Quatro alternativas incorretas e imagem necessária para identificar X sem arquivo configurado. Preservadas variantes de bem-estar animal com indicadores específicos de espécies, questionários de psiquiatria com conjuntos distintos de questões, guias visuais de TAP-tag e modalidades complementares de navegação sobre intervalos de confiança. translated-versions-map-hotspots-5 já estava ausente na master por alteração paralela e não foi contabilizado novamente. Revisão dos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Marcações de descarte sem exclusão física; manifesto e histórico preservados. Limpeza aprovada de 29/11/2026 dos 18 registros revalidados individualmente: mass-and-density-3 (incomplete); mastitis-in-dairy-cows-44 (emptyOrMediaOnly); mvm-cal1469-18-17 (duplicateContent); pain-management-11 (duplicateContent); patient-a-23 (testOrPlaceholder); planning-and-conducting-a-small-scale-practitioner-enquiry-19 (incomplete); pre-eclampsia-animation-36 (incomplete); priority-task-20 (incomplete); protein-purification-tap-tag2-3 (duplicateContent); protein-purification-tap-tag4-7 (duplicateContent); protein-purification-tap-tag6-19 (duplicateContent); severity-classification-43 (duplicateContent); spasticity-quiz-23 (duplicateContent); supercytes-memory-game-arek-37 (duplicateContent); supercytes-memory-game-colin-f-29 (duplicateContent); supercytes-memory-game-jackie-8 (duplicateContent); supercytes-memory-game-liam-d-27 (duplicateContent); supercytes-memory-game-marc-24 (duplicateContent). Removidas as respectivas 18 pastas, preservados os representantes mass-and-density-2-4, cal1469-18-course-presentation-19, pain-management-3-13, planning-and-conducting-a-small-scale-practitioner-enquiry-2-22, severity-classification-2-44, spasticity-quiz-2, protein-purification-tap-tag3-4, protein-purification-tap-tag7-20, supercytes-memory-game-karen-36, tap-purification-3. Transferidos os critérios da triagem pendente para o histórico sem dupla contagem; preservadas as 5 marcações de revisões paralelas fora do escopo, os demais registros e o manifesto histórico. Revalidação por JSON original, comparação estrutural e hashes de imagens quando aplicável, sem execução do player, inspeção visual completa ou validação clínica.",
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player. Revisão semântica de 50 registros (pre-panel-33 a tap-purification-3): 39 preservados e 11 descartados. priority-task-20 apresenta oito zonas sem respostas corretas configuradas; protein-purification-tap-tag2-3 é versão anterior à variante compacta TAP-TAG3 com escolhas adicionais sobre EDTA; protein-purification-tap-tag4-7 é versão intermediária de 25 nós cuja temática e principais decisões são desenvolvidas na versão de 97 nós TAP-TAG7; protein-purification-tap-tag6-19 tem grafo de navegação e número de questões idênticos à versão TAP-TAG7, que contém revisão editorial e explicações mais claras. Preservada a versão compacta TAP-TAG3 e a simulação gamificada distinta tap-purification-3. severity-classification-43 repete a segunda questão do questionário severity-classification-2-44; spasticity-quiz-23 repete sete das oito afirmações de spasticity-quiz-2 e altera uma afirmação de possibilidade para inevitabilidade e respectivo gabarito, sem ampliar o escopo. Variantes do jogo Supercytes de Arek, Colin F, Jackie, Liam D e Marc são redundantes em modalidade e cobertura de tipos celulares quando comparadas ao conjunto de nove cartões de Karen, que foi preservado com ressalva de descrição conflitante no primeiro cartão; não houve comparação binária das imagens. Registros anteriores, histórico e alterações paralelas preservados. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Limpeza manual aprovada: seis pastas e seis registros anteriormente não classificados removidos (945-1-77, 976-1-176, 976-16-180, althaus-reid-37, posters-4, translated-versions-map-hotspots-5), por fragmentos narrativos, baixa utilidade independente ou seleção expressa após revisão. Inspeção visual representativa, sem execução do player; fotografias de althaus-reid-37 não recuperadas. Preservado o manifesto histórico, demais registros e marcações. Limpeza aprovada de 29/11/2026 após revisão de 14 pastas com demo, sample, template, untitled, draft, introduction ou welcome no nome: 4 pastas e 3 registros catalogados removidos; 1 pastas não catalogadas (20mph-hotspots-demo-1). Preservado 20mph-hotspots-demo-16, com os mesmos textos, posições de hotspots e nove mídias de 20mph-hotspots-demo-1; diferenças restritas a oito propriedades decorative no content.json. Descartados material de apresentação institucional, linha do tempo com dois slides provisórios e orientação de curso sem os cenários. Preservadas marcações pendentes fora do escopo, manifesto e demais registros. Análise dos JSONs e hashes, sem inspeção visual ou execução do player. Revisão semântica final de 41 registros (tap-tagprotocolklg-lab-calmodulin-column-theory-and-practice-16 a zigzag-model-19): 36 preservados e 5 descartados. the-structure-of-a-new-views-article-4: Onze zonas, dez sem gabarito; apenas Strapline aceita elemento correto. thesis-hub-image-8: Seis pontos contêm somente links para unidades de um curso específico no Blackboard institucional, sem conteúdo autônomo. true-false-question-2: Questão isolada sobre Canberra ser a maior cidade australiana, com feedback simples, sem desenvolvimento temático. tutorials-and-seminar-course-timeline-semester-1-3: Calendário institucional de onze eventos de 2022, majoritariamente nomes de tutorias e seminários; preservado o acordeão com orientações pedagógicas. valence-electron-count-1: Quatro alternativas incorretas e imagem necessária para identificar X sem arquivo configurado. Preservadas variantes de bem-estar animal com indicadores específicos de espécies, questionários de psiquiatria com conjuntos distintos de questões, guias visuais de TAP-tag e modalidades complementares de navegação sobre intervalos de confiança. translated-versions-map-hotspots-5 já estava ausente na master por alteração paralela e não foi contabilizado novamente. Revisão dos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Marcações de descarte sem exclusão física; manifesto e histórico preservados. Limpeza aprovada de 29/11/2026 dos 18 registros revalidados individualmente: mass-and-density-3 (incomplete); mastitis-in-dairy-cows-44 (emptyOrMediaOnly); mvm-cal1469-18-17 (duplicateContent); pain-management-11 (duplicateContent); patient-a-23 (testOrPlaceholder); planning-and-conducting-a-small-scale-practitioner-enquiry-19 (incomplete); pre-eclampsia-animation-36 (incomplete); priority-task-20 (incomplete); protein-purification-tap-tag2-3 (duplicateContent); protein-purification-tap-tag4-7 (duplicateContent); protein-purification-tap-tag6-19 (duplicateContent); severity-classification-43 (duplicateContent); spasticity-quiz-23 (duplicateContent); supercytes-memory-game-arek-37 (duplicateContent); supercytes-memory-game-colin-f-29 (duplicateContent); supercytes-memory-game-jackie-8 (duplicateContent); supercytes-memory-game-liam-d-27 (duplicateContent); supercytes-memory-game-marc-24 (duplicateContent). Removidas as respectivas 18 pastas, preservados os representantes mass-and-density-2-4, cal1469-18-course-presentation-19, pain-management-3-13, planning-and-conducting-a-small-scale-practitioner-enquiry-2-22, severity-classification-2-44, spasticity-quiz-2, protein-purification-tap-tag3-4, protein-purification-tap-tag7-20, supercytes-memory-game-karen-36, tap-purification-3. Transferidos os critérios da triagem pendente para o histórico sem dupla contagem; preservadas as 5 marcações de revisões paralelas fora do escopo, os demais registros e o manifesto histórico. Revalidação por JSON original, comparação estrutural e hashes de imagens quando aplicável, sem execução do player, inspeção visual completa ou validação clínica. Revisão visual complementar dos 27 registros com Categoria Não classificado: imagens representativas originais permitiram identificar 18 conteúdos de Medicina e saúde, seis de Matemática e estatística e três de Biologia e bioquímica. Atualizadas descrições e tópicos em português; preservadas estruturas, títulos, licenças, demais registros, marcações e manifesto. A equivalência temática entre a-few-days-later-365 e 978-6-aims-of-treatment-in-diabetes-111 foi confirmada na imagem inicial, sem exclusão. Não houve execução integral no player, validação clínica, revisão de direitos nem inspeção de todos os quadros das animações.",
     "removedFromRepository": 296,
     "removedCriteriaCounts": {
       "incomplete": 29,
