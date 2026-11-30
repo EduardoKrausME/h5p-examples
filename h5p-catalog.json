@@ -6731,8 +6731,11 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-1. Estrutura: hotspots: 1, images: 3. Conteúdo original extraído: Rollover image showing kidney information | Rollover image showing kidney information",
-      "topics": [],
+      "description": "Imagem interativa sobre o rim, com um ponto de exploração que abre uma imagem complementar. O texto alternativo identifica o órgão, mas os detalhes anatômicos ou fisiológicos dependem de inspeção visual.",
+      "topics": [
+        "Rim",
+        "Anatomia"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 3
@@ -6741,7 +6744,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -6793,8 +6796,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-10. Estrutura: slides: 2, images: 2. Conteúdo original extraído: Rollover image showing the zones involved in the control of hormone secretions",
-      "topics": [],
+      "description": "Apresentação de dois slides sobre zonas envolvidas no controle da secreção hormonal, com navegação clicável entre a imagem inicial e um GIF explicativo. Os mecanismos específicos precisam de inspeção visual.",
+      "topics": [
+        "Secreção hormonal",
+        "Endocrinologia",
+        "Regulação hormonal"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -6803,7 +6810,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -6871,8 +6878,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-11. Estrutura: slides: 4, images: 4. Conteúdo original extraído: Rollover image of the POMC protein structure | Go Back | Go Back | Go Back",
-      "topics": [],
+      "description": "Apresentação de quatro slides sobre a estrutura da proteína pro-opiomelanocortina (POMC), com sete áreas de navegação na imagem inicial e três telas de detalhe com retorno. As sequências e regiões moleculares estão nas imagens.",
+      "topics": [
+        "Pro-opiomelanocortina",
+        "Proteínas",
+        "Endocrinologia"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -6882,7 +6893,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -6967,8 +6978,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-12. Estrutura: hotspots: 1, images: 2. Conteúdo original extraído: Rollover image detaling the structure of the pituitary gland | Rollover image detaling the structure of the pituitary gland",
-      "topics": [],
+      "description": "Imagem interativa sobre a estrutura da hipófise, com um ponto que abre imagem complementar. Os detalhes anatômicos não estão descritos nos campos textuais.",
+      "topics": [
+        "Hipófise",
+        "Anatomia",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 2
@@ -6977,7 +6992,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -7029,7 +7044,7 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-13. Estrutura: hotspots: 2, images: 3. Sem texto temático identificável nos campos analisados.",
+      "description": "Imagem interativa com dois pontos que revelam imagens adicionais. Integra a sequência 776, mas não apresenta texto temático que permita identificar seu assunto específico; preservada para inspeção visual.",
       "topics": [],
       "structure": {
         "hotspots": 2,
@@ -7039,7 +7054,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "776-13",
@@ -7082,7 +7097,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-14. Estrutura: slides: 11, images: 11. Sem texto temático identificável nos campos analisados.",
+      "description": "Apresentação de 11 slides com imagens e extensa navegação por áreas clicáveis. Não há texto temático recuperável; preservada pela estrutura de exploração não linear, pendente de identificação do assunto nas imagens.",
       "topics": [],
       "structure": {
         "slides": 11,
@@ -7092,7 +7107,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "776-14",
@@ -7159,7 +7174,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-16. Estrutura: slides: 3, images: 3. Conteúdo original extraído: Go Back",
+      "description": "Apresentação de três slides, com uma imagem inicial, dois GIFs, áreas clicáveis e comando de retorno. O assunto não é identificável pelo texto do JSON; requer inspeção visual.",
       "topics": [],
       "structure": {
         "slides": 3,
@@ -7171,7 +7186,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.2.action.params.text",
@@ -7249,8 +7264,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-17. Estrutura: hotspots: 4, images: 1. Conteúdo original extraído: Liver: glucocorticoids are key regulators of carbohydrate and lipid metabolism. | Adipose: glucocorticoids regulate lipid homeostasis and adipocyte hypertrophy and hyperplasia. | Muscle: glucocorticoids regulate glucose uptake and protein turnover. | Immune system: glucocorticoids suppress inflammatory responses.",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos explicativos sobre efeitos dos glicocorticoides no fígado, tecido adiposo, músculo e sistema imunológico, abordando metabolismo de carboidratos e lipídios, renovação proteica e resposta inflamatória.",
+      "topics": [
+        "Glicocorticoides",
+        "Metabolismo",
+        "Sistema imunológico",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -7259,7 +7279,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -7319,7 +7339,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-18. Estrutura: slides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
+      "description": "Apresentação de três slides com imagem inicial e dois GIFs acessados por áreas clicáveis, com navegação de retorno. O assunto específico não foi identificado nos campos textuais.",
       "topics": [],
       "structure": {
         "slides": 3,
@@ -7329,7 +7349,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "776-18",
@@ -7392,7 +7412,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-19. Estrutura: slides: 4, images: 4. Sem texto temático identificável nos campos analisados.",
+      "description": "Apresentação de quatro slides com imagens e navegação por três áreas clicáveis na tela inicial e controles nos detalhes. Preservada para inspeção visual e classificação temática.",
       "topics": [],
       "structure": {
         "slides": 4,
@@ -7402,7 +7422,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "776-19",
@@ -7465,8 +7485,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-2. Estrutura: hotspots: 1, images: 3. Conteúdo original extraído: Haematoxylin and eosin stains nuclei blue and cytoplasm in varying degrees of pink or red. This is due to haematoxylin, which is a basic dye, staining acidic structures (ribosomes, rough ER) a purplish blue whereas eosin, which is an acidic dye, stains basic structures (most cytoplasmic proteins) pink or pinkish red. | Rollover image about adrenal gland tissues",
-      "topics": [],
+      "description": "Imagem interativa sobre tecido da glândula suprarrenal e coloração histológica por hematoxilina e eosina, com explicação das diferenças de coloração entre núcleos, citoplasma e outras estruturas celulares.",
+      "topics": [
+        "Histologia",
+        "Suprarrenal",
+        "Hematoxilina e eosina"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 3
@@ -7475,7 +7499,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -7527,7 +7551,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-21. Estrutura: slides: 7, images: 7. Conteúdo original extraído: Go Back | Go Back | Go Back | Go Back",
+      "description": "Apresentação de sete slides com seis áreas de exploração na imagem inicial, formas gráficas e telas de detalhe com retorno. Não há texto temático além das instruções de navegação; requer inspeção das imagens.",
       "topics": [],
       "structure": {
         "slides": 7,
@@ -7539,7 +7563,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.1.action.params.text",
@@ -7637,7 +7661,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-23. Estrutura: slides: 7, images: 7. Sem texto temático identificável nos campos analisados.",
+      "description": "Apresentação de sete slides com imagens e dois destinos de navegação na tela inicial, seguidos por telas com um destino cada. O tema específico não é recuperável dos campos textuais.",
       "topics": [],
       "structure": {
         "slides": 7,
@@ -7647,7 +7671,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "776-23",
@@ -7710,7 +7734,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-24. Estrutura: slides: 23, images: 23. Conteúdo original extraído: Try Again | Try Again",
+      "description": "Apresentação de 23 slides com navegação não linear por imagens, duas telas com nove áreas de escolha e mensagens para tentar novamente. A estrutura sugere exercício visual com caminhos distintos; o assunto e a validade das escolhas exigem inspeção visual.",
       "topics": [],
       "structure": {
         "slides": 23,
@@ -7722,7 +7746,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.2.action.params.text",
@@ -7804,7 +7828,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 776-25. Estrutura: slides: 49, images: 49. Conteúdo original extraído: Try Again | Try Again | Try Again | Try Again",
+      "description": "Apresentação de 49 slides com quatro caminhos iniciais, telas com dez áreas de escolha e mensagens de nova tentativa. Preservada pela estrutura de exploração e exercício ramificado em imagens; o conteúdo temático e o comportamento precisam de inspeção e teste.",
       "topics": [],
       "structure": {
         "slides": 49,
@@ -7815,7 +7839,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.1.action.params.text",
@@ -7900,8 +7924,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 776-26. Estrutura: images: 1, elements: 8, dropZones: 8. Conteúdo original extraído: Hypothalamus | Median Eminence | Short Portal Vein | Supraoptic Nucleus",
-      "topics": [],
+      "description": "Exercício com oito rótulos e oito zonas de destino sobre anatomia do eixo hipotálamo-hipófise, incluindo núcleos, quiasma óptico, eminência mediana, vasos portais e células secretoras. Possui fundo GIF distinto do exemplo 3678-17 e erros ortográficos em alguns rótulos de destino.",
+      "topics": [
+        "Hipotálamo",
+        "Hipófise",
+        "Neuroendocrinologia",
+        "Anatomia"
+      ],
       "structure": {
         "images": 1,
         "elements": 8,
@@ -7911,7 +7940,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -8017,8 +8046,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 776-27. Estrutura: images: 1, elements: 8, dropZones: 8. Conteúdo original extraído: Zona reticularis | Mineralocorticoids | Androgens | Zona fasciculata",
-      "topics": [],
+      "description": "Exercício de identificação com oito rótulos e oito zonas numeradas sobre regiões da glândula suprarrenal e grupos hormonais correspondentes: zonas glomerulosa, fasciculada e reticular, medula, mineralocorticoides, glicocorticoides, andrógenos e catecolaminas.",
+      "topics": [
+        "Suprarrenal",
+        "Hormônios esteroides",
+        "Catecolaminas",
+        "Endocrinologia"
+      ],
       "structure": {
         "images": 1,
         "elements": 8,
@@ -8028,7 +8062,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -8134,8 +8168,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-3. Estrutura: hotspots: 4, images: 5. Conteúdo original extraído: Rollover image showing the structure of the cortex",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos que revelam imagens sobre a estrutura do córtex, no contexto da série sobre glândula suprarrenal. As subdivisões e detalhes histológicos dependem de inspeção visual.",
+      "topics": [
+        "Córtex suprarrenal",
+        "Histologia",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 5
@@ -8144,7 +8182,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "backgroundImageAltText",
@@ -8192,8 +8230,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-7. Estrutura: hotspots: 6, images: 7. Conteúdo original extraído: Rollover image showing several structures of hormones | Rollover image showing several structures of hormones",
-      "topics": [],
+      "description": "Imagem interativa com seis pontos sobre estruturas de hormônios, com imagens adicionais para exploração. O texto alternativo identifica o tema geral, mas as moléculas específicas precisam de inspeção visual.",
+      "topics": [
+        "Hormônios",
+        "Estrutura molecular",
+        "Bioquímica"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 7
@@ -8202,7 +8244,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -8254,8 +8296,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-8. Estrutura: hotspots: 3, images: 4. Conteúdo original extraído: Rollover image showing where adrenal hormones are produced | Rollover image showing where adrenal hormones are produced",
-      "topics": [],
+      "description": "Imagem interativa com três pontos sobre locais de produção dos hormônios suprarrenais. Os detalhes das regiões e hormônios representados dependem de inspeção visual.",
+      "topics": [
+        "Suprarrenal",
+        "Produção hormonal",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 4
@@ -8264,7 +8310,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -8316,8 +8362,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 776-9. Estrutura: hotspots: 7, images: 8. Conteúdo original extraído: Rollover image showing the steroid biosynthesis in each zone of the gland | Rollover image showing the steroid biosynthesis in each zone of the gland",
-      "topics": [],
+      "description": "Imagem interativa com sete pontos sobre biossíntese de esteroides nas zonas da glândula suprarrenal. As vias e intermediários químicos estão nas imagens e não foram verificados visualmente.",
+      "topics": [
+        "Esteroidogênese",
+        "Córtex suprarrenal",
+        "Bioquímica",
+        "Endocrinologia"
+      ],
       "structure": {
         "hotspots": 7,
         "images": 8
@@ -8326,7 +8377,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -8378,8 +8429,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 777-01 Adrenocortical Hormones. Estrutura: 6 slides, 6 imagens, 3 arquivos de vídeo. Conteúdo original extraído: Glucocorticoids | Mineralocorticoids | Previous slide | Mineralocorticoids - Secretion",
-      "topics": [],
+      "description": "Apresentação de seis slides com menu de escolha entre glicocorticoides e mineralocorticoides, imagens, vídeos e navegação por seções sobre secreção, ações e retroalimentação negativa.",
+      "topics": [
+        "Glicocorticoides",
+        "Mineralocorticoides",
+        "Secreção hormonal",
+        "Retroalimentação"
+      ],
       "structure": {
         "slides": 6,
         "images": 6,
@@ -8392,7 +8448,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.title",
@@ -8486,8 +8542,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 777-02 Sites of actions of adrenocorticoid homones. Estrutura: 10 imagens. Conteúdo original extraído: Sites of actions of adrenocorticoid homones | Inmune system | Bone | Muscle",
-      "topics": [],
+      "description": "Carrossel de dez imagens sobre locais de ação dos hormônios do córtex suprarrenal, incluindo sistema imunológico, ossos, músculos, cérebro, fígado, coração, trato gastrointestinal, rins e tecido adiposo.",
+      "topics": [
+        "Hormônios suprarrenais",
+        "Fisiologia",
+        "Endocrinologia"
+      ],
       "structure": {
         "images": 10
       },
@@ -8496,7 +8556,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -8558,8 +8618,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 777-04 How does a steroid cause a physiological action?. Estrutura: 6 slides, 4 arquivos de vídeo, 2 imagens. Conteúdo original extraído: image",
-      "topics": [],
+      "description": "Apresentação de seis slides sobre como esteroides produzem ações fisiológicas, com quatro vídeos e duas imagens. Não contém questões ou navegação temática personalizada; preservada pelo potencial didático das imagens, ainda não inspecionadas.",
+      "topics": [
+        "Hormônios esteroides",
+        "Mecanismos de ação",
+        "Fisiologia"
+      ],
       "structure": {
         "slides": 6,
         "video": 4,
@@ -8571,7 +8635,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.0.action.params.alt",
@@ -8597,8 +8661,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 777-05 Glucocorticoids 1: metabolic homeostasis. Estrutura: 2 pontos interativos, 5 imagens. Conteúdo original extraído: whole body amino transfer | triacylglycerol synthesis",
-      "topics": [],
+      "description": "Imagem interativa com dois pontos e quatro imagens de detalhe sobre glicocorticoides e homeostase metabólica, identificadas pelos textos alternativos como transferência de aminoácidos no organismo e síntese de triacilgliceróis.",
+      "topics": [
+        "Glicocorticoides",
+        "Homeostase metabólica",
+        "Aminoácidos",
+        "Lipídios"
+      ],
       "structure": {
         "hotspots": 2,
         "images": 5
@@ -8607,7 +8676,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -8637,8 +8706,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 777-06 Energy stores. Estrutura: 8 slides, 8 arquivos de vídeo. Conteúdo original extraído: Feeding | Fasted > Starving | Next | Back to start",
-      "topics": [],
+      "description": "Apresentação de oito slides com vídeos e navegação temática a partir de duas escolhas iniciais, alimentação ou jejum prolongado, seguida por controles de avanço e retorno. Preservada por permitir explorar caminhos de estados metabólicos.",
+      "topics": [
+        "Reservas energéticas",
+        "Alimentação",
+        "Jejum",
+        "Metabolismo"
+      ],
       "structure": {
         "slides": 8,
         "video": 8
@@ -8648,7 +8722,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.3.title",
@@ -8686,8 +8760,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 777-11 Glucocorticoids 3: Immunosuppression. Estrutura: 3 pontos interativos, 4 imagens. Conteúdo original extraído: granulocytes | monocytes | T lymphocyte",
-      "topics": [],
+      "description": "Imagem interativa com três pontos que revelam imagens sobre ação imunossupressora dos glicocorticoides em granulócitos, monócitos e linfócitos T.",
+      "topics": [
+        "Glicocorticoides",
+        "Imunossupressão",
+        "Granulócitos",
+        "Linfócitos T"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 4
@@ -8696,7 +8775,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -8724,34 +8803,7 @@
     },
     {
       "filename": "777-12-glucocorticoids-3-immunosuppression-99",
-      "folder": "777-12-glucocorticoids-3-immunosuppression-99",
-      "title": "777-12 Glucocorticoids 3: Immunosuppression",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 777-12 Glucocorticoids 3: Immunosuppression. Estrutura: 4 slides, 4 arquivos de vídeo. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 4,
-        "video": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "777-12 Glucocorticoids 3: Immunosuppression",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98",
@@ -8761,8 +8813,14 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 777-13 Glucocorticoids 3: Effects of glucocorticoids on immune cells. Estrutura: 5 slides, 4 arquivos de vídeo, 1 imagens. Conteúdo original extraído: Transactivation | Transrepression | Glucocorticoids 3: Effects of glucocorticoids on immune cells",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre efeitos dos glicocorticoides nas células imunológicas, organizada em transativação e transrepressão, com quatro vídeos e uma imagem. O mecanismo molecular detalhado depende da inspeção da mídia.",
+      "topics": [
+        "Glicocorticoides",
+        "Regulação gênica",
+        "Transativação",
+        "Transrepressão",
+        "Imunologia"
+      ],
       "structure": {
         "slides": 5,
         "video": 4,
@@ -8774,7 +8832,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.text",
@@ -8808,8 +8866,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 777-15 Mineralocorticoids 1: Kidney function. Estrutura: 3 imagens. Conteúdo original extraído: Mineralocorticoids 1: Kidney function",
-      "topics": [],
+      "description": "Carrossel de três imagens sobre mineralocorticoides e função renal. Os textos alternativos repetem o tema geral; as etapas fisiológicas precisam de inspeção visual.",
+      "topics": [
+        "Mineralocorticoides",
+        "Função renal",
+        "Endocrinologia"
+      ],
       "structure": {
         "images": 3
       },
@@ -8818,7 +8880,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -8844,8 +8906,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 777-17 Mineralocorticoid Actions. Estrutura: 3 imagens. Conteúdo original extraído: Mineralocorticoid Actions | High | Low",
-      "topics": [],
+      "description": "Carrossel de três imagens sobre ações dos mineralocorticoides, com dois estados identificados como alto e baixo. Não é possível determinar pelo JSON a variável comparada ou os efeitos ilustrados.",
+      "topics": [
+        "Mineralocorticoides",
+        "Endocrinologia",
+        "Fisiologia"
+      ],
       "structure": {
         "images": 3
       },
@@ -8854,7 +8920,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -8888,8 +8954,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 777-09 Glucocorticoids 2: How do glucocorticoids influence bone cells?. Estrutura: 5 slides, 4 arquivos de vídeo, 1 imagens. Conteúdo original extraído: Glucocorticoids 2: How do glucocorticoids influence bone cells?",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre influência dos glicocorticoides nas células ósseas, com quatro vídeos, formas gráficas e uma imagem final identificada pelo tema. Não há questões configuradas; preservada pelo potencial didático da imagem, pendente de inspeção visual.",
+      "topics": [
+        "Glicocorticoides",
+        "Células ósseas",
+        "Metabolismo ósseo"
+      ],
       "structure": {
         "slides": 5,
         "video": 4,
@@ -8901,7 +8971,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.4.elements.0.action.params.alt",
@@ -8921,36 +8991,7 @@
     },
     {
       "filename": "828-21-false-true-positive-negatives-54",
-      "folder": "828-21-false-true-positive-negatives-54",
-      "title": "828.21 - False/true positive/negatives",
-      "mainLibrary": "H5P.Blanks",
-      "type": "Preencher lacunas",
-      "language": "en",
-      "license": "U",
-      "description": "Preencher lacunas: 828.21 - False/true positive/negatives. Estrutura: 1 questões. Conteúdo original extraído: Positive Screening Result & Down's Syndrome: 90 Positive Screening Result & Not Down's Syndrome: 10 Negative Screening Result & Down's Syndrome: 5 Negative Screening Result & Not Down's Syndrome: 895 Using the above data",
-      "topics": [],
-      "structure": {
-        "questions": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "text",
-          "text": "Positive Screening Result & Down's Syndrome: 90 Positive Screening Result & Not Down's Syndrome: 10 Negative Screening Result & Down's Syndrome: 5 Negative Screening Result & Not Down's Syndrome: 895 Using the above data, fill in the blanks below."
-        }
-      ],
-      "metadata": {
-        "title": "828.21 - False/true positive/negatives",
-        "language": "en",
-        "mainLibrary": "H5P.Blanks",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "858-20-statistics-intro-53",
@@ -8960,14 +9001,20 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: 858.20 - Statistics Intro. Estrutura: 1 questões. Conteúdo original extraído: Example: 1000 women, 100 positive test, 90 have baby with Down's syndrome, 5 with negative screening proceed to have baby with Down's syndrome Using the above data, please fill in the fields below:",
-      "topics": [],
+      "description": "Exercício de quatro lacunas sobre tabela de contingência de um rastreamento pré-natal para síndrome de Down, a partir de um cenário de 1.000 gestantes. Exige obter as contagens das quatro combinações entre resultado do teste e condição clínica.",
+      "topics": [
+        "Rastreamento pré-natal",
+        "Síndrome de Down",
+        "Tabela de contingência",
+        "Bioestatística"
+      ],
       "structure": {
-        "questions": 1
+        "questions": 1,
+        "blanks": 4
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -8993,7 +9040,7 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 895_05. Estrutura: imageSlides: 8, images: 8. Conteúdo original extraído: Which would concern you? | Image | Image | Image",
+      "description": "Carrossel de oito imagens com pergunta inicial sobre quais situações causariam preocupação. Os demais textos alternativos são genéricos; o tema específico e os exemplos devem ser identificados visualmente.",
       "topics": [],
       "structure": {
         "imageSlides": 8,
@@ -9004,7 +9051,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -9075,8 +9122,13 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 895_09. Estrutura: 4 alternativas, 1 questões, 1 imagens. Conteúdo original extraído: 1. Given Hannah's results at the 34 weeks antenatal check, what do you think needs done? | 1. Nothing at the moment. Simply wait and see what happens. | 2. Call the ambulance! | 3. Send her home and ask her to come in for a blood pressure check and with a repeat sample next week.",
-      "topics": [],
+      "description": "Questão com imagem e quatro alternativas sobre a conduta diante dos resultados da consulta pré-natal de Hannah na 34ª semana. Duas alternativas estão marcadas como corretas, incluindo retorno para controle de pressão e contato com o hospital; o contexto visual e o gabarito requerem revisão clínica antes do uso.",
+      "topics": [
+        "Pré-natal",
+        "Pressão arterial",
+        "Raciocínio clínico",
+        "Obstetrícia"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1,
@@ -9086,7 +9138,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -9155,8 +9207,11 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 895_11. Estrutura: 1 pontos interativos, 6 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Imagem interativa com um ponto que revela cinco imagens dos resultados de Hannah, conforme o texto alternativo de fundo. Os exames e valores não são recuperáveis do JSON; exige inspeção visual.",
+      "topics": [
+        "Resultados de exames",
+        "Caso clínico"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 6
@@ -9165,7 +9220,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "895_11",
@@ -9186,8 +9241,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 895_13. Estrutura: 1 slides, 1 imagens. Conteúdo original extraído: There are many physiological changes in pregnancy. The renal blood flow increases, which causes an approximately 50% increase in the glomerular filtration rate (GFR) by the end of the first trimester. Creatinine is an en | Urinalysis",
-      "topics": [],
+      "description": "Apresentação de um slide com imagem de urinálise e texto sobre alterações fisiológicas renais durante a gravidez, aumento do fluxo sanguíneo renal, filtração glomerular e eliminação de creatinina.",
+      "topics": [
+        "Fisiologia renal",
+        "Gestação",
+        "Urinálise",
+        "Creatinina"
+      ],
       "structure": {
         "slides": 1,
         "images": 1
@@ -9197,7 +9257,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.text",
@@ -9257,8 +9317,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 628.12 - Will's Father. Estrutura: imageSlides: 3, images: 3. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de três imagens identificado pelo título como episódio sobre o pai de Will. Não há texto temático recuperável; preservado como possível contextualização narrativa, pendente de inspeção visual.",
+      "topics": [
+        "Narrativa didática",
+        "Contextualização de casos"
+      ],
       "structure": {
         "imageSlides": 3,
         "images": 3
@@ -9268,7 +9331,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "628.12 - Will's Father",
@@ -9306,8 +9369,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 944_04. Estrutura: 6 pontos interativos, 7 imagens. Conteúdo original extraído: Follicle stimulating hormone (FSH) and Luteinising hormone (LH) from pituitary gland to ovary | Ovaries start to develop up to 30 follicles each month. LH/FSH select the most advanced follicle to grow | Follicle development → oestrogen → endometrial proliferation | Oestrogen rises, peaks before ovulation",
-      "topics": [],
+      "description": "Imagem interativa com seis pontos sobre fase folicular do ciclo menstrual: eixo hipotálamo-hipófise-ovário, FSH e LH, desenvolvimento folicular, elevação do estrogênio, proliferação endometrial, pico de LH e ovulação.",
+      "topics": [
+        "Ciclo menstrual",
+        "Fase folicular",
+        "Ovulação",
+        "Endocrinologia reprodutiva"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 7
@@ -9316,7 +9384,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -9390,7 +9458,7 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 945-1. Estrutura: 1 pontos interativos, 3 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
+      "description": "Imagem interativa com um ponto que revela imagem complementar, em uma sequência identificada numericamente. Não há descrições temáticas; requer inspeção visual.",
       "topics": [],
       "structure": {
         "hotspots": 1,
@@ -9400,7 +9468,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "945-1",
@@ -9419,39 +9487,7 @@
     },
     {
       "filename": "945-16-81",
-      "folder": "945-16-81",
-      "title": "945-16",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 945-16. Estrutura: 4 slides, 4 imagens. Conteúdo original extraído: Main",
-      "topics": [],
-      "structure": {
-        "slides": 4,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.alt",
-          "text": "Main"
-        }
-      ],
-      "metadata": {
-        "title": "945-16",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-17-82",
@@ -9461,7 +9497,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 945-16. Estrutura: 4 slides, 4 imagens. Conteúdo original extraído: Main",
+      "description": "Apresentação de quatro slides com imagens e navegação por áreas clicáveis. Usa as mesmas quatro imagens da variante 945-16-81, mas ativa a superfície de navegação personalizada, oculta o resumo e modifica um destino de navegação; preservada como representante da variante visual.",
       "topics": [],
       "structure": {
         "slides": 4,
@@ -9471,7 +9507,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -9497,7 +9533,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 945-18. Estrutura: 8 slides, 13 imagens. Conteúdo original extraído: main | gif1 | gif2 | gif3",
+      "description": "Apresentação de oito slides com 13 imagens, incluindo quatro GIFs identificados nos textos alternativos, e sete áreas de escolha na tela inicial. Não há descrição temática suficiente para identificar o assunto; preservada pela exploração multimídia.",
       "topics": [],
       "structure": {
         "slides": 8,
@@ -9507,7 +9543,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -9553,8 +9589,11 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 945-5. Estrutura: 8 slides, 8 imagens. Conteúdo original extraído: Claire's history",
-      "topics": [],
+      "description": "Apresentação de oito slides sobre o histórico de Claire, com sete áreas de navegação na primeira imagem e acesso aos detalhes. As informações clínicas estão nas imagens e não foram inspecionadas.",
+      "topics": [
+        "Caso clínico",
+        "Histórico clínico"
+      ],
       "structure": {
         "slides": 8,
         "images": 8
@@ -9563,7 +9602,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -9589,8 +9628,11 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 945-6 Tom's history. Estrutura: 6 slides, 6 imagens. Conteúdo original extraído: main",
-      "topics": [],
+      "description": "Apresentação de seis slides identificada como histórico de Tom, com imagens e navegação entre cinco destinos por tela. O conteúdo clínico específico depende da inspeção das imagens.",
+      "topics": [
+        "Caso clínico",
+        "Histórico clínico"
+      ],
       "structure": {
         "slides": 6,
         "images": 6
@@ -9599,7 +9641,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -9625,7 +9667,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 945-8. Estrutura: 4 slides, 4 imagens. Conteúdo original extraído: 945-8",
+      "description": "Apresentação de quatro slides com imagens e navegação por três destinos em cada tela. Textos alternativos numéricos não permitem identificar o assunto específico; preservada para inspeção visual.",
       "topics": [],
       "structure": {
         "slides": 4,
@@ -9635,7 +9677,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.alt",
@@ -9661,8 +9703,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 946-04 This is Tom's karyotyping. Estrutura: 1 pontos interativos, 2 imagens. Conteúdo original extraído: Male Karyotype",
-      "topics": [],
+      "description": "Imagem interativa com um ponto que revela cariótipo masculino no caso de Tom. Os detalhes cromossômicos e sua interpretação precisam de inspeção visual.",
+      "topics": [
+        "Cariótipo",
+        "Citogenética",
+        "Caso clínico"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 2
@@ -9671,7 +9717,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -9720,8 +9766,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 946-14 Visual field test. Estrutura: 3 pontos interativos, 4 imagens. Conteúdo original extraído: Heteronymous hemianopia | Tom has: Bitemporal hemianopia | Left: Homonymous hemianopia",
-      "topics": [],
+      "description": "Imagem interativa com três pontos sobre avaliação de campo visual, comparando hemianopsia heterônima, hemianopsia bitemporal identificada no caso de Tom e hemianopsia homônima esquerda.",
+      "topics": [
+        "Campo visual",
+        "Hemianopsia",
+        "Neuro-oftalmologia"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 4
@@ -9730,7 +9780,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -9764,8 +9814,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 946-17 Hypothalamus-pituitary overview. Estrutura: 8 elementos arrastáveis, 8 zonas de destino, 1 imagens. Conteúdo original extraído: FSH/LH male | ACTH | FSH/LH female | Oxytocin",
-      "topics": [],
+      "description": "Exercício de identificação com oito rótulos hormonais e oito zonas de destino em esquema do eixo hipotálamo-hipófise, incluindo FSH/LH em homens e mulheres, ACTH, ocitocina, prolactina, GH, ADH e TSH.",
+      "topics": [
+        "Hipófise",
+        "Hipotálamo",
+        "Hormônios hipofisários",
+        "Endocrinologia"
+      ],
       "structure": {
         "draggables": 8,
         "dropZones": 8,
@@ -9775,7 +9830,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -43650,17 +43705,17 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 195,
-    "remaining": 689,
+    "discarded": 198,
+    "remaining": 686,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 13,
-      "duplicateContent": 78,
-      "duplicateImages": 10,
-      "emptyOrMediaOnly": 43,
+      "duplicateContent": 79,
+      "duplicateImages": 11,
+      "emptyOrMediaOnly": 44,
       "testOrPlaceholder": 24,
       "trivial": 27
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos."
   }
 }
