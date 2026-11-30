@@ -5,18 +5,10 @@
     "h5p.json",
     "content/content.json"
   ],
-  "total": 886,
+  "total": 657,
   "descriptionLanguage": "pt-BR (descrições anteriores; extrações novas incluem trechos no idioma original)",
-  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem inicial: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo; descartes anteriores foram reduzidos intencionalmente a filename e essa flag, enquanto a triagem por license C e CC0 1.0 preserva os metadados existentes. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
+  "notes": "filename identifica o nome da pasta original; não representa um arquivo .h5p compactado. license U é o valor original não especificado. As descrições são sínteses dos JSONs, sem validação de mídias ou execução no player. incomplete indica ausência de conteúdo ou componentes esperados na estrutura; catalogued não certifica funcionamento. embeddedLibraries lista bibliotecas explicitamente referenciadas no content.json, não todas as dependências. Novos registros com analysisMethod=automatic_extraction contêm síntese estrutural e trechos originais extraídos automaticamente, não uma tradução ou resumo semântico revisado; topics permanece vazio quando não houve classificação temática manual. A presença de mídia é inferida das referências no JSON, sem inspecionar a mídia ou executar a atividade. Triagem: registros com naoValeAPenaTrabalho=true devem ser ignorados nas próximas análises de conteúdo. Os 229 registros previamente marcados foram excluídos do catálogo e suas pastas foram removidas da árvore atual do repositório. Critérios: atividade vazia ou incompleta, teste ou conteúdo provisório, mídia isolada sem valor interativo demonstrado, conteúdo trivial sem valor pedagógico suficiente ou repetição identificada. A ausência de texto por si só não é critério de descarte quando houver estrutura ou mídia potencialmente relevante. Os arquivos originais dos registros mantidos permanecem no repositório. Esta triagem não certifica a qualidade pedagógica dos registros restantes.",
   "items": [
-    {
-      "filename": "003-accordian-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "004-pie-chart-fruits-4",
-      "naoValeAPenaTrabalho": true
-    },
     {
       "filename": "005-course-presentation-5",
       "folder": "005-course-presentation-5",
@@ -386,10 +378,6 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Imagem não inspecionada."
       ]
-    },
-    {
-      "filename": "1098-4-276-f1694c3bf667",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1098-5-277",
@@ -1168,10 +1156,6 @@
       "warnings": []
     },
     {
-      "filename": "1181-14-diabetic-pregnancy-and-pre-eclampsia-205",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1181-15-revision-of-diabetic-neuropathy-199",
       "folder": "1181-15-revision-of-diabetic-neuropathy-199",
       "title": "1181-15 Revision of Diabetic Neuropathy",
@@ -1375,10 +1359,6 @@
       ]
     },
     {
-      "filename": "1181-20-acknowledgements-203",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1207-02-244",
       "folder": "1207-02-244",
       "title": "1207-02",
@@ -1441,14 +1421,6 @@
       "warnings": []
     },
     {
-      "filename": "1207-08-245-83f2c9d10c5d",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1207-08-245-83f2c9d10c5d-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1207-11-249",
       "folder": "1207-11-249",
       "title": "1207-11",
@@ -1497,42 +1469,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "1207-12-246",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1207-12-246-597e4dd6396f",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-01-301",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-01-301-405c1a8e1afd",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-02-302",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-03-303",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-03-303-e1791022e6a0",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-04-304",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1255-04-304-c3382da7d71c",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1405-2-parameters-167",
@@ -2113,14 +2049,6 @@
       "warnings": []
     },
     {
-      "filename": "1469-17-intimate-examination-procedures-127",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1469-17-intimate-examination-procedures-v2-375",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1469-17-intimate-examination-procedures-v2-375-c2b64c860905",
       "folder": "1469-17-intimate-examination-procedures-v2-375-c2b64c860905",
       "title": "1469.17 v2 - Intimate Examination Procedures",
@@ -2693,14 +2621,6 @@
       "warnings": []
     },
     {
-      "filename": "1483-01-insulin-secretion-1-160",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "1483-04-changes-after-a-meal-157",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1490-08-163",
       "folder": "1490-08-163",
       "title": "1490_08",
@@ -2916,10 +2836,6 @@
       "warnings": []
     },
     {
-      "filename": "1575-05-v2-380-81e341a86646",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "1575-06-281",
       "folder": "1575-06-281",
       "title": "1575-06",
@@ -2991,10 +2907,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "1575-07-282",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1575-07-282-34fc798c8e62",
@@ -4021,18 +3933,6 @@
       ]
     },
     {
-      "filename": "20mph-hotspots-demo-v2-2-147d033282f3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "20mph-hotspots-demo-v2-2-147d033282f3-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "20mph-hotspots-demo-v2-2-147d033282f3-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "20mph-logic-model-interactive-book-demo-25",
       "folder": "20mph-logic-model-interactive-book-demo-25",
       "title": "20mph Course presentation test",
@@ -4459,14 +4359,6 @@
       ]
     },
     {
-      "filename": "3382-1-beta-252-4c05ab45beba",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "3382-1-beta-252-4c05ab45beba-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "3382-1-hotspots-32",
       "folder": "3382-1-hotspots-32",
       "title": "3382-1 Hotspots",
@@ -4610,10 +4502,6 @@
       "warnings": []
     },
     {
-      "filename": "3385-01-a-note-on-the-standard-normal-distribution-206",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
       "folder": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
       "title": "3389-01 An introduction to the confidence interval calculator",
@@ -4752,10 +4640,6 @@
       ]
     },
     {
-      "filename": "3391-2-33",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "3391-3-standard-normal-curve-peaks-239",
       "folder": "3391-3-standard-normal-curve-peaks-239",
       "title": "3391.3 - Standard Normal Curve Peaks",
@@ -4797,10 +4681,6 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ]
-    },
-    {
-      "filename": "3391-3-standard-normal-curve-peaks-239-bf7e31e1f5ba",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "3391-4-fatter-tails-213",
@@ -5868,14 +5748,6 @@
       "warnings": []
     },
     {
-      "filename": "3678-thyroid-hormone-synthesis-344",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "3678-thyroid-hormone-synthesis-344-10416052b8c1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "3678-thyroid-hormone-synthesis-344-10416052b8c1-2",
       "folder": "3678-thyroid-hormone-synthesis-344-10416052b8c1-2",
       "title": "3678 - Thyroid hormone synthesis - not used",
@@ -5991,93 +5863,6 @@
         ]
       },
       "warnings": []
-    },
-    {
-      "filename": "3d-image-hotspots-demo-39",
-      "folder": "3d-image-hotspots-demo-39",
-      "title": "3D Image Hotspots (Demo)",
-      "mainLibrary": "H5P.ThreeDImageHotspots",
-      "type": "ThreeDImageHotspots",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "Demonstração de exploração de um modelo 3D de pato de borracha, com três pontos identificados como olho, bico e cauda. Combina texto, áudio, imagem e vídeo externo em pop-ups; preservada pelo valor técnico como exemplo de composição multimídia em objetos 3D.",
-      "topics": [
-        "Modelagem 3D",
-        "Multimídia",
-        "Interatividade",
-        "Demonstração H5P"
-      ],
-      "structure": {
-        "images": 2,
-        "audio": 1,
-        "hotspots": 3,
-        "videoSources": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Audio 1.5",
-        "H5P.Image 1.1",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.hotspots.0.contents.0.action.params.text",
-          "text": "What did you think this is? It's the eye of a duck!"
-        },
-        {
-          "path": "hotspots.hotspots.1.contents.1.action.params.text",
-          "text": "Yes, as in Image Hotspots, you can mix media"
-        },
-        {
-          "path": "hotspots.hotspots.2.contents.0.action.params.text",
-          "text": "Ducks have a tail. That's multiple tails. Or are those duck tales?!?"
-        },
-        {
-          "path": "hotspots.hotspots.2.contents.2.action.params.text",
-          "text": "Yes, that was a lame pun as an excuse to embed a Duck Tales video, of course. :-D So, what's left? Yes, images!"
-        },
-        {
-          "path": "model.alt",
-          "text": "A 3D model of a yellow rubber duck"
-        },
-        {
-          "path": "hotspots.hotspots.0.label",
-          "text": "Eye"
-        },
-        {
-          "path": "hotspots.hotspots.1.label",
-          "text": "Beak"
-        },
-        {
-          "path": "hotspots.hotspots.2.contents.3.action.params.alt",
-          "text": "A mal duck swimming in a pond"
-        },
-        {
-          "path": "hotspots.hotspots.2.label",
-          "text": "Tail"
-        }
-      ],
-      "metadata": {
-        "title": "3D Image Hotspots (Demo)",
-        "language": "en",
-        "mainLibrary": "H5P.ThreeDImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "Oliver Tacke",
-            "role": "Author"
-          }
-        ],
-        "license": "CC0 1.0",
-        "yearFrom": "2025",
-        "defaultLanguage": "en"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "626-01-the-wedding-party-152",
@@ -6267,74 +6052,6 @@
       "warnings": []
     },
     {
-      "filename": "744-02-291",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-03-292",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-03-292-2a543f7ae4d8",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-04-293",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-09-295",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-09-295-49f76da0cc63",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-10-296",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-12-300",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-13-297",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-13-297-9b7860dfd658",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "744-14-298",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-01-285",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-03-287",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-03-287-ce21deb8566d",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-04-288",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-04-288-f9e20cc813b2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "745-05-289",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "775-06-128",
       "folder": "775-06-128",
       "title": "775_06",
@@ -6390,10 +6107,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "775-08-slide-2-advanced-animation-129",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "775-11-130",
@@ -6617,10 +6330,6 @@
         ]
       },
       "warnings": []
-    },
-    {
-      "filename": "775-24-132",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "775-25-142",
@@ -7162,10 +6871,6 @@
         ]
       },
       "warnings": []
-    },
-    {
-      "filename": "776-15-159",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "776-16-162",
@@ -8803,10 +8508,6 @@
       "warnings": []
     },
     {
-      "filename": "777-12-glucocorticoids-3-immunosuppression-99",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98",
       "folder": "777-13-glucocorticoids-3-effects-of-glucocorticoids-on-immune-cells-98",
       "title": "777-13 Glucocorticoids 3: Effects of glucocorticoids on immune cells",
@@ -8989,10 +8690,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "828-21-false-true-positive-negatives-54",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "858-20-statistics-intro-53",
@@ -9303,14 +9000,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "896-31-250",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "896-31-250-028ffeda3741",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "928-12-will-039-s-father-161",
       "folder": "928-12-will-039-s-father-161",
       "title": "628.12 - Will's Father",
@@ -9448,10 +9137,6 @@
       "warnings": []
     },
     {
-      "filename": "944-15-70",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "945-1-77",
       "folder": "945-1-77",
       "title": "945-1",
@@ -9481,14 +9166,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "945-11-75",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "945-16-81",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-17-82",
@@ -9577,10 +9254,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "945-20-91",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "945-5-78",
@@ -10099,18 +9772,6 @@
         ]
       },
       "warnings": []
-    },
-    {
-      "filename": "976-10-177",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "976-11-178",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "976-12-179",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "976-16-180",
@@ -10723,14 +10384,6 @@
       "warnings": []
     },
     {
-      "filename": "a-framework-of-accountability-33",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "a-framework-of-accountability-34",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "a-framework-of-accountability-answers-35",
       "folder": "a-framework-of-accountability-answers-35",
       "title": "A framework of accountability - Answers",
@@ -10912,14 +10565,6 @@
       "warnings": []
     },
     {
-      "filename": "accordion-example-1-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "accordion-example-1-2-46c5b85d20fc",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "activity-classification-mcguire-leisure-26",
       "folder": "activity-classification-mcguire-leisure-26",
       "title": "activity classification mcguire leisure",
@@ -10966,149 +10611,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "acute-medicine-1-enid-31",
-      "folder": "acute-medicine-1-enid-31",
-      "title": "Acute Medicine 1 - Enid",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "C",
-      "description": "Cenário ramificado de medicina aguda com 70 nós e 27 questões, no qual o estudante assume o papel de médico em início de carreira e precisa priorizar demandas e avaliar Enid, paciente com piora de dispneia durante internação por exacerbação de DPOC. Inclui decisões, história clínica e sinais vitais.",
-      "topics": [
-        "Medicina aguda",
-        "DPOC",
-        "Priorização clínica",
-        "Simulação",
-        "Raciocínio clínico"
-      ],
-      "structure": {
-        "nodes": 70,
-        "questions": 27,
-        "images": 34
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0",
-        "H5P.CoursePresentation 1.20",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "Choose which of the following tasks that have accrued over last few hours you should do next ..."
-        },
-        {
-          "path": "branchingScenario.content.5.type.params.branchingQuestion.question",
-          "text": "The phone call The call is from the acute medical ward regarding 75 year old woman Enid Langdale. Enid has been an in-patient for the last 36 hours with an acute exacerbation of COPD, and has become more breathless. You are asked to come and see her. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.6.type.params.branchingQuestion.question",
-          "text": "Do you ask:"
-        },
-        {
-          "path": "branchingScenario.content.8.type.params.branchingQuestion.question",
-          "text": "You ask for Enid's history - select what you want to know"
-        },
-        {
-          "path": "branchingScenario.content.9.type.params.branchingQuestion.question",
-          "text": "You ask for Enid's vital signs: and are told that her SEWS score is 3. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.10.type.params.branchingQuestion.question",
-          "text": "You walk to the ward to see Enid Langdale. On the way to the ward you notice that you are feeling thirsty and haven't had a drink for hours. Do you..."
-        },
-        {
-          "path": "branchingScenario.content.11.type.params.branchingQuestion.question",
-          "text": "You go to the shop - there is a queue of 5 people in front of you - do you.."
-        },
-        {
-          "path": "branchingScenario.content.14.type.params.branchingQuestion.question",
-          "text": "Do you..."
-        },
-        {
-          "path": "branchingScenario.content.17.type.params.branchingQuestion.question",
-          "text": "You do a targeted clinical exam"
-        },
-        {
-          "path": "branchingScenario.content.18.type.params.branchingQuestion.question",
-          "text": "You start Enid's initial assessment"
-        },
-        {
-          "path": "branchingScenario.content.19.type.params.branchingQuestion.question",
-          "text": "Start Enid's investigations"
-        },
-        {
-          "path": "branchingScenario.content.35.type.params.branchingQuestion.question",
-          "text": "Do you want to..."
-        },
-        {
-          "path": "branchingScenario.content.36.type.params.branchingQuestion.question",
-          "text": "Now there are only three people Do you..."
-        },
-        {
-          "path": "branchingScenario.content.37.type.params.branchingQuestion.question",
-          "text": "Now there are only two people - do you"
-        },
-        {
-          "path": "branchingScenario.content.38.type.params.branchingQuestion.question",
-          "text": "Now there is only one person. Do you.."
-        },
-        {
-          "path": "branchingScenario.content.44.type.params.branchingQuestion.question",
-          "text": "Select which of her specific vital signs you want to check"
-        },
-        {
-          "path": "branchingScenario.content.50.type.params.branchingQuestion.question",
-          "text": "Having got these vital signs what action would you like to take now?"
-        },
-        {
-          "path": "branchingScenario.content.51.type.params.branchingQuestion.question",
-          "text": "Further discussion on the phone What do you ask?"
-        },
-        {
-          "path": "branchingScenario.content.52.type.params.branchingQuestion.question",
-          "text": "You review your other outstanding tasks"
-        },
-        {
-          "path": "branchingScenario.content.54.type.params.branchingQuestion.question",
-          "text": "Do you ask"
-        },
-        {
-          "path": "branchingScenario.content.55.type.params.branchingQuestion.question",
-          "text": "Review her oxygen therapy Do you want to..."
-        },
-        {
-          "path": "branchingScenario.content.56.type.params.branchingQuestion.question",
-          "text": "\"Yes, more than earlier.\" Do you..."
-        },
-        {
-          "path": "branchingScenario.content.57.type.params.branchingQuestion.question",
-          "text": "What do you want to give?"
-        },
-        {
-          "path": "branchingScenario.content.62.type.params.branchingQuestion.question",
-          "text": "Start treatment Do you.."
-        }
-      ],
-      "metadata": {
-        "title": "Acute Medicine 1 - Enid",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "C"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "acute-medicine-1-enid-5",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "adv10-adaptations-24",
@@ -11439,10 +10941,6 @@
         "defaultLanguage": "en"
       },
       "warnings": []
-    },
-    {
-      "filename": "advent-calendar-test-13",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "afforestation-and-reforestation-29",
@@ -12200,10 +11698,6 @@
       "warnings": []
     },
     {
-      "filename": "animal-farm-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "appearance-and-behaviour-mania-19",
       "folder": "appearance-and-behaviour-mania-19",
       "title": "Appearance and Behaviour (Mania)",
@@ -12337,14 +11831,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "apple-tree-42",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "apple-tree-43",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "areas-to-target-5",
@@ -12582,10 +12068,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "bar-chart-fruits-8",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "barriers-to-exercise-2",
@@ -13110,14 +12592,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "biochemistry-research-project-10",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "biomedical-causes-of-maternal-mortality-4",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "biomedical-causes-of-maternal-mortality-4-16f3832883b9",
@@ -13670,10 +13144,6 @@
       "warnings": []
     },
     {
-      "filename": "branching-example-11",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "branching-scenario-example-8",
       "folder": "branching-scenario-example-8",
       "title": "Scenarios",
@@ -13757,10 +13227,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "building-content-in-h5p-1",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal-1-7-t-distributions-1",
@@ -14495,22 +13961,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "cal1469-18-multiple-choice-6",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "cal1469-18-multiple-choice-stewart-test-340",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "cal1469-18-overall-feedback-accordian-20",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "cal1469-18-question-set-21",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "cal1469-18-question-set-true-false-22",
       "folder": "cal1469-18-question-set-true-false-22",
       "title": "CAL1469-18 Question set True/false",
@@ -15077,10 +14527,6 @@
       "warnings": []
     },
     {
-      "filename": "case-study-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "cell-beater-13",
       "folder": "cell-beater-13",
       "title": "Cell Beater",
@@ -15117,10 +14563,6 @@
       "warnings": [
         "Conteúdo visual não inspecionado, tema indeterminado."
       ]
-    },
-    {
-      "filename": "characteristics-of-different-types-of-articles-23",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "child-protection-and-handling-disclosures-4",
@@ -16000,14 +15442,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "collage-test-001-6",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "colliston-castle-quiz-1-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "column-example-7",
       "folder": "column-example-7",
       "title": "Column - example",
@@ -16055,10 +15489,6 @@
       "warnings": []
     },
     {
-      "filename": "column-test-10",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "column-with-images-and-quiz-7",
       "folder": "column-with-images-and-quiz-7",
       "title": "007 - Column with images and t/f quiz",
@@ -16082,84 +15512,6 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "combination-lock-with-fruits-2",
-      "folder": "combination-lock-with-fruits-2",
-      "title": "Combination lock with fruits",
-      "mainLibrary": "H5P.CombinationLock",
-      "type": "CombinationLock",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "CombinationLock: Combination lock with fruits. Estrutura: ver JSON original. Conteúdo original extraído: BLANK shortcake is a dessert made with layers of sweet biscuits or cake, fresh BLANK, and whipped cream. It is a popular treat, especially during the summer when BLANK are in season.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "introduction",
-          "text": "BLANK shortcake is a dessert made with layers of sweet biscuits or cake, fresh BLANK, and whipped cream. It is a popular treat, especially during the summer when BLANK are in season."
-        }
-      ],
-      "metadata": {
-        "title": "Combination lock with fruits",
-        "language": "en",
-        "mainLibrary": "H5P.CombinationLock",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "CC0 1.0",
-        "authors": [
-          {
-            "name": "Oliver Tacke",
-            "role": "Author"
-          }
-        ]
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "combination-lock-with-fruits-9",
-      "folder": "combination-lock-with-fruits-9",
-      "title": "Combination lock with fruits",
-      "mainLibrary": "H5P.CombinationLock",
-      "type": "CombinationLock",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "CombinationLock: Combination lock with fruits. Conteúdo original extraído: BLANK shortcake is a dessert made with layers of sweet biscuits or cake, fresh BLANK, and whipped cream. It is a popular treat, especially during the summer when BLANK are in season.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "introduction",
-          "text": "BLANK shortcake is a dessert made with layers of sweet biscuits or cake, fresh BLANK, and whipped cream. It is a popular treat, especially during the summer when BLANK are in season."
-        }
-      ],
-      "metadata": {
-        "title": "Combination lock with fruits",
-        "language": "en",
-        "mainLibrary": "H5P.CombinationLock",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "Oliver Tacke",
-            "role": "Author"
-          }
-        ],
-        "license": "CC0 1.0",
-        "yearFrom": "2022",
-        "defaultLanguage": "en"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "combining-risk-13",
@@ -16507,10 +15859,6 @@
       "warnings": []
     },
     {
-      "filename": "course-presentation-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "course-presentation-1-a398210a8567",
       "folder": "course-presentation-1-a398210a8567",
       "title": "Course Presentation",
@@ -16677,10 +16025,6 @@
         ]
       },
       "warnings": []
-    },
-    {
-      "filename": "course-presentation-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "course-presentation-2-1de2a65dd1eb",
@@ -17415,10 +16759,6 @@
       "warnings": []
     },
     {
-      "filename": "crossword-demo-26",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "ct-pause-for-thought-15",
       "folder": "ct-pause-for-thought-15",
       "title": "[TEST] CT: Pause for thought",
@@ -17497,10 +16837,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "ct-stop-and-think-21-ed107f4f8119",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cv-layout-sorter-5",
@@ -17666,10 +17002,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "deu-ftw-game-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "diabetes-foot-screening-timeline-62",
@@ -18192,10 +17524,6 @@
       ]
     },
     {
-      "filename": "dlam-memory-game-jackie-stewart-12",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "double-printing-6",
       "folder": "double-printing-6",
       "title": "Double Printing",
@@ -18280,10 +17608,6 @@
       ]
     },
     {
-      "filename": "drag-and-drop-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "drag-and-drop-10",
       "folder": "drag-and-drop-10",
       "title": "010 - Drag and drop",
@@ -18331,10 +17655,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "drag-and-drop-test-1",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "drag-and-drop-test-14",
@@ -18535,10 +17855,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "dsdsa-4",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "e-coli-envelope-4",
@@ -18806,18 +18122,6 @@
       ]
     },
     {
-      "filename": "ecas-002-before-after-28",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "ecce-homo-behold-the-man-10",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "ecce-homo-behold-the-man-2-14",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "ecori-dna-surface-wire-2-2",
       "folder": "ecori-dna-surface-wire-2-2",
       "title": "How EcoRI and DNA bind",
@@ -18995,14 +18299,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "endocrine-gland-disorders-functional-effects-2-361",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "endocrine-gland-disorders-functional-effects-360",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "enhanced-weathering-30",
@@ -19764,10 +19060,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "evaluating-sources-5",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "exacerbating-factors-drag-and-drop-8",
       "folder": "exacerbating-factors-drag-and-drop-8",
       "title": "Exacerbating factors - drag and drop",
@@ -19879,10 +19171,6 @@
       ]
     },
     {
-      "filename": "exam-board-members-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "example-001-simple-matching-game-1",
       "folder": "example-001-simple-matching-game-1",
       "title": "Example 001 - Simple matching game",
@@ -19905,10 +19193,6 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "example-002-matching-game-with-auto-align-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-003-simple-drag-and-drop-3",
@@ -20207,18 +19491,6 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
         "Metadado de uma imagem menciona Espanha em ponto da Lituânia. Conferir bandeira antes de publicar."
       ]
-    },
-    {
-      "filename": "example-content-image-hotspots-1-f5d1cb9cc9d3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "example-content-image-hotspots-8",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "example-content-image-hotspots-8-bcf5e27d7ead",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-drag-and-drop-hypopit-symptoms-5",
@@ -20532,10 +19804,6 @@
       "warnings": []
     },
     {
-      "filename": "example-image-slider-the-wedding-party-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "example-quiz-question-set-genital-ulceration-8",
       "folder": "example-quiz-question-set-genital-ulceration-8",
       "title": "Example: Quiz (Question Set): Genital ulceration",
@@ -20588,10 +19856,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "examples-of-deforestation-influencing-zoonotic-disease-transmission-2-fa0119a8ab81",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "examples-of-zoonotic-disease-30",
@@ -21156,334 +20420,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "fantasy-map-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "fantasy-map-1-e7f2b7ce4129",
-      "folder": "fantasy-map-1-e7f2b7ce4129",
-      "title": "Fantasy Map",
-      "mainLibrary": "H5P.GameMap",
-      "type": "Mapa de jogo",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "Mapa gamificado com 17 etapas, caminhos condicionais, vidas e diferentes tipos de desafios, incluindo vocabulário norueguês, lacunas, memória, cruzadinha e cadeado de combinação. Licença principal CC0 1.0 conforme metadados; mídias internas podem ter licenças próprias.",
-      "topics": [
-        "Gamificação",
-        "Idiomas",
-        "Design instrucional"
-      ],
-      "structure": {
-        "elements": 17,
-        "paths": 19
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.1",
-        "H5P.Blanks 1.14",
-        "H5P.MarkTheWords 1.11",
-        "H5P.DragText 1.10",
-        "H5P.Video 1.6",
-        "H5P.MemoryGame 1.3",
-        "H5P.TrueFalse 1.8",
-        "H5P.MultiChoice 1.16",
-        "H5P.Crossword 0.5",
-        "H5P.CombinationLock 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "gamemapSteps.gamemap.elements.1.label",
-          "text": "The hills"
-        }
-      ],
-      "metadata": {
-        "title": "Fantasy Map",
-        "language": "en",
-        "mainLibrary": "H5P.GameMap",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "CC0 1.0"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "fantasy-map-12",
-      "folder": "fantasy-map-12",
-      "title": "Fantasy Map",
-      "mainLibrary": "H5P.GameMap",
-      "type": "Mapa de jogo",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "Mapa de jogo: Fantasy Map. Estrutura: 3 questões, 12 imagens, 13 arquivos de áudio. Conteúdo original extraído: Mark all the \"monsters\" ... | Drag the words into the correct boxes! | You enter a harbor - and it looks like a harbor in Christiania (today Oslo)! | What book is this excerpt taken from? \"Another thing that got forgotten was the fact that against all probability a sperm whale had suddenly been called into existence several miles above the surface of an alien planet. ",
-      "topics": [],
-      "structure": {
-        "questions": 3,
-        "images": 12,
-        "audio": 13
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.14",
-        "H5P.Crossword 0.5",
-        "H5P.DragText 1.10",
-        "H5P.Image 1.1",
-        "H5P.MarkTheWords 1.11",
-        "H5P.MemoryGame 1.3",
-        "H5P.MultiChoice 1.16",
-        "H5P.TrueFalse 1.8",
-        "H5P.Video 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.taskDescription",
-          "text": "Mark all the \"monsters\" ..."
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.3.contentsList.0.contentType.params.taskDescription",
-          "text": "Drag the words into the correct boxes!"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.6.contentsList.0.contentType.params.question",
-          "text": "You enter a harbor - and it looks like a harbor in Christiania (today Oslo)!"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.9.contentsList.0.contentType.params.question",
-          "text": "What book is this excerpt taken from? \"Another thing that got forgotten was the fact that against all probability a sperm whale had suddenly been called into existence several miles above the surface of an alien planet. And since this is not a naturally tenable position for a whale, this poor innocent creature had very little time to come to terms with its identity as a whale before it then had to come to terms with not being a whale any more.\""
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.10.contentsList.0.contentType.params.question",
-          "text": "You arrive at a small village. There is a guard who looks at you sceptically, but then says: \"Speak, friend, and enter!\""
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.15.contentsList.0.contentType.params.taskDescription",
-          "text": "Can you fill in all the missing words?"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.text",
-          "text": "You adventure begins! Right here. Right now. Beware of your limited number of lives that will decrease with every wrong answer and whenever you run out of time. Good luck! Have fun!"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.1.contentsList.0.contentType.params.text",
-          "text": "You arrive at some beautiful hills. In the distance, you can spot a village that seems to be close to a lake. For some reason, you wonder what the Norwegian word for village could be. Use Google Translate if you don't know the solution :-)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.textField",
-          "text": "*Godzilla* Fluttershy *Jormundgand* *Tarantula* Hedwig Ramrod"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.3.contentsList.0.contentType.params.textField",
-          "text": "There is a *tree* standing next to the *path*."
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.9.contentsList.0.contentType.params.answers.0.text",
-          "text": "The Hitchhiker's Guide to the Galaxy (Douglas Adams)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.9.contentsList.0.contentType.params.answers.1.text",
-          "text": "Moby Dick (Herman Melville)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.9.contentsList.0.contentType.params.answers.2.text",
-          "text": "The old man and the sea (Ernest Hemingway)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.9.contentsList.0.contentType.params.answers.3.text",
-          "text": "The Feynman Lectures on Physics (Richard Feynman, Robert Leighton, Matthew Sands)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.10.contentsList.0.contentType.params.answers.0.text",
-          "text": "Friend?"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.10.contentsList.0.contentType.params.answers.1.text",
-          "text": "Friend."
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.10.contentsList.0.contentType.params.answers.2.text",
-          "text": "Friend!"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.11.contentsList.0.contentType.params.text",
-          "text": "You arrive at a small island and gladly take some time off to relax :-D"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.label",
-          "text": "Welcome"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.1.label",
-          "text": "The hills"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.label",
-          "text": "Sea monster"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.3.label",
-          "text": "Old forest"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.4.label",
-          "text": "Castle"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.5.label",
-          "text": "Lake village"
-        }
-      ],
-      "metadata": {
-        "title": "Fantasy Map",
-        "language": "en",
-        "mainLibrary": "H5P.GameMap",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "Oliver Tacke",
-            "role": "Author"
-          }
-        ],
-        "license": "CC0 1.0",
-        "yearFrom": "2023",
-        "defaultLanguage": "en"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "fantasy-map-59",
-      "folder": "fantasy-map-59",
-      "title": "Fantasy Map",
-      "mainLibrary": "H5P.GameMap",
-      "type": "Mapa de jogo",
-      "language": "en",
-      "license": "CC0 1.0",
-      "description": "Mapa de jogo: Fantasy Map. Estrutura: 1 questões, 4 imagens, 13 arquivos de áudio. Conteúdo original extraído: Isobel's plants can be found at | Start over? | Sophia Jex-Blake | Isobel Wylie Hutchison (1889 - 1982)",
-      "topics": [],
-      "structure": {
-        "questions": 1,
-        "images": 4,
-        "audio": 13
-      },
-      "embeddedLibraries": [
-        "H5P.Accordion 1.0",
-        "H5P.AdvancedText 1.1",
-        "H5P.Dialogcards 1.9",
-        "H5P.Image 1.1",
-        "H5P.MultiChoice 1.16"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.question",
-          "text": "Isobel's plants can be found at"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.confirmStartingOver.header",
-          "text": "Start over?"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.title",
-          "text": "Sophia Jex-Blake"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.1.contentType.params.panels.0.title",
-          "text": "Isobel Wylie Hutchison (1889 - 1982)"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.dialogs.0.text",
-          "text": "Find out more about Sophia"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.description",
-          "text": "Turn the card for more information"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.1.contentType.params.panels.0.content.params.text",
-          "text": "Isobel Wylie Hutchison (1889 - 1982) was a Scottish Arctic traveller, botanist and polyglot. She was a prolific writer and published many books and articles about her travels."
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.1.contentsList.0.contentType.params.text",
-          "text": "Please read all the details carefully, I hope you have a good memory and good luck!"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.answers.0.text",
-          "text": "Royal Botanic Garden Edinburgh"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.answers.1.text",
-          "text": "National Library of Scotland"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.answers.2.text",
-          "text": "Royal Scottish Geographical Society"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.contentsList.0.contentType.params.answers.3.text",
-          "text": "The University of St Andrews"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.label",
-          "text": "Isobel Hutchison"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.1.label",
-          "text": "Start"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.2.label",
-          "text": "Question 1"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.3.label",
-          "text": "Final"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.4.label",
-          "text": "Try our Curious Edinburgh - Women in STEM tour"
-        },
-        {
-          "path": "endScreen.noSuccess.endScreenMediumNoSuccess.params.alt",
-          "text": "Black and white photograph of a shipwreck"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.dialogs.0.answer",
-          "text": "The first female practising doctor"
-        },
-        {
-          "path": "gamemapSteps.gamemap.elements.0.contentsList.0.contentType.params.answer",
-          "text": "Turn"
-        }
-      ],
-      "metadata": {
-        "title": "Fantasy Map",
-        "language": "en",
-        "mainLibrary": "H5P.GameMap",
-        "embedTypes": [
-          "div"
-        ],
-        "authors": [
-          {
-            "name": "Oliver Tacke",
-            "role": "Author"
-          }
-        ],
-        "license": "CC0 1.0",
-        "yearFrom": "2023",
-        "defaultLanguage": "en"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "faq-referencing-24",
@@ -22136,10 +21072,6 @@
       "warnings": [
         "Distinção culinária e botânica exige contextualização."
       ]
-    },
-    {
-      "filename": "find-the-frame-5",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "find-the-hotspot-1",
@@ -23379,10 +22311,6 @@
       "warnings": []
     },
     {
-      "filename": "germinal-author-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "gga2-conjugation-activity-new-17",
       "folder": "gga2-conjugation-activity-new-17",
       "title": "GGA2 conjugation activity new",
@@ -23771,14 +22699,6 @@
       "warnings": []
     },
     {
-      "filename": "guess-who-2-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "guess-who-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "handling-of-laboratory-mice-and-rats-1",
       "folder": "handling-of-laboratory-mice-and-rats-1",
       "title": "Handling of Laboratory Mice and Rats",
@@ -24075,10 +22995,6 @@
       "warnings": []
     },
     {
-      "filename": "he05-john-maze-32",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "he05-michal-cardiac-surgeon-return-v3-35",
       "folder": "he05-michal-cardiac-surgeon-return-v3-35",
       "title": "He05 Michal cardiac surgeon return V3",
@@ -24296,10 +23212,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "he06-intro-cases-40",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "he06-terms-heart-failure-39",
@@ -24816,10 +23728,6 @@
       "warnings": []
     },
     {
-      "filename": "hein110632024-fill-in-the-blanks-58",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "hein11064-communication-tools-37",
       "folder": "hein11064-communication-tools-37",
       "title": "HEIN11064 Communication tools",
@@ -25167,14 +24075,6 @@
       "warnings": []
     },
     {
-      "filename": "hein11083-medical-device-regulations-definitions-49",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "hein11083-medical-device-regulations-definitions-49-be5f29b89f2b",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "hein11083-medical-device-regulations-definitions-49-be5f29b89f2b-2",
       "folder": "hein11083-medical-device-regulations-definitions-49-be5f29b89f2b-2",
       "title": "[HEIN11083] Medical device regulations definitions",
@@ -25277,10 +24177,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "hein11086-design-brief-2-embracing-connections-redefining-communications-in-care-homes-28",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "hein11086-design-brief-2-embracing-connections-redefining-communications-in-care-homes-28-0d7f92ba4ab4",
@@ -25462,10 +24358,6 @@
       "warnings": []
     },
     {
-      "filename": "hotspots-13",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "human-anatomy-2-3",
       "folder": "human-anatomy-2-3",
       "title": "Human Anatomy",
@@ -25494,10 +24386,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "human-anatomy-2-3-04878fa34681",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-31",
@@ -25543,18 +24431,6 @@
       "warnings": []
     },
     {
-      "filename": "human-anatomy-arek-21",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-colin-f-19",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-delia-34",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "human-anatomy-joe-33",
       "folder": "human-anatomy-joe-33",
       "title": "Human Anatomy - Joe",
@@ -25575,34 +24451,6 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "human-anatomy-karen-20",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-leopold-38",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-liam-d-16",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-marc-18",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-mf-23",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-myles-15",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "human-anatomy-sean-25",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-anatomy-somebody-30",
@@ -25654,10 +24502,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "human-anatomy-stewart-6",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "human-health-hazards-associated-in-working-with-animals-eu-4-13-15",
@@ -26545,10 +25389,6 @@
       "warnings": []
     },
     {
-      "filename": "ica-week-2-activity-2-6",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "ica-week-2-activity-2-concepts-a-2",
       "folder": "ica-week-2-activity-2-concepts-a-2",
       "title": "ICA Week 2 : Activity 2 : Concepts : A",
@@ -26570,10 +25410,6 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "ica-week-2-activity-2-concepts-a-2-3",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ica-week-2-activity-3-37",
@@ -26609,10 +25445,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "ica-week-2-activity-5-a-4",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ica-week-3-activity-1-b-39",
@@ -27393,10 +26225,6 @@
       "warnings": []
     },
     {
-      "filename": "ica-week-7-activity-2-c-46",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "ica-week-7-activity-2-d-47",
       "folder": "ica-week-7-activity-2-d-47",
       "title": "ICA Week 7 : Activity 2 : D",
@@ -27697,14 +26525,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "image-choice-demo-27",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "image-hotspots-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "image-hotspots-3",
       "folder": "image-hotspots-3",
       "title": "Image Hotspots",
@@ -27953,10 +26773,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "image-slider-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "image-slider-demo-4",
       "folder": "image-slider-demo-4",
       "title": "Image slider test - not used",
@@ -28070,14 +26886,6 @@
       "warnings": [
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ]
-    },
-    {
-      "filename": "image-slider-demo-4-e5c15a4888ec",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "immunoassay-373",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "in-80-days-around-the-world-40",
@@ -28311,10 +27119,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "insectivore-biology-28",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "insectivore-biology-28-e6d5ad8fb7e3",
@@ -28659,10 +27463,6 @@
       "warnings": []
     },
     {
-      "filename": "interactive-video-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "interactive-video-example-12",
       "folder": "interactive-video-example-12",
       "title": "Hotspot - example",
@@ -28765,10 +27565,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "interactive-video-example-3-48",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-video-example-4-49",
@@ -28942,14 +27738,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "johnw-h5p-7",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "johnw-h5p-7-1def1dadec7c",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "joint-goal-setting-3",
       "folder": "joint-goal-setting-3",
       "title": "Treatment: PR: Joint goal setting",
@@ -29037,10 +27825,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "kaltura-capture-32",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "kaltura-capture-32-5ab63a0c81d9",
@@ -29689,14 +28473,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "lectures-01-07-quiz-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "lectures-01-07-quiz-2-7ea3bedc378b",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "lectures-01-07-quiz-2-7ea3bedc378b-2",
       "folder": "lectures-01-07-quiz-2-7ea3bedc378b-2",
       "title": "Lectures 01-07 Quiz",
@@ -30214,14 +28990,6 @@
       "warnings": []
     },
     {
-      "filename": "management-of-tone-spasticity-after-stroke-clip-2-interactive-video-12",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "management-of-tone-spasticity-after-stroke-clip-3-interactive-video-13",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "management-of-tone-spasticity-after-stroke-clip-4-interactive-video-14",
       "folder": "management-of-tone-spasticity-after-stroke-clip-4-interactive-video-14",
       "title": "Management of Tone & Spasticity After Stroke - On and off bed - Interactive video",
@@ -30426,10 +29194,6 @@
       "warnings": []
     },
     {
-      "filename": "map-hotspot-53",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "marjorie-rackstraw-29",
       "folder": "marjorie-rackstraw-29",
       "title": "Marjorie Rackstraw",
@@ -30456,10 +29220,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "mark-the-words-17",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "mary-039-s-experiments-activity-1",
@@ -30633,10 +29393,6 @@
       "warnings": []
     },
     {
-      "filename": "match-the-stuff-26",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "materials-required-to-carry-out-an-elisa-364",
       "folder": "materials-required-to-carry-out-an-elisa-364",
       "title": "Materials required to carry out an ELISA",
@@ -30699,14 +29455,6 @@
       ]
     },
     {
-      "filename": "maternal-mortality-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "mcq-18",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "med-ush-bpdshsc-choose-your-programming-enviornment-52",
       "folder": "med-ush-bpdshsc-choose-your-programming-enviornment-52",
       "title": "[med_ush_bpdshsc] Choose your programming enviornment",
@@ -30741,10 +29489,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "med-ush-bpdshsc-choose-your-programming-enviornment-52-47bc13770c58",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "med-ush-bpdshsc-tidy-data-51",
@@ -30789,10 +29533,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "meet-the-professional-services-team-19",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -31019,10 +29759,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "missus-t-17",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "modify-sytle-5",
@@ -31493,14 +30229,6 @@
       "warnings": []
     },
     {
-      "filename": "multiple-choice-example-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "multiple-choice-runthrough-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "mustelid-biology-40",
       "folder": "mustelid-biology-40",
       "title": "Mustelid biology",
@@ -31733,10 +30461,6 @@
       "warnings": []
     },
     {
-      "filename": "my-diabetes-my-way-quotes-45-e2b9b3446a21",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "named-persons-53",
       "folder": "named-persons-53",
       "title": "Named persons as defined by ASPA",
@@ -31855,10 +30579,6 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued"
-    },
-    {
-      "filename": "nasa-space-rockets-9",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "negative-interference-and-non-reciprocality-2-8",
@@ -32503,10 +31223,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "opening-story-17",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "orbital-mechanics-introductory-8",
       "folder": "orbital-mechanics-introductory-8",
       "title": "Orbital Mechanics - Introductory",
@@ -32555,18 +31271,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "order-the-planets-from-smallest-to-largest-6",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "order-the-planets-from-smallest-to-largest-6-da6da1a09dc4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "order-the-planets-from-smallest-to-largest-6-da6da1a09dc4-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "other-transport-options-flora-20",
@@ -33260,10 +31964,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "permanence-of-co2-storage-26",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "photograph-51-15",
@@ -34306,10 +33006,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "presentation-example-3",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "priority-task-20",
@@ -35397,10 +34093,6 @@
       "warnings": []
     },
     {
-      "filename": "psr-introductions-28-74173cd21de9",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "questions-on-health-and-disease-31",
       "folder": "questions-on-health-and-disease-31",
       "title": "Questions on health and disease",
@@ -35485,10 +34177,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "quiz-question-set-4",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "rabbit-and-hare-biology-25",
@@ -35693,10 +34381,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "rate-the-references-13-41dd17e004aa",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "recombinant-frequencies-and-interference-6",
@@ -36660,10 +35344,6 @@
       "warnings": []
     },
     {
-      "filename": "scenario-5",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "scenario-5-8fee34bcec87",
       "folder": "scenario-5-8fee34bcec87",
       "title": "Scenario",
@@ -36812,10 +35492,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "service-transformation-overview-41",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "service-transformation-overview-41-c06a363fd553",
@@ -37095,10 +35771,6 @@
       "warnings": []
     },
     {
-      "filename": "skin-of-colour-resource-2-3",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "skin-of-colour-resource-stewart-5",
       "folder": "skin-of-colour-resource-stewart-5",
       "title": "Skin of colour resource (Stewart)",
@@ -37335,10 +36007,6 @@
       "warnings": []
     },
     {
-      "filename": "snowboard-5",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "solenoid-model-18",
       "folder": "solenoid-model-18",
       "title": "solenoid model",
@@ -37415,10 +36083,6 @@
         "defaultLanguage": "en"
       },
       "warnings": []
-    },
-    {
-      "filename": "sort-the-paragraphs-demo-28",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "space-rockets-liam-d-39",
@@ -38210,22 +36874,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "stewart-039-s-branch-test-30",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "stewart-test-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "stewart-test-1-dffbb16577ce",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "stewart-test-book-7",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "structural-biology-interactive-course-summary-8",
       "folder": "structural-biology-interactive-course-summary-8",
       "title": "Structural Biology - Interactive course summary",
@@ -38361,14 +37009,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "student-support-branching-scenario-example-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "student-support-branching-scenario-example-2-e86ab6f8678d",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "student-support-image-hotspot-example-1",
@@ -38558,10 +37198,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "supercytes-memory-game-2-40",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "supercytes-memory-game-35",
@@ -38942,10 +37578,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "supercytes-memory-game-sean-41",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tap-purification-2-22",
@@ -39736,14 +38368,6 @@
       "warnings": []
     },
     {
-      "filename": "test-001-mark-the-words-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "test-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "test-2-26",
       "folder": "test-2-26",
       "title": "[TEST] Test 2",
@@ -40507,10 +39131,6 @@
       "warnings": []
     },
     {
-      "filename": "test-for-nacho-17",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "test-for-rise-24",
       "folder": "test-for-rise-24",
       "title": "[TEST] Test for Rise",
@@ -40562,18 +39182,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "test-slide-deck-6",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "test-video-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "test-what-this-arithmetic-quiz-can-do-14",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "test-your-knowledge-of-communication-models-and-traditions-35",
       "folder": "test-your-knowledge-of-communication-models-and-traditions-35",
       "title": "HEIN11064 Test your knowledge of communication models and traditions",
@@ -40611,10 +39219,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "test1-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "testing-branching-for-blog-decision-tree-61",
@@ -40747,10 +39351,6 @@
         "defaultLanguage": "en"
       },
       "warnings": []
-    },
-    {
-      "filename": "the-chain-of-survival-in-practice-18",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "the-column-quiz-type-54",
@@ -40964,10 +39564,6 @@
       "warnings": []
     },
     {
-      "filename": "the-evolution-of-data-standards-40-a3693f70091c",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "the-five-freedoms-29",
       "folder": "the-five-freedoms-29",
       "title": "The five freedoms",
@@ -41032,10 +39628,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "the-question-is-in-the-answer-30-7152765aee8e",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "the-structure-of-a-new-views-article-4",
@@ -41105,10 +39697,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "the-structure-of-a-new-views-article-4-7d06b1325538",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "the-structure-of-a-news-views-article-5",
@@ -41197,14 +39785,6 @@
       "warnings": []
     },
     {
-      "filename": "this-is-a-test-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "this-is-a-test-accordion-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "three-curves-test-34",
       "folder": "three-curves-test-34",
       "title": "Three curves - test",
@@ -41227,18 +39807,6 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "thyroid-normal-hormone-synthesis-2-358",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "thyroid-normal-hormone-synthesis-357",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "thyrotoxicosis-graves-039-disease-aetiology-359",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "timeline-21",
@@ -41355,10 +39923,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "timeline-of-events-2",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "timeline-template-9",
@@ -41538,69 +40102,6 @@
       "warnings": []
     },
     {
-      "filename": "title-here-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "top-tips-diversity-3",
-      "folder": "top-tips-diversity-3",
-      "title": "Top tips Diversity",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Top tips Diversity. Estrutura: 6 slides, 12 elements, 6 images. Conteúdo original extraído: Add pronouns to email signature | Rainbow lanyards/something in office to show welcoming and open | Visibly celebrate cultural events in your organisation and publically e.g.&nbsp;pride, Eid, Diwali",
-      "topics": [],
-      "structure": {
-        "slides": 6,
-        "elements": 12,
-        "images": 6
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.1.action.params.text",
-          "text": "Add pronouns to email signature"
-        },
-        {
-          "path": "presentation.slides.1.elements.1.action.params.text",
-          "text": "Rainbow lanyards/something in office to show welcoming and open"
-        },
-        {
-          "path": "presentation.slides.2.elements.1.action.params.text",
-          "text": "Visibly celebrate cultural events in your organisation and publically e.g.&nbsp;pride, Eid, Diwali"
-        },
-        {
-          "path": "presentation.slides.3.elements.1.action.params.text",
-          "text": "Engage current volunteers on the journey"
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.text",
-          "text": "Have different adverts for different target groups,&nbsp;e.g.&nbsp;if trying to attract young people emphasise the development of new skills."
-        },
-        {
-          "path": "presentation.slides.5.elements.1.action.params.text",
-          "text": "Use inclusive language in all publications"
-        }
-      ],
-      "metadata": {
-        "title": "Top tips Diversity",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "top1b-complex-structure-17",
       "folder": "top1b-complex-structure-17",
       "title": "Top1B complex structure",
@@ -41728,14 +40229,6 @@
       "warnings": []
     },
     {
-      "filename": "tree-2",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "true-false-question-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "true-false-question-2",
       "folder": "true-false-question-2",
       "title": "True/False Question",
@@ -41765,18 +40258,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "true-false-question-2-da35477a54e8",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "true-false-question-22",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "true-false-question-5",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tutorials-and-se-course-outline-2",
@@ -41871,10 +40352,6 @@
       "warnings": []
     },
     {
-      "filename": "tutorials-and-synoptic-exam-course-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "two-platforms-3",
       "folder": "two-platforms-3",
       "title": "[CPD] Two platforms",
@@ -41907,10 +40384,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "two-platforms-3-20df25b5811f",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "understanding-movement-multiple-choice-7",
@@ -42277,67 +40750,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "week-4-a-timeline-of-healthcare-and-social-care-support-19",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "week-4-a-timeline-of-healthcare-and-social-care-support-19-81536c4d7c91",
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "week-5-a-timeline-of-healthcare-and-social-care-support-22",
-      "folder": "week-5-a-timeline-of-healthcare-and-social-care-support-22",
-      "title": "[HEIN11041] Week 5: A timeline of healthcare and social care support",
-      "mainLibrary": "H5P.InteractiveBook",
-      "type": "Livro interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Livro de cinco capítulos sobre evolução da tecnologia na assistência à saúde e no cuidado social, com apresentações, ferramentas de documentação e acordeões, incluindo a emergência da informatização hospitalar.",
-      "topics": [
-        "História da tecnologia",
-        "Saúde digital",
-        "Assistência social"
-      ],
-      "structure": {
-        "chapters": 5,
-        "content": 28
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Shape 1.0",
-        "H5P.AdvancedText 1.1",
-        "H5P.CoursePresentation 1.25",
-        "H5P.Text 1.1",
-        "H5P.Accordion 1.0",
-        "H5P.StandardPage 1.5",
-        "H5P.DocumentationTool 1.8",
-        "H5P.Column 1.16"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "json_review",
-      "contentExcerpts": [
-        {
-          "path": "chapters.0.params.content.0.content.metadata.title",
-          "text": "Emerging technologies"
-        }
-      ],
-      "metadata": {
-        "title": "[HEIN11041] Week 5: A timeline of healthcare and social care support",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveBook",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "naoValeAPenaTrabalho": true
-    },
-    {
-      "filename": "week-5-activity-2-7",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "welcome-week-jack-and-anna-weekly-interactive-scenarios-17",
@@ -42832,10 +41244,6 @@
       "warnings": []
     },
     {
-      "filename": "what-is-transactional-distance-2-3d311aa322d1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "what-rhymes-with-victoria-4",
       "folder": "what-rhymes-with-victoria-4",
       "title": "What rhymes with Victoria?",
@@ -42952,10 +41360,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "where-are-we-1",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "which-pipette-3",
@@ -43089,10 +41493,6 @@
       "warnings": []
     },
     {
-      "filename": "workshop-3-h5p-presentation-1",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "workshop-3-h5p-presentation-1-3fe744eaa1a7",
       "folder": "workshop-3-h5p-presentation-1-3fe744eaa1a7",
       "title": "Workshop 3 H5P presentation 2024",
@@ -43180,10 +41580,6 @@
       "warnings": []
     },
     {
-      "filename": "would-you-anaesthetise-these-animals-5",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "would-you-anaesthetise-this-animal-2",
       "folder": "would-you-anaesthetise-this-animal-2",
       "title": "Would you anaesthetise this animal?",
@@ -43208,10 +41604,6 @@
       "status": "catalogued"
     },
     {
-      "filename": "would-you-anaesthetise-this-animal-4",
-      "naoValeAPenaTrabalho": true
-    },
-    {
       "filename": "would-you-anaesthetise-this-mouse-4",
       "folder": "would-you-anaesthetise-this-mouse-4",
       "title": "Would you anaesthetise this mouse?",
@@ -43233,10 +41625,6 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued"
-    },
-    {
-      "filename": "would-you-anaesthetise-this-mouse-6",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "x-ray-drag-and-drop-5",
@@ -43274,10 +41662,6 @@
         "license": "U"
       },
       "warnings": []
-    },
-    {
-      "filename": "xxx-25",
-      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "year-2-kylie-nutrition-metabolism-369",
@@ -43432,10 +41816,22 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 229,
+    "discarded": 0,
     "remaining": 657,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
+      "incomplete": 0,
+      "duplicateContent": 0,
+      "duplicateImages": 0,
+      "emptyOrMediaOnly": 0,
+      "testOrPlaceholder": 0,
+      "trivial": 0,
+      "manualSelection": 0,
+      "restrictedLicense": 0
+    },
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados.",
+    "removedFromRepository": 229,
+    "removedCriteriaCounts": {
       "incomplete": 20,
       "duplicateContent": 88,
       "duplicateImages": 11,
@@ -43444,7 +41840,6 @@
       "trivial": 29,
       "manualSelection": 10,
       "restrictedLicense": 1
-    },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos."
+    }
   }
 }
