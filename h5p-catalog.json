@@ -21120,14 +21120,20 @@
       "type": "ImageHotspotQuestion",
       "language": "en",
       "license": "U",
-      "description": "ImageHotspotQuestion: 014 - Find the hotspot. Estrutura: 1 imagens. Conteúdo original extraído: Find the Sebastopol goose's lower mandible",
-      "topics": [],
+      "description": "Questão de identificação visual da mandíbula inferior de um ganso Sebastopol, com uma região correta e feedback sobre a parte inferior do bico.",
+      "topics": [
+        "Ornitologia",
+        "Anatomia animal",
+        "Aves"
+      ],
       "structure": {
-        "images": 1
+        "images": 1,
+        "hotspots": 1,
+        "correctHotspots": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageHotspotQuestion.hotspotSettings.taskDescription",
@@ -21147,68 +21153,7 @@
     },
     {
       "filename": "find-the-promoter-4",
-      "folder": "find-the-promoter-4",
-      "title": "Find the Promoter",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Find the Promoter. Estrutura: 3 elementos arrastáveis, 3 zonas de destino, 4 imagens. Conteúdo original extraído: Transcription initiation factor, promoting expression of genes related to shrunk humans | Transcription initiation factor, promoting expression of genes related export from the cell | RNA polymerase | Transcription Initiation Factor, recognition sequence TAAGCGCTTA",
-      "topics": [],
-      "structure": {
-        "draggables": 3,
-        "dropZones": 3,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.title",
-          "text": "Transcription initiation factor, promoting expression of genes related to shrunk humans"
-        },
-        {
-          "path": "question.task.elements.1.type.params.title",
-          "text": "Transcription initiation factor, promoting expression of genes related export from the cell"
-        },
-        {
-          "path": "question.task.elements.2.type.params.title",
-          "text": "RNA polymerase"
-        },
-        {
-          "path": "question.task.elements.0.type.params.alt",
-          "text": "Transcription Initiation Factor, recognition sequence TAAGCGCTTA"
-        },
-        {
-          "path": "question.task.elements.1.type.params.alt",
-          "text": "Transcription Initiation Factor, recognition sequence CTAGCGC"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "Human recognition sequence"
-        },
-        {
-          "path": "question.task.dropZones.1.label",
-          "text": "permease recognotion sequence"
-        },
-        {
-          "path": "question.task.dropZones.2.label",
-          "text": "Pribnow box"
-        }
-      ],
-      "metadata": {
-        "title": "Find the Promoter",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "finding-the-limits-for-a-95-confidence-interval-12",
@@ -21218,14 +21163,17 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: Finding the limits for a 95% confidence interval. Estrutura: 1 questões. Conteúdo original extraído: EROS - option for Free text Fill in the missing words",
-      "topics": [],
+      "description": "Exercício numérico de preenchimento de lacuna para calcular o limite inferior de um intervalo de confiança de 95%, em libras, com arredondamento indicado.",
+      "topics": [
+        "Estatística inferencial",
+        "Intervalos de confiança"
+      ],
       "structure": {
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -21241,7 +21189,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Dados de média e erro padrão dependem de contexto anterior não incluído."
+      ]
     },
     {
       "filename": "flora-driving-husband-19",
@@ -21251,8 +21201,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: flora driving husband. Estrutura: 2 itens, 7 questões, 1 imagens. Conteúdo original extraído: Ask family to take her car keys | Go out in car with Flora see how she gets on driving | Liaise with Flora’s GP | Suggest she inform DVLA",
-      "topics": [],
+      "description": "Caso clínico com sete afirmações de verdadeiro ou falso sobre a abordagem profissional diante de preocupações familiares com a capacidade de uma paciente dirigir com segurança.",
+      "topics": [
+        "Ética clínica",
+        "Segurança no trânsito",
+        "Avaliação funcional"
+      ],
       "structure": {
         "items": 2,
         "questions": 7,
@@ -21264,7 +21218,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.1.content.params.questions.0.params.question",
@@ -21308,7 +21262,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Referências à DVLA são específicas do Reino Unido. Condutas não validadas."
+      ]
     },
     {
       "filename": "focal-mechanisms-and-rake-7",
@@ -21318,11 +21274,17 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: Focal mechanisms and rake. Estrutura: 11 itens, 6 imagens. Conteúdo original extraído: Focal mechanisms (a-d) | Fault motion 1 | Fault motion 2 | Fault motion 3",
-      "topics": [],
+      "description": "Coluna interativa de onze componentes com diagramas e sete exercícios de lacunas sobre movimento de falhas, tipos de tensão, ângulo rake e mecanismos focais de terremotos, incluindo casos na Califórnia e região de Nevada.",
+      "topics": [
+        "Geologia",
+        "Sismologia",
+        "Tectônica",
+        "Falhas geológicas"
+      ],
       "structure": {
         "items": 11,
-        "images": 6
+        "images": 6,
+        "questions": 7
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1",
@@ -21330,7 +21292,7 @@
         "H5P.Image 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.1.content.params.title",
@@ -21406,7 +21368,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Diagramas não inspecionados."
+      ]
     },
     {
       "filename": "frame-dorsalis-pedis-test-course-presentation-6",
@@ -21416,8 +21380,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: FRAME: Dorsalis Pedis. Estrutura: 5 slides, 7 imagens, 1 arquivos de áudio. Conteúdo original extraído: Reveal | Reset | Q. Can you identify the dorsalis pedis on the foot below? | Click the area on the foot where you think you would find the pulse.",
-      "topics": [],
+      "description": "Apresentação de cinco slides com navegação por regiões do pé, feedback de tentativas e revelação da localização do pulso da artéria dorsal do pé, com recurso de áudio.",
+      "topics": [
+        "Anatomia",
+        "Exame vascular",
+        "Pé diabético"
+      ],
       "structure": {
         "slides": 5,
         "images": 7,
@@ -21430,7 +21398,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.15.title",
@@ -21486,7 +21454,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Localizações e orientações clínicas não validadas."
+      ]
     },
     {
       "filename": "frame-monofilament-test-7",
@@ -21496,15 +21466,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: FRAME: Monofilament test. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Q. Can you identify which of the approaches below in the monafilament test is correct? | Approach 1 | Approach 2 | Approach 3",
-      "topics": [],
+      "description": "Questão de múltipla escolha sobre técnica de exame com monofilamento, com quatro alternativas numeradas e feedback explicativo sobre o contato com a pele.",
+      "topics": [
+        "Neurologia",
+        "Pé diabético",
+        "Exame de sensibilidade"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -21536,7 +21510,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "As quatro abordagens não estão ilustradas no próprio JSON. Depende de material anterior e revisão clínica."
+      ]
     },
     {
       "filename": "frame-neurological-screening-4",
@@ -21546,8 +21522,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: FRAME: Neurological screening - NHS Scotland. Estrutura: 10 elementos arrastáveis, 10 zonas de destino, 2 imagens. Conteúdo original extraído: circle1 | circle2 | circle3 | circle4",
-      "topics": [],
+      "description": "Exercício de localização de dez marcadores circulares idênticos em regiões de um diagrama de rastreamento neurológico do pé, com destinos intercambiáveis.",
+      "topics": [
+        "Pé diabético",
+        "Neurologia",
+        "Exame de sensibilidade"
+      ],
       "structure": {
         "draggables": 10,
         "dropZones": 10,
@@ -21557,7 +21537,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -21609,7 +21589,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Inspecionar fundo e pontuação. Todos os marcadores são aceitos em cada região, por serem visualmente intercambiáveis."
+      ]
     },
     {
       "filename": "frame-neurological-screening-nhs-england-9",
@@ -21619,8 +21601,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: FRAME: Neurological screening - NHS England. Estrutura: 6 elementos arrastáveis, 6 zonas de destino, 2 imagens. Conteúdo original extraído: circle1 | circle2 | circle3 | circle4",
-      "topics": [],
+      "description": "Variante de rastreamento neurológico do pé com seis marcadores circulares idênticos para posicionamento em seis regiões do diagrama, destinada ao contexto do NHS England.",
+      "topics": [
+        "Pé diabético",
+        "Neurologia",
+        "Exame de sensibilidade"
+      ],
       "structure": {
         "draggables": 6,
         "dropZones": 6,
@@ -21630,7 +21616,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -21666,7 +21652,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Há referência duplicada e índice de destino fora do intervalo nos elementos. Revisar funcionamento e adequação clínica."
+      ]
     },
     {
       "filename": "frame-posterior-tibial-10",
@@ -21676,8 +21664,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: FRAME: Posterior Tibial. Estrutura: 5 slides, 8 imagens, 1 arquivos de áudio. Conteúdo original extraído: Reveal | Reset | Click the area on the foot where you think you would find the pulse. | Q. Can you identify the dorsalis pedis on the foot below?",
-      "topics": [],
+      "description": "Apresentação de cinco slides com regiões clicáveis, feedback e revelação da localização do pulso tibial posterior atrás do maléolo medial, com ilustrações e áudio.",
+      "topics": [
+        "Anatomia",
+        "Exame vascular",
+        "Pé diabético"
+      ],
       "structure": {
         "slides": 5,
         "images": 8,
@@ -21690,7 +21682,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.15.title",
@@ -21754,7 +21746,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Textos de pergunta ainda mencionam a artéria dorsal do pé. Corrigir antes de reutilizar."
+      ]
     },
     {
       "filename": "frame-risk-stratification-and-triage-summary-hotspots-3",
@@ -21764,8 +21758,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: FRAME: Risk stratification and triage - summary - NHS Scotland. Estrutura: 8 pontos interativos, 1 imagens. Conteúdo original extraído: Active - Definition | Active - Action | In remission/High - Definition | In remission/High - Action",
-      "topics": [],
+      "description": "Diagrama de oito pontos sobre classificação de risco e encaminhamento no pé diabético, com definições e ações para problema ativo, risco alto ou remissão, moderado e baixo.",
+      "topics": [
+        "Diabetes",
+        "Pé diabético",
+        "Estratificação de risco"
+      ],
       "structure": {
         "hotspots": 8,
         "images": 1
@@ -21774,7 +21772,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -21850,7 +21848,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Protocolo escocês de origem, não validado clinicamente."
+      ]
     },
     {
       "filename": "frame-risk-stratification-and-triage-summary-nhs-england-8",
@@ -21860,8 +21860,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: FRAME: Risk stratification and triage - summary NHS England. Estrutura: 10 pontos interativos, 1 imagens. Conteúdo original extraído: Active - Definition | Active - Action | High - Definition | High: Action",
-      "topics": [],
+      "description": "Diagrama de dez pontos sobre estratificação de risco do pé diabético no NHS England, distinguindo problemas ativos e emergências, níveis de risco e ações de acompanhamento.",
+      "topics": [
+        "Diabetes",
+        "Pé diabético",
+        "Triagem clínica"
+      ],
       "structure": {
         "hotspots": 10,
         "images": 1
@@ -21870,7 +21874,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -21954,43 +21958,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Protocolo inglês distinto da variante escocesa. Revisar vigência antes de reutilizar."
+      ]
     },
     {
       "filename": "fusion-scs-1",
-      "folder": "fusion-scs-1",
-      "title": "Fusion SCS",
-      "mainLibrary": "H5P.ThreeImage",
-      "type": "H5P.ThreeImage",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.ThreeImage: Fusion SCS. Estrutura: 2 images, 1 interactions. Conteúdo original extraído: This is some text info I can add",
-      "topics": [],
-      "structure": {
-        "images": 2,
-        "interactions": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "threeImage.scenes.1.interactions.0.action.params.text",
-          "text": "This is some text info I can add"
-        }
-      ],
-      "metadata": {
-        "title": "Fusion SCS",
-        "language": "en",
-        "mainLibrary": "H5P.ThreeImage",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "game-map-11",
@@ -22000,8 +21974,13 @@
       "type": "Mapa de jogo",
       "language": "en",
       "license": "U",
-      "description": "Mapa de jogo: Game Map. Estrutura: 5 questões, 13 imagens. Conteúdo original extraído: What is the primary diet of Polar Bears? | Racoons and eagles | Choose the correct statement. | What is the name of the animal from Australia that carries its baby in a pouch?",
-      "topics": [],
+      "description": "Mapa gamificado de animais de diferentes regiões do mundo, com questões sobre fauna, jogo de memória, textos com lacunas, atividades de associação e cartões de animais africanos.",
+      "topics": [
+        "Zoologia",
+        "Geografia",
+        "Biodiversidade",
+        "Gamificação"
+      ],
       "structure": {
         "questions": 5,
         "images": 13
@@ -22017,7 +21996,7 @@
         "H5P.SingleChoiceSet 1.11"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "gamemapSteps.gamemap.elements.1.contentsList.0.contentType.params.question",
@@ -22136,16 +22115,21 @@
       "type": "Mapa de jogo",
       "language": "en",
       "license": "U",
-      "description": "Mapa de jogo: Game map - test. Estrutura: 1 imagens. Conteúdo original extraído: Each of us is shaped by a particular worldview in the institution/community where we are based, and also the institutions in which we were trained. In what ways could the professional culture of this clinical service cre | A therapeutic environment is key to strong and positive clinical outcomes. It creates an ethical foundation for collaborative clinical engagement during times of distress and vulnerability. Are we prioritising a trusting | Successful clinical work involves a partnership between clinician and clinical service team How can we create a therapeutic relationship with the client where there are cultural differences? | 1. Culture of the clinical setting",
-      "topics": [],
+      "description": "Mapa de aprendizagem com três etapas conectadas de leitura e reflexão sobre cultura institucional, ambiente terapêutico e relação clínica em contextos culturalmente distintos.",
+      "topics": [
+        "Psicologia clínica",
+        "Ética profissional",
+        "Gamificação"
+      ],
       "structure": {
-        "images": 1
+        "images": 1,
+        "stages": 3
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "gamemapSteps.gamemap.elements.0.contentType.params.text",
@@ -22181,7 +22165,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Reutiliza temas de diagramas clínicos já catalogados, com modalidade de navegação diferente e sem avaliação pontuada."
+      ]
     },
     {
       "filename": "gender-determination-2-33",
@@ -22191,15 +22177,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Gender determination MCQ. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Which of the following is the most common feature to differentiate males from females? | The ano-genital distance. | The presence of nipples. | Obvious scrotum.",
-      "topics": [],
+      "description": "Questão com quatro alternativas e feedback sobre características anatômicas utilizadas para diferenciar o sexo de mamíferos, comparando distância anogenital, mamilos, escroto e pelagem.",
+      "topics": [
+        "Zoologia",
+        "Anatomia comparada",
+        "Dimorfismo sexual"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -22231,7 +22221,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Generalizações dependem da espécie."
+      ]
     },
     {
       "filename": "gender-determination-32",
@@ -22241,14 +22233,19 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Gender determination. Estrutura: 6 images. Conteúdo original extraído: Flip over the card to read more on how to differentiate between males and females of the various species covered in the course.&nbsp; | The two sexes may be easily differentiated by the obvious penis of the male. The testes are intra-abdominal, although the swollen epididymae may be seen at the base of the penis in the autumn, when mating takes place. | Hedeghogs&nbsp;",
-      "topics": [],
+      "description": "Seis cartões ilustrados sobre diferenças anatômicas entre machos e fêmeas de morcegos, ouriços, roedores, lagomorfos, esquilos e mustelídeos.",
+      "topics": [
+        "Zoologia",
+        "Anatomia comparada",
+        "Dimorfismo sexual"
+      ],
       "structure": {
-        "images": 6
+        "images": 6,
+        "cards": 6
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "description",
@@ -22308,7 +22305,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Técnicas de exame e manejo devem ser avaliadas por profissional habilitado."
+      ]
     },
     {
       "filename": "gga2-conjugation-activity-new-17",
@@ -22318,8 +22317,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: GGA2 conjugation activity new. Estrutura: 20 slides, 4 questões, 12 imagens. Conteúdo original extraído: Drag the words into the correct boxes | Using this graph, we can estimate after how long the different markers start entering the recipient cell during conjugation. | What units of map distance will you use? | Why does the curve flatten out?",
-      "topics": [],
+      "description": "Apresentação de vinte slides sobre mapeamento genético de Escherichia coli por conjugação interrompida, com conceitos de plasmídeos e linhagens Hfr/F-, cálculos de diluição, análise de curvas e exercícios interativos.",
+      "topics": [
+        "Genética bacteriana",
+        "Microbiologia",
+        "Mapeamento genético",
+        "Conjugação"
+      ],
       "structure": {
         "slides": 20,
         "questions": 4,
@@ -22335,7 +22339,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.1.action.params.taskDescription",
@@ -22448,139 +22452,7 @@
     },
     {
       "filename": "gga2-conjugation-activity-new-2-22",
-      "folder": "gga2-conjugation-activity-new-2-22",
-      "title": "GGA2 conjugation activity new 2",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: GGA2 conjugation activity new 2. Estrutura: 19 slides, 3 questões, 12 imagens. Conteúdo original extraído: Drag the words into the correct boxes | Using this graph, we can estimate after how long the different markers start entering the recipient cell during conjugation. | What units of map distance will you use? | Why are the plateaux at different levels for the different markers?",
-      "topics": [],
-      "structure": {
-        "slides": 19,
-        "questions": 3,
-        "images": 12
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Blanks 1.12",
-        "H5P.DragQuestion 1.13",
-        "H5P.DragText 1.8",
-        "H5P.Image 1.1",
-        "H5P.MultiChoice 1.14",
-        "H5P.TrueFalse 1.6"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.2.elements.1.action.params.taskDescription",
-          "text": "Drag the words into the correct boxes"
-        },
-        {
-          "path": "presentation.slides.14.elements.1.action.params.question",
-          "text": "Using this graph, we can estimate after how long the different markers start entering the recipient cell during conjugation."
-        },
-        {
-          "path": "presentation.slides.17.elements.1.action.params.question",
-          "text": "What units of map distance will you use?"
-        },
-        {
-          "path": "presentation.slides.18.elements.1.action.params.question",
-          "text": "Why are the plateaux at different levels for the different markers?"
-        },
-        {
-          "path": "presentation.slides.2.elements.1.action.params.textField",
-          "text": "A bacterial plasmid is *a small circular DNA molecule separated from the chromosome.* An Hfr strain is *a strain that has integrated a F plasmid in its chromosome.* A F- strain is *a strain that does not contain a F plasmid.* An auxotroph is *a strain that requires a specific additional nutrient.*"
-        },
-        {
-          "path": "presentation.slides.3.elements.1.action.params.textField",
-          "text": "The initial Hfr strain is streptomycin *sensitive*. It means that it *cannot* grow in presence of streptomycin. After conjugation, the recipient exconjugants should be *selected* on the plate. We do not want the initial *Hfr* strain to grow on the final plate, so we add *streptomycin* in the plate medium."
-        },
-        {
-          "path": "presentation.slides.5.elements.1.action.params.text",
-          "text": "Fill in the missing words"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.1.type.params.text",
-          "text": "18000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.2.type.params.text",
-          "text": "52000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.3.type.params.text",
-          "text": "8800"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.4.type.params.text",
-          "text": "64000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.5.type.params.text",
-          "text": "65200"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.6.type.params.text",
-          "text": "66000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.7.type.params.text",
-          "text": "30000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.8.type.params.text",
-          "text": "4000"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.9.type.params.text",
-          "text": "9200"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.10.type.params.text",
-          "text": "10400"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.11.type.params.text",
-          "text": "32800"
-        },
-        {
-          "path": "presentation.slides.12.elements.0.action.params.question.task.elements.12.type.params.text",
-          "text": "33600"
-        },
-        {
-          "path": "presentation.slides.12.elements.1.action.params.text",
-          "text": "Drag and drop"
-        },
-        {
-          "path": "presentation.slides.15.elements.1.action.params.textField",
-          "text": "By projecting the slope of the first two points above zero to cut the abscissa, we can estimate the time needed for a marker to enter the recipient cell. The pro gene needs between *10 and 20 minutes.* The leu gene needs between *0 and 10 minutes.* The arg gene needs between *20 and 30 minutes.*"
-        },
-        {
-          "path": "presentation.slides.16.elements.0.action.params.question.task.elements.0.type.params.text",
-          "text": "leu"
-        },
-        {
-          "path": "presentation.slides.16.elements.0.action.params.question.task.elements.1.type.params.text",
-          "text": "arg"
-        },
-        {
-          "path": "presentation.slides.16.elements.0.action.params.question.task.elements.2.type.params.text",
-          "text": "pro"
-        }
-      ],
-      "metadata": {
-        "title": "GGA2 conjugation activity new 2",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "graduate-attributes-29",
@@ -22590,8 +22462,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Graduate Attributes. Estrutura: 6 painéis. Conteúdo original extraído: Knowledge and Understanding | Research and Enquiry | Personal and Intellectual Autonomy | Communication",
-      "topics": [],
+      "description": "Acordeão de seis painéis sobre competências desenvolvidas na graduação em bioquímica, incluindo conhecimento, pesquisa, autonomia intelectual, comunicação, organização pessoal e habilidades técnicas.",
+      "topics": [
+        "Educação superior",
+        "Bioquímica",
+        "Competências acadêmicas"
+      ],
       "structure": {
         "panels": 6
       },
@@ -22599,7 +22475,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -22669,14 +22545,18 @@
       "type": "Adivinhar a resposta",
       "language": "en",
       "license": "U",
-      "description": "Adivinhar a resposta: 015 - Guess the answer. Estrutura: 1 imagens. Conteúdo original extraído: How would you describe these rocks? | These are the Pancake Rocks off the west coast of south island New Zealand. They are built up in layers like a stack of pancakes!",
-      "topics": [],
+      "description": "Pergunta de descrição de rochas com resposta revelável e fotografia das formações Pancake Rocks, na costa ocidental da Ilha Sul da Nova Zelândia, destacando suas camadas.",
+      "topics": [
+        "Geologia",
+        "Rochas sedimentares",
+        "Nova Zelândia"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -22696,7 +22576,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Fotografia está configurada como imagem da solução, não como estímulo inicial. Revisar apresentação."
+      ]
     },
     {
       "filename": "handling-of-laboratory-mice-and-rats-1",
@@ -22706,8 +22588,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Handling of Laboratory Mice and Rats. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: Your Approach | Your Handling Method | Your Restraint Method | Training",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos sobre abordagem, métodos de manejo e contenção e treinamento para reduzir estresse e risco de lesões em camundongos e ratos de laboratório.",
+      "topics": [
+        "Bem-estar animal",
+        "Roedores",
+        "Manejo"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -22716,7 +22602,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -22760,7 +22646,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Orientações de manejo não validadas."
+      ]
     },
     {
       "filename": "he05-cr-nurse-conversation-with-john-34",
@@ -22770,8 +22658,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: He05 CR nurse conversation with John. Estrutura: 2 itens, 1 arquivos de vídeo, 4 imagens. Conteúdo original extraído: Choose the correct statement. | Interactive Video | Subtitles | See view text alternative for transcript",
-      "topics": [],
+      "description": "Coluna com vídeo de conversa entre enfermeiro de reabilitação cardíaca e o paciente John, acompanhado de carrossel de quatro imagens relacionadas à alternativa textual do diálogo.",
+      "topics": [
+        "Reabilitação cardíaca",
+        "Comunicação clínica",
+        "Enfermagem"
+      ],
       "structure": {
         "items": 2,
         "video": 1,
@@ -22785,7 +22677,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.0.content.params.interactiveVideo.summary.task.params.intro",
@@ -22813,7 +22705,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Vídeo sem interações configuradas, preservado pelo material complementar. Transcrição visual e mídia não inspecionadas."
+      ]
     },
     {
       "filename": "he05-intro-cr-bacpr-comp-28",
@@ -22823,8 +22717,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: He05 intro CR BACPR comp. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: Health behaviour change and education Utilising various evidence-based interventions, CR staff facilitate health behaviour change through the provision of information and support, by addressing misconceptions and illness | Long-term management Patient responsibilities – On exit from a individualised CR programme, all patients should be reassessed and their long-term goals identified. Patients should be signposted to appropriate community p | Lifestyle risk factor management Through evidence-based health behaviour change approaches the MDT support patients to address their physical activity, exercise, dietary and smoking habits. | Psychosocial health A variety of emotions are experienced by patients participating in CR, and these can contribute to poor outcomes and adherence. Consequently all patients should be screened for anxiety and depression ",
-      "topics": [],
+      "description": "Imagem de seis pontos sobre componentes da prevenção e reabilitação cardiovascular segundo o modelo BACPR, incluindo mudança comportamental, fatores de risco, saúde psicossocial, acompanhamento e avaliação do serviço.",
+      "topics": [
+        "Cardiologia",
+        "Reabilitação cardíaca",
+        "Prevenção cardiovascular"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 1
@@ -22833,7 +22731,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -22869,7 +22767,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Diretrizes clínicas não validadas."
+      ]
     },
     {
       "filename": "he05-intro-referral-to-cardiac-rehabilitation-cr-30",
@@ -22879,8 +22779,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: He05 intro Referral to Cardiac Rehabilitation (CR). Estrutura: 2 itens, 10 questões, 1 imagens. Conteúdo original extraído: Acute coronary syndromes | Stable angina | Implantable devices | Transient Ischaemic Attack (TIA)",
-      "topics": [],
+      "description": "Coluna com dez questões de sim ou não sobre indicações de encaminhamento à reabilitação cardíaca, incluindo síndromes coronarianas, insuficiência cardíaca, cirurgia valvar, dispositivos e transplante.",
+      "topics": [
+        "Cardiologia",
+        "Reabilitação cardíaca",
+        "Encaminhamento"
+      ],
       "structure": {
         "items": 2,
         "questions": 10,
@@ -22892,7 +22796,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.1.content.params.questions.0.params.question",
@@ -22948,7 +22852,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito depende de diretrizes e contexto assistencial."
+      ]
     },
     {
       "filename": "he05-intro-to-cases-31",
@@ -22958,8 +22864,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: He05 intro to cases. Estrutura: 3 pontos interativos, 4 imagens. Conteúdo original extraído: John is a 53-year old HGV driver who is referred to cardiac rehabilitation following ST elevation myocardial infarction (STEMI). | Jean is an 83-year old lady who lives alone and is referred to cardiac rehabilitation following a Non-ST elevation myocardial infarction (NSTEMI). | Michał is a 42-year old IT worker from Poland who is referred to cardiac rehabilitation following valve surgery.",
-      "topics": [],
+      "description": "Imagem com três pontos apresenta casos de pacientes encaminhados à reabilitação cardíaca após infarto com ou sem supradesnivelamento de ST e cirurgia valvar.",
+      "topics": [
+        "Cardiologia",
+        "Reabilitação cardíaca",
+        "Casos clínicos"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 4
@@ -22968,7 +22878,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -23002,8 +22912,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: He05 Michal cardiac surgeon return V3. Estrutura: 4 imagens. Conteúdo original extraído: Michal returns to see the cardiac surgeon and has a full clinical assessment. Select the < and > buttons to move from scene to scene. See view text alternative for details of transcript. | Scene 2 | Scene 3 | Scene 4",
-      "topics": [],
+      "description": "Carrossel de quatro cenas que representa o retorno de Michał ao cirurgião cardíaco para avaliação clínica, com referência a transcrição alternativa.",
+      "topics": [
+        "Cardiologia",
+        "Seguimento clínico",
+        "Reabilitação cardíaca"
+      ],
       "structure": {
         "images": 4
       },
@@ -23012,7 +22926,7 @@
         "H5P.ImageSlide 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -23040,7 +22954,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Detalhes das cenas dependem de inspeção visual."
+      ]
     },
     {
       "filename": "he05-michal-s-follow-up-36",
@@ -23050,8 +22966,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: He05 Michal’s follow up. Estrutura: 5 pontos interativos, 6 imagens. Conteúdo original extraído: Poland | work | Cardiac rehabilitation | stress management",
-      "topics": [],
+      "description": "Imagem interativa de cinco pontos sobre acompanhamento de Michał, abordando Polônia, trabalho, reabilitação cardíaca, manejo do estresse e medicação por meio de imagens complementares.",
+      "topics": [
+        "Cardiologia",
+        "Reabilitação cardíaca",
+        "Acompanhamento clínico"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 6
@@ -23060,7 +22980,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -23092,7 +23012,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Conteúdo das ilustrações não inspecionado."
+      ]
     },
     {
       "filename": "he05-what-is-cr-29",
@@ -23102,8 +23024,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: He05 what is CR?. Estrutura: 2 itens, 7 questões, 1 imagens. Conteúdo original extraído: Cardiac rehabilitation (CR) is only hospital-based | CR is not available to carers or relatives | Only patients under 65 years are eligible | CR aims to optimise an individual’s physical and psychosocial health",
-      "topics": [],
+      "description": "Coluna com sete questões de verdadeiro ou falso sobre conceito, objetivos, elegibilidade, composição da equipe e abrangência da reabilitação cardíaca.",
+      "topics": [
+        "Cardiologia",
+        "Reabilitação cardíaca",
+        "Educação em saúde"
+      ],
       "structure": {
         "items": 2,
         "questions": 7,
@@ -23115,7 +23041,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.1.content.params.questions.0.params.question",
@@ -23159,7 +23085,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito não validado clinicamente."
+      ]
     },
     {
       "filename": "he05-what-is-happening-to-john-33",
@@ -23169,8 +23097,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: He05 What is happening to John?. Estrutura: 5 pontos interativos, 1 imagens. Conteúdo original extraído: Anxiety Most patients admitted to hospital with suspected heart disease are anxious. The anxiety generally lessens when they realise they have survived the immediate crisis. However, anxiety can often rise again at the t | Depression/Sadness Some people may feel a bit low when they get back home. This ‘home coming depression’ is so common it is regarded as a normal part of the recovery process. In the majority of patients, unless there are | Anger Sometimes being angry with others, or yourself, is a way of covering up underlying fear and anxiety. Thoughts of why me, why now, are common as we begin to realise things we thought would never happen to us, do hap | Loss of confidence Uncertainty about work prospects and perceived loss of role or respect within the family (if others take over your family tasks or become overprotective) may cause loss of confidence. Sexual problems a",
-      "topics": [],
+      "description": "Imagem de cinco pontos sobre reações emocionais no caso de John após evento cardíaco, incluindo ansiedade, tristeza, raiva, perda de confiança e negação.",
+      "topics": [
+        "Cardiologia",
+        "Psicologia da saúde",
+        "Reabilitação cardíaca"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 1
@@ -23179,7 +23111,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -23211,7 +23143,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Conteúdo clínico não validado."
+      ]
     },
     {
       "filename": "he06-terms-heart-failure-39",
@@ -23221,8 +23155,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: He06 terms heart failure. Estrutura: 4 pontos interativos, 5 imagens. Conteúdo original extraído: Right Heart Failure | Left Heart Failure | Left ventricular systolic dysfunction | Heart Failure with preserved function",
-      "topics": [],
+      "description": "Imagem interativa de quatro pontos com ilustrações sobre insuficiência cardíaca direita e esquerda, disfunção sistólica ventricular esquerda e insuficiência cardíaca com função preservada.",
+      "topics": [
+        "Cardiologia",
+        "Insuficiência cardíaca",
+        "Fisiopatologia"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 5
@@ -23231,7 +23169,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -23259,7 +23197,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Explicações estão nas imagens, não inspecionadas."
+      ]
     },
     {
       "filename": "health-challenges-13",
@@ -23269,8 +23209,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Key global health challenges. Estrutura: 3 painéis. Conteúdo original extraído: Overweight and obesity | Micronutrient deficiencies | Undernutrition | Overweight and obesity is the fastest growing nutritional problem globally, affecting both children and adults, and is a significant risk factor for development of non-communicable diseases. Around 39% of adults are over",
-      "topics": [],
+      "description": "Acordeão de três painéis sobre desafios globais de saúde nutricional, incluindo sobrepeso e obesidade, deficiências de micronutrientes e desnutrição.",
+      "topics": [
+        "Nutrição",
+        "Saúde pública",
+        "Segurança alimentar"
+      ],
       "structure": {
         "panels": 3
       },
@@ -23278,7 +23222,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -23314,51 +23258,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Estatísticas e atualidade clínica não verificadas."
+      ]
     },
     {
       "filename": "heart-failure-matters-videos-38",
-      "folder": "heart-failure-matters-videos-38",
-      "title": "Heart Failure Matters videos",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: Heart Failure Matters videos. Estrutura: 3 slides. Conteúdo original extraído: What goes wrong in heart failure? Click the ◄ ► buttons below to see the next or previous clips | How the heart and body compensate in heart failure Click the ◄ ► buttons below to see the next or previous clips | How heart failure causes fluid accumulation Click the ◄ ► buttons below to see the next or previous clips",
-      "topics": [],
-      "structure": {
-        "slides": 3
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.text",
-          "text": "What goes wrong in heart failure? Click the ◄ ► buttons below to see the next or previous clips"
-        },
-        {
-          "path": "presentation.slides.1.elements.0.action.params.text",
-          "text": "How the heart and body compensate in heart failure Click the ◄ ► buttons below to see the next or previous clips"
-        },
-        {
-          "path": "presentation.slides.2.elements.0.action.params.text",
-          "text": "How heart failure causes fluid accumulation Click the ◄ ► buttons below to see the next or previous clips"
-        }
-      ],
-      "metadata": {
-        "title": "Heart Failure Matters videos",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "hedgehog-biology-26",
@@ -23368,8 +23274,13 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Hedgehog biology. Estrutura: 8 capítulos, 1 questões, 8 imagens. Conteúdo original extraído: What adaptations help the hedgehog survive? | Hedgehog feeding from bowl - Pixabay | Start over? | Image of hedgehog and outline of structural, behavioral and physiological adaptations.",
-      "topics": [],
+      "description": "Livro interativo de oito capítulos sobre biologia do ouriço-europeu, com anatomia, fisiologia, comportamento, reprodução, hibernação, alimentação e alojamento em cativeiro, além de atividades de revisão.",
+      "topics": [
+        "Zoologia",
+        "Mamíferos",
+        "Ouriços",
+        "Bem-estar animal"
+      ],
       "structure": {
         "chapters": 8,
         "questions": 1,
@@ -23383,7 +23294,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.7.params.content.0.content.params.question",
@@ -23491,7 +23402,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Dados biológicos e orientações de manejo não validados."
+      ]
     },
     {
       "filename": "hein110432024-milestones-of-digital-health-key-events-55",
@@ -23501,14 +23414,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: [HEIN110432024] Milestones of Digital Health: Key events. Estrutura: 1 images. Conteúdo original extraído: The first interactive telemedicine system (MedPhone Corporation ). Diagnosing and treating patients requiring cardiac resuscitation&nbsp; | The Association of Cancer Online Resources (ACOR) launched collection of online cancer communities designed to provide timely and accurate information in a supportive environment&nbsp; | Intuitive Surgical Inc launches the Da Vinci Surgical Robotic System . Minimally invasive care through advances robotic systems.&nbsp;",
-      "topics": [],
+      "description": "Linha do tempo de marcos da saúde digital, com telemedicina, comunidades online de pacientes, robótica cirúrgica, dispositivos vestíveis, genômica, inteligência artificial e aplicações móveis.",
+      "topics": [
+        "Saúde digital",
+        "História da tecnologia",
+        "Informática em saúde"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -23568,7 +23485,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Datas e alegações de pioneirismo não verificadas."
+      ]
     },
     {
       "filename": "hein11063-defining-evaluation-2-54",
@@ -23873,12 +23792,19 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: [HEIN11076] Vocabulary check: Health and care interoperability and information exchange. Estrutura: ver JSON original. Conteúdo original extraído: Syntactic (also sometimes called structural) interoperability is the ability of two systems to exchange information, typically by applying standardised data formats (syntax). | Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data. It defines a set of rules for encoding documents in a format that is both human-readable and machine-readable. | Structured Query Language (SQL) SQL is a standardised language for defining and manipulating data in a relational database.",
-      "topics": [],
-      "structure": {},
+      "description": "Cinco cartões de vocabulário sobre interoperabilidade sintática, XML, SQL, LOINC e SNOMED, relacionando formatos de troca de dados, bancos relacionais e terminologias clínicas.",
+      "topics": [
+        "Informática em saúde",
+        "Interoperabilidade",
+        "Terminologia clínica",
+        "Dados"
+      ],
+      "structure": {
+        "cards": 5
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "dialogs.0.answer",
@@ -24119,8 +24045,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: [HEIN11086] Design brief 1: Navigating care – Redefining the hospital journey. Estrutura: 6 panels. Conteúdo original extraído: This brief invites you to transform the hospital experience into a more seamless and compassionate journey for all involved. Your work will focus on exploring the diverse needs of patients, visitors, and staff. And on building on your insight to propose improvements. This could include all aspects of the experience such as transportation, parking, cost, accessibility, time management, and the emotional impact of the hospital environment on patients, visitors, and staff. | Project overview | The primary goal is to improve the journey for people, ensuring a smoother and less stressful experience from scheduling appointments to navigating within the hospital and departure. Additionally, you can consider staff well-being and work-life balance concerns related to commuting and scheduling.",
-      "topics": [],
+      "description": "Acordeão de seis painéis com briefing de projeto para melhorar a jornada hospitalar, abordando público-alvo, acessibilidade, agendamento, navegação, comunicação, orçamento, infraestrutura e privacidade.",
+      "topics": [
+        "Design de serviços",
+        "Experiência do paciente",
+        "Gestão hospitalar"
+      ],
       "structure": {
         "panels": 6
       },
@@ -24128,7 +24058,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.content.params.text",
@@ -24278,8 +24208,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: History of Art 1A - Exam preparation Q1. Estrutura: 9 slides, 48 elements, 4 choices, 8 answers, 12 images. Conteúdo original extraído: History of Art Exam - Question 1 practice &nbsp; | Work through the 10 slides in this presentation and complete the interactive tasks.&nbsp; Slide 2 : Check your knowledge - test what you know about the exam. Slide 3 : Example question 1. Slides 4 to 8 : Work through the tasks to help you systematically practice visual analysis of the objects you might be asked to compare in the exam. Slide 9 : Summary slide. Slide 10 : Export your answers to the tasks to a Word document. Navigate through the slides by selecting the arrow or the segments at the  | What do you know about the History of Art 1A exam? &nbsp;",
-      "topics": [],
+      "description": "Apresentação de nove slides para preparação de exame de história da arte, com questionário inicial e análise comparativa de manuscritos iluminados Book of Kells e Black Hours, abordando iconografia, materiais e contexto histórico.",
+      "topics": [
+        "História da arte",
+        "Arte medieval",
+        "Análise visual",
+        "Manuscritos"
+      ],
       "structure": {
         "slides": 9,
         "elements": 48,
@@ -24295,7 +24230,7 @@
         "H5P.SingleChoiceSet 1.11"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.action.params.text",
@@ -24355,7 +24290,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Instrução original menciona dez slides, mas o JSON contém nove."
+      ]
     },
     {
       "filename": "human-anatomy-2-3",
@@ -24365,8 +24302,11 @@
       "type": "H5P.ImageJuxtaposition",
       "language": "en",
       "license": "U",
-      "description": "H5P.ImageJuxtaposition: Human Anatomy. Estrutura: 2 images. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
+      "description": "Comparador de duas ilustrações anatômicas identificadas apenas como camada um e camada dois, com divisor horizontal inicialmente em 50%.",
+      "topics": [
+        "Anatomia humana",
+        "Comparação visual"
+      ],
       "structure": {
         "images": 2
       },
@@ -24374,7 +24314,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "Human Anatomy",
@@ -24385,7 +24325,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Estruturas específicas dependem da inspeção visual. Metadados das imagens indicam CC BY-NC-SA 4.0."
+      ]
     },
     {
       "filename": "human-anatomy-31",
@@ -24395,8 +24337,13 @@
       "type": "Comparação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Comparação de imagens: Human Anatomy. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy | Illustration of the human muscular system(torso) | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
+      "description": "Comparador de duas ilustrações do torso humano, alternando representação muscular e representação da caixa torácica e trato gastrointestinal.",
+      "topics": [
+        "Anatomia humana",
+        "Sistema muscular",
+        "Sistema esquelético",
+        "Sistema digestório"
+      ],
       "structure": {
         "images": 2
       },
@@ -24404,7 +24351,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "title",
@@ -24428,7 +24375,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Metadados das imagens indicam CC BY-SA 4.0. Arquivos não inspecionados."
+      ]
     },
     {
       "filename": "human-anatomy-joe-33",
@@ -24460,8 +24409,12 @@
       "type": "Comparação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Comparação de imagens: Human Anatomy - Somebody. Estrutura: 2 imagens. Conteúdo original extraído: Human Anatomy - Somebody | Illustration of the human muscular system (torso) | Torso | Illustration of the human skeletal system (ribcage and gastrointestinal tract)",
-      "topics": [],
+      "description": "Comparador de ilustrações do torso humano com rótulos de torso e esqueleto, mostrando sistema muscular e estruturas torácicas e gastrointestinais.",
+      "topics": [
+        "Anatomia humana",
+        "Sistema muscular",
+        "Sistema esquelético"
+      ],
       "structure": {
         "images": 2
       },
@@ -24469,7 +24422,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "title",
@@ -24501,7 +24454,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Variante com imagens de dimensões, rótulos e metadados distintos. CC BY-NC-SA 4.0 nas imagens."
+      ]
     },
     {
       "filename": "human-health-hazards-associated-in-working-with-animals-eu-4-13-15",
@@ -24511,8 +24466,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Human health hazards associated in working with animals EU 4.13. Estrutura: 9 slides, 3 questões, 7 imagens. Conteúdo original extraído: What is a common hedgehog zoonosis transmitted through direct contact with the animal? | By which route is Salmonella transmitted? | What is an effective way of minimising risk of infection from a zoonotic enteric pathogen? | Net and animal control pole",
-      "topics": [],
+      "description": "Apresentação de nove slides sobre riscos ocupacionais no trabalho com animais, incluindo alergias, lesões, zoonoses, vias de transmissão, prevenção e questões de revisão.",
+      "topics": [
+        "Biossegurança",
+        "Saúde ocupacional",
+        "Zoonoses",
+        "Animais de laboratório"
+      ],
       "structure": {
         "slides": 9,
         "questions": 3,
@@ -24525,7 +24485,7 @@
         "H5P.SingleChoiceSet 1.11"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.8.elements.0.action.params.choices.0.question",
@@ -24629,7 +24589,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Orientações de prevenção não validadas."
+      ]
     },
     {
       "filename": "humane-endpoints-8",
@@ -24639,8 +24601,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Humane Endpoints. Estrutura: 5 slides, 2 questões, 2 imagens. Conteúdo original extraído: Humane endpoints are only applied to animals that are moribund and can't be treated | A humane endpoint always involves euthanising an animal because of a welfare concern | The earliest indicator in an animal experiment of (potential) pain and/or distress that, within the context of moral justification and scientific endpoints to be met, can be used to avoid or limit pain and/or distress by | WHAT IS A HUMANE ENDPOINT?",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre critérios de interrupção humanitária em pesquisa animal, monitoramento de efeitos adversos e refinamento para limitar sofrimento, com duas questões de verdadeiro ou falso.",
+      "topics": [
+        "Ética em pesquisa",
+        "Bem-estar animal",
+        "3Rs"
+      ],
       "structure": {
         "slides": 5,
         "questions": 2,
@@ -24652,7 +24618,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.0.action.params.question",
@@ -24693,7 +24659,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Critérios regulatórios e científicos não validados."
+      ]
     },
     {
       "filename": "humane-endpoints-zf-48",
@@ -24703,8 +24671,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Humane Endpoints ZF. Estrutura: 5 slides, 2 questões, 2 imagens. Conteúdo original extraído: Humane endpoints are only applied to animals that are moribund and can't be treated | A humane endpoint always involves euthanising an animal because of a welfare concern | The earliest indicator in an animal experiment of (potential) pain and/or distress that, within the context of moral justification and scientific endpoints to be met, can be used to avoid or limit pain and/or distress by | WHAT IS A HUMANE ENDPOINT?",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre critérios de interrupção humanitária em pesquisa animal, com exemplo adicional de desenvolvimento inicial de peixes-zebra, refinamento e duas questões de verdadeiro ou falso.",
+      "topics": [
+        "Ética em pesquisa",
+        "Bem-estar animal",
+        "Peixe-zebra",
+        "3Rs"
+      ],
       "structure": {
         "slides": 5,
         "questions": 2,
@@ -24716,7 +24689,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.0.action.params.question",
@@ -24757,7 +24730,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Variante com conteúdo específico de peixe-zebra. Requisitos regulatórios não validados."
+      ]
     },
     {
       "filename": "husbandry-envrionment-conditions-15",
@@ -24767,8 +24742,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Husbandry: envrionment conditions. Estrutura: 4 questões. Conteúdo original extraído: Which compound is increased in a rodent facility if humidity is too high? | Adequate ventilation in a facility is essential to supply clean air. Why else is good ventilation important? | 20-24 degrees celsius | 23-27 degrees celsius",
-      "topics": [],
+      "description": "Questionário de quatro questões sobre condições ambientais de instalações para roedores, abordando temperatura, umidade, ventilação e fotoperíodo, com alternativas e feedback.",
+      "topics": [
+        "Bem-estar animal",
+        "Roedores",
+        "Biotério",
+        "Manejo ambiental"
+      ],
       "structure": {
         "questions": 4
       },
@@ -24779,7 +24759,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.1.params.question",
@@ -24867,7 +24847,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Parâmetros de instalação dependem de espécie, protocolo e regulamentação."
+      ]
     },
     {
       "filename": "ica-activity-2-1-5",
@@ -24877,8 +24859,12 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 2 : Activity 2 : Concepts : A. Estrutura: 14 alternativas, 1 questões. Conteúdo original extraído: Match the following with the correct statements below : UNCITRAL Arbitration Rules | 2010 | 1996 | 1985",
-      "topics": [],
+      "description": "Questão de múltiplas alternativas que associa as regras de arbitragem da UNCITRAL a características, datas e conceitos do direito arbitral internacional.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "UNCITRAL"
+      ],
       "structure": {
         "alternatives": 14,
         "questions": 1
@@ -24887,7 +24873,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -24959,7 +24945,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Referências jurídicas não atualizadas."
+      ]
     },
     {
       "filename": "ica-activity-2-concepts-b-8",
@@ -24969,8 +24957,12 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 2 : Activity 2 : Concepts : B. Estrutura: 14 alternativas, 1 questões. Conteúdo original extraído: Match the following with the correct statements below : New York Convention | 2010 | 1996 | 1985",
-      "topics": [],
+      "description": "Questão de múltiplas alternativas sobre a Convenção de Nova York, distinguindo conceitos e instrumentos relacionados ao reconhecimento de sentenças arbitrais e acordos de arbitragem.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Convenção de Nova York"
+      ],
       "structure": {
         "alternatives": 14,
         "questions": 1
@@ -24979,7 +24971,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25051,7 +25043,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Referências jurídicas não atualizadas."
+      ]
     },
     {
       "filename": "ica-activity-4-12",
@@ -25061,12 +25055,16 @@
       "type": "Resposta dissertativa",
       "language": "en",
       "license": "U",
-      "description": "Resposta dissertativa: ICA Week 2 : Activity 5 : A. Conteúdo original extraído: TRUE OR FALSE? Give reasons for your views. Please start your answer with either TRUE or FALSE. Then, give a short summary of your reasons. The UNCITRAL Arbitration Rules are not institutional rules.",
-      "topics": [],
+      "description": "Questão discursiva de verdadeiro ou falso com justificativa sobre a natureza não institucional das regras de arbitragem da UNCITRAL, acompanhada de resposta-modelo.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "UNCITRAL"
+      ],
       "structure": {},
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -25082,7 +25080,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Avaliação automática verifica somente a palavra TRUE, não a qualidade da justificativa."
+      ]
     },
     {
       "filename": "ica-week-1-activity-1-2-31",
@@ -25092,15 +25092,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 1 : Activity 1.2. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Dynamic and structured process in which a neutral third party assist the parties to negotiate the settlement of a dispute. Select the CORRECT option: | Mediation | Baseball arbitration | Expert determination",
-      "topics": [],
+      "description": "Questão de quatro alternativas para reconhecer a mediação como mecanismo de resolução de conflitos em que um terceiro neutro auxilia a negociação, com feedback explicativo.",
+      "topics": [
+        "Direito",
+        "Mediação",
+        "Resolução de conflitos"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25142,15 +25146,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 1 : Activity 1.3. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Process in which each party submits a final or best offer on a sealed envelope and the neutral third party selects one of the offers in resolution of the dispute. Select the CORRECT option: | Mediation | Baseball arbitration | Expert determination",
-      "topics": [],
+      "description": "Questão de quatro alternativas sobre arbitragem por oferta final, conhecida como baseball arbitration, na qual a decisão se limita à seleção de uma das propostas apresentadas pelas partes.",
+      "topics": [
+        "Direito",
+        "Arbitragem",
+        "Resolução de conflitos"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -41816,20 +41824,20 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 0,
-    "remaining": 657,
+    "discarded": 4,
+    "remaining": 653,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 0,
-      "duplicateContent": 0,
+      "incomplete": 1,
+      "duplicateContent": 1,
       "duplicateImages": 0,
-      "emptyOrMediaOnly": 0,
-      "testOrPlaceholder": 0,
+      "emptyOrMediaOnly": 1,
+      "testOrPlaceholder": 1,
       "trivial": 0,
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados.",
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos.",
     "removedFromRepository": 229,
     "removedCriteriaCounts": {
       "incomplete": 20,
