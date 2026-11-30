@@ -996,8 +996,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-10 Visit to the clinic, 11 weeks pregnant. Estrutura: images: 7, imageSlides: 7. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de sete imagens associado à consulta de Becks na 11ª semana de gestação, conforme o título. Os textos alternativos são apenas numerados; o conteúdo clínico das imagens precisa de inspeção visual.",
+      "topics": [
+        "Pré-natal",
+        "Gestação",
+        "Consulta clínica"
+      ],
       "structure": {
         "images": 7,
         "imageSlides": 7
@@ -1007,7 +1011,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1181-10 Visit to the clinic, 11 weeks pregnant",
@@ -1045,8 +1049,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-11 Chris' Role. Estrutura: imageSlides: 2, images: 2. Conteúdo original extraído: Alrite? I'm Chris, Becks' boyfriend. Becks has just moved in with me and she's pregnant. I'm not really sure what I think about it yet, cos its not really had a chance to sink in. Still, I'm sure it'll be alright. I've got a job as a personal trainer... | Anyway, I've spoken to the doc and he says theres lots I can do to help Becks. I mean with Becks its not just the pregnancy, she's also diabetic so we have to watch out for hypos and stuff.",
-      "topics": [],
+      "description": "Carrossel de duas imagens com narrativa do companheiro de Becks sobre a adaptação à gravidez e sua participação no acompanhamento do diabetes, incluindo atenção aos episódios de hipoglicemia.",
+      "topics": [
+        "Diabetes",
+        "Gestação",
+        "Apoio familiar",
+        "Hipoglicemia"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -1056,7 +1065,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -1103,8 +1112,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-12 Booking Visit, 12 weeks. Estrutura: imageSlides: 2, images: 2. Conteúdo original extraído: Hi I'm Dr Lee. I'm one of the obstetricians that will be treating Becks during her pregnancy. I will see Becks regularly throughout her pregnancy and help her manage all aspects of the pregnancy, birth and after the baby is born. Whenever she comes to the | They will both manage the different aspects of Becks’ care. The obstetrics side of Becks’ care is complex. The next page will give you a summary of what happens in each trimester but I advise you to go to ‘Hannah’ for more information.",
-      "topics": [],
+      "description": "Carrossel de duas imagens sobre a consulta obstétrica da 12ª semana de Becks, com apresentação do médico e descrição da divisão de responsabilidades entre profissionais durante a gestação, o parto e o pós-parto.",
+      "topics": [
+        "Pré-natal",
+        "Obstetrícia",
+        "Diabetes na gestação",
+        "Equipe multiprofissional"
+      ],
       "structure": {
         "imageSlides": 2,
         "images": 2
@@ -1114,7 +1128,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -1165,8 +1179,11 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-15 Revision of Diabetic Neuropathy. Estrutura: imageSlides: 5, images: 5. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de cinco imagens identificado pelo título como revisão de neuropatia diabética. Os textos alternativos são apenas numerados, sem detalhes clínicos recuperáveis; requer inspeção visual.",
+      "topics": [
+        "Diabetes",
+        "Neuropatia diabética"
+      ],
       "structure": {
         "imageSlides": 5,
         "images": 5
@@ -1176,7 +1193,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1181-15 Revision of Diabetic Neuropathy",
@@ -1214,8 +1231,13 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 1181-16 Macrosomia. slides: 2, images: 2. Conteúdo original extraído: Hi there. Becks&#039; pregnancy is going fine. Dr Jaap and I have been seeing Becks at the clinic regularly and there is not long to go now! One of our main concerns for the foetus towards the end of the pregnancy is that he/she is very large. | We say that the foetus has macrosomia if he/she is above the 95th centile for the gestational age. Macrosomia is a very common problem for diabetic mothers. Why might it occur and what problems do you think could it cause for the mother and foetus?",
-      "topics": [],
+      "description": "Carrossel de duas imagens sobre a preocupação com o crescimento fetal no fim da gestação de Becks, com uma definição de macrossomia apresentada pelo material e perguntas para reflexão sobre causas e consequências maternas e fetais.",
+      "topics": [
+        "Macrossomia fetal",
+        "Diabetes na gestação",
+        "Crescimento fetal",
+        "Obstetrícia"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -1225,7 +1247,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -1257,8 +1279,13 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 1181-17 Becks at 36 Weeks. slides: 2, images: 2. Conteúdo original extraído: Hi! I&#039;m now 36 weeks pregnant. I&#039;ve started to the attend the day assessment unit twice a week so they can check everything is ok. I&#039;m feeling really quite nervous cos I know its not long till the baby comes.. | I&#039;ve been told that I&#039;m to have my baby in the hospital, so that we have all the facilities for newborn babies just in case theres any problems. But fingers crossed. I really hope that everything goes ok.",
-      "topics": [],
+      "description": "Carrossel de duas imagens com relato de Becks na 36ª semana, abordando acompanhamento mais frequente, ansiedade em relação ao parto e planejamento do nascimento em ambiente hospitalar com recursos neonatais.",
+      "topics": [
+        "Pré-natal",
+        "Diabetes na gestação",
+        "Parto",
+        "Assistência neonatal"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -1268,7 +1295,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -1300,8 +1327,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 1181-18 Becks goes into Labour. slides: 4, images: 4. Conteúdo original extraído: 1 | 2 | 3",
-      "topics": [],
+      "description": "Carrossel de quatro imagens identificado pelo título como o episódio de trabalho de parto de Becks. Os textos alternativos são apenas numerados; o conteúdo das imagens requer inspeção visual.",
+      "topics": [
+        "Trabalho de parto",
+        "Obstetrícia",
+        "Gestação"
+      ],
       "structure": {
         "slides": 4,
         "images": 4
@@ -1311,7 +1342,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -1386,7 +1417,7 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 1207-08. Estrutura: 5 hotspots, 6 images. Requer inspeção do conteúdo visual para avaliação temática.",
+      "description": "Imagem interativa com cinco pontos que revelam imagens adicionais. O título é numérico e os textos alternativos não identificam o assunto; preservada pela estrutura de exploração visual, com classificação temática pendente de inspeção das imagens.",
       "topics": [],
       "structure": {
         "hotspots": 5,
@@ -1396,7 +1427,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1207-08",
@@ -1511,8 +1542,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1405.2 - Parameters. Estrutura: images: 1, elements: 13, dropZones: 3. Conteúdo original extraído: Baseline 110-160bpm | Variability &gt; 5 | No decelerations | Accelerations present",
-      "topics": [],
+      "description": "Exercício de classificação de 13 parâmetros da cardiotocografia em três zonas: tranquilizadores, não tranquilizadores e anormais. Aborda frequência cardíaca fetal basal, variabilidade, acelerações e desacelerações; os três grupos possuem gabarito configurado.",
+      "topics": [
+        "Cardiotocografia",
+        "Monitorização fetal",
+        "Obstetrícia"
+      ],
       "structure": {
         "images": 1,
         "elements": 13,
@@ -1522,7 +1557,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -1648,8 +1683,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 1469.1 - Conditions. Estrutura: 6 pontos interativos, 7 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Imagem interativa com seis pontos de exploração e seis imagens adicionais sobre os principais grupos de condições a considerar em pacientes com ulceração genital, conforme o texto alternativo da imagem de fundo. A identificação das condições específicas depende de inspeção visual.",
+      "topics": [
+        "Ulceração genital",
+        "Diagnóstico diferencial",
+        "Saúde sexual"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 7
@@ -1658,7 +1697,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1469.1 - Conditions",
@@ -1679,8 +1718,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1469.10 - Causes of ulcers. Estrutura: 11 elementos arrastáveis, 2 zonas de destino, 1 imagens. Conteúdo original extraído: HSV | Syphilis | Lichen Sclerosus | Behcet's syndrome",
-      "topics": [],
+      "description": "Exercício de arrastar e soltar com 11 condições distribuídas em duas zonas, para distinguir possíveis causas de ulceração genital de alternativas consideradas incorretas no material. Inclui infecções, dermatoses, neoplasias e reações medicamentosas.",
+      "topics": [
+        "Ulceração genital",
+        "Diagnóstico diferencial",
+        "Infecções sexualmente transmissíveis",
+        "Dermatologia"
+      ],
       "structure": {
         "draggables": 11,
         "dropZones": 2,
@@ -1690,7 +1734,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -1801,15 +1845,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.12 - Lizzie's diagnosis. Estrutura: 8 alternativas, 1 questões. Conteúdo original extraído: Which of the following options is the most likely diagnosis in Lizzie's case? | 1. Syphilis | 2. HPV | 3. HSV",
-      "topics": [],
+      "description": "Questão de múltipla escolha com oito alternativas e feedback individual sobre o diagnóstico mais provável no caso clínico de Lizzie. Compara herpes simples com sífilis, HPV, reações medicamentosas, neoplasias, síndrome de Behçet, clamídia e trauma.",
+      "topics": [
+        "Herpes genital",
+        "Ulceração genital",
+        "Diagnóstico diferencial",
+        "Saúde sexual"
+      ],
       "structure": {
         "alternatives": 8,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -1867,15 +1916,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.13 - Pregnancy Advice. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: Which of the following is the correct advice regarding pregnancy and recurrence? | Herpes recurrences are dangerous if babies are delivered vaginally and Lizzie will therefore need to be delivered by a caesarean section. | Lizzie should be reassured that the herpes is unlikely to cause any problems with the pregnancy and this would not be a contraindictation to aiming for a normal vaginal delivery. | Herpes in pregnancy is always associated with severe CNS abnormalities in utero, and Lizzie should be advised against pregnancy.",
-      "topics": [],
+      "description": "Questão com três alternativas e feedback sobre aconselhamento em relação à recorrência de herpes genital, riscos na gravidez e via de parto. O conteúdo reflete as orientações do material original e exige revisão clínica antes de reutilização.",
+      "topics": [
+        "Herpes genital",
+        "Gestação",
+        "Aconselhamento",
+        "Obstetrícia"
+      ],
       "structure": {
         "alternatives": 3,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -1913,15 +1967,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.15 - Patient's History. Estrutura: 7 alternativas, 1 questões. Conteúdo original extraído: What points would you like to cover in the patient's history to help you decide the possible cause of genital ulceration? | 1. History and characteristics of the ulcer | 2. Recent contact with cats or dogs | 3. Systemic Symptoms",
-      "topics": [],
+      "description": "Questão de seleção múltipla com sete alternativas, cinco marcadas como corretas e feedback individual, sobre os elementos da anamnese em pacientes com ulceração genital: características das lesões, sintomas sistêmicos, história sexual, antecedentes e medicamentos.",
+      "topics": [
+        "Anamnese",
+        "Ulceração genital",
+        "Diagnóstico diferencial",
+        "Saúde sexual"
+      ],
       "structure": {
         "alternatives": 7,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -1975,8 +2034,13 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 1469.16 - Investigations for Lucy. Estrutura: 10 elementos arrastáveis, 2 zonas de destino, 1 imagens. Conteúdo original extraído: Syphilis tests (Serology +/- Treponemal PCR from ulcer) | Ulcer swab for HSV PCR testing | Ulcer swab for Varicella Zoster Virus (VZV) PCR testing | HVS",
-      "topics": [],
+      "description": "Exercício com dez exames arrastáveis e duas zonas de classificação, distinguindo os dois exames prioritários no caso de Lucy dos demais. Aborda investigação de herpes simples e sífilis, com feedback geral.",
+      "topics": [
+        "Ulceração genital",
+        "Investigação laboratorial",
+        "Herpes simples",
+        "Sífilis"
+      ],
       "structure": {
         "draggables": 10,
         "dropZones": 2,
@@ -1986,7 +2050,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -2050,84 +2114,7 @@
     },
     {
       "filename": "1469-17-intimate-examination-procedures-127",
-      "folder": "1469-17-intimate-examination-procedures-127",
-      "title": "1469.17 - Intimate Examination Procedures",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: 1469.17 - Intimate Examination Procedures. Estrutura: 10 elementos arrastáveis, 2 zonas de destino, 1 imagens. Conteúdo original extraído: Obtain verbal consent to perform examination. | Explain to the patient what the examination involves. | Offer a chaperone, and document the chaperone's name in your notes (Also document if declined) | A chaperone is recommended even if the clinician is the same gender as the patient.",
-      "topics": [],
-      "structure": {
-        "draggables": 10,
-        "dropZones": 2,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.text",
-          "text": "Obtain verbal consent to perform examination."
-        },
-        {
-          "path": "question.task.elements.1.type.params.text",
-          "text": "Explain to the patient what the examination involves."
-        },
-        {
-          "path": "question.task.elements.2.type.params.text",
-          "text": "Offer a chaperone, and document the chaperone's name in your notes (Also document if declined)"
-        },
-        {
-          "path": "question.task.elements.3.type.params.text",
-          "text": "A chaperone is recommended even if the clinician is the same gender as the patient."
-        },
-        {
-          "path": "question.task.elements.4.type.params.text",
-          "text": "Breast examinations are considered intimate examinations."
-        },
-        {
-          "path": "question.task.elements.5.type.params.text",
-          "text": "A chaperone is only required if it is a male clinician examining a female patient."
-        },
-        {
-          "path": "question.task.elements.6.type.params.text",
-          "text": "Ask if the examination can be recorded on a video to defend yourself for medico-legal purposes."
-        },
-        {
-          "path": "question.task.elements.7.type.params.text",
-          "text": "Do not proceed to examination without a chaperone being present."
-        },
-        {
-          "path": "question.task.elements.8.type.params.text",
-          "text": "Ask the patient to sign a written consent form."
-        },
-        {
-          "path": "question.task.elements.9.type.params.text",
-          "text": "Use the patient's friend or family member present as a chaperone."
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "Correct"
-        },
-        {
-          "path": "question.task.dropZones.1.label",
-          "text": "Incorrect"
-        }
-      ],
-      "metadata": {
-        "title": "1469.17 - Intimate Examination Procedures",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1469-17-intimate-examination-procedures-v2-375",
@@ -2188,15 +2175,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.18 - How to proceed. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: As James's GP, how would you next proceed? Choose the single best answer. | 1. Swab the ulcer for HSV and presumptively start aciclovir until results are available. | 2. Take a blood test for syphilis serology and await results. | 3. Swab the ulcer for syphilis PCR and await results.",
-      "topics": [],
+      "description": "Questão de resposta única com quatro alternativas sobre a próxima conduta no caso clínico de James, com suspeita de sífilis. Compara estratégias de investigação e encaminhamento especializado e fornece feedback explicativo para cada opção.",
+      "topics": [
+        "Sífilis",
+        "Ulceração genital",
+        "Raciocínio clínico",
+        "Encaminhamento"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2238,8 +2230,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: 1469.19 - Lizzie's future. Estrutura: 8 questões. Conteúdo original extraído: Answer true/false to each statement. | No - you are now immune to HSV. It will never recur. | Possibly, some people do have recurrences. | You will pass on infection to partners unless condoms are used.",
-      "topics": [],
+      "description": "Conjunto com sete afirmações de verdadeiro ou falso e uma tela final de explicação com botão de avanço, sobre recorrência do herpes genital, transmissão e aconselhamento de parceiros. Requer revisão clínica e do gabarito antes de reutilização: uma afirmação que atribui categoricamente a origem da infecção ao parceiro atual está marcada como verdadeira.",
+      "topics": [
+        "Herpes genital",
+        "Recorrência",
+        "Transmissão",
+        "Aconselhamento"
+      ],
       "structure": {
         "questions": 8
       },
@@ -2248,7 +2245,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "introPage.introduction",
@@ -2314,15 +2311,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.20. Estrutura: 7 alternativas, 1 questões. Conteúdo original extraído: What would you prescribe for James to treat the syphilis? He reports no known drug allergies. Choose the single best option. | 1. Doxycycline 100mg BD for 1 week | 2. Ceftriaxone 1gm stat IM | 3. 150mg Fluconazole orally",
-      "topics": [],
+      "description": "Questão de resposta única com sete alternativas sobre escolha do tratamento medicamentoso para sífilis no caso de James, sem alergias conhecidas. Compara esquemas antimicrobianos; a adequação clínica do gabarito não foi validada.",
+      "topics": [
+        "Sífilis",
+        "Tratamento medicamentoso",
+        "Farmacoterapia"
+      ],
       "structure": {
         "alternatives": 7,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2376,8 +2377,13 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: 1469.3 - Managing Lucy. Estrutura: 6 questões. Conteúdo original extraído: Choose the single best answer. | Await the results of HSV PCR before initiating treatment. | Await the results of HSV serology before initiating treatment. | Presume the diagnosis is HSV on the basis of symptoms and signs, and treat empirically for this.",
-      "topics": [],
+      "description": "Conjunto de seis questões de verdadeiro ou falso sobre conduta inicial diante de suspeita de herpes genital, incluindo tratamento empírico, espera por exames e abordagem de parceiros. A introdução identifica Lucy, mas uma afirmação menciona Lizzie; requer revisão editorial e clínica.",
+      "topics": [
+        "Herpes genital",
+        "Conduta clínica",
+        "Investigação laboratorial",
+        "Saúde sexual"
+      ],
       "structure": {
         "questions": 6
       },
@@ -2385,7 +2391,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "introPage.introduction",
@@ -2439,15 +2445,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.6 - James' Diagnosis. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Which of the following options is the most likely diagnosis in James's case? | 1. HSV | 2. HPV | 3. Syphilis",
-      "topics": [],
+      "description": "Questão de resposta única com seis alternativas para identificar o diagnóstico mais provável no caso de James, comparando sífilis com herpes, HPV, candidíase, neoplasia peniana e eczema.",
+      "topics": [
+        "Sífilis",
+        "Diagnóstico diferencial",
+        "Saúde sexual",
+        "Dermatologia"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2497,15 +2508,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.7 - Possible causes. Estrutura: 7 alternativas, 1 questões. Conteúdo original extraído: Which of these options could be a cause of this type of rash? Select all correct options. | 1. HIV Infection | 2. Epstein Barr virus Infection (glandular fever) | 3. Shingles",
-      "topics": [],
+      "description": "Questão de seleção múltipla com sete alternativas, quatro marcadas como corretas, sobre possíveis causas de uma erupção cutânea, comparando infecções virais, sífilis, reações medicamentosas e outras dermatoses.",
+      "topics": [
+        "Erupção cutânea",
+        "Diagnóstico diferencial",
+        "Sífilis",
+        "Dermatologia"
+      ],
       "structure": {
         "alternatives": 7,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2559,15 +2575,20 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.8 - Important tests. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: From the list, which are the two most important tests to undertake now? | 1. Syphilis PCR swab | 2. HIV test | 3. Syphilis serology tests",
-      "topics": [],
+      "description": "Questão de seleção múltipla com seis alternativas para identificar dois exames considerados prioritários no contexto clínico da série sobre sífilis, comparando testes sorológicos e outras investigações de infecções sexualmente transmissíveis.",
+      "topics": [
+        "Sífilis",
+        "HIV",
+        "Investigação laboratorial",
+        "Saúde sexual"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2617,15 +2638,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1469.9 - Stages. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Considering the history of the presenting complaint, which stage(s) of syphilis is James at? Select all correct options. | 1. Early stage syphilis | 2. Primary syphilis | 3. Secondary syphilis",
-      "topics": [],
+      "description": "Questão de seleção múltipla com seis alternativas sobre classificação do estágio da sífilis no caso de James, diferenciando fases inicial, primária, secundária, latente e gomosa.",
+      "topics": [
+        "Sífilis",
+        "Estadiamento",
+        "Raciocínio clínico"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -2669,87 +2694,7 @@
     },
     {
       "filename": "1483-01-insulin-secretion-1-160",
-      "folder": "1483-01-insulin-secretion-1-160",
-      "title": "1483-01 Insulin Secretion - 1",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 1483-01 Insulin Secretion - 1. Estrutura: slides: 6, videoSources: 6. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
-      "structure": {
-        "slides": 6,
-        "videoSources": 6
-      },
-      "embeddedLibraries": [
-        "H5P.Shape 1.0",
-        "H5P.Video 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "1483-01 Insulin Secretion - 1",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "preloadedDependencies": [
-          {
-            "machineName": "H5P.Video",
-            "majorVersion": "1",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "flowplayer",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Shape",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.CoursePresentation",
-            "majorVersion": "1",
-            "minorVersion": "22"
-          },
-          {
-            "machineName": "FontAwesome",
-            "majorVersion": "4",
-            "minorVersion": "5"
-          },
-          {
-            "machineName": "H5P.FontIcons",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.JoubelUI",
-            "majorVersion": "1",
-            "minorVersion": "3"
-          },
-          {
-            "machineName": "Drop",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "Tether",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          },
-          {
-            "machineName": "H5P.Transition",
-            "majorVersion": "1",
-            "minorVersion": "0"
-          }
-        ]
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1483-04-changes-after-a-meal-157",
@@ -43655,17 +43600,17 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 191,
-    "remaining": 693,
+    "discarded": 193,
+    "remaining": 691,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 12,
+      "incomplete": 13,
       "duplicateContent": 77,
       "duplicateImages": 10,
-      "emptyOrMediaOnly": 41,
+      "emptyOrMediaOnly": 42,
       "testOrPlaceholder": 24,
       "trivial": 27
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos."
   }
 }
