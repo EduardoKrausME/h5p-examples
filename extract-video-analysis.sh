@@ -24,6 +24,7 @@ parser = argparse.ArgumentParser(description="Collect visual and technical evide
 parser.add_argument("--interval", type=float, default=5, help="Target interval between regular frames in seconds (default: 5).")
 parser.add_argument("--max-frames", type=int, default=48, help="Maximum regular frames per video (default: 48).")
 parser.add_argument("--scenes", action="store_true", help="Detect scene changes and collect up to 24 additional frames.")
+parser.add_argument("--only", action="append", default=[], metavar="PATH", help="Analyze only this repository-relative file; repeat for multiple files.")
 parser.add_argument("--zip", action="store_true", help="Create a ZIP of the generated evidence.")
 parser.add_argument("--max-size", type=int, default=1280, help="Maximum image width or height; 0 keeps original resolution.")
 args = parser.parse_args()
@@ -58,7 +59,7 @@ def write_json(path, data):
 def failure(source, exc):
     detail = getattr(exc, "stderr", None) or str(exc)
     report["failures"].append({"source": source, "error": detail[-4000:]})
-    print("ERROR:", source, detail[-500:], file=sys.stderr, flush=True)
+    print("ERROR:", source, "\n" + detail[-4000:], file=sys.stderr, flush=True)
 
 def number(value):
     try:
@@ -151,14 +152,19 @@ def scene_times(path, stream_index, duration):
     times = sorted(set(times))
     return times
 
-def sample_times(duration):
+def sample_times(duration, fps=None):
     if not duration:
         return [0.0]
     count = min(args.max_frames, max(8, math.ceil(duration / args.interval) + 1),
                 max(2, math.ceil(duration * 2) + 1))
     if count <= 1:
         return [0.0]
-    end = duration * 0.98
+    # Avoid seeking beyond the last decodable frame when container duration
+    # is rounded or the last packet ends after its presentation timestamp.
+    margin = max(0.05, 2 / fps) if fps and fps > 0 else 0.2
+    end = max(0.0, min(duration * 0.98, duration - margin))
+    if not end:
+        return [0.0]
     return [end * i / (count - 1) for i in range(count)]
 
 def contact_sheets(folder, count):
@@ -166,12 +172,13 @@ def contact_sheets(folder, count):
     for start in range(1, count + 1, 12):
         end = min(start + 11, count)
         name = "sheet-%04d-%04d.jpg" % (start, end)
-        vf = ("scale=320:180:force_original_aspect_ratio=decrease,"
+        vf = ("scale=320:180:force_original_aspect_ratio=decrease:out_range=pc,"
               "pad=320:180:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,"
-              "tile=4x3:nb_frames=%d:padding=4:margin=4:color=white" % (end - start + 1))
+              "tile=4x3:nb_frames=%d:padding=4:margin=4:color=white,format=yuvj420p" % (end - start + 1))
         run(["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "error", "-y",
              "-start_number", str(start), "-i", str(folder / "frame-%04d.jpg"),
-             "-vf", vf, "-frames:v", "1", "-q:v", "3", "-threads", "1",
+             "-vf", vf, "-frames:v", "1", "-c:v", "mjpeg", "-pix_fmt", "yuvj420p",
+             "-color_range", "pc", "-q:v", "3", "-threads", "1",
              "-update", "1", str(folder / name)])
         result.append({"file": name, "first_frame": start, "last_frame": end})
     return result
@@ -207,7 +214,7 @@ def analyze(path, source, package=None):
             "video_stream_index": idx, "frames": [], "sheets": [], "errors": []}
     report["videos"].append(item)
     print("VIDEO:", source, flush=True)
-    times = [(t, "regular") for t in sample_times(duration)]
+    times = [(t, "regular") for t in sample_times(duration, stream.get("fps"))]
     if args.scenes:
         try:
             scenes = scene_times(path, idx, duration)
@@ -227,10 +234,17 @@ def analyze(path, source, package=None):
         cmd = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "error", "-y",
                "-ss", "%.6f" % t, "-i", str(path), "-map", "0:" + str(idx),
                "-an", "-sn", "-dn", "-frames:v", "1"]
+        # H.264 commonly uses limited-range yuv420p. JPEG expects full range.
+        # Specify the conversion and encoder format rather than relying on
+        # automatic negotiation (notably with FFmpeg 7.x).
         if args.max_size:
-            cmd += ["-vf", "scale=w='min(%d,iw)':h='min(%d,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2" %
-                    (args.max_size, args.max_size)]
-        cmd += ["-q:v", "2", "-threads", "1", "-update", "1", str(target)]
+            vf = ("scale=w='min(%d,iw)':h='min(%d,ih)':force_original_aspect_ratio=decrease:"
+                  "force_divisible_by=2:out_range=pc,format=yuvj420p" %
+                  (args.max_size, args.max_size))
+        else:
+            vf = "scale=iw:ih:out_range=pc,format=yuvj420p"
+        cmd += ["-vf", vf, "-c:v", "mjpeg", "-pix_fmt", "yuvj420p",
+                "-color_range", "pc", "-q:v", "2", "-threads", "1", "-update", "1", str(target)]
         try:
             run(cmd)
             if not target.exists() or target.stat().st_size == 0:
@@ -290,7 +304,14 @@ def analyze_archive(path, source):
 # Git-tracked and non-ignored local files, including files not yet committed.
 # NUL separation supports paths with spaces and Unicode.
 paths = subprocess.check_output(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"])
-for rel in sorted(set(os.fsdecode(p) for p in paths.split(b"\0") if p)):
+candidates = set(os.fsdecode(p) for p in paths.split(b"\0") if p)
+if args.only:
+    requested = {Path(p).as_posix() for p in args.only}
+    missing = requested - candidates
+    if missing:
+        parser.error("Requested paths not found among repository files: " + ", ".join(sorted(missing)))
+    candidates &= requested
+for rel in sorted(candidates):
     path = root / rel
     if rel == "video-analysis" or rel.startswith("video-analysis/") or path.is_symlink():
         continue
