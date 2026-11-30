@@ -25,8 +25,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: 005 - Course presentation. Estrutura: 3 slides, 2 questões, 2 imagens. Conteúdo original extraído: Where does the Sebastopol goose originally come from? | The Pukeko can be found in Australia? | Sebastapol goose | Pukeko",
-      "topics": [],
+      "description": "Apresentação de três slides sobre o ganso Sebastopol e o pukeko, com fotografias, textos sobre a origem geográfica das aves e duas questões: múltipla escolha e verdadeiro ou falso.",
+      "topics": [
+        "Ornitologia",
+        "Aves",
+        "Biogeografia"
+      ],
       "structure": {
         "slides": 3,
         "questions": 2,
@@ -39,7 +43,7 @@
         "H5P.TrueFalse 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.0.action.params.question",
@@ -91,7 +95,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Fotografias atribuídas a Jackie Aim, University of Edinburgh, com indicação CC BY; licença global U."
+      ]
     },
     {
       "filename": "006-ecce-homo-behold-the-man-6",
@@ -101,14 +107,17 @@
       "type": "Comparação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Comparação de imagens: 006 - Ecce Homo (Behold the Man). Estrutura: 2 imagens. Não foram encontrados trechos textuais descritivos nos campos analisados.",
-      "topics": [],
+      "description": "Comparador de duas fotografias verticais de Ecce Homo, com divisor inicialmente posicionado em 50%, permitindo a comparação visual das imagens.",
+      "topics": [
+        "Arte",
+        "Comparação visual"
+      ],
       "structure": {
         "images": 2
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "006 - Ecce Homo (Behold the Man)",
@@ -119,7 +128,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Ambas as imagens indicam Associated Press (AP), licença C (copyright); não presumir autorização de reutilização."
+      ]
     },
     {
       "filename": "1061-1-lifestyle-changes-174",
@@ -129,15 +140,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: 1061.1 - Lifestyle changes. Estrutura: alternatives: 10. Conteúdo original extraído: Low fat diet | Low sodium diet | Weight loss | Isometric exercise",
-      "topics": [],
+      "description": "Questão de múltiplas respostas sobre modificações de estilo de vida, com dez alternativas e cinco marcadas como corretas no original. Aborda alimentação, peso, tabagismo e consumo de álcool.",
+      "topics": [
+        "Saúde",
+        "Estilo de vida",
+        "Prevenção"
+      ],
       "structure": {
         "alternatives": 10,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "answers.0.text",
@@ -240,7 +255,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito não validado clinicamente; revisar contexto e recomendações antes de reutilizar."
+      ]
     },
     {
       "filename": "1098-2-274",
@@ -330,8 +347,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: 1098-4. slides: 1, images: 1. Conteúdo original extraído: Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell | Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors",
-      "topics": [],
+      "description": "Carrossel de uma imagem GIF sobre a ligação de merozoítos do parasita da malária a receptores de glicoforina na superfície das hemácias; preservado pelo potencial didático visual.",
+      "topics": [
+        "Parasitologia",
+        "Malária",
+        "Hemácias"
+      ],
       "structure": {
         "slides": 1,
         "images": 1
@@ -341,7 +362,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -362,49 +383,13 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Imagem não inspecionada."
       ]
     },
     {
       "filename": "1098-4-276-f1694c3bf667",
-      "folder": "1098-4-276-f1694c3bf667",
-      "title": "1098-4",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Carrossel de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Carrossel de imagens: 1098-4. Estrutura: 1 slides, 1 images. Conteúdo original extraído: Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell | Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors",
-      "topics": [],
-      "structure": {
-        "slides": 1,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.0.params.image.params.alt",
-          "text": "Malarie parasite latches on to the receptor on the surface of membrane of the red blood cell"
-        },
-        {
-          "path": "imageSlides.0.metadata.title",
-          "text": "Life-cycle: blood: red cells: merozoites attaching to glycophorin receptors"
-        }
-      ],
-      "metadata": {
-        "title": "1098-4",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "1098-5-277",
@@ -454,8 +439,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-01 Becks Pregnancy Intro. Estrutura: images: 2, imageSlides: 2. Conteúdo original extraído: Hi remember me? I’m Becks Cann. I’m now 20 years old and my boyfriend Chris and I have just moved in together. I’ve finished my course in childcare and development and I’m working as a childminder. | I’ve just done a home pregnancy test and it was positive. We hadn’t planned to have a baby just yet! I have type 1 diabetes so I know I should have seen my doctor before I became pregnant.",
-      "topics": [],
+      "description": "Introdução narrativa ao caso de Becks, jovem com diabetes tipo 1 que descobre uma gravidez não planejada. Dois slides contextualizam sua situação pessoal e a ausência de preparação pré-concepcional.",
+      "topics": [
+        "Diabetes tipo 1",
+        "Gestação",
+        "Caso clínico"
+      ],
       "structure": {
         "images": 2,
         "imageSlides": 2
@@ -465,7 +454,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -502,7 +491,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Imagens não inspecionadas."
+      ]
     },
     {
       "filename": "1181-03-what-should-beck-039-s-have-done-204",
@@ -512,8 +503,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 1181-03 What should Beck's have done?. hotspots: 4, images: 1. Conteúdo original extraído: Optimum Glycaemic Control Good glycaemic control before pregnancy reduces congenital malformations and stillbirth. Pregnant women should try to maintain blood glucose as near to the non-diabetic range as possible without excessive risk of hypoglycaemia. This usually means targeting blood glucose levels between 4 and 7 mmol/l. | Retinopathy Screening Diabetic retinal disease can deteriorate during pregnancy. Fundal examination before conception and during each trimester is advised. Pregnant women with moderate retinopathy should be referred quickly to an ophthalmologist as neovascularisation can develop rapidly during pregnancy. | Nephropathy Women should be screened for existing nephropathy by testing for microalbuminuria or albuminuria as there is an association between pre-pregnancy nephropathy and poor pregnancy outcome. Proteinuria usually increases during pregnancy and returns to a pre-pregnancy level within three months of delivery.",
-      "topics": [],
+      "description": "Imagem com quatro pontos interativos sobre cuidados pré-concepcionais no diabetes: controle glicêmico, rastreamento de retinopatia e nefropatia e orientações nutricionais, incluindo suplementação de folato.",
+      "topics": [
+        "Diabetes",
+        "Gestação",
+        "Cuidados pré-concepcionais"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -522,7 +517,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -550,7 +545,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Revisar recomendações clínicas e posologia; imagem não inspecionada."
+      ]
     },
     {
       "filename": "1181-04-dr-jaap-190",
@@ -560,8 +557,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-04 Dr Jaap. Estrutura: images: 2, imageSlides: 2. Conteúdo original extraído: Hi I’m Dr Jaap, and I am one of the diabetologists that will be responsible for Becks’ care. | Today I will complete Becks’ diabetes history. What questions do you think are important to ask?",
-      "topics": [],
+      "description": "Dois slides apresentam o médico responsável pelo caso de Becks e convidam o estudante a refletir sobre perguntas relevantes para a anamnese do diabetes, sem correção automática.",
+      "topics": [
+        "Diabetes",
+        "Anamnese",
+        "Raciocínio clínico"
+      ],
       "structure": {
         "images": 2,
         "imageSlides": 2
@@ -571,7 +572,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -608,7 +609,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Imagens não inspecionadas."
+      ]
     },
     {
       "filename": "1181-05-becks-039-glycaemic-control-191",
@@ -651,8 +654,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-06 Becks Meets Dr Jaap. Estrutura: images: 7, imageSlides: 7. Conteúdo original extraído: Dr Jaap: Becks, your HBA1c is very high, we need to get this down to 6% as having poor glycaemic control is dangerous for you and your baby. What type of insulin are you currently using? Adjusting these might help to improve your glycaemic control. | Becks: At the moment I’m using Lantus once a day and Novorapid. | Dr Jaap: Lantus is a long acting insulin which provides a background level, and Novorapid is fast acting and is taken before meals. Do you take Lantus daily before you go to bed and Novorapid at the correct times? Do you have a diary? | Becks: Well, it’s such a hassle you know, with working all the time and preparing for the baby now, sometime I forget to take my insulin before I have my meals and sometimes, I just don’t have the time to test my blood glucose, I think I’ve lost my diary.",
-      "topics": [],
+      "description": "Carrossel de sete slides narrando a consulta de Becks. O diálogo aborda controle glicêmico, tipos e horários de insulina, monitoramento e dificuldades de adesão durante a gestação.",
+      "topics": [
+        "Diabetes tipo 1",
+        "Gestação",
+        "Adesão ao tratamento",
+        "Insulina"
+      ],
       "structure": {
         "images": 7,
         "imageSlides": 7
@@ -662,7 +670,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -719,7 +727,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Metas e orientações originais exigem revisão clínica; imagens não inspecionadas."
+      ]
     },
     {
       "filename": "1181-07-becks-goes-to-see-the-dietician-193",
@@ -729,8 +739,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: 1181-07 Becks goes to see the dietician. Estrutura: hotspots: 8, images: 9. Conteúdo original extraído: Foods which are absorbed into the bloodstream quickly are known as ‘high glycaemic index’ (high GI) foods and these cause a sharp high rise in blood glucose levels. Foods absorbed slowly are known as ‘low GI foods’. In a diabetic pregnancy, low GI foods are recommended as they enable better glycaemic control for the mother. The dietician can give leaflets with advice on GI. | Low GI Foods | Low GI foods | Eat a range of high fibre foods with both soluble and insoluble fibre. Soluble fibre is thought to slow down digestion and absorption of carbohydrates in the intestine, helping to keep blood sugar levels more steady. This includes food such as fruit, vegetables, oats, barley, peas, beans and lentils. Insoluble fibre assists the smooth passage of food through the body by increasing bulk and softness of stools. This includes foods such as wholemeal flour bread, wholegrain breakfast cereals and bran.",
-      "topics": [],
+      "description": "Imagem interativa com oito pontos e nove imagens sobre a consulta nutricional de Becks, abordando índice glicêmico, fibras, vitaminas e gorduras, entre outros aspectos alimentares.",
+      "topics": [
+        "Nutrição",
+        "Diabetes",
+        "Gestação"
+      ],
       "structure": {
         "hotspots": 8,
         "images": 9
@@ -740,7 +754,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -843,7 +857,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Revisar recomendações clínicas e nutricionais; imagens não inspecionadas."
+      ]
     },
     {
       "filename": "1181-08-becks-comes-back-to-see-dr-jaap-a-week-later-194",
@@ -853,8 +869,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-08 Becks comes back to see Dr Jaap a week later. Estrutura: images: 7, imageSlides: 7. Sem texto temático identificável nos campos analisados.",
-      "topics": [],
+      "description": "Carrossel de sete imagens sobre o retorno de Becks ao médico após uma semana. Os textos alternativos são identificadores numéricos e não permitem determinar o conteúdo das etapas sem examinar as imagens.",
+      "topics": [
+        "Diabetes",
+        "Gestação",
+        "Acompanhamento clínico"
+      ],
       "structure": {
         "images": 7,
         "imageSlides": 7
@@ -864,7 +884,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "1181-08 Becks comes back to see Dr Jaap a week later",
@@ -892,7 +912,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Inspeção visual necessária para avaliar conteúdo e acessibilidade."
+      ]
     },
     {
       "filename": "1181-09-how-do-insulin-requirements-change-during-pregnancy-195",
@@ -902,8 +924,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: 1181-09 How do insulin requirements change during pregnancy?. Estrutura: images: 4, imageSlides: 4. Conteúdo original extraído: Insulin requirements during pregnancy graph | Trimester 1: insulin requirements remain unchanged | Trimester 2: insulin requirements rise progressively to 2-4 time the pre-pregnant level | Trimester 3: insulin requirements peak at 32-36 weeks. On delivery at approx 40 weeks, the insulin requirements rapidly fall to the pre-pregnant level",
-      "topics": [],
+      "description": "Carrossel de quatro imagens, incluindo um gráfico e três slides sobre a evolução das necessidades de insulina durante os trimestres da gestação e após o parto, conforme os textos alternativos originais.",
+      "topics": [
+        "Diabetes",
+        "Gestação",
+        "Insulina"
+      ],
       "structure": {
         "images": 4,
         "imageSlides": 4
@@ -913,7 +939,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -958,7 +984,9 @@
           }
         ]
       },
-      "warnings": []
+      "warnings": [
+        "Valores e afirmações exigem revisão clínica; gráfico não inspecionado."
+      ]
     },
     {
       "filename": "1181-10-visit-to-the-clinic-11-weeks-pregnant-196",
@@ -4504,40 +4532,7 @@
     },
     {
       "filename": "3382-1-beta-252-4c05ab45beba-2",
-      "folder": "3382-1-beta-252-4c05ab45beba-2",
-      "title": "3382-1 beta",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: 3382-1 beta. Estrutura: 2 slides, 11 elements, 3 images. Conteúdo original extraído: (a) 95% confidence level; (b) 99% confidence level",
-      "topics": [],
-      "structure": {
-        "slides": 2,
-        "elements": 11,
-        "images": 3
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.0.action.params.alt",
-          "text": "(a) 95% confidence level; (b) 99% confidence level"
-        }
-      ],
-      "metadata": {
-        "title": "3382-1 beta",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "3382-1-hotspots-32",
@@ -4903,44 +4898,7 @@
     },
     {
       "filename": "3391-3-standard-normal-curve-peaks-239-bf7e31e1f5ba",
-      "folder": "3391-3-standard-normal-curve-peaks-239-bf7e31e1f5ba",
-      "title": "3391.3 - Standard Normal Curve Peaks",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Carrossel de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Carrossel de imagens: 3391.3 - Standard Normal Curve Peaks. Estrutura: 4 slides, 4 images. Conteúdo original extraído: t-distributions tend to have greater area under their tails than the Standard Normal curve\u0000 | t-distributions tend to have greater area under their tails than the Standard Normal curve",
-      "topics": [],
-      "structure": {
-        "slides": 4,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.0.params.image.params.alt",
-          "text": "t-distributions tend to have greater area under their tails than the Standard Normal curve\u0000"
-        },
-        {
-          "path": "imageSlides.1.params.image.params.alt",
-          "text": "t-distributions tend to have greater area under their tails than the Standard Normal curve"
-        }
-      ],
-      "metadata": {
-        "title": "3391.3 - Standard Normal Curve Peaks",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "3391-4-fatter-tails-213",
@@ -26821,38 +26779,7 @@
     },
     {
       "filename": "ica-week-2-activity-2-6",
-      "folder": "ica-week-2-activity-2-6",
-      "title": "ICA Week 2 : Activity 2",
-      "mainLibrary": "H5P.DragText",
-      "type": "Arrastar palavras",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar palavras: ICA Week 2 : Activity 2. Conteúdo original extraído: Drag the words into the correct boxes | Arbitration rules that can be chosen by the parties: *UNCITRAL Arbitration Rules* Enforcement of foreign arbitration awards : *New York Convention* Designed to assist States in modernising their laws on arbitral procedur",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Drag the words into the correct boxes"
-        },
-        {
-          "path": "textField",
-          "text": "Arbitration rules that can be chosen by the parties: *UNCITRAL Arbitration Rules* Enforcement of foreign arbitration awards : *New York Convention* Designed to assist States in modernising their laws on arbitral procedure : *UNCITRAL Model Law* National arbitral legislation : *English Arbitration Act* Arbitrations not conducted under the auspices of an institution such as the ICC or LCIA : *Ad hoc Arbitration*"
-        }
-      ],
-      "metadata": {
-        "title": "ICA Week 2 : Activity 2",
-        "language": "en",
-        "mainLibrary": "H5P.DragText",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ica-week-2-activity-2-concepts-a-2",
@@ -35704,74 +35631,7 @@
     },
     {
       "filename": "psr-introductions-28-74173cd21de9",
-      "folder": "psr-introductions-28-74173cd21de9",
-      "title": "PSR introductions",
-      "mainLibrary": "H5P.CoursePresentation",
-      "type": "Apresentação interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Apresentação interativa: PSR introductions. Estrutura: 5 slides, 17 elements, 4 images. Conteúdo original extraído: Meet your School of Divinty Philosophy, Science and Religion hub team | I’m Dr Shoaib Ahmed Malik, Lecturer in Science and Religion and Programme Director of the Philosophy, Science and Religion programme. I am happy to discuss course choices, academic pathways, or any questions related to the content of the programme. I hold doctorates in both science and theology, and my work seeks to integrate insights from both disciplines to address contemporary intellectual challenges. My current research centres on theological anthropology, exploring how developments in evolu | Dr Shoaib Ahmed Malik – Lecturer in Science and Religion",
-      "topics": [],
-      "structure": {
-        "slides": 5,
-        "elements": 17,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.1",
-        "H5P.Shape 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "presentation.slides.0.elements.1.action.params.text",
-          "text": "Meet your School of Divinty Philosophy, Science and Religion hub team"
-        },
-        {
-          "path": "presentation.slides.1.elements.2.action.params.text",
-          "text": "I’m Dr Shoaib Ahmed Malik, Lecturer in Science and Religion and Programme Director of the Philosophy, Science and Religion programme. I am happy to discuss course choices, academic pathways, or any questions related to the content of the programme. I hold doctorates in both science and theology, and my work seeks to integrate insights from both disciplines to address contemporary intellectual challenges. My current research centres on theological anthropology, exploring how developments in evolu"
-        },
-        {
-          "path": "presentation.slides.1.elements.3.action.params.text",
-          "text": "Dr Shoaib Ahmed Malik – Lecturer in Science and Religion"
-        },
-        {
-          "path": "presentation.slides.2.elements.1.action.params.text",
-          "text": "Karen Duncan – Student Adviser"
-        },
-        {
-          "path": "presentation.slides.2.elements.3.action.params.text",
-          "text": "Hi, I’m Karen the Student Adviser for Post Graduate Taught students. In the School of Divinity, we pride ourselves on the quality of our student support. As your student adviser, I’m your first point of contact for pastoral support, so please do reach out if you have any queries or concerns around your studies. You can contact me Monday to Friday, 9:00am–4:30pm at:&nbsp; div.student.support@ed.ac.uk For more information on Student Support please see the School's Sharepoint site where you can acc"
-        },
-        {
-          "path": "presentation.slides.3.elements.0.action.params.text",
-          "text": "Meghan Clark – Teaching and Student Services Support Officer"
-        },
-        {
-          "path": "presentation.slides.3.elements.2.action.params.text",
-          "text": "Hello! My name is Meghan and I’m the Teaching and Student Services Support Officer at the School of Divinity. You may have received emails from me already during the admissions process, as my role includes programme administrator for the Philosophy, Science and Religion online programme. Please don’t hesitate to get in touch if you have any questions. If I can’t answer them, I’ll be able to direct you to someone who can. You can contact me at Div.TeachingAdmin@ed.ac.uk ."
-        },
-        {
-          "path": "presentation.slides.4.elements.1.action.params.text",
-          "text": "Juli Colaianni – Learning Technologist"
-        },
-        {
-          "path": "presentation.slides.4.elements.3.action.params.text",
-          "text": "Hi everyone! I'm Juli, the Learning Technologist at the School of Divinity. I designed and set up this Philosophy, Science and Religion Hub and my goal is to help you have the best student experience as an online learner. I'm here to help Bethany, Karen, Amy, and Suzanne with all of the technical aspects of your programme, especially in relation to your Learn sites. I'm passionate about online learning, so please feel free to provide any feedback relating to your online learning experience in an"
-        }
-      ],
-      "metadata": {
-        "title": "PSR introductions",
-        "language": "en",
-        "mainLibrary": "H5P.CoursePresentation",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "questions-on-health-and-disease-31",
@@ -36069,92 +35929,7 @@
     },
     {
       "filename": "rate-the-references-13-41dd17e004aa",
-      "folder": "rate-the-references-13-41dd17e004aa",
-      "title": "Rate the references",
-      "mainLibrary": "H5P.InteractiveBook",
-      "type": "H5P.InteractiveBook",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.InteractiveBook: Rate the references. Estrutura: 3 images, 2 chapters, 12 components, 8 hotspots. Conteúdo original extraído: Stack of books in New College Library | Rate the references | Read the following paragraph from an imaginary essay about the historical accuracy of the Bible. Please note: All of the scholars and references are fictional. As you read, consider the following: How would you rate its references? What advice would you give to its author to improve the references?",
-      "topics": [],
-      "structure": {
-        "images": 3,
-        "chapters": 2,
-        "components": 12,
-        "hotspots": 8
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Column 1.16",
-        "H5P.DocumentationTool 1.8",
-        "H5P.Image 1.1",
-        "H5P.ImageHotspots 1.10",
-        "H5P.StandardPage 1.5",
-        "H5P.Text 1.1",
-        "H5P.TextInputField 1.2"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "bookCover.coverMedium.params.alt",
-          "text": "Stack of books in New College Library"
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.taskDescription",
-          "text": "Rate the references"
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.pagesList.0.params.elementList.0.params.text",
-          "text": "Read the following paragraph from an imaginary essay about the historical accuracy of the Bible. Please note: All of the scholars and references are fictional. As you read, consider the following: How would you rate its references? What advice would you give to its author to improve the references?"
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.pagesList.0.metadata.title",
-          "text": "Introduction"
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.1.params.text",
-          "text": "Consider the following questions and add your thoughts to the provided textboxes."
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.2.params.taskDescription",
-          "text": "How would you rate the references?"
-        },
-        {
-          "path": "chapters.0.params.content.0.content.params.pagesList.1.params.elementList.3.params.taskDescription",
-          "text": "What advice would you give to the author to improve the references?"
-        },
-        {
-          "path": "chapters.1.params.content.0.content.params.text",
-          "text": "Select each of the following hotspots to read comments on each reference."
-        },
-        {
-          "path": "chapters.1.params.content.1.content.params.hotspots.0.content.0.params.text",
-          "text": "This sentence gives common knowledge, so it does not really need a reference."
-        },
-        {
-          "path": "chapters.1.params.content.1.content.params.hotspots.1.content.0.params.text",
-          "text": "It's great that there is a citation here. Depending on the source, a page reference to the relevant section of Chung's argument might be helpful."
-        },
-        {
-          "path": "chapters.1.params.content.1.content.params.hotspots.2.content.0.params.text",
-          "text": "A reference is needed here. Which scholars oppose this view?"
-        },
-        {
-          "path": "chapters.1.params.content.1.content.params.hotspots.3.content.0.params.text",
-          "text": "Even though this quotation comes from a documentary rather than a written article, it still needs to be referenced fully. The name of the speaker and the title of the documentary aren't enough."
-        }
-      ],
-      "metadata": {
-        "title": "Rate the references",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveBook",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "recombinant-frequencies-and-interference-6",
@@ -43880,17 +43655,17 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 185,
-    "remaining": 699,
+    "discarded": 191,
+    "remaining": 693,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 12,
-      "duplicateContent": 71,
+      "duplicateContent": 77,
       "duplicateImages": 10,
       "emptyOrMediaOnly": 41,
       "testOrPlaceholder": 24,
       "trivial": 27
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica."
   }
 }
