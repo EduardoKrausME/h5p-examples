@@ -9,7 +9,7 @@
 
 ## Descrição visual
 
-Slide branco, complexo de círculos coloridos e traço preto à esquerda, oval cinza Co e marcador X ligados ao oval C. Sinal de adição preto separa o complexo de grande esfera azul de agarose com quatro ovais Calm conectados; setas azuis identificam C e um Calm.
+Slide branco, complexo de círculos coloridos e traço preto à esquerda, oval cinza Co separado, acima do complexo, e marcador X ligado ao oval C. Sinal de adição preto separa o complexo de grande esfera azul de agarose com quatro ovais Calm conectados; setas azuis identificam C e um Calm.
 
 ## Texto original da imagem
 
