@@ -24913,15 +24913,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 1 : Activity 1.5. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Process in which a third party selected by the parties is authorised to render a binding decision on a dispute without the use of adjudicative procedures. Select the CORRECT option: | Conciliation | Baseball arbitration | Expert determination",
-      "topics": [],
+      "description": "Questão de quatro alternativas sobre determinação por especialista como forma de resolução de disputas, distinguindo-a de conciliação e arbitragem, com feedback explicativo.",
+      "topics": [
+        "Direito",
+        "Resolução de conflitos",
+        "Determinação por especialista"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -24963,15 +24967,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 1 : Activity 2. Estrutura: 5 alternativas, 1 questões. Conteúdo original extraído: Which of the following is TRUE about confidentiality in international arbitration. Select ALL correct statements: | A key advantage of arbitration is confidentiality. The confidential nature of arbitral proceedings ensures that trade secrets and sensitive commercial information, among others, are not disclosed to the public, competito | The general duty of confidentiality is often implied. In contrast, some legal systems have explicitly included such an obligation in their respective national arbitral legislation. | Whilst confidentiality is the general rule, there are exceptions to it. Disclosure may be necessary in the interests of justice or in order to protect a party’s lawful interest.",
-      "topics": [],
+      "description": "Questão de cinco afirmações sobre confidencialidade na arbitragem internacional, proteção de informações comerciais, exceções e diferenças em relação ao processo judicial.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Confidencialidade"
+      ],
       "structure": {
         "alternatives": 5,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25007,7 +25015,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Todas as alternativas estão marcadas como corretas. Verificar variações conforme a jurisdição."
+      ]
     },
     {
       "filename": "ica-week-1-activity-3-5",
@@ -25017,16 +25027,22 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 1 : Activity 3. Estrutura: 8 answers. Conteúdo original extraído: Which of the following are important international arbitral institutions? Select ALL correct options:",
-      "topics": [],
+      "description": "Questão de múltiplas respostas para identificar instituições arbitrais internacionais como LCIA, SIAC, SCC, AAA e CIETAC e distingui-las da UNCITRAL.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Instituições arbitrais"
+      ],
       "structure": {
-        "answers": 8
+        "answers": 8,
+        "questions": 1,
+        "alternatives": 8
       },
       "embeddedLibraries": [
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25042,7 +25058,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Referências institucionais não atualizadas."
+      ]
     },
     {
       "filename": "ica-week-2-activity-2-48",
@@ -25119,12 +25137,18 @@
       "type": "Arrastar palavras",
       "language": "en",
       "license": "U",
-      "description": "Arrastar palavras: ICA Week 2 : Activity 3. Conteúdo original extraído: Drag the words into the correct boxes | Rules that function in ad hoc or institutional arbitrations : *UNCITRAL Arbitration Rules* Enforcement of arbitration agreements: *New York Convention* Enshrines broadly accepted principles of arbitration : *UNCITRAL Mod",
-      "topics": [],
-      "structure": {},
+      "description": "Exercício de arrastar três expressões para associar as regras de arbitragem UNCITRAL, a Convenção de Nova York e a Lei Modelo UNCITRAL às suas respectivas funções.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "UNCITRAL"
+      ],
+      "structure": {
+        "blanks": 3
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -25154,15 +25178,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 3 : Activity 1 : B. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: FujiMobile is a Japanese company and KoGadgets is a South-Korean company. They entered into a contract for the sale of rear-facing smartphone cameras. The contract includes the following arbitration clause: “Any arbitrat | The lex arbitri or law governing the procedure | The law governing the arbitration agreement | The substantive law or law governing the contract",
-      "topics": [],
+      "description": "Caso de contrato internacional de fornecimento de câmeras de smartphones, com questão sobre qual lei rege o mérito de uma disputa por descumprimento contratual e indenização.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Direito contratual"
+      ],
       "structure": {
         "alternatives": 3,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25200,15 +25228,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 3 : Activity 1 : C. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: Esportazioni Siciliani SpA is an Italian company which operates an import-export business and Cafe Cusco is a company incorporated in Peru. Cafe Cusco sold 30 tons of Arabica coffee beans to Esportazioni Siciliani. After | The lex arbitri or law governing the procedure | The law governing the arbitration agreement | The substantive law or law governing the contract",
-      "topics": [],
+      "description": "Caso de comércio internacional de café com discussão sobre validade material de convenção arbitral e identificação da lei aplicável à controvérsia.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Convenção de arbitragem"
+      ],
       "structure": {
         "alternatives": 3,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25246,15 +25278,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 3 : Activity 1 : D. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: American Polyesters Co and P&T Fashion entered into a contract of sales of goods which includes the following clause: “Any dispute arising under this contract shall be settled by ad hoc arbitration. The arbitral proceedi | The lex arbitri or law governing the procedure | The law governing the arbitration agreement | The substantive law or law governing the contract",
-      "topics": [],
+      "description": "Caso de arbitragem ad hoc em Montreal no qual uma parte não coopera na nomeação do árbitro, com questão sobre a lei aplicável ao procedimento de nomeação.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Lex arbitri"
+      ],
       "structure": {
         "alternatives": 3,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25292,15 +25328,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 4 : Activity 2 : Ground no.1. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Refinero, a French oil distributor, entered a contract with EmirOil, a Qatari oil company, under the terms of which Refinero agreed to distribute EmirOil’s petroleum products. The contract included the following clauses: | The competence-competence doctrine does not have application in this case since EmirOil started court proceedings before Refinero referred the dispute to arbitration. | EmirOil’s ground to challenge Clair’s jurisdiction on the basis of the existence of court proceedings might not succeed. | Clair should apply Article 16 of the Model Law.",
-      "topics": [],
+      "description": "Caso hipotético de distribuição de petróleo com seis alternativas sobre competência do árbitro para decidir sua própria jurisdição diante de processo judicial paralelo na França.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Competência-competência"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25340,7 +25380,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito jurídico não atualizado."
+      ]
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-2-22",
@@ -25350,15 +25392,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 4 : Activity 2 : Ground no.2. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Refinero, a French oil distributor, entered a contract with EmirOil, a Qatari oil company, under the terms of which Refinero agreed to distribute EmirOil’s petroleum products. The contract included the following clauses: | The separability issue is governed by the substantive law of the contract. Under Utopian law, the principle of separability is not recognised so the arbitration clause is rescinded together with the underlying contract. | If the jurisdiction of Clair has been confirmed in accordance with the principle of competence-competence, the arbitration clause survives any claim of invalidity or inexistence. | Arbitration agreements are always separable or severable from the contract within which they are found.",
-      "topics": [],
+      "description": "Segunda parte do caso Refinero e EmirOil, com seis alternativas sobre autonomia da cláusula arbitral diante de rescisão do contrato principal e a lei aplicável à separabilidade.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Separabilidade"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25398,7 +25444,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito jurídico não atualizado."
+      ]
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-3-23",
@@ -25408,15 +25456,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 4 : Activity 2 : Ground no.3. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Refinero, a French oil distributor, entered a contract with EmirOil, a Qatari oil company, under the terms of which Refinero agreed to distribute EmirOil’s petroleum products. The contract included the following clauses: | The interpretation of the arbitration clause is governed by the law of Utopia. | The tortious dispute does not fall within the scope of clause 21 since that clause exclusively refers to arbitration ‘under’ the contract. | The interpretation of the arbitration clause is governed by English law.",
-      "topics": [],
+      "description": "Terceira parte do caso Refinero e EmirOil, com seis alternativas sobre interpretação e alcance da convenção arbitral para pretensões extracontratuais e referência ao caso Fiona Trust.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Interpretação contratual"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25456,7 +25508,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito e jurisprudência não atualizados."
+      ]
     },
     {
       "filename": "ica-week-5-activity-1-a-24",
@@ -25466,12 +25520,19 @@
       "type": "H5P.MultiChoice",
       "language": "en",
       "license": "U",
-      "description": "H5P.MultiChoice: ICA Week 5 : Activity 1 : A. . Conteúdo original extraído: The challenge must be raised promptly after the arbitrator nomination and, in any case, no later than 15 days after the circumstances giving raise to the challenge became known to Mathias. | The first step which Mathias should take is to raise the challenge before the arbitrator. In other words, the first procedural stage is to invite Paul to withdraw | If Mathias’ challenge had already been considered and rejected by Paul, Mathias still has the option of an “institutional or internal challenge” which will be resolved by the appointing authority selected by the parties",
-      "topics": [],
-      "structure": {},
+      "description": "Caso hipotético sobre impugnação de árbitro por possível conflito de interesses, com sete afirmações sobre prazos, autoridade nomeadora, procedimento interno e intervenção judicial.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Imparcialidade"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 7
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "answers.0.text",
@@ -25519,7 +25580,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Todas as alternativas estão marcadas como corretas. Normas e prazos não atualizados."
+      ]
     },
     {
       "filename": "ica-week-5-activity-1-b-25",
@@ -25529,15 +25592,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 5 : Activity 1 : B. Estrutura: 7 alternativas, 1 questões. Conteúdo original extraído: Mathias, an Austrian engineer, entered into a contract with Utomic plc, a Utopian company which operates nuclear power stations in Utopia. According to that contract, Mathias agreed to provide technical advice in connect | The arbitrator must disclose information related to the shares that he owns in C’energie | Paul should be removed due to lack of impartiality since he is prejudging the merits of the dispute and giving priority to Utomic’s expert rather than to Mathias’ expert. | Paul’s lunch with Lynette raises justifiable doubts as to his independence and impartiality. As a result, Paul should be removed.",
-      "topics": [],
+      "description": "Questão de sete alternativas sobre independência e imparcialidade do árbitro no caso Mathias e Utomic, considerando participação acionária, comportamento em audiência e diretrizes da IBA.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Conflito de interesses"
+      ],
       "structure": {
         "alternatives": 7,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25581,7 +25648,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito e diretrizes da IBA não atualizados."
+      ]
     },
     {
       "filename": "ica-week-5-activity-1-c-26",
@@ -25591,12 +25660,17 @@
       "type": "H5P.Essay",
       "language": "en",
       "license": "U",
-      "description": "H5P.Essay: ICA Week 5 : Activity 1 : C. . Conteúdo original extraído: How would your advice differ in Part B, if at all, if Paul had said during the hearings: “In my experience all Austrians are liars”?",
-      "topics": [],
+      "description": "Questão discursiva sobre parcialidade manifesta de um árbitro por declaração preconceituosa contra testemunhas de determinada nacionalidade, com resposta-modelo baseada em precedente judicial.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Imparcialidade",
+        "Ética"
+      ],
       "structure": {},
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -25612,7 +25686,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "A avaliação automática por palavras-chave não substitui a correção da argumentação."
+      ]
     },
     {
       "filename": "ica-week-5-activity-2-29",
@@ -25622,8 +25698,12 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: ICA Week 5 : Activity 2 : D. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
+      "description": "Exercício de três lacunas sobre conflito de interesses decorrente de nomeação anterior da mesma árbitra por uma das partes, aplicando listas e princípios das diretrizes IBA.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Conflito de interesses"
+      ],
       "structure": {
         "questions": 1
       },
@@ -25631,7 +25711,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -25647,7 +25727,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Numeração e edição das diretrizes não verificadas."
+      ]
     },
     {
       "filename": "ica-week-5-activity-2-a-7",
@@ -25657,8 +25739,12 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: ICA Week 5 : Activity 2 : A. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
+      "description": "Exercício de três lacunas sobre possível impugnação de árbitra que publicou artigo acadêmico com interpretação jurídica contrária à posição de uma parte.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Imparcialidade"
+      ],
       "structure": {
         "questions": 1
       },
@@ -25666,7 +25752,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -25682,7 +25768,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Instrução menciona lista amarela, mas o sistema de listas IBA exige conferência na edição aplicável."
+      ]
     },
     {
       "filename": "ica-week-5-activity-2-b-27",
@@ -25692,8 +25780,12 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: ICA Week 5 : Activity 2 : B. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
+      "description": "Exercício de três lacunas sobre atuação profissional anterior de árbitra em litígio não relacionado contra uma das partes e relevância do tempo decorrido, segundo diretrizes IBA.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Conflito de interesses"
+      ],
       "structure": {
         "questions": 1
       },
@@ -25701,7 +25793,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -25717,7 +25809,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Numeração e gabarito das diretrizes não verificados."
+      ]
     },
     {
       "filename": "ica-week-5-activity-2-c-28",
@@ -25727,8 +25821,13 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: ICA Week 5 : Activity 2 : C. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
+      "description": "Exercício de seis lacunas que diferencia relação acadêmica anterior entre árbitra e advogado de aconselhamento jurídico prestado sobre o próprio litígio.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Imparcialidade",
+        "Ética"
+      ],
       "structure": {
         "questions": 1
       },
@@ -25736,7 +25835,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -25752,7 +25851,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Diretrizes da IBA não atualizadas."
+      ]
     },
     {
       "filename": "ica-week-7-activity-1-42",
@@ -25762,15 +25863,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 7 : Activity 1 : A. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Select the CORRECT advisory statements: | A. In international arbitration, only arbitrators have the power to render provisional and protective measures. Consequently, Andrew’s application will fail. | B. If England is the seat, an English court will always render an interim remedy in order to protect the arbitral process. | C. In this case, there is a sufficient connection with England due to the location of the arbitral seat. Therefore, the English courts are the primary judicial forum for the granting of interim measures of protection. Ho",
-      "topics": [],
+      "description": "Questão de seis alternativas sobre medidas cautelares judiciais em apoio à arbitragem com sede na Inglaterra, incluindo conexão territorial e bloqueio de ativos.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Medidas cautelares"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25810,7 +25915,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Enunciado remete a caso anterior não incluído. Direito inglês não atualizado."
+      ]
     },
     {
       "filename": "ica-week-7-activity-1-b-43",
@@ -25820,15 +25927,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 7 : Activity 1 : B. Estrutura: 6 alternativas, 1 questões. Conteúdo original extraído: Select the CORRECT advisory statements: | A. The connection with England is weak since the bank account is in Cayman Islands and the defendant is a Utopian resident. However, the English courts would render a freezing injunction in order to protect the arbitral  | B. The Utopian courts (rather than the English courts) seem more suitable for the granting of provisional relief. | C. An English court cannot grant provisional measures if the seat of arbitration is outside England.",
-      "topics": [],
+      "description": "Questão de seis alternativas sobre medidas cautelares em arbitragem internacional envolvendo ativos no exterior, conexão com a Inglaterra e adequação do foro judicial.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Medidas cautelares"
+      ],
       "structure": {
         "alternatives": 6,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25868,7 +25979,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Depende de contexto anterior. Direito aplicável não atualizado."
+      ]
     },
     {
       "filename": "ica-week-7-activity-2-a-44",
@@ -25899,14 +26012,18 @@
       "type": "Verdadeiro ou falso",
       "language": "en",
       "license": "U",
-      "description": "Verdadeiro ou falso: ICA Week 7 : Activity 2 : B. Estrutura: 1 questões. Conteúdo original extraído: Antisuit injunctions are remedies for breach of a negative obligation not to litigate arbitrable disputes.",
-      "topics": [],
+      "description": "Questão de verdadeiro ou falso sobre medidas judiciais anti-suit destinadas a impedir litigância em desacordo com obrigação de submeter disputas à arbitragem.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Anti-suit injunction"
+      ],
       "structure": {
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25922,7 +26039,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito jurídico não atualizado."
+      ]
     },
     {
       "filename": "ica-week-7-activity-2-d-47",
@@ -25932,14 +26051,18 @@
       "type": "Verdadeiro ou falso",
       "language": "en",
       "license": "U",
-      "description": "Verdadeiro ou falso: ICA Week 7 : Activity 2 : D. Estrutura: 1 questões. Conteúdo original extraído: Anti-arbitration injunctions are controversial remedies forbidding a party from pursuing its claim in arbitration on the basis that there is no valid arbitration agreement.",
-      "topics": [],
+      "description": "Questão de verdadeiro ou falso sobre medidas anti-arbitration injunction que impedem o prosseguimento de demanda arbitral sob alegação de inexistência de convenção válida.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Medidas judiciais"
+      ],
       "structure": {
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -25955,7 +26078,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito jurídico não atualizado."
+      ]
     },
     {
       "filename": "ica-week-8-activity-1-49",
@@ -25965,15 +26090,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 8 : Activity 1. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Regarding the right of the parties to appeal on a point of law under Scots and English law, which of the following is correct? | A. The right of the parties to appeal on a point of law is very wide but it can be excluded by the parties’ agreement. | B. An appeal on a point of law confers Scots and English courts the power to rule on a question of foreign law applicable to the merits of the dispute. | C. The right to appeal on a point of law is very limited under Scots and English law",
-      "topics": [],
+      "description": "Questão de quatro alternativas com feedback sobre limites do recurso por questão de direito contra sentença arbitral nas legislações escocesa e inglesa.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Recursos"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -26005,7 +26134,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Legislação e gabarito não atualizados."
+      ]
     },
     {
       "filename": "ica-week-8-activity-2-50",
@@ -26015,15 +26146,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: ICA Week 8 : Activity 2. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: Which of the following is true about the jurisdiction of national courts to set aside arbitral awards? | A. It is widely acknowledged that the courts of the seat have exclusive jurisdiction to set aside an arbitral award. | B. Whilst it is true that the courts of the seat have jurisdiction to set aside arbitral awards, such jurisdiction is not exclusive. The courts of other legal systems are allowed to vacate arbitral awards obtained by fra | C. The courts of the country where the assets are located have jurisdiction to annul, vacate or refuse enforcement of a foreign arbitral award.",
-      "topics": [],
+      "description": "Questão de quatro alternativas sobre competência dos tribunais nacionais para anular sentenças arbitrais, distinguindo tribunais da sede de tribunais de execução.",
+      "topics": [
+        "Direito",
+        "Arbitragem internacional",
+        "Anulação de sentença arbitral"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -26055,7 +26190,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito jurídico não atualizado."
+      ]
     },
     {
       "filename": "identification-of-zebrafish-46",
@@ -26065,8 +26202,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Identification of zebrafish. Estrutura: 3 slides, 4 imagens. Conteúdo original extraído: Zebrafish shoal in tank | Start over? | Identification methods | EU 4.8 Identification of Individual animals",
-      "topics": [],
+      "description": "Apresentação de três slides sobre identificação individual de peixes-zebra em pesquisa, com cartões que comparam marcação, características fenotípicas e identificação temporária.",
+      "topics": [
+        "Zoologia",
+        "Peixe-zebra",
+        "Bem-estar animal",
+        "Pesquisa"
+      ],
       "structure": {
         "slides": 3,
         "images": 4
@@ -26077,7 +26219,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.1.action.params.title",
@@ -26141,7 +26283,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Métodos invasivos e requisitos regulatórios exigem avaliação especializada."
+      ]
     },
     {
       "filename": "identify-different-types-of-writing-25",
@@ -26151,18 +26295,23 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Identify different types of writing. Estrutura: 7 slides, 7 imagens. Conteúdo original extraído: Survivin-Borealin-INCENP | Plasmid | Biochemical timer | Avian sex chromosomes",
-      "topics": [],
+      "description": "Apresentação de sete slides com exercícios de associação entre quatro exemplos de textos científicos e suas características, incluindo extensão e quantidade de referências.",
+      "topics": [
+        "Escrita acadêmica",
+        "Publicações científicas",
+        "Leitura crítica"
+      ],
       "structure": {
         "slides": 7,
-        "images": 7
+        "images": 7,
+        "questions": 7
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1",
         "H5P.DragQuestion 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.question.task.elements.0.type.params.text",
@@ -26199,7 +26348,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Seis atividades repetem o título Number of references. Inspecionar fundos para confirmar critérios."
+      ]
     },
     {
       "filename": "image-choice-30",
@@ -26300,8 +26451,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Image hotspots - Front view - 003. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: Centralise the pelvis | Correct seat width | Midline trunk position | Midline head position",
-      "topics": [],
+      "description": "Imagem de seis pontos sobre posicionamento frontal de paciente sentado, com alinhamento de pelve, tronco e cabeça, largura do assento, rotação dos ombros e posicionamento das pernas.",
+      "topics": [
+        "Fisioterapia",
+        "Reabilitação",
+        "Posicionamento postural"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 1
@@ -26310,7 +26465,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -26370,7 +26525,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Orientações clínicas não validadas."
+      ]
     },
     {
       "filename": "image-hotspots-side-view-9",
@@ -26380,8 +26537,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Image hotspots - Side view. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: Bottom right back in chair | Correct seat depth | Correct seat height | Correct arm height",
-      "topics": [],
+      "description": "Imagem de seis pontos sobre posicionamento lateral de paciente sentado, incluindo profundidade e altura do assento, altura de apoios e encosto e suporte dos pés.",
+      "topics": [
+        "Fisioterapia",
+        "Reabilitação",
+        "Ergonomia"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 1
@@ -26390,7 +26551,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -26450,7 +26611,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Orientações clínicas não validadas."
+      ]
     },
     {
       "filename": "image-sequencing-example-planets-quiz-1",
@@ -26480,8 +26643,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: Image slider test - not used. slides: 32, images: 31. Conteúdo original extraído: The evaluation of large-scale speed limit policies in two major UK cities | The 20mph project | 1. The 20mph project",
-      "topics": [],
+      "description": "Carrossel de 32 slides sobre avaliação de políticas de limite de velocidade de 20 mph em Edimburgo e Belfast, abordando metodologia, processo político, liderança, apoio público e implementação.",
+      "topics": [
+        "Saúde pública",
+        "Segurança viária",
+        "Políticas públicas"
+      ],
       "structure": {
         "slides": 32,
         "images": 31
@@ -26491,7 +26658,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -26584,7 +26751,8 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Um slide não contém arquivo de imagem, mas possui texto alternativo. Variante de carrossel com conteúdo substancial."
       ]
     },
     {
@@ -26621,14 +26789,18 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Key areas that influence consumer behaviour towards sustainability. Estrutura: 3 imagens. Conteúdo original extraído: Start over? | Cost, taste, health and habit | Identity | Meat and masculinity",
-      "topics": [],
+      "description": "Três cartões ilustrados sobre fatores que influenciam escolhas alimentares, incluindo preço, sabor, saúde, hábito, identidade e normas sociais relacionadas ao consumo de carne.",
+      "topics": [
+        "Comportamento do consumidor",
+        "Alimentação",
+        "Psicologia social"
+      ],
       "structure": {
         "images": 3
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -26682,8 +26854,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Influencing factors. Estrutura: 10 painéis. Conteúdo original extraído: Economics | Information | Values, beliefs and attitudes | Norms and identity",
-      "topics": [],
+      "description": "Acordeão de dez painéis sobre decisões de compra de alimentos, abordando economia, informação, valores, normas, autonomia, hábitos, emoções, ambiente, autorregulação e fatores sociais.",
+      "topics": [
+        "Comportamento do consumidor",
+        "Sistemas alimentares",
+        "Psicologia social"
+      ],
       "structure": {
         "panels": 10
       },
@@ -26691,7 +26867,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -26793,16 +26969,21 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: Información personal (Personal information). Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words.",
-      "topics": [],
+      "description": "Exercício de seis lacunas em diálogo de espanhol para praticar apresentação pessoal, nome, sobrenome e local de residência.",
+      "topics": [
+        "Espanhol",
+        "Comunicação",
+        "Gramática"
+      ],
       "structure": {
-        "questions": 1
+        "questions": 1,
+        "blanks": 6
       },
       "embeddedLibraries": [
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -26877,8 +27058,13 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: Insulin's physiological role. Estrutura: 7 slides, 7 images. Conteúdo original extraído: No alternative text | After a meal, blood glucose is raise | Raised blood glucose stimulates the pancreas to secrete more insulin.",
-      "topics": [],
+      "description": "Carrossel de sete imagens sobre ação fisiológica da insulina após refeições, incluindo secreção pancreática, captação de glicose, armazenamento de energia e relação com o glucagon.",
+      "topics": [
+        "Fisiologia",
+        "Endocrinologia",
+        "Insulina",
+        "Metabolismo"
+      ],
       "structure": {
         "slides": 7,
         "images": 7
@@ -26888,7 +27074,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -26928,43 +27114,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Imagens não inspecionadas e explicações fisiológicas não validadas."
+      ]
     },
     {
       "filename": "interactive-book-2",
-      "folder": "interactive-book-2",
-      "title": "Interactive book",
-      "mainLibrary": "H5P.InteractiveBook",
-      "type": "Livro interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Livro interativo: Interactive book. Estrutura: 1 capítulos. Conteúdo original extraído: Fill in the missing words",
-      "topics": [],
-      "structure": {
-        "chapters": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Blanks 1.12",
-        "H5P.Column 1.13"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "chapters.0.params.content.0.content.params.text",
-          "text": "Fill in the missing words"
-        }
-      ],
-      "metadata": {
-        "title": "Interactive book",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveBook",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-book-2-7f1dd2d9a265",
@@ -27030,11 +27186,15 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: H5P and the Interactive Book. Estrutura: 3 capítulos, 1 questões, 1 imagens. Conteúdo original extraído: I can add an H5P plugin to my WordPress site | Interactive book interface | What is H5P? \"H5P is a completely free and open technology, licensed with the MIT license.\" “H5P makes it easy to create, share and reuse HTML5 content and applications. H5P empowers everyone to create rich and interacti | Migration project for Chest, Heart & Stroke Scotland (CHSS) using H5P Our largest project to date using H5P was a migration one for CHSS. The Interactive Content Team have a long-standing relationship with CHSS and have ",
-      "topics": [],
+      "description": "Livro interativo de três capítulos sobre tecnologia H5P, uso do tipo Interactive Book e composição com Column, incluindo exemplos de lacunas e múltipla escolha e relato de migração de conteúdo.",
+      "topics": [
+        "Tecnologia educacional",
+        "H5P",
+        "Autoria de atividades"
+      ],
       "structure": {
         "chapters": 3,
-        "questions": 1,
+        "questions": 2,
         "images": 1
       },
       "embeddedLibraries": [
@@ -27045,7 +27205,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.1.params.content.4.content.params.question",
@@ -27105,62 +27265,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Relato histórico de versão beta, não representa recursos atuais."
+      ]
     },
     {
       "filename": "interactive-video-16",
-      "folder": "interactive-video-16",
-      "title": "016 - Interactive video",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: 016 - Interactive video. Estrutura: 2 interações, 2 questões. Conteúdo original extraído: Some of the actors in this video are from which popular Scottish TV series? | Is Craiglang in Glasgow? | Choose the correct statement. | Think FAST Video",
-      "topics": [],
-      "structure": {
-        "interactions": 2,
-        "questions": 2
-      },
-      "embeddedLibraries": [
-        "H5P.SingleChoiceSet 1.11",
-        "H5P.Summary 1.10",
-        "H5P.TrueFalse 1.5"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.choices.0.question",
-          "text": "Some of the actors in this video are from which popular Scottish TV series?"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.question",
-          "text": "Is Craiglang in Glasgow?"
-        },
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Think FAST Video"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.label",
-          "text": "Question 2"
-        }
-      ],
-      "metadata": {
-        "title": "016 - Interactive video",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "licenseExtras": "\n\tStandard YouTube Licence\n\n"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-video-example-12",
@@ -27170,8 +27281,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Hotspot - example. Estrutura: 1 pontos interativos, 3 imagens. Conteúdo original extraído: Hi there! I am now in my last trimester; only about another month to go now. I am counting the days! Chris and I have started to attend ante-natal classes. My belly is growing, and I am getting a bit tired. I am a bit wo",
-      "topics": [],
+      "description": "Imagem com um ponto interativo sobre Becks no último trimestre da gestação, contextualizando preparação para o nascimento e preocupações relacionadas ao acompanhamento clínico.",
+      "topics": [
+        "Gestação",
+        "Diabetes",
+        "Caso clínico"
+      ],
       "structure": {
         "hotspots": 1,
         "images": 3
@@ -27180,7 +27295,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -27196,75 +27311,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Conteúdo visual não inspecionado."
+      ]
     },
     {
       "filename": "interactive-video-example-2-42",
-      "folder": "interactive-video-example-2-42",
-      "title": "Interactive video - example",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: Interactive video - example. Estrutura: 5 interações. Conteúdo original extraído: Choose the correct statement. | Interactive Video | Infection in the udder | Add an image",
-      "topics": [],
-      "structure": {
-        "interactions": 5
-      },
-      "embeddedLibraries": [
-        "H5P.IVHotspot 1.2",
-        "H5P.Image 1.1",
-        "H5P.Link 1.3",
-        "H5P.Nil 1.0",
-        "H5P.Summary 1.10",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Interactive Video"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.title",
-          "text": "Infection in the udder"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.action.params.title",
-          "text": "Add an image"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.text",
-          "text": "Something about milking dairy cattle"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.label",
-          "text": "Dairy cow"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "1:59 Submit Screen"
-        }
-      ],
-      "metadata": {
-        "title": "Interactive video - example",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "interactive-video-example-4-49",
@@ -27274,8 +27327,13 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: Interactive video - example 2. Estrutura: 6 interações, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Interactive Video | Visit the SCADR website | View the ADR UK video on YouTube",
-      "topics": [],
+      "description": "Vídeo com quatro pontos de navegação entre páginas e dois links externos para materiais da SCADR e ADR UK, demonstrando navegação não linear por conteúdo audiovisual.",
+      "topics": [
+        "Tecnologia educacional",
+        "H5P",
+        "Vídeo interativo",
+        "Pesquisa de dados"
+      ],
       "structure": {
         "interactions": 6,
         "video": 1
@@ -27286,7 +27344,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -27326,7 +27384,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Conteúdo do vídeo não inspecionado."
+      ]
     },
     {
       "filename": "intraoperative-supportive-care-1",
@@ -27336,15 +27396,19 @@
       "type": "Associação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Associação de imagens: Intraoperative supportive care. Estrutura: 3 cartões, 6 imagens. Conteúdo original extraído: Drag description from the left to match them with corresponding images on the right | Measures pulse and oxygenation level | Listening to heart and lungs | IV fluids",
-      "topics": [],
+      "description": "Jogo de associação de três pares ilustrados sobre cuidados intraoperatórios veterinários, relacionando monitorização de pulso e oxigenação, auscultação e fluidoterapia às imagens correspondentes.",
+      "topics": [
+        "Medicina veterinária",
+        "Anestesia",
+        "Monitorização"
+      ],
       "structure": {
         "cards": 3,
         "images": 6
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -27382,8 +27446,12 @@
       "type": "Adivinhar a resposta",
       "language": "en",
       "license": "U",
-      "description": "Adivinhar a resposta: Is this normal? (1). Estrutura: 1 arquivos de vídeo. Conteúdo original extraído: Have a look at the video below. Do you think the behaviour of the mice in this clip is normal? Click on the blue tab to reveal answer. | Climbing is a normal behaviour in mice. It's an expression of their exploratory drive.",
-      "topics": [],
+      "description": "Questão com vídeo e resposta revelável sobre comportamento de camundongos, explicando a escalada como comportamento exploratório normal.",
+      "topics": [
+        "Etologia",
+        "Roedores",
+        "Bem-estar animal"
+      ],
       "structure": {
         "video": 1
       },
@@ -27391,7 +27459,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -27412,7 +27480,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Vídeo não inspecionado."
+      ]
     },
     {
       "filename": "is-this-normal-3-11",
@@ -27445,8 +27515,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Treatment: PR: Joint goal setting. Estrutura: 12 elementos arrastáveis, 2 zonas de destino, 1 imagens. Conteúdo original extraído: Stop smoking | Self management of exacerbations | Increase exercise | Referral to smoking cessation service",
-      "topics": [],
+      "description": "Exercício de classificação de doze objetivos e ações terapêuticas em contexto de reabilitação pulmonar, incluindo cessação do tabagismo, atividade física, autogestão e encaminhamentos.",
+      "topics": [
+        "Reabilitação pulmonar",
+        "Planejamento terapêutico",
+        "Autocuidado"
+      ],
       "structure": {
         "draggables": 12,
         "dropZones": 2,
@@ -27456,7 +27530,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -27524,7 +27598,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito classifica alguns objetivos funcionais como tratamento. Revisar antes de reutilizar."
+      ]
     },
     {
       "filename": "kaltura-capture-32-5ab63a0c81d9",
@@ -27534,8 +27610,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Kaltura Capture. Estrutura: 6 hotspots, 8 components, 3 images. Conteúdo original extraído: This will stop your recording. | This will pause your recording. | This will cancel and delete your recording.",
-      "topics": [],
+      "description": "Imagem com seis pontos sobre controles do gravador Kaltura Capture, incluindo parar, pausar, cancelar, duração, microfone e ferramentas de anotação na tela.",
+      "topics": [
+        "Tecnologia educacional",
+        "Gravação de tela",
+        "Kaltura"
+      ],
       "structure": {
         "hotspots": 6,
         "components": 8,
@@ -27546,7 +27626,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -27582,7 +27662,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Interface histórica, não conferida na versão atual."
+      ]
     },
     {
       "filename": "key-principles-3",
@@ -27592,8 +27674,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Key principles. Estrutura: 6 painéis. Conteúdo original extraído: Inter- and intragenerational equity | The precautionary principle | The voluntary principle | The polluter pays principle",
-      "topics": [],
+      "description": "Acordeão de seis painéis sobre princípios de sustentabilidade, incluindo equidade inter e intrageracional, precaução, adesão voluntária, poluidor-pagador, apoio a comunidades vulneráveis e limites ambientais.",
+      "topics": [
+        "Sustentabilidade",
+        "Política ambiental",
+        "Justiça ambiental"
+      ],
       "structure": {
         "panels": 6
       },
@@ -27601,7 +27687,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -27665,75 +27751,7 @@
     },
     {
       "filename": "kinship-care-in-scotland-56",
-      "folder": "kinship-care-in-scotland-56",
-      "title": "Kinship Care in Scotland",
-      "mainLibrary": "H5P.InteractiveVideo",
-      "type": "Vídeo interativo",
-      "language": "en",
-      "license": "U",
-      "description": "Vídeo interativo: Kinship Care in Scotland. Estrutura: 6 interações, 1 imagens, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Start to read comic | Subtitles | Visit page 2",
-      "topics": [],
-      "structure": {
-        "interactions": 6,
-        "images": 1,
-        "video": 1
-      },
-      "embeddedLibraries": [
-        "H5P.IVHotspot 1.2",
-        "H5P.Link 1.3",
-        "H5P.Summary 1.10"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "interactiveVideo.summary.task.params.intro",
-          "text": "Choose the correct statement."
-        },
-        {
-          "path": "interactiveVideo.video.startScreenOptions.title",
-          "text": "Start to read comic"
-        },
-        {
-          "path": "interactiveVideo.video.textTracks.videoTrack.0.label",
-          "text": "Subtitles"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.0.action.params.texts.label",
-          "text": "Visit page 2"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.1.action.params.texts.label",
-          "text": "Visit page 3"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.2.action.params.texts.label",
-          "text": "Visit page 4"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.3.action.params.texts.label",
-          "text": "Visit page 5"
-        },
-        {
-          "path": "interactiveVideo.assets.interactions.4.action.params.texts.label",
-          "text": "Visit page 6"
-        },
-        {
-          "path": "interactiveVideo.assets.endscreens.0.label",
-          "text": "0:28 Submit screen"
-        }
-      ],
-      "metadata": {
-        "title": "Kinship Care in Scotland",
-        "language": "en",
-        "mainLibrary": "H5P.InteractiveVideo",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "kinship-care-v1-55",
@@ -27743,8 +27761,12 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: Kinship Care. Estrutura: 9 interações, 4 imagens, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Start to read comic | Subtitles | Visit page 2",
-      "topics": [],
+      "description": "Vídeo interativo em formato de quadrinhos sobre acolhimento de crianças por familiares na Escócia, com navegação entre seis páginas, link de pesquisa e três imagens informativas sobre acolhimento e educação.",
+      "topics": [
+        "Assistência social",
+        "Direitos da criança",
+        "Acolhimento familiar"
+      ],
       "structure": {
         "interactions": 9,
         "images": 4,
@@ -27757,7 +27779,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -27826,182 +27848,17 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Vídeo marcado com copyright C nos metadados de mídia, apesar da licença global U. Verificar autorização antes de reutilizar."
+      ]
     },
     {
       "filename": "knowledge-transfer-fruit-example-43",
-      "folder": "knowledge-transfer-fruit-example-43",
-      "title": "Knowledge transfer - fruit example",
-      "mainLibrary": "H5P.Dialogcards",
-      "type": "Cartões de diálogo",
-      "language": "en",
-      "license": "U",
-      "description": "Cartões de diálogo: Knowledge transfer - fruit example. Estrutura: 2 images. Conteúdo original extraído: Grapefruit should be avoided | Tomatoes and lemons | Tomatoes and lemons have no place in a fruit salad",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "dialogs.0.answer",
-          "text": "Grapefruit should be avoided"
-        },
-        {
-          "path": "dialogs.1.text",
-          "text": "Tomatoes and lemons"
-        },
-        {
-          "path": "dialogs.1.answer",
-          "text": "Tomatoes and lemons have no place in a fruit salad"
-        },
-        {
-          "path": "description",
-          "text": "Select each image to view the conclusion."
-        }
-      ],
-      "metadata": {
-        "title": "Knowledge transfer - fruit example",
-        "language": "en",
-        "mainLibrary": "H5P.Dialogcards",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "lab-book-variation-2-32",
-      "folder": "lab-book-variation-2-32",
-      "title": "Lab book variation",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Lab book variation. Estrutura: 22 elementos arrastáveis, 30 zonas de destino, 1 imagens. Conteúdo original extraído: Hide mistakes | Upload or link raw data files | Back-date entries | Wait a long time before entering results",
-      "topics": [],
-      "structure": {
-        "draggables": 22,
-        "dropZones": 30,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.text",
-          "text": "Hide mistakes"
-        },
-        {
-          "path": "question.task.elements.1.type.params.text",
-          "text": "Upload or link raw data files"
-        },
-        {
-          "path": "question.task.elements.2.type.params.text",
-          "text": "Back-date entries"
-        },
-        {
-          "path": "question.task.elements.3.type.params.text",
-          "text": "Wait a long time before entering results"
-        },
-        {
-          "path": "question.task.elements.4.type.params.text",
-          "text": "Update should indicate initial and date"
-        },
-        {
-          "path": "question.task.elements.5.type.params.text",
-          "text": "Annotate uploaded files clearly"
-        },
-        {
-          "path": "question.task.elements.6.type.params.text",
-          "text": "Use standard scientific terminology"
-        },
-        {
-          "path": "question.task.elements.7.type.params.text",
-          "text": "Keep organism's names consistent and identifiable"
-        },
-        {
-          "path": "question.task.elements.8.type.params.text",
-          "text": "Record the person making the entry"
-        },
-        {
-          "path": "question.task.elements.9.type.params.text",
-          "text": "Use undefined abbreviations"
-        },
-        {
-          "path": "question.task.elements.10.type.params.text",
-          "text": "Make sure notes are in your group’s lab book"
-        },
-        {
-          "path": "question.task.elements.11.type.params.text",
-          "text": "Modify raw data files"
-        },
-        {
-          "path": "question.task.elements.12.type.params.text",
-          "text": "Updates should be below original entry"
-        },
-        {
-          "path": "question.task.elements.13.type.params.text",
-          "text": "Upload data without legend/comment"
-        },
-        {
-          "path": "question.task.elements.14.type.params.text",
-          "text": "Fill in lab book as soon as possible"
-        },
-        {
-          "path": "question.task.elements.15.type.params.text",
-          "text": "Delete, overwrite or obscure entries"
-        },
-        {
-          "path": "question.task.elements.16.type.params.text",
-          "text": "Use someone else's results"
-        },
-        {
-          "path": "question.task.elements.17.type.params.text",
-          "text": "Record experimental conditions"
-        },
-        {
-          "path": "question.task.elements.18.type.params.text",
-          "text": "Record date and time"
-        },
-        {
-          "path": "question.task.elements.19.type.params.text",
-          "text": "Enter data in another group's book"
-        },
-        {
-          "path": "question.task.elements.20.type.params.text",
-          "text": "Record the findings of the experiments"
-        },
-        {
-          "path": "question.task.elements.21.type.params.text",
-          "text": "Record errors and surprising results"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "Should"
-        },
-        {
-          "path": "question.task.dropZones.14.label",
-          "text": "Not"
-        }
-      ],
-      "metadata": {
-        "title": "Lab book variation",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "lab-book-variation-31",
@@ -28034,8 +27891,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Learning activity about B. subtilis sporulation. Estrutura: 5 slides, 1 questões, 12 imagens. Conteúdo original extraído: What kind of spores are made by B. subtilis? | Central spores | Terminal spores | Subterminal spores",
-      "topics": [],
+      "description": "Apresentação de cinco slides sobre esporulação de Bacillus subtilis, com exercícios de localização de endósporos, identificação das camadas estruturais e ordenação das etapas de formação.",
+      "topics": [
+        "Microbiologia",
+        "Bacteriologia",
+        "Endósporos"
+      ],
       "structure": {
         "slides": 5,
         "questions": 1,
@@ -28048,7 +27909,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.2.elements.1.action.params.question",
@@ -28180,8 +28041,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Lectures 01-07 Quiz. Estrutura: 9 questions, 29 answers. Conteúdo original extraído: Carbon Dioxide | Nitrogen Trifloride | Chlorofluorocarbon",
-      "topics": [],
+      "description": "Questionário de nove questões sobre contabilidade de emissões de gases de efeito estufa, padrões de pegada de carbono, fronteiras organizacionais, escopos de emissão e conversão entre massa de carbono e CO2.",
+      "topics": [
+        "Mudanças climáticas",
+        "Contabilidade de carbono",
+        "Gases de efeito estufa"
+      ],
       "structure": {
         "questions": 9,
         "answers": 29
@@ -28191,7 +28056,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.answers.1.text",
@@ -28251,7 +28116,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Normas e versões mencionadas não atualizadas."
+      ]
     },
     {
       "filename": "leisure-important-27",
@@ -28261,8 +28128,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: leisure important. Estrutura: 4 pontos interativos, 5 imagens. Conteúdo original extraído: Overall life satisfaction: Participation in leisure activity is associated with overall life satisfaction ⁶; Participating in meaningful leisure pursuits can enhance a person’s well-being ⁹ | Rehabilitation goals: Leisure can be an important goal of rehabilitation ⁹ | Improved recovery: Physical activity in leisure time may aid longer-term fitness, health, and quality of life | Quality of life and mood: Lack of meaningful leisure influences quality of life and mood ⁷, Leisure activities can improve a person’s motivation, quality of life, and self-esteem ⁸",
-      "topics": [],
+      "description": "Imagem de quatro pontos sobre importância do lazer na reabilitação, relacionando atividades significativas a satisfação com a vida, recuperação, metas terapêuticas, bem-estar e qualidade de vida.",
+      "topics": [
+        "Reabilitação",
+        "Terapia ocupacional",
+        "Qualidade de vida"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 5
@@ -28271,7 +28142,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.alt",
@@ -28299,7 +28170,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Referências e alegações clínicas não verificadas."
+      ]
     },
     {
       "filename": "m-xanthus-kin-recognition-and-communication-2-13",
@@ -41453,20 +41326,20 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 4,
-    "remaining": 646,
+    "discarded": 10,
+    "remaining": 640,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
       "incomplete": 1,
-      "duplicateContent": 1,
+      "duplicateContent": 3,
       "duplicateImages": 0,
       "emptyOrMediaOnly": 1,
-      "testOrPlaceholder": 1,
-      "trivial": 0,
+      "testOrPlaceholder": 2,
+      "trivial": 3,
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado.",
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos.",
     "removedFromRepository": 236,
     "removedCriteriaCounts": {
       "incomplete": 20,
