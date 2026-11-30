@@ -18041,8 +18041,11 @@
       "type": "Sequência de imagens",
       "language": "en",
       "license": "U",
-      "description": "Sequência de imagens: Divinity: Theology and religious studies. Estrutura: 7 images. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
+      "description": "Sequência Agamotto de sete fotografias, identificada pelo título como recurso de teologia e estudos religiosos, sem descrições ou textos alternativos que permitam identificar o conteúdo das imagens.",
+      "topics": [
+        "Teologia",
+        "Estudos religiosos"
+      ],
       "structure": {
         "images": 7
       },
@@ -18050,7 +18053,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [],
       "metadata": {
         "title": "Divinity: Theology and religious studies",
@@ -18061,7 +18064,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Tema específico depende de inspeção visual."
+      ]
     },
     {
       "filename": "diy-film-school-storyboard-26",
@@ -18094,15 +18099,17 @@
       "type": "Jogo da memória",
       "language": "en",
       "license": "U",
-      "description": "Jogo da memória: DLAM Memory Game – Jackie. Estrutura: 15 cartões, 16 imagens. Conteúdo original extraído: Karen Howie | Candice Swanepoel | Delia Georgescu | Joe Currie",
-      "topics": [],
+      "description": "Jogo da memória de 15 cartões ilustrados com nomes de pessoas nos textos alternativos e metadados de oito tipos de células imunológicas nas primeiras imagens.",
+      "topics": [
+        "Memória visual"
+      ],
       "structure": {
         "cards": 15,
         "images": 16
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "cards.0.imageAlt",
@@ -18180,7 +18187,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Metadados e textos alternativos discordantes. Não é possível confirmar o assunto das imagens sem inspeção."
+      ]
     },
     {
       "filename": "dlam-memory-game-jackie-stewart-12",
@@ -18216,8 +18225,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Double-sided printing. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Section Break (Odd Page) | Mirrored margins | Different odd and even header and footers | If you are going to print your thesis double-sided you should insert a Section Break Odd Page at the end of each chapter to make sure that the next chapter starts on a right-facing page. This is required by the Universit",
-      "topics": [],
+      "description": "Imagem com três pontos explica como preparar uma tese para impressão frente e verso no Word, incluindo quebra de seção em página ímpar, margens espelhadas e cabeçalhos e rodapés distintos.",
+      "topics": [
+        "Editoração acadêmica",
+        "Microsoft Word",
+        "Formatação de teses"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -18226,7 +18239,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -18262,39 +18275,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Exigências institucionais devem ser verificadas antes da adaptação."
+      ]
     },
     {
       "filename": "drag-and-drop-1",
-      "folder": "drag-and-drop-1",
-      "title": "Drag and Drop",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Drag and Drop. Estrutura: 1 images, 3 elements, 4 dropZones. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
-      "structure": {
-        "images": 1,
-        "elements": 3,
-        "dropZones": 4
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "Drag and Drop",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "drag-and-drop-10",
@@ -18304,8 +18291,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: 010 - Drag and drop. Estrutura: 3 elementos arrastáveis, 3 zonas de destino, 1 imagens. Conteúdo original extraído: Oath | Father | Son",
-      "topics": [],
+      "description": "Exercício de arrastar três rótulos sobre a pintura O Juramento dos Horácios, identificando o juramento, o pai e o filho na composição.",
+      "topics": [
+        "História da arte",
+        "Neoclassicismo",
+        "Leitura de imagens"
+      ],
       "structure": {
         "draggables": 3,
         "dropZones": 3,
@@ -18315,7 +18306,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -18377,8 +18368,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Drag and drop text boxes to assign a prospective severity to each of these images. Estrutura: 8 elementos arrastáveis, 4 zonas de destino, 5 imagens. Conteúdo original extraído: This mouse has not been subject to any procedures prior to being terminally anaesthetised for perfusion-fixation | This mouse is getting an intraperitoneal injection | This mouse has been induced with EAE a model of multiple sclerosis and is showing hindlimb paralysis | MILD",
-      "topics": [],
+      "description": "Exercício ilustrado de classificação da severidade prevista de procedimentos com animais de pesquisa em leve, moderada, severa e sem recuperação.",
+      "topics": [
+        "Bem-estar animal",
+        "Ética em pesquisa",
+        "Classificação de severidade"
+      ],
       "structure": {
         "draggables": 8,
         "dropZones": 4,
@@ -18389,7 +18384,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.4.type.params.title",
@@ -18434,7 +18429,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Uma zona também aceita um elemento de imagem. Revisar gabarito e parâmetros regulatórios antes de reutilizar."
+      ]
     },
     {
       "filename": "drag-text-11",
@@ -18444,12 +18441,18 @@
       "type": "Arrastar palavras",
       "language": "en",
       "license": "U",
-      "description": "Arrastar palavras: 011 - Drag text. Conteúdo original extraído: Drag the words on the right into the correct boxes on the left. | *Lerwick* is in Shetland *Kirkwall* is in Orkney *Stornaway* is in Lewis *Thurso* is in Caithness",
-      "topics": [],
-      "structure": {},
+      "description": "Exercício de arrastar palavras para associar Lerwick, Kirkwall, Stornoway e Thurso a regiões e ilhas do norte da Escócia.",
+      "topics": [
+        "Geografia",
+        "Escócia",
+        "Localização geográfica"
+      ],
+      "structure": {
+        "blanks": 4
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -18469,7 +18472,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Stornoway aparece grafado Stornaway no original."
+      ]
     },
     {
       "filename": "drivers-changes-impacts-15",
@@ -18479,8 +18484,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Drivers, changes and impacts. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Drivers of climate change | Changes to the climate system | Impacts | Human activity, such as the burning of fossil fuels and deforestation, lead to an increase in greenhouse gases in the atmosphere. Remember the Tetris cubes that were piling up? This leads to a rise in global temperatures",
-      "topics": [],
+      "description": "Diagrama com três pontos explora causas humanas das mudanças climáticas, alterações no sistema climático e impactos em ecossistemas, infraestrutura, alimentos e abastecimento de água.",
+      "topics": [
+        "Mudanças climáticas",
+        "Gases de efeito estufa",
+        "Impactos ambientais"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -18489,7 +18498,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -18539,8 +18548,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: E. coli envelope. Estrutura: 9 slides, 3 questões, 10 imagens. Conteúdo original extraído: Escherichia coli is | How many membranes has a gram-positive bacterium? | How many membrane has a gram-negative bacterium? | Choose the correct statement.",
-      "topics": [],
+      "description": "Apresentação de nove slides sobre estrutura e funções do envelope de Escherichia coli, com questões sobre classificação de Gram, membranas bacterianas, lipopolissacarídeos e proteínas de transporte.",
+      "topics": [
+        "Microbiologia",
+        "Bacteriologia",
+        "Membranas celulares"
+      ],
       "structure": {
         "slides": 9,
         "questions": 3,
@@ -18553,7 +18566,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.1.action.params.choices.0.question",
@@ -18644,14 +18657,18 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Eating practices: health vs sustainability. Estrutura: 5 imagens. Conteúdo original extraído: Start over? | Eat more fruit and vegetables | Eat less meat | Shift consumption of palm oil",
-      "topics": [],
+      "description": "Cinco cartões confrontam benefícios nutricionais e impactos socioambientais de escolhas alimentares envolvendo frutas e hortaliças, carne, óleo de palma, açúcar e pescado.",
+      "topics": [
+        "Nutrição",
+        "Sustentabilidade",
+        "Sistemas alimentares"
+      ],
       "structure": {
         "images": 5
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -18711,7 +18728,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Alegações nutricionais e ambientais não verificadas."
+      ]
     },
     {
       "filename": "eating-true-false-quiz-5",
@@ -18721,8 +18740,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Eating True/False Quiz. Estrutura: 9 questões. Conteúdo original extraído: Clear airways one hour before eating. | Do not take inhalers before a meal. | Planning meals in advance can help. | Lean over the table as you eat to help breathing.",
-      "topics": [],
+      "description": "Questionário de nove afirmações de verdadeiro ou falso sobre estratégias de alimentação para pessoas com dificuldades respiratórias, incluindo preparação das refeições, consistência dos alimentos e frequência alimentar.",
+      "topics": [
+        "Nutrição clínica",
+        "Doenças respiratórias",
+        "Autocuidado"
+      ],
       "structure": {
         "questions": 9
       },
@@ -18730,7 +18753,7 @@
         "H5P.TrueFalse 1.2"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -18778,7 +18801,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito e recomendações clínicas não validados."
+      ]
     },
     {
       "filename": "ecas-002-before-after-28",
@@ -18786,42 +18811,7 @@
     },
     {
       "filename": "ecce-homo-behold-the-man-10",
-      "folder": "ecce-homo-behold-the-man-10",
-      "title": "Ecce Homo (Behold the Man)",
-      "mainLibrary": "H5P.ImageJuxtaposition",
-      "type": "Comparação de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Comparação de imagens: Ecce Homo (Behold the Man). Estrutura: 2 imagens. Conteúdo original extraído: Distressed fresco depicting Jesus crowned with thorns. | Poorly restored fresco now looking like a monkey.",
-      "topics": [],
-      "structure": {
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageBefore.imageBefore.params.alt",
-          "text": "Distressed fresco depicting Jesus crowned with thorns."
-        },
-        {
-          "path": "imageAfter.imageAfter.params.alt",
-          "text": "Poorly restored fresco now looking like a monkey."
-        }
-      ],
-      "metadata": {
-        "title": "Ecce Homo (Behold the Man)",
-        "language": "en",
-        "mainLibrary": "H5P.ImageJuxtaposition",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "ecce-homo-behold-the-man-2-14",
@@ -18835,8 +18825,12 @@
       "type": "Comparação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Comparação de imagens: How EcoRI and DNA bind. Estrutura: 2 imagens. Conteúdo original extraído: Move the slider (green) backwards and forwards to change the representation of the DNA from surface to wire. Red are negatively charged groups. Blue are posively charged groups. To the left, the DNA surface can be seen.  | EcoRI surface, the DNA is negatively charged | DNA surface charges are shown | EcoRI surface, the DNA shown as a wire. The residues of the protein close to the DNA are positively charged.",
-      "topics": [],
+      "description": "Comparador visual de duas representações do complexo EcoRI-DNA, alternando superfície e estrutura em arame para explorar cargas elétricas e interação entre proteína e DNA.",
+      "topics": [
+        "Bioquímica",
+        "Biologia molecular",
+        "Interação proteína-DNA"
+      ],
       "structure": {
         "images": 2
       },
@@ -18844,7 +18838,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -18886,8 +18880,12 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Edinburgh Model: Module 2: Teacher Presence. Estrutura: 7 nós, 2 questões, 1 imagens. Conteúdo original extraído: How would you respond to Yuchen? | The following week, Yuchen is now participating again on the discussion board. While you are encouraged by this re-emergence of Yuchen, she is asking if anyone wants to work together in a private space, perhaps a WhatsAp | The purpose of this branching activity is to take one of the students identified earlier in the case study and follow them through a series of decisions the instructor might make in response to this student’s activity. R | Yuchen is eager to post her thoughts to the discussion board despite the lack of overall activity encouraging it. She is an international student on the programme, is eager to interact with others and you notice her incl",
-      "topics": [],
+      "description": "Cenário ramificado de formação docente sobre presença do professor em cursos online, com decisões a respeito da participação de uma estudante no fórum, estratégias de comunicação e feedback contextual.",
+      "topics": [
+        "Educação a distância",
+        "Formação docente",
+        "Mediação pedagógica"
+      ],
       "structure": {
         "nodes": 7,
         "questions": 2,
@@ -18900,7 +18898,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.4.type.params.branchingQuestion.question",
@@ -18954,8 +18952,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: EndNote citation. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Formatting Menu | Page numbers | To exclude the author or date from the citation, choose from the available options from this drop down menu. | To include page numbers you can either add them using the Pages box , or the Suffix box (depending on whether you are using a referencing style that supports page numbers or not).",
-      "topics": [],
+      "description": "Imagem com três pontos sobre edição de citações no EndNote, incluindo formatação, exclusão de autor ou data e inclusão de números de página.",
+      "topics": [
+        "Metodologia científica",
+        "EndNote",
+        "Referências bibliográficas"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -18964,7 +18966,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -19010,8 +19012,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Enhanced Weathering. Estrutura: 4 elementos arrastáveis, 12 zonas de destino, 5 imagens. Conteúdo original extraído: White Cursor | Red Cursor | CCS Arrow1 | DAC Arrow",
-      "topics": [],
+      "description": "Diagrama de intemperismo acelerado com quatro elementos gráficos arrastáveis para explorar processos de remoção de carbono, compartilhando símbolos com atividades de captura direta de ar.",
+      "topics": [
+        "Mudanças climáticas",
+        "Remoção de carbono",
+        "Intemperismo acelerado"
+      ],
       "structure": {
         "draggables": 4,
         "dropZones": 12,
@@ -19021,7 +19027,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -19093,7 +19099,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Fundo diferente da variante DAC, conteúdo visual não inspecionado e várias zonas sem resposta."
+      ]
     },
     {
       "filename": "environmental-enrichment-1",
@@ -19103,8 +19111,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Environmental Enrichment. Estrutura: 12 slides, 2 questões, 1 imagens. Conteúdo original extraído: Enrichment contributes to which R in the 3Rs? | Which form of enrichment do mice have the strongest preference? | Read more about tickling and how to do it - NC3Rs Rat Tickling Resources | Environmental enrichment is any alteration of the animals environment which allows for natural motivated behaviours and enables animals to control their environment. This may be through alterations of the physical enviro",
-      "topics": [],
+      "description": "Apresentação de doze slides sobre enriquecimento ambiental de roedores de laboratório, princípios dos 3Rs, materiais de ninho, alojamento social, complexidade das gaiolas, interação humana e alimentação, com exercícios.",
+      "topics": [
+        "Bem-estar animal",
+        "Animais de laboratório",
+        "3Rs",
+        "Roedores"
+      ],
       "structure": {
         "slides": 12,
         "questions": 2,
@@ -19118,7 +19131,7 @@
         "H5P.Video 1.5"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.5.elements.0.action.params.choices.0.question",
@@ -19210,7 +19223,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Práticas e requisitos regulatórios não validados."
+      ]
     },
     {
       "filename": "environmental-enrichment-in-zebrafish-52",
@@ -19220,8 +19235,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Environmental Enrichment in zebrafish. Estrutura: 9 slides, 1 questões, 3 imagens. Conteúdo original extraído: Enrichment contributes to which R in the 3Rs? | plastic pant | Image of rocks | Enrichment in tank to avoid aggression",
-      "topics": [],
+      "description": "Apresentação de nove slides sobre enriquecimento físico, social e nutricional de peixes-zebra em laboratório, com discussão de bem-estar, princípios dos 3Rs e exercícios.",
+      "topics": [
+        "Bem-estar animal",
+        "Peixe-zebra",
+        "3Rs",
+        "Pesquisa"
+      ],
       "structure": {
         "slides": 9,
         "questions": 1,
@@ -19234,7 +19254,7 @@
         "H5P.SingleChoiceSet 1.11"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.3.elements.0.action.params.choices.0.question",
@@ -19318,7 +19338,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Práticas de manejo não validadas."
+      ]
     },
     {
       "filename": "ethics-v001-2",
@@ -19328,14 +19350,19 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Ethics v001. Estrutura: 3 imagens. Conteúdo original extraído: The pre-existing institutional and personal worldviews that shape our priorities and how we orient ourselves to the research. What are the different research cultures in this project? How will they interact? Information  | Identifying and equipping the people who are leading the work. As an interdisciplinary team, how can we explore our own ethical positions and the inherent tensions/difficulties we are likely to encounter in this project?",
-      "topics": [],
+      "description": "Linha do tempo com dois eventos conceituais sobre cultura de pesquisa e posicionamento ético de equipes interdisciplinares, apresentada como guia introdutório de ética global.",
+      "topics": [
+        "Ética em pesquisa",
+        "Metodologia científica",
+        "Interdisciplinaridade"
+      ],
       "structure": {
-        "images": 3
+        "images": 3,
+        "events": 2
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -19355,7 +19382,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Datas 0001 e 0002 funcionam como ordenação conceitual, não cronologia histórica."
+      ]
     },
     {
       "filename": "ethics-v002-1",
@@ -19365,8 +19394,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Research journey. Estrutura: 21 pontos interativos, 2 imagens. Conteúdo original extraído: 0. Research Culture | 1. Research Ideas | 2. Team Development | 3. Partnership Development",
-      "topics": [],
+      "description": "Diagrama com 21 pontos percorre etapas de pesquisa, da concepção ao impacto de longo prazo, discutindo parcerias, aprovação ética, coleta, análise e divulgação de dados, além de contexto, pessoas, princípios e precedentes.",
+      "topics": [
+        "Ética em pesquisa",
+        "Metodologia científica",
+        "Gestão de projetos"
+      ],
       "structure": {
         "hotspots": 21,
         "images": 2
@@ -19375,7 +19408,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -19494,8 +19527,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Ethics v002. Estrutura: 13 pontos interativos, 2 imagens. Conteúdo original extraído: 0. Research Culture | 1. Research Questions | 2. Team Development | 3. Partnership Development",
-      "topics": [],
+      "description": "Diagrama com 13 pontos sobre etapas e dilemas éticos de um projeto de pesquisa, incluindo desenvolvimento de equipe, financiamento, regulação, coleta e análise de dados, publicação e impacto.",
+      "topics": [
+        "Ética em pesquisa",
+        "Metodologia científica",
+        "Gestão de projetos"
+      ],
       "structure": {
         "hotspots": 13,
         "images": 2
@@ -19504,7 +19541,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -19612,7 +19649,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Variante de navegação mais compacta que Research journey, com títulos diferentes."
+      ]
     },
     {
       "filename": "europe-map-1",
@@ -19622,8 +19661,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Europe Map. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: Grangemouth (UK) | Teesside (UK) | Grenland (NO) | Rotterdam (NL)",
-      "topics": [],
+      "description": "Mapa com seis regiões industriais europeias que apresenta exemplos de captura, utilização, transporte e armazenamento de CO2 no Reino Unido, Noruega, Países Baixos, Alemanha e Romênia.",
+      "topics": [
+        "Geografia industrial",
+        "Captura de carbono",
+        "Energia",
+        "Europa"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 1
@@ -19632,7 +19676,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -19692,7 +19736,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Projetos e planos descritos são históricos e não foram atualizados."
+      ]
     },
     {
       "filename": "europe-map-strategyccus-32",
@@ -19719,31 +19765,7 @@
     },
     {
       "filename": "evaluating-sources-5",
-      "folder": "evaluating-sources-5",
-      "title": "Evaluating sources",
-      "mainLibrary": "H5P.Agamotto",
-      "type": "H5P.Agamotto",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.Agamotto: Evaluating sources. Estrutura: ver JSON original. Requer inspeção do conteúdo original para avaliação temática.",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [],
-      "metadata": {
-        "title": "Evaluating sources",
-        "language": "en",
-        "mainLibrary": "H5P.Agamotto",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "exacerbating-factors-drag-and-drop-8",
@@ -19753,8 +19775,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Exacerbating factors - drag and drop. Estrutura: 15 elementos arrastáveis, 2 zonas de destino, 1 imagens. Conteúdo original extraído: Bowels | Depression | Bladder | Skin (pressure sores)",
-      "topics": [],
+      "description": "Exercício que classifica 15 fatores de agravamento em físicos e emocionais, incluindo dor, alterações de medicação, ansiedade, estresse e medo de cair.",
+      "topics": [
+        "Saúde",
+        "Avaliação clínica",
+        "Fatores físicos e emocionais"
+      ],
       "structure": {
         "draggables": 15,
         "dropZones": 2,
@@ -19764,7 +19790,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -19848,7 +19874,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Condição clínica de referência não explicitada no exercício."
+      ]
     },
     {
       "filename": "exam-board-members-4",
@@ -19880,89 +19908,7 @@
     },
     {
       "filename": "example-002-matching-game-with-auto-align-2",
-      "folder": "example-002-matching-game-with-auto-align-2",
-      "title": "Example 002 - Matching game with auto align",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Example 002 - Matching game with auto align. Estrutura: 12 elementos arrastáveis, 6 zonas de destino, 6 imagens. Conteúdo original extraído: USA | Italy | France | Mexico",
-      "topics": [],
-      "structure": {
-        "draggables": 12,
-        "dropZones": 6,
-        "images": 6
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.Image 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.6.type.params.text",
-          "text": "USA"
-        },
-        {
-          "path": "question.task.elements.7.type.params.text",
-          "text": "Italy"
-        },
-        {
-          "path": "question.task.elements.8.type.params.text",
-          "text": "France"
-        },
-        {
-          "path": "question.task.elements.9.type.params.text",
-          "text": "Mexico"
-        },
-        {
-          "path": "question.task.elements.10.type.params.text",
-          "text": "Spain"
-        },
-        {
-          "path": "question.task.elements.11.type.params.text",
-          "text": "Germany"
-        },
-        {
-          "path": "question.task.elements.0.type.params.alt",
-          "text": "a flag with red stripes and white stars"
-        },
-        {
-          "path": "question.task.elements.1.type.params.alt",
-          "text": "a flag with three vertical stripes of blue white and red"
-        },
-        {
-          "path": "question.task.elements.2.type.params.alt",
-          "text": "a flag with three horizontal stripes of red, black and yellow"
-        },
-        {
-          "path": "question.task.elements.3.type.params.alt",
-          "text": "a flag with three vertical stripes of green, white and red"
-        },
-        {
-          "path": "question.task.elements.4.type.params.alt",
-          "text": "a flag with three vertical stripes of green, white and red and and eagle in the middle"
-        },
-        {
-          "path": "question.task.elements.5.type.params.alt",
-          "text": "a red flag with a yellow stripe in the middle"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "United States"
-        }
-      ],
-      "metadata": {
-        "title": "Example 002 - Matching game with auto align",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-003-simple-drag-and-drop-3",
@@ -19972,8 +19918,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Example 003 - Simple drag and drop. Estrutura: 3 elementos arrastáveis, 1 zonas de destino, 1 imagens. Conteúdo original extraído: Vaccinium | Fragaria | Rubus",
-      "topics": [],
+      "description": "Exercício de arrastar e soltar que pede identificar o gênero botânico do morango entre Vaccinium, Fragaria e Rubus, com fotografia de fundo e uma zona correta.",
+      "topics": [
+        "Botânica",
+        "Taxonomia",
+        "Frutas"
+      ],
       "structure": {
         "draggables": 3,
         "dropZones": 1,
@@ -19983,7 +19933,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -20017,8 +19967,13 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Example content - Arts of Europe. Estrutura: 19 nós, 5 questões, 40 imagens. Conteúdo original extraído: Art periods | Baroque architecture | Art of Europe is also referred to as | Renaissance painters",
-      "topics": [],
+      "description": "Cenário ramificado sobre história da arte europeia, com percursos de Renascimento, Barroco e arte moderna, apresentações ilustradas, questões e escolhas de navegação.",
+      "topics": [
+        "História da arte",
+        "Arte europeia",
+        "Renascimento",
+        "Barroco"
+      ],
       "structure": {
         "nodes": 19,
         "questions": 5,
@@ -20035,7 +19990,7 @@
         "H5P.Video 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
@@ -20185,8 +20140,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Example Content - Image hotspots. hotspots: 3, images: 4. Conteúdo original extraído: Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe.&nbsp;It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east by Lake Peipus and Russia. Capital city is Tallinn . | flag | Estonia",
-      "topics": [],
+      "description": "Mapa interativo de três pontos sobre Estônia, Letônia e Lituânia, com informações geográficas e imagens de bandeiras.",
+      "topics": [
+        "Geografia",
+        "Países bálticos",
+        "Europa"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 4
@@ -20196,7 +20155,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -20245,7 +20204,8 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Metadado de uma imagem menciona Espanha em ponto da Lituânia. Conferir bandeira antes de publicar."
       ]
     },
     {
@@ -20254,64 +20214,7 @@
     },
     {
       "filename": "example-content-image-hotspots-8",
-      "folder": "example-content-image-hotspots-8",
-      "title": "Example Content - Image hotspots",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: Example Content - Image hotspots. Estrutura: 3 pontos interativos, 4 imagens. Conteúdo original extraído: Estonia | Latvia | Lithuania | Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe. It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east",
-      "topics": [],
-      "structure": {
-        "hotspots": 3,
-        "images": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.header",
-          "text": "Estonia"
-        },
-        {
-          "path": "hotspots.1.header",
-          "text": "Latvia"
-        },
-        {
-          "path": "hotspots.2.header",
-          "text": "Lithuania"
-        },
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe. It is bordered to the north by the Gulf of Finland, to the west by the Baltic Sea, to the south by Latvia and to the east by Lake Peipus and Russia. Capital city is Tallinn ."
-        },
-        {
-          "path": "hotspots.1.content.0.params.text",
-          "text": "Latvia , officially the Republic of Latvia , is a country in the Baltic region of Northern Europe, one of the three Baltic states. It is bordered by Estonia to the north, Lithuania to the south, Russia to the east, and Belarus to the southeast, as well as a maritime border to the west alongside Sweden. Latvia has 1,957,200 inhabitants and a territory of 64,589 km2. Capital city is Riga ."
-        },
-        {
-          "path": "hotspots.2.content.0.params.text",
-          "text": "Lithuania , officially the Republic of Lithuania , is a country in Northern Europe. One of the three Baltic states, it is situated along the southeastern shore of the Baltic Sea, to the east of Sweden and Denmark. It is bordered by Latvia to the north, Belarus to the east and south, Poland to the south, and Kaliningrad Oblast (a Russian exclave) to the southwest. Lithuania has an estimated population of 2.9 million people as of 2015. Capital city is Vilnius ."
-        },
-        {
-          "path": "hotspots.0.content.1.params.alt",
-          "text": "flag"
-        }
-      ],
-      "metadata": {
-        "title": "Example Content - Image hotspots",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-content-image-hotspots-8-bcf5e27d7ead",
@@ -20325,8 +20228,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Example: Drag and drop: Hypopit symptoms. Estrutura: 6 elementos arrastáveis, 6 zonas de destino, 1 imagens. Conteúdo original extraído: Prolactin deficiency | ACTH deficiency | ADH deficiency | FSH & LH deficiency",
-      "topics": [],
+      "description": "Exercício que associa seis deficiências hormonais, incluindo ACTH, TSH, GH, prolactina, ADH e FSH/LH, a posições em um diagrama sobre hipopituitarismo.",
+      "topics": [
+        "Endocrinologia",
+        "Hipopituitarismo",
+        "Hormônios"
+      ],
       "structure": {
         "draggables": 6,
         "dropZones": 6,
@@ -20336,7 +20243,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -20396,7 +20303,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Sintomas no fundo não inspecionados e gabarito não validado clinicamente."
+      ]
     },
     {
       "filename": "example-image-hotspots-2",
@@ -20406,8 +20315,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Example (bad): Image hotspots: The wedding party. Estrutura: 15 pontos interativos, 16 imagens. Conteúdo original extraído: Will Archer | Bobby Deuchar | Harry Black | Cheryl Longbow",
-      "topics": [],
+      "description": "Imagem interativa com 15 pontos que apresenta personagens, idades, ocupações e relações familiares e sociais em uma festa de casamento, como contexto narrativo de casos educacionais.",
+      "topics": [
+        "Narrativa educacional",
+        "Casos clínicos",
+        "Relações sociais"
+      ],
       "structure": {
         "hotspots": 15,
         "images": 16
@@ -20416,7 +20329,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -20524,7 +20437,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Variante interativa do carrossel já catalogado, com divergência de idade de personagem."
+      ]
     },
     {
       "filename": "example-image-hotspots-insulin-aims-2-7",
@@ -20618,99 +20533,7 @@
     },
     {
       "filename": "example-image-slider-the-wedding-party-4",
-      "folder": "example-image-slider-the-wedding-party-4",
-      "title": "Example: Image slider: The wedding party",
-      "mainLibrary": "H5P.ImageSlider",
-      "type": "Carrossel de imagens",
-      "language": "en",
-      "license": "U",
-      "description": "Carrossel de imagens: Example: Image slider: The wedding party. Estrutura: 16 imagens. Conteúdo original extraído: One Saturday in Edinburgh a wedding was held | Will Archer, 19 medical student and waiter at the wedding. \"Hi, I'm Will. I'm in my second year at Edinburgh doing medicine. This is a picture of me and my dad, the surgeon Dr Francis Archer - a man who works, drinks and | Bobby Deuchar, 38 stand up comedian, raconteur, and best man | Harry Black, 26 Stella's next door neighbour",
-      "topics": [],
-      "structure": {
-        "images": 16
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1",
-        "H5P.ImageSlide 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "imageSlides.0.params.image.params.alt",
-          "text": "One Saturday in Edinburgh a wedding was held"
-        },
-        {
-          "path": "imageSlides.1.params.image.params.alt",
-          "text": "Will Archer, 19 medical student and waiter at the wedding. \"Hi, I'm Will. I'm in my second year at Edinburgh doing medicine. This is a picture of me and my dad, the surgeon Dr Francis Archer - a man who works, drinks and plays hard."
-        },
-        {
-          "path": "imageSlides.2.params.image.params.alt",
-          "text": "Bobby Deuchar, 38 stand up comedian, raconteur, and best man"
-        },
-        {
-          "path": "imageSlides.3.params.image.params.alt",
-          "text": "Harry Black, 26 Stella's next door neighbour"
-        },
-        {
-          "path": "imageSlides.4.params.image.params.alt",
-          "text": "Cheryl Longbow, 29 Stella best friend, confidante, and bridesmaid"
-        },
-        {
-          "path": "imageSlides.5.params.image.params.alt",
-          "text": "Mai Tai Lee, 24 guest at the wedding"
-        },
-        {
-          "path": "imageSlides.6.params.image.params.alt",
-          "text": "Jean Cann, 50 secretary"
-        },
-        {
-          "path": "imageSlides.7.params.image.params.alt",
-          "text": "Dr Francis Archer, 54 Will's father and eminent surgeon"
-        },
-        {
-          "path": "imageSlides.8.params.image.params.alt",
-          "text": "Davie Cann, 51 Kylie's uncle, who works as a printer"
-        },
-        {
-          "path": "imageSlides.9.params.image.params.alt",
-          "text": "Hughie Blue, Archie's upstairs neighbour"
-        },
-        {
-          "path": "imageSlides.10.params.image.params.alt",
-          "text": "Archie Gordon, 48 the groom Jimmy's older brother, an ex-merchant seaman"
-        },
-        {
-          "path": "imageSlides.11.params.image.params.alt",
-          "text": "Kylie Murphy, 15 daughter of the bride"
-        },
-        {
-          "path": "imageSlides.12.params.image.params.alt",
-          "text": "Rebecca (Becks) Cann, 16 cousin of Kylie"
-        },
-        {
-          "path": "imageSlides.13.params.image.params.alt",
-          "text": "Chandi Patel, 19 medical student and Will's best friend"
-        },
-        {
-          "path": "imageSlides.14.params.image.params.alt",
-          "text": "Stella Gordon, 37 beautiful bride, welder and Kylie's mum"
-        },
-        {
-          "path": "imageSlides.15.params.image.params.alt",
-          "text": "Jimmy Gordon, 44 groom and proprietor of the local working men's club"
-        }
-      ],
-      "metadata": {
-        "title": "Example: Image slider: The wedding party",
-        "language": "en",
-        "mainLibrary": "H5P.ImageSlider",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "example-quiz-question-set-genital-ulceration-8",
@@ -20778,14 +20601,19 @@
       "type": "H5P.Dialogcards",
       "language": "en",
       "license": "U",
-      "description": "H5P.Dialogcards: Examples of zoonotic disease and prevention. images: 7. Conteúdo original extraído: Flip the card to see a detailed example of a zoonotic disease for the specified transmission route.&nbsp; | Inhalation&nbsp; | Chlamydophila psittaci in humans: Human infections generally result from the inhalation of an infective aerosol produced with the bird’s faeces. The most common symptoms include chills, cough, fever and headaches. Pneumonia frequently develops. Parrots, pigeons and waterfowl are among the bird species that may carry or become clinically ill with Chlamydia psittaci. https://www.hps.scot.nhs.uk/a-to-z-of-topics/chlamydophila-psittaci/",
-      "topics": [],
+      "description": "Sete cartões explicam exemplos de zoonoses por inalação, via fecal-oral, mordedura ou arranhadura, contato e vetores, além de medidas preventivas, incluindo psitacose, salmonelose, raiva, dermatofitose e doença de Lyme.",
+      "topics": [
+        "Zoonoses",
+        "Saúde pública",
+        "Biossegurança",
+        "Prevenção"
+      ],
       "structure": {
         "images": 7
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "description",
@@ -20870,7 +20698,8 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Orientações sanitárias não validadas."
       ]
     },
     {
@@ -20881,12 +20710,19 @@
       "type": "Resumo interativo",
       "language": "en",
       "license": "U",
-      "description": "Resumo interativo: Exercise 1.9. How does the sample standard deviation influence the width of a confidence interval?. Conteúdo original extraído: Complete the following statement correctly by choosing one option from the list below. Increasing the sample standard deviation | PERFECT! | Great! | A few mistakes.",
-      "topics": [],
-      "structure": {},
+      "description": "Questão de seleção de afirmação sobre a influência do desvio padrão amostral na largura do intervalo de confiança, com cinco opções e dica de uso da calculadora.",
+      "topics": [
+        "Estatística inferencial",
+        "Desvio padrão",
+        "Intervalos de confiança"
+      ],
+      "structure": {
+        "questions": 1,
+        "alternatives": 5
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "intro",
@@ -20924,14 +20760,18 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Expresiones útiles. Estrutura: 4 imagens. Conteúdo original extraído: Start over? | ¿Qué significa 'mesa'? | ¿Cómo se dice 'pen' en español? | ¿Cómo se pronuncia \"Hola\"?",
-      "topics": [],
+      "description": "Quatro cartões de diálogo praticam expressões em espanhol para perguntar significados, tradução, pronúncia e pedir repetição, com exemplos de mesa, caneta e saudação.",
+      "topics": [
+        "Espanhol",
+        "Vocabulário",
+        "Comunicação"
+      ],
       "structure": {
         "images": 4
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -20993,15 +20833,19 @@
       "type": "Flashcards",
       "language": "en",
       "license": "U",
-      "description": "Flashcards: Expresiones útiles. Estrutura: 4 cartões, 4 imagens. Conteúdo original extraído: ¿Qué significa 'mesa'? ________ 'table'. | ¿Cómo se dice 'pen' en español? __ ____ 'bolígrafo'. | ¿Cómo se pronuncia 'Hola'? __ _______ 'oh-la'. | _______ (Repeat), por favor.",
-      "topics": [],
+      "description": "Quatro flashcards ilustrados com digitação de respostas em espanhol, exercitando expressões para perguntar significados, tradução e pronúncia e solicitar repetição.",
+      "topics": [
+        "Espanhol",
+        "Vocabulário",
+        "Produção escrita"
+      ],
       "structure": {
         "cards": 4,
         "images": 4
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "cards.0.text",
@@ -21050,7 +20894,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Variante com avaliação de resposta digitada, distinta dos cartões de diálogo."
+      ]
     },
     {
       "filename": "fac-3-2-2-classification-of-cubics-1",
@@ -21060,8 +20906,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: FAC 3.2.2 Classification of cubics. Estrutura: 10 elementos arrastáveis, 8 zonas de destino, 11 imagens. Conteúdo original extraído: 4. single root at alpha - limit is negative infinity | 3. roots alpha beta gamma, plus one unlabelled root | 8. quadratic with roots alpha beta | 1. roots at alpha, beta, gamma - limit is positive infinity",
-      "topics": [],
+      "description": "Exercício de classificação de gráficos de funções cúbicas conforme quantidade e multiplicidade de raízes e comportamento no infinito, com dez imagens arrastáveis e oito destinos.",
+      "topics": [
+        "Matemática",
+        "Funções cúbicas",
+        "Raízes de polinômios"
+      ],
       "structure": {
         "draggables": 10,
         "dropZones": 8,
@@ -21071,7 +20921,7 @@
         "H5P.Image 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -21165,8 +21015,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: FAC 3.2.2 Classification of quadratics. Estrutura: 9 elementos arrastáveis, 9 zonas de destino, 10 imagens. Conteúdo original extraído: 2. no roots, concave up | 3. roots at alpha and beta, concave down | b^2-4ac is 0 | b^2-4ac greater than 0",
-      "topics": [],
+      "description": "Exercício de associação de nove elementos gráficos a uma tabela de funções quadráticas, relacionando concavidade, número de raízes e sinal do discriminante.",
+      "topics": [
+        "Matemática",
+        "Funções quadráticas",
+        "Discriminante"
+      ],
       "structure": {
         "draggables": 9,
         "dropZones": 9,
@@ -21176,7 +21030,7 @@
         "H5P.Image 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -21639,8 +21493,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQ referencing. Estrutura: 2 painéis. Conteúdo original extraído: Which referencing style is the one in the Biochem Honours Coursebook | How do I abbreviate my journal titles? | The referencing style of a number within the text is Vancouver style. | Choose a style for the bibliography that produces a list with your desired format; there are many to choose from. Just look for a journal that matches what you want. Alternatively, you can also programme it into your dat",
-      "topics": [],
+      "description": "Acordeão de duas perguntas sobre referências bibliográficas em bioquímica, abordando estilo Vancouver e abreviação de títulos de periódicos.",
+      "topics": [
+        "Metodologia científica",
+        "Referências bibliográficas",
+        "Estilo Vancouver"
+      ],
       "structure": {
         "panels": 2
       },
@@ -21648,7 +21506,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -21708,8 +21566,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQ RGP Equipment and access charges. Estrutura: 8 painéis. Conteúdo original extraído: When listing costs of the equipment, do you list as if you were starting a new lab or can it be assumed that basic lab equipment (centrifuges, PCR) will already be available? | How do you charge for use of the Art Robbins Crystallisation Robot? | Should I consider additional experiments in the proposal, in the event that the original experiments do not work? If so, should these be reflected in the costs? | Do I need to specify the methodical steps that an external service would perform?",
-      "topics": [],
+      "description": "Acordeão de oito perguntas sobre orçamento de propostas de pesquisa, equipamentos de laboratório, acesso a instalações, serviços externos e planejamento de contingências.",
+      "topics": [
+        "Gestão de pesquisa",
+        "Orçamento",
+        "Planejamento experimental"
+      ],
       "structure": {
         "panels": 8
       },
@@ -21717,7 +21579,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -21793,7 +21655,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Orientações específicas de uma proposta acadêmica hipotética."
+      ]
     },
     {
       "filename": "faq-rgp-experimental-planning-and-preliminary-data-25",
@@ -21803,8 +21667,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQ RGP Experimental Planning and Preliminary Data. Estrutura: 5 painéis. Conteúdo original extraído: Are we supposed to include the experiments that we will/might do in our project in the Grant Proposal? | Do we have to hypothesize about what the outcomes of the experiments we do during our project will be? (This in order to plan further experiments to build on those potential results). | My proposal has elements of genetics and biochemistry, can I assume a co-PI has already been found and confirmed? If I can, then does this imaginary co-PI has to be based on a real investigator? | Can I propose experiments that are out of the expertise of the lab I am working in?",
-      "topics": [],
+      "description": "Acordeão de cinco perguntas sobre viabilidade experimental, independência de etapas, colaboração científica, dados preliminares e elaboração de propostas de financiamento.",
+      "topics": [
+        "Metodologia científica",
+        "Planejamento experimental",
+        "Projetos de pesquisa"
+      ],
       "structure": {
         "panels": 5
       },
@@ -21812,7 +21680,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -21874,8 +21742,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQ RGP referencing. Estrutura: 2 painéis. Conteúdo original extraído: Which referencing style(s) can be used? (e.g. an example proposal has no titles in the bibliography - only the authors, publication year, journal and page numbers are included) | How do I reference a novel method that has not yet been published? | The style of citations has not been specified for the research proposal, so references with or without titles are acceptable. However, as we discussed in the workshop, the bibliography should consist of a reference list. | You can reference this as unpublished data or as a personal communication, stating the name of the person who gave you details of the method.",
-      "topics": [],
+      "description": "Acordeão de duas perguntas sobre estilos de citação em propostas de pesquisa e referência a métodos inéditos, dados não publicados ou comunicação pessoal.",
+      "topics": [
+        "Metodologia científica",
+        "Referências bibliográficas",
+        "Integridade acadêmica"
+      ],
       "structure": {
         "panels": 2
       },
@@ -21883,7 +21755,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -21921,8 +21793,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQ word limits. Estrutura: 6 painéis. Conteúdo original extraído: I read in the course guide that figure legends and tables are included in the word count of the report and wanted to double check that this is actually the case. | What I understand from the course guide is that the references, acknowledgements and appendices are not included in the word count. Is that correct? | I was wondering whether the abstract (which I believe is only meant to be 200 words max.) is included in the overall word count of the report or whether this is individual? | Does the abbreviation list count towards the word limit?",
-      "topics": [],
+      "description": "Acordeão de seis perguntas sobre contagem de palavras e limites de figuras, tabelas, resumo, referências, apêndices e listas de abreviações em relatório acadêmico de bioquímica.",
+      "topics": [
+        "Escrita acadêmica",
+        "Formatação",
+        "Relatórios científicos"
+      ],
       "structure": {
         "panels": 6
       },
@@ -21930,7 +21806,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -21990,7 +21866,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Limites específicos do curso de origem."
+      ]
     },
     {
       "filename": "faqs-structure-of-project-report-22",
@@ -22000,8 +21878,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: FAQs structure of project report. Estrutura: 6 painéis. Conteúdo original extraído: Do we have to separate the results and discussion sections in our project reports, or may we combine them if we prefer? | If we want to include supplementary figures/tables should we add them in the appendices or can we include a section of Supplementary Results that would be outside the main text and not included in the word count? | Will I be penalised for using parts of my grant proposal in the project report, and would it come up as self-plagiarism? | In addition to the acknowledgements section at the end of the dissertation, are we allowed to include a dedication towards the beginning of the disseration?",
-      "topics": [],
+      "description": "Acordeão de seis perguntas sobre estrutura de relatório de pesquisa, resultados e discussão, anexos, reutilização de texto, dedicação e título.",
+      "topics": [
+        "Escrita acadêmica",
+        "Relatórios científicos",
+        "Integridade acadêmica"
+      ],
       "structure": {
         "panels": 6
       },
@@ -22009,7 +21891,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -22079,8 +21961,12 @@
       "type": "H5P.DocumentationTool",
       "language": "en",
       "license": "U",
-      "description": "H5P.DocumentationTool: Fieldnotes and interviews. . Conteúdo original extraído: Some questions to start off | Consider the following questions and add your responsed to the textbox. On the next page, you can choose to export and save a copy of your answers for us to discuss in class. What are fieldnotes? What are fieldnotes for? What do fieldnotes offer? What/where is the field? What is reflexivity and when and where does it emerge in the data collection process? Can you be taught how to do fieldnotes/fieldwork? How do you make sense of fieldnotes? | On this page you can choose to export your answers",
-      "topics": [],
+      "description": "Ferramenta de documentação com perguntas abertas sobre o que são notas de campo e para que servem, permitindo registrar e exportar respostas para discussão em aula.",
+      "topics": [
+        "Pesquisa qualitativa",
+        "Notas de campo",
+        "Metodologia científica"
+      ],
       "structure": {},
       "embeddedLibraries": [
         "H5P.DocumentExportPage 1.5",
@@ -22088,7 +21974,7 @@
         "H5P.TextInputField 1.2"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -22126,8 +22012,12 @@
       "type": "H5P.DocumentationTool",
       "language": "en",
       "license": "U",
-      "description": "H5P.DocumentationTool: Fieldwork: Positionality, access and ethics. Estrutura: ver JSON original. Conteúdo original extraído: Documentation tool | In the following textbox, add some of the most relevant identifies for you personally. | Most relevant identifiers",
-      "topics": [],
+      "description": "Ferramenta de documentação que propõe reflexão sobre identificadores pessoais e posicionamento do pesquisador, com exportação das respostas para atividade e discussão em aula.",
+      "topics": [
+        "Pesquisa qualitativa",
+        "Posicionalidade",
+        "Ética em pesquisa"
+      ],
       "structure": {},
       "embeddedLibraries": [
         "H5P.DocumentExportPage 1.5",
@@ -22135,7 +22025,7 @@
         "H5P.TextInputField 1.2"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -22177,14 +22067,18 @@
       "type": "Preencher lacunas",
       "language": "en",
       "license": "U",
-      "description": "Preencher lacunas: 012 - Fill in the blanks. Estrutura: 1 questões. Conteúdo original extraído: Fill in the missing words for this shortbread recipe!",
-      "topics": [],
+      "description": "Exercício de completar lacunas em receita de shortbread em inglês, praticando vocabulário de ingredientes, utensílios e etapas do preparo.",
+      "topics": [
+        "Inglês",
+        "Vocabulário culinário",
+        "Receitas"
+      ],
       "structure": {
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "text",
@@ -22210,14 +22104,20 @@
       "type": "Encontrar múltiplos pontos",
       "language": "en",
       "license": "U",
-      "description": "Encontrar múltiplos pontos: Find Multiple Hotspots. Estrutura: 1 imagens. Conteúdo original extraído: Find all the vegetables in this picture",
-      "topics": [],
+      "description": "Questão de seleção visual com nove regiões, duas corretas, que pede identificar vegetais em imagem e diferencia frutos botânicos como tomate, abóbora e pimentão.",
+      "topics": [
+        "Botânica",
+        "Alimentação",
+        "Classificação vegetal"
+      ],
       "structure": {
-        "images": 1
+        "images": 1,
+        "hotspots": 9,
+        "correctHotspots": 2
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageMultipleHotspotQuestion.hotspotSettings.taskDescription",
@@ -22233,49 +22133,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Distinção culinária e botânica exige contextualização."
+      ]
     },
     {
       "filename": "find-the-frame-5",
-      "folder": "find-the-frame-5",
-      "title": "Find the Frame, drag the small ribosome subunit (with the tRNA) to find the Shine Dalgarno sequence, this will indicate the correct start codon.",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Find the Frame, drag the small ribosome subunit (with the tRNA) to find the Shine Dalgarno sequence, this will indicate the correct start codon.. Estrutura: 1 elementos arrastáveis, 1 zonas de destino, 2 imagens. Conteúdo original extraído: 30S ribosome subunit with fMet-tRNA | 16S rRNA Shine-Dalgarno recognition sequence",
-      "topics": [],
-      "structure": {
-        "draggables": 1,
-        "dropZones": 1,
-        "images": 2
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.title",
-          "text": "30S ribosome subunit with fMet-tRNA"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "16S rRNA Shine-Dalgarno recognition sequence"
-        }
-      ],
-      "metadata": {
-        "title": "Find the Frame, drag the small ribosome subunit (with the tRNA) to find the Shine Dalgarno sequence, this will indicate the correct start codon.",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U",
-        "defaultLanguage": "en"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "find-the-hotspot-1",
@@ -22285,14 +22149,18 @@
       "type": "ImageHotspotQuestion",
       "language": "en",
       "license": "U",
-      "description": "ImageHotspotQuestion: Find the Hotspot. Estrutura: 1 imagens. Conteúdo original extraído: Which one of these berries is named after a town in Turkey?",
-      "topics": [],
+      "description": "Questão de identificação visual de uma fruta entre quatro opções, com feedback sobre a associação etimológica da cereja à localidade histórica de Cerasus.",
+      "topics": [
+        "Vocabulário",
+        "Frutas",
+        "Etimologia"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageHotspotQuestion.hotspotSettings.taskDescription",
@@ -22308,7 +22176,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Afirmação etimológica não verificada."
+      ]
     },
     {
       "filename": "find-the-hotspot-14",
@@ -43562,12 +43432,12 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 222,
-    "remaining": 664,
+    "discarded": 229,
+    "remaining": 657,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 18,
-      "duplicateContent": 83,
+      "incomplete": 20,
+      "duplicateContent": 88,
       "duplicateImages": 11,
       "emptyOrMediaOnly": 45,
       "testOrPlaceholder": 25,
@@ -43575,6 +43445,6 @@
       "manualSelection": 10,
       "restrictedLicense": 1
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos."
   }
 }
