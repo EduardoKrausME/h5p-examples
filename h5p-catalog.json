@@ -35823,8 +35823,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Tap - TagProtocolKLG lab- Calmodulin Column - Theory and Practice. Estrutura: 8 slides, 8 imagens. Conteúdo original extraído: Pure complex - success!",
-      "topics": [],
+      "description": "Apresentação de oito slides sobre a etapa da coluna de calmodulina na purificação por TAP-tag, com fundos ilustrados e texto final anunciando a obtenção do complexo purificado.",
+      "topics": [
+        "Purificação de proteínas",
+        "TAP-tag",
+        "Calmodulina"
+      ],
       "structure": {
         "slides": 8,
         "images": 8
@@ -35833,7 +35837,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.7.elements.0.action.params.text",
@@ -35849,7 +35853,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Detalhes dependem de inspeção das imagens."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35860,8 +35866,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Tap - TagProtocolKLG lab - IgG column Theory and Practice. Estrutura: 8 slides, 7 imagens. Conteúdo original extraído: Work through all EIGHT slides in this section",
-      "topics": [],
+      "description": "Apresentação de oito slides sobre teoria e prática da etapa IgG no protocolo TAP-tag, com instrução inicial e sete fundos ilustrados.",
+      "topics": [
+        "Purificação de proteínas",
+        "TAP-tag",
+        "IgG"
+      ],
       "structure": {
         "slides": 8,
         "images": 7
@@ -35870,7 +35880,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -35886,7 +35896,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Detalhes dependem de inspeção das imagens."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35897,8 +35909,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Tap - TagProtocolKLG lab- Tev Protease Step. Estrutura: 7 slides, 6 imagens. Conteúdo original extraído: Work through all SEVEN slides in this section.",
-      "topics": [],
+      "description": "Apresentação de sete slides sobre a etapa da protease TEV na purificação por TAP-tag, com instrução inicial e seis fundos ilustrados.",
+      "topics": [
+        "Purificação de proteínas",
+        "TAP-tag",
+        "Protease TEV"
+      ],
       "structure": {
         "slides": 7,
         "images": 6
@@ -35907,7 +35923,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -35923,7 +35939,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Detalhes dependem de inspeção das imagens."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35934,8 +35952,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: TDC Lecture 10 part 1 - DNA base. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: Amine | Hydrogen bond donor | Hydrogen bond acceptor | Connects the base to the ribose ring",
-      "topics": [],
+      "description": "Imagem molecular com quatro pontos sobre a ligação da base à ribose, grupos doadores de ligações de hidrogênio e oxigênio carbonílico como aceitador.",
+      "topics": [
+        "DNA",
+        "Bases nitrogenadas",
+        "Ligações de hidrogênio"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -35944,7 +35966,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -35984,7 +36006,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Conferir o rótulo amina com o diagrama."
+      ],
       "Categoria": "Biologia e bioquímica"
     },
     {
@@ -35995,8 +36019,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Teaching PCs (Senate, Oldham, and Porteous). Estrutura: 2 chapters, 5 components, 1 images. Conteúdo original extraído: The teaching PCs in the Senate, Oldham, and Porteous Rooms feature four (4) different modes available for use: PC Bring your own device (BYOD) HDMI laptop VGA laptop. | Please be aware that the PC doesn’t retain any local files or applications from your personal device.&nbsp;Therefore, if you intended to use the screen without connecting your own device, you would need to do one of the following: download apps to the screen transfer files either through emailing them to yourself and downloading on the PC save them onto a memory stick and then downloading them onto the PC save them on your user drive and accessing them from there.​​​​​​​ | Introduction",
-      "topics": [],
+      "description": "Livro interativo de dois capítulos sobre computadores em salas de aula, modos PC, dispositivo próprio, HDMI e VGA, transferência de arquivos e acionamento da tela.",
+      "topics": [
+        "Tecnologia educacional",
+        "Equipamentos audiovisuais",
+        "Salas de aula"
+      ],
       "structure": {
         "chapters": 2,
         "components": 5,
@@ -36009,7 +36037,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.0.params.content.0.content.params.text",
@@ -36045,7 +36073,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Instruções específicas das salas Senate, Oldham e Porteous; requer adaptação."
+      ],
       "Categoria": "Educação e tecnologia educacional"
     },
     {
@@ -36090,12 +36120,18 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: Terminology. Conteúdo original extraído: Start over? | Click on 'turn' to reveal the definition | General anaesthesia | Regional or local anaesthesia",
-      "topics": [],
-      "structure": {},
+      "description": "Cinco cartões de estudo com definições de anestesia geral, regional ou local, sedação, analgesia e narcose.",
+      "topics": [
+        "Anestesiologia",
+        "Terminologia clínica",
+        "Analgesia"
+      ],
+      "structure": {
+        "cards": 5
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "confirmStartingOver.header",
@@ -36249,8 +36285,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Test 3. Estrutura: 12 questões, 1 imagens. Conteúdo original extraído: A 40 year old woman is referred for an urgent assessment by her GP. She has been reporting low mood for 4 months, which has become more severe in the last few weeks. She also says that she can hear the voice of her dead  | A 40 year old woman is referred for an urgent assessment by her GP. She has been reporting low mood for 4 months, which has become more severe in the last few weeks. She also says that she can hear the voice of her dead  | A 40 year old woman is referred for an urgent assessment by her GP. She has been reporting low mood for 4 months, which has become more severe in the last few weeks. She also says that she can hear the voice of her dead  | A GP visits a patient at home after the death of his mother, due to increasing concerns by his family. He has always preferred to be by himself since childhood, and often has been called a loner. When his sister informed",
-      "topics": [],
+      "description": "Doze questões de múltipla escolha com vinhetas clínicas e conceitos sobre depressão, sintomas psicóticos, delírios, obsessões, desrealização e avaliação de ideação suicida.",
+      "topics": [
+        "Psiquiatria",
+        "Psicopatologia",
+        "Avaliação clínica"
+      ],
       "structure": {
         "questions": 12,
         "images": 1
@@ -36259,7 +36299,7 @@
         "H5P.MultiChoice 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -36378,14 +36418,18 @@
       "type": "Questões de escolha única",
       "language": "en",
       "license": "U",
-      "description": "Questões de escolha única: test. Estrutura: 4 questões. Conteúdo original extraído: What causes the Northern Lights (Aurora Borealis)? | At what latitude are the Northern Lights most commonly observed? | What is the best time of year to observe the Northern Lights? | Which color are the Northern Lights NOT typically seen as?",
-      "topics": [],
+      "description": "Quatro questões de escolha única sobre origem física da aurora boreal, latitudes de observação, sazonalidade e cores típicas.",
+      "topics": [
+        "Aurora boreal",
+        "Física atmosférica",
+        "Astronomia"
+      ],
       "structure": {
         "questions": 4
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "choices.0.question",
@@ -36413,7 +36457,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Contextualizar generalizações sobre latitude e estação de observação."
+      ],
       "Categoria": "Física, química e astronomia"
     },
     {
@@ -36424,8 +36470,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Test 4. Estrutura: 12 questões, 1 imagens. Conteúdo original extraído: Which of the following is NOT a heading of the MSE? | A 67 year-old man is recovering from an elective total hip replacement which he has had three days ago. Nursing staff noted that he was a pleasant man when he was first admitted 5 days ago, but now he is becoming increas | Language function are mainly assessed using the tests below, except: | Which statement about illusions is true?",
-      "topics": [],
+      "description": "Doze questões sobre exame do estado mental, avaliação cognitiva, linguagem, atenção, memória, alterações perceptivas, delírios e manifestações motoras, com casos clínicos.",
+      "topics": [
+        "Psiquiatria",
+        "Exame do estado mental",
+        "Cognição"
+      ],
       "structure": {
         "questions": 12,
         "images": 1
@@ -36434,7 +36484,7 @@
         "H5P.MultiChoice 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -36553,8 +36603,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Test 1. Estrutura: 12 questões, 1 imagens. Conteúdo original extraído: Which statement fits with the definition of Delusions of Control? | Which statement is FALSE? | Which one is TRUE of abnormal perceptions? | Mr Dalloway is concerned with the idea that a BA flight flying over his farm signifies that his priest is going to kidnap his newborn child. What kind of experience is Mr Dalloway having?",
-      "topics": [],
+      "description": "Doze questões sobre delírios de controle, referência e grandeza, alterações da percepção, interferência e fluxo do pensamento e avaliação da fala.",
+      "topics": [
+        "Psiquiatria",
+        "Delírios",
+        "Alterações do pensamento"
+      ],
       "structure": {
         "questions": 12,
         "images": 1
@@ -36563,7 +36617,7 @@
         "H5P.MultiChoice 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -36682,8 +36736,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Test 2. Estrutura: 12 questões, 1 imagens. Conteúdo original extraído: The statements about first rank symptoms of schizophrenia are true, EXCEPT: | These types of auditory hallucinations are first-rank symptoms in schizophrenia, EXCEPT: | Visual hallucinations | Thought blocking describes:",
-      "topics": [],
+      "description": "Doze questões sobre sintomas de primeira ordem da esquizofrenia, alucinações, bloqueio do pensamento, mania, avaliação cognitiva, perseveração e confabulação.",
+      "topics": [
+        "Psiquiatria",
+        "Esquizofrenia",
+        "Cognição"
+      ],
       "structure": {
         "questions": 12,
         "images": 1
@@ -36692,7 +36750,7 @@
         "H5P.MultiChoice 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -36800,7 +36858,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "A definição de bloqueio do pensamento no gabarito usa o termo intencional; requer revisão clínica."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -36811,8 +36871,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Test 5. Estrutura: 15 questões, 1 imagens. Conteúdo original extraído: Executive function is mainly controlled by which part of the brain? | The medical student has been asked to interview one of the patients on the ward, Mr Kelly. At interview, his speech is fast and difficult to interrupt. The medical student also has difficulty following his thought patter | The medical student has been asked to interview one of the patients on the ward, Mr Kelly. At interview, his speech is fast and difficult to interrupt. The medical student also has difficulty following his thought patter | Which one of these descriptions may NOT be accurate of depression?",
-      "topics": [],
+      "description": "Quinze questões com casos sobre funções executivas, mania, depressão, sintomas extrapiramidais, entrevista psiquiátrica, rastreio cognitivo 4AT e insight.",
+      "topics": [
+        "Psiquiatria",
+        "Exame do estado mental",
+        "Funções executivas"
+      ],
       "structure": {
         "questions": 15,
         "images": 1
@@ -36821,7 +36885,7 @@
         "H5P.MultiChoice 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -36929,7 +36993,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Uma questão contém alternativa repetida; revisar os gabaritos."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -37001,8 +37067,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: The confidence interval for the population mean. Estrutura: 4 pontos interativos, 5 imagens. Conteúdo original extraído: Custom dropdowns | Previous selection | Previous calculation | Default calculations",
-      "topics": [],
+      "description": "Imagem interativa com quatro pontos sobre parâmetros personalizados, cálculos anteriores e padrão e medidas amostrais de uma calculadora de intervalos de confiança, com orientação para comparar os intervalos após alterar parâmetros.",
+      "topics": [
+        "Estatística",
+        "Intervalo de confiança",
+        "Média populacional"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 5
@@ -37012,7 +37082,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -37072,7 +37142,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Guia visual, não calculadora funcional; preservado pela modalidade de hotspots e instruções explícitas."
+      ],
       "Categoria": "Matemática e estatística"
     },
     {
@@ -37083,14 +37155,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: The evolution of data standards. Estrutura: 1 images. Conteúdo original extraído: ICD (International Classification of Diseases): Initially developed by the World Health Organization (WHO) in the 1940s, the ICD has undergone several revisions. The 9th revision (ICD-9) was widely adopted in the 1970s, providing a standardized system for coding diseases and health conditions. International Classification of Diseases (ICD) ICD-11 | HL7 (Health Level Seven): Founded in 1987, HL7 is an international standards organization that develops frameworks and standards for the exchange, integration, sharing, and retrieval of electronic health information. Health Level Seven International - Homepage | HL7 International | Initial efforts to standardize data in social care began with the development of basic coding systems and standardized forms. These early initiatives aimed to improve the consistency and reliability of data collected by social care providers.",
-      "topics": [],
+      "description": "Linha do tempo da evolução dos padrões de dados em saúde e assistência social, abordando ICD, HL7, DICOM, LOINC, SNOMED CT, ICF, FHIR e iniciativas britânicas de interoperabilidade e segurança.",
+      "topics": [
+        "Interoperabilidade",
+        "Padrões de dados",
+        "Saúde digital"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -37150,7 +37226,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Datas e referências normativas não verificadas externamente."
+      ],
       "Categoria": "Saúde digital e gestão em saúde"
     },
     {
@@ -37161,12 +37239,18 @@
       "type": "Arrastar palavras",
       "language": "en",
       "license": "U",
-      "description": "Arrastar palavras: The five freedoms. Conteúdo original extraído: When you consider the five freedoms, how do you think animal care staff and researchers can apply these to rodent welfare for animals under their care? Match the principle with the implementation. | Freedom from hunger and thirst *by ready access to fresh water and a diet to maintain full health and vigour.* Freedom from discomfort *by providing an appropriate environment including shelter and comfortable resting ar",
-      "topics": [],
-      "structure": {},
+      "description": "Exercício de arrastar cinco trechos relacionando as cinco liberdades do bem-estar animal a alimentação, alojamento, prevenção e tratamento, comportamento natural e redução do medo em roedores.",
+      "topics": [
+        "Bem-estar animal",
+        "Roedores",
+        "Cinco liberdades"
+      ],
+      "structure": {
+        "blanks": 5
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -37223,73 +37307,7 @@
     },
     {
       "filename": "the-structure-of-a-new-views-article-4",
-      "folder": "the-structure-of-a-new-views-article-4",
-      "title": "The structure of a News & Views article",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: The structure of a News & Views article. Estrutura: 13 images, 12 elements, 17 dropZones. Conteúdo original extraído: general intro part 1 | specifc intro 1 | General Introduction, Part 1",
-      "topics": [],
-      "structure": {
-        "images": 13,
-        "elements": 12,
-        "dropZones": 17
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.8.type.params.alt",
-          "text": "general intro part 1"
-        },
-        {
-          "path": "question.task.elements.11.type.params.alt",
-          "text": "specifc intro 1"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "General Introduction, Part 1"
-        },
-        {
-          "path": "question.task.dropZones.1.label",
-          "text": "General Introduction, Part 2"
-        },
-        {
-          "path": "question.task.dropZones.4.label",
-          "text": "Narrowing down to a specific topic, Part 1"
-        },
-        {
-          "path": "question.task.dropZones.5.label",
-          "text": "Aims of the current study"
-        },
-        {
-          "path": "question.task.dropZones.6.label",
-          "text": "Research findings"
-        },
-        {
-          "path": "question.task.dropZones.7.label",
-          "text": "Narrowing down to a specific topic, Part 2"
-        },
-        {
-          "path": "question.task.dropZones.8.label",
-          "text": "general background, Part 2"
-        }
-      ],
-      "metadata": {
-        "title": "The structure of a News & Views article",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "the-structure-of-a-news-views-article-5",
@@ -37324,60 +37342,7 @@
     },
     {
       "filename": "thesis-hub-image-8",
-      "folder": "thesis-hub-image-8",
-      "title": "Thesis Hub Image",
-      "mainLibrary": "H5P.ImageHotspots",
-      "type": "Imagem interativa",
-      "language": "en",
-      "license": "U",
-      "description": "Imagem interativa: Thesis Hub Image. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: Before you start writing (opens in a new tab) | Formatting your document (opens in a new tab) | Page layout (opens in a new tab) | Adding content (opens in a new tab)",
-      "topics": [],
-      "structure": {
-        "hotspots": 6,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Text 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "hotspots.0.content.0.params.text",
-          "text": "Before you start writing (opens in a new tab)"
-        },
-        {
-          "path": "hotspots.1.content.0.params.text",
-          "text": "Formatting your document (opens in a new tab)"
-        },
-        {
-          "path": "hotspots.2.content.0.params.text",
-          "text": "Page layout (opens in a new tab)"
-        },
-        {
-          "path": "hotspots.3.content.0.params.text",
-          "text": "Adding content (opens in a new tab)"
-        },
-        {
-          "path": "hotspots.4.content.0.params.text",
-          "text": "References (opens in a new tab)"
-        },
-        {
-          "path": "hotspots.5.content.0.params.text",
-          "text": "Bringing it all together (opens in a new tab)"
-        }
-      ],
-      "metadata": {
-        "title": "Thesis Hub Image",
-        "language": "en",
-        "mainLibrary": "H5P.ImageHotspots",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Pesquisa e escrita acadêmica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "three-curves-test-34",
@@ -37412,14 +37377,19 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: 021 - Timeline. Estrutura: 1 imagens. Conteúdo original extraído: This was Scott's first taste of Antartic, now called Discovery after the ship. The ship now resides in Dundee. Ernest Shackleton was his third officer. | Ernest Shackleton obviously got a taste for it after his first visit! | This was Scott's ill fated journey. He died in 1912. | The expedition ship Endurance became trapped in the ice.",
-      "topics": [],
+      "description": "Linha do tempo de quatro expedições antárticas do início do século XX, incluindo Discovery, a expedição de Shackleton, Terra Nova e a Expedição Imperial Transantártica.",
+      "topics": [
+        "Exploração polar",
+        "Antártida",
+        "História"
+      ],
       "structure": {
-        "images": 1
+        "images": 1,
+        "events": 4
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -37462,12 +37432,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Timeline Example. Conteúdo original extraído: The history of Strawberries goes back over 2,200 years. The growth of wild strawberries in Italy can be traced back to 234 BC. | Latin writers such as Apulius had cited the strawberry for its medicative purposes. Other writers such as Virgil and Ovid mentioned strawberry only in association with other wild fruits. Pliny (23-79 A.D.) was the last-k | In the thirteenth century, a famous Greek doctor 'Nicholas Myrepsus' had mentioned Strawberries in his paintings. | Strawberries were in cultivation in Europe by the 1300s, as the French began transplanting the wood variety to the garden.",
-      "topics": [],
-      "structure": {},
+      "description": "Linha do tempo de nove períodos sobre a história dos morangos, da Antiguidade ao cultivo europeu, cruzamentos, produção comercial e usos em cosméticos.",
+      "topics": [
+        "Morangos",
+        "História agrícola",
+        "Cultivo"
+      ],
+      "structure": {
+        "events": 9
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -37530,8 +37506,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Top1B complex structure. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: Protein-DNA interactions between the positively-charged arginine side chain guanidinium group and the negatively-charged phosphate group. These are non-specific interactions, so could occur with any DNA strand, irrespect | Formation of a covalent bond between the side-chain hydroxyl of tyrosine 723 and the 3'-phosphate creates a covalent topoisomerase-DNA intermediate. The mutant topoisomerase containing a phenylalanine at the 723 position | The DNA strand is nicked and so can be passed around another intact strand to create a new twist.The free 5'OH at the nick will attack the covalent Tyr-DNA linkage to religate the DNA strand in the second step of the rea",
-      "topics": [],
+      "description": "Imagem interativa de três pontos sobre o complexo topoisomerase I-DNA, interações eletrostáticas proteína-DNA, ligação covalente da tirosina 723 e religação da fita.",
+      "topics": [
+        "Topoisomerase I",
+        "DNA",
+        "Enzimologia"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -37540,7 +37520,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -37575,8 +37555,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Transcript accordion. Estrutura: 1 panels. Conteúdo original extraído: In this video, I will show you how to submit an assignment in Learn. Note that the Learn platform is regularly improved and updated. There maybe some slight differences in its appearance in the current version. First, navigate to the course where you want to submit the assignmentinformation on your course assignments. In the assignment submission Dropbox will usually be located in a folder clearly labeled Assessment.This icon indicates an assignment drop box for assignments submitted via learn. ",
-      "topics": [],
+      "description": "Acordeão de um painel contendo transcrição de tutorial de entrega de trabalhos no ambiente Learn, da localização da atividade até envio, confirmação e comprovante.",
+      "topics": [
+        "Tecnologia educacional",
+        "Entrega de trabalhos",
+        "Acessibilidade"
+      ],
       "structure": {
         "panels": 1
       },
@@ -37584,7 +37568,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.content.params.text",
@@ -37600,40 +37584,14 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Instruções específicas do Learn; adaptar à plataforma utilizada."
+      ],
       "Categoria": "Educação e tecnologia educacional"
     },
     {
       "filename": "true-false-question-2",
-      "folder": "true-false-question-2",
-      "title": "True/False Question",
-      "mainLibrary": "H5P.TrueFalse",
-      "type": "Verdadeiro ou falso",
-      "language": "en",
-      "license": "U",
-      "description": "Verdadeiro ou falso: True/False Question. Estrutura: ver JSON original. Conteúdo original extraído: Is Canberra the largest city in Australia?",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "Is Canberra the largest city in Australia?"
-        }
-      ],
-      "metadata": {
-        "title": "True/False Question",
-        "language": "en",
-        "mainLibrary": "H5P.TrueFalse",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Geografia e geologia"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "tutorials-and-se-course-outline-2",
@@ -37643,8 +37601,12 @@
       "type": "Acordeão",
       "language": "en",
       "license": "U",
-      "description": "Acordeão: Tutorials and SE course outline. Estrutura: 2 painéis. Conteúdo original extraído: Small Group Tutorials | Seminar Presentations | Small group tutorials (5-6 students/tutor) are an integral part of the Biochemistry Honours programme and are held fortnightly throughout 4th year. The emphasis of the tutorials is critical analysis of research papers .  | Student seminars will be held fortnightly on Wednesday mornings and will alternate with the sessions when you meet with your tutor. Each student will present twice. The purpose of the seminars is to: provide you with val",
-      "topics": [],
+      "description": "Acordeão com dois painéis sobre tutoria em grupos e seminários de bioquímica, leitura crítica de artigos, desenho experimental, interpretação de dados, apresentações e feedback.",
+      "topics": [
+        "Bioquímica",
+        "Leitura crítica",
+        "Seminários científicos"
+      ],
       "structure": {
         "panels": 2
       },
@@ -37652,7 +37614,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "panels.0.title",
@@ -37685,49 +37647,7 @@
     },
     {
       "filename": "tutorials-and-seminar-course-timeline-semester-1-3",
-      "folder": "tutorials-and-seminar-course-timeline-semester-1-3",
-      "title": "Course Timeline - Semester 1",
-      "mainLibrary": "H5P.Timeline",
-      "type": "Linha do tempo",
-      "language": "en",
-      "license": "U",
-      "description": "Linha do tempo: Course Timeline - Semester 1. Estrutura: 1 imagens. Conteúdo original extraído: Get to know the other students in your tutorial group and make contact with your tutor to arrange a time and place for the first meeting. Tutorials are usually on Wednesday mornings. | First meeting of your tutorial group | Students will present a research paper in pairs. Talks should be ~20 mins, allowing 5-10 minutes for class discussion of the paper. | Small group tutorials and student seminar presentations (mostly) occur on alternate weeks throughout the course.",
-      "topics": [],
-      "structure": {
-        "images": 1
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "timeline.date.0.text",
-          "text": "Get to know the other students in your tutorial group and make contact with your tutor to arrange a time and place for the first meeting. Tutorials are usually on Wednesday mornings."
-        },
-        {
-          "path": "timeline.date.1.text",
-          "text": "First meeting of your tutorial group"
-        },
-        {
-          "path": "timeline.date.3.text",
-          "text": "Students will present a research paper in pairs. Talks should be ~20 mins, allowing 5-10 minutes for class discussion of the paper."
-        },
-        {
-          "path": "timeline.text",
-          "text": "Small group tutorials and student seminar presentations (mostly) occur on alternate weeks throughout the course."
-        }
-      ],
-      "metadata": {
-        "title": "Course Timeline - Semester 1",
-        "language": "en",
-        "mainLibrary": "H5P.Timeline",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Biologia e bioquímica"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "two-platforms-3",
@@ -37772,15 +37692,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Understanding movement - multiple choice. Estrutura: 8 alternativas, 1 questões. Conteúdo original extraído: Which five components are required for normal movement? | Normal sensation | Normal hearing | Normal postural tone",
-      "topics": [],
+      "description": "Questão com oito alternativas e cinco corretas sobre requisitos do movimento normal: sensibilidade, tônus postural, padrões motores, equilíbrio e coordenação, amplitude articular e comprimento muscular.",
+      "topics": [
+        "Fisioterapia",
+        "Controle motor",
+        "Movimento humano"
+      ],
       "structure": {
         "alternatives": 8,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -37833,39 +37757,7 @@
     },
     {
       "filename": "valence-electron-count-1",
-      "folder": "valence-electron-count-1",
-      "title": "Valence electron count",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: Valence electron count. Estrutura: 4 answers. Conteúdo original extraído: What is the valence electron count of X",
-      "topics": [],
-      "structure": {
-        "answers": 4
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "What is the valence electron count of X"
-        }
-      ],
-      "metadata": {
-        "title": "Valence electron count",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": [],
-      "Categoria": "Física, química e astronomia"
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "vision-loss-interactive-1",
@@ -37875,8 +37767,12 @@
       "type": "Comparação de imagens",
       "language": "en",
       "license": "CC BY",
-      "description": "Comparação de imagens: Vision loss interactive. Estrutura: 2 imagens. Conteúdo original extraído: Vision loss (before and after comparison) | First screenshot of OpenEd website with normal visual | Before | Second screenshot of OpenEd website with simulated vision loss (shadowing, blurring and floaters)",
-      "topics": [],
+      "description": "Comparador de duas capturas de um site, uma com visão normal e outra simulando perda visual por sombreamento, desfoque e moscas volantes.",
+      "topics": [
+        "Acessibilidade digital",
+        "Deficiência visual",
+        "Simulação"
+      ],
       "structure": {
         "images": 2
       },
@@ -37884,7 +37780,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "title",
@@ -37924,7 +37820,9 @@
         "licenseVersion": "4.0",
         "licenseExtras": "Copyright © 2020 The University of Edinburgh."
       },
-      "warnings": [],
+      "warnings": [
+        "Simulação ilustrativa, não representa todas as experiências de deficiência visual."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -37935,15 +37833,19 @@
       "type": "Jogo da memória",
       "language": "en",
       "license": "U",
-      "description": "Jogo da memória: Week 2 Teamwork - Strengths Belbin Matching Game. Estrutura: 8 cartões, 17 imagens. Conteúdo original extraído: Strengths of a Coordinator: Mature, confident, identifies talent. Clarifies goals. | Strengths of an Implementer: Practical, reliable, efficient. Turns ideas into actions and organises work that needs to be done. | Strengths of a Monitor Evaluator: Sober, strategic and discerning. Sees all options and judges accurately. | Strengths of a Plant: Creative, imaginative, free-thinking, generates ideas and solves difficult problems.",
-      "topics": [],
+      "description": "Jogo de memória com oito pares ilustrados sobre pontos fortes dos papéis de equipe de Belbin: coordenador, implementador, avaliador, criativo, investigador de recursos, impulsionador, especialista e colaborador.",
+      "topics": [
+        "Trabalho em equipe",
+        "Papéis de Belbin",
+        "Competências"
+      ],
       "structure": {
         "cards": 8,
         "images": 17
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "cards.0.description",
@@ -37998,8 +37900,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: [HEIN11041] Week 3: A timeline of healthcare and social care support. Estrutura: 16 images, 3 chapters, 17 components, 6 slides, 18 elements, 22 panels. Conteúdo original extraído: An engraving of the Glasgow poorhouse, Town&#039;s Hospital, from the 1830s | &#039;The Picture of Glasgow or a Stranger&#039;s Guide&#039; | The end of the historic ‘poor laws’ across the UK and the introduction of national assistance",
-      "topics": [],
+      "description": "Livro interativo de três capítulos com apresentações, textos, imagens, ferramentas de documentação e acordeões sobre a evolução da assistência à saúde e social no Reino Unido, fim das Poor Laws, assistência nacional e apoio comunitário.",
+      "topics": [
+        "História da saúde",
+        "Assistência social",
+        "Políticas públicas"
+      ],
       "structure": {
         "images": 16,
         "chapters": 3,
@@ -38020,7 +37926,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.0.params.content.0.content.params.presentation.slides.0.elements.0.action.params.alt",
@@ -38080,7 +37986,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Revisar atualidade das referências legislativas."
+      ],
       "Categoria": "Medicina e saúde"
     },
     {
@@ -38117,14 +38025,19 @@
       "type": "Cartões de diálogo",
       "language": "en",
       "license": "U",
-      "description": "Cartões de diálogo: What is a point?. Estrutura: 6 images. Conteúdo original extraído: Census data on religion | This is a theme or topic – it might need more than one paragraph. Decide what key points you want to make in relation to this theme, and use them to structure your writing into paragraphs. | The census shows that Britain is becoming less religious",
-      "topics": [],
+      "description": "Seis cartões ilustrados distinguindo temas amplos de afirmações centrais adequadas a um parágrafo acadêmico, com exemplos de religião, educação e censos britânicos.",
+      "topics": [
+        "Escrita acadêmica",
+        "Argumentação",
+        "Estrutura de parágrafos"
+      ],
       "structure": {
-        "images": 6
+        "images": 6,
+        "cards": 6
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "dialogs.0.text",
@@ -38179,11 +38092,15 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: What is animal welfare_module 7. Estrutura: 6 slides, 2 questões, 3 imagens. Conteúdo original extraído: Drag the words into the correct boxes | One of the best ways of assessing an animals welfare is to observe their behaviour as it's non-invasive and it reflects its mental state. | Please choose the correct answer Physiological parameters such as plasma levels of stress hormones are: | WHAT IS ANIMAL WELFARE?",
-      "topics": [],
+      "description": "Apresentação de seis slides sobre definição e avaliação do bem-estar animal em laboratório, com lacunas, parâmetros clínicos e fisiológicos, comportamento, verdadeiro ou falso e escolha única.",
+      "topics": [
+        "Bem-estar animal",
+        "Animais de laboratório",
+        "Avaliação de bem-estar"
+      ],
       "structure": {
         "slides": 6,
-        "questions": 2,
+        "questions": 3,
         "images": 3
       },
       "embeddedLibraries": [
@@ -38194,7 +38111,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.0.action.params.taskDescription",
@@ -38250,11 +38167,15 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: What is animal welfare_module 7 ZF. Estrutura: 6 slides, 2 questões, 3 imagens. Conteúdo original extraído: Drag the words into the correct boxes | One of the best ways of assessing an animals welfare is to observe their behaviour as it's non-invasive and it reflects its mental state. | Please choose the correct answer Physiological parameters such as plasma levels of stress hormones are: | WHAT IS ANIMAL WELFARE?",
-      "topics": [],
+      "description": "Apresentação de seis slides sobre avaliação do bem-estar de peixes de laboratório, com imagens e indicadores clínicos, fisiológicos e comportamentais adaptados a zebrafish. Inclui lacunas, verdadeiro ou falso e escolha única.",
+      "topics": [
+        "Bem-estar animal",
+        "Zebrafish",
+        "Avaliação de bem-estar"
+      ],
       "structure": {
         "slides": 6,
-        "questions": 2,
+        "questions": 3,
         "images": 3
       },
       "embeddedLibraries": [
@@ -38265,7 +38186,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.1.elements.0.action.params.taskDescription",
@@ -38321,8 +38242,12 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: What is data research?. Estrutura: 7 interações, 1 imagens, 1 arquivos de vídeo. Conteúdo original extraído: Choose the correct statement. | Start to read comic | What is admin data? Watch our video on YouTube | What is ADR UK? Watch our videos on YouTube",
-      "topics": [],
+      "description": "Vídeo interativo em formato de quadrinhos navegáveis, com quatro pontos de acesso a páginas e três links complementares sobre dados administrativos e ADR UK/SCADR.",
+      "topics": [
+        "Pesquisa de dados",
+        "Dados administrativos",
+        "Divulgação científica"
+      ],
       "structure": {
         "interactions": 7,
         "images": 1,
@@ -38334,7 +38259,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -38386,7 +38311,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Vídeo local referenciado; links externos e mídia não verificados."
+      ],
       "Categoria": "Pesquisa e escrita acadêmica"
     },
     {
@@ -38397,8 +38324,12 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: What is Transactional Distance?. Estrutura: 1 videos, 3 interactions, 8 answers, 2 choices. Conteúdo original extraído: Course material | Administrator | Other students",
-      "topics": [],
+      "description": "Vídeo interativo com três questões sobre distância transacional, comunicação no ensino on-line, interação com materiais, colegas e docentes e estratégias de engajamento.",
+      "topics": [
+        "Educação a distância",
+        "Distância transacional",
+        "Comunicação pedagógica"
+      ],
       "structure": {
         "videos": 1,
         "interactions": 3,
@@ -38412,7 +38343,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.assets.interactions.0.action.params.answers.0.text",
@@ -38483,12 +38414,18 @@
       "type": "Palavras cruzadas",
       "language": "en",
       "license": "U",
-      "description": "Palavras cruzadas: What rhymes with Victoria?. Estrutura: ver JSON original. Conteúdo original extraído: phantasmagoria | waldorfastoria | It's a crossword puzzle but everything rhymes with Victoria.",
-      "topics": [],
-      "structure": {},
+      "description": "Palavras cruzadas com dez pistas de vocabulário inglês e respostas que rimam com Victoria, incluindo termos comuns, topônimos e nomes próprios.",
+      "topics": [
+        "Inglês",
+        "Vocabulário",
+        "Rimas"
+      ],
+      "structure": {
+        "words": 10
+      },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "words.2.answer",
@@ -38512,7 +38449,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Alguns feedbacks usam humor depreciativo; adaptar antes de reutilizar."
+      ],
       "Categoria": "Idiomas e literatura"
     },
     {
@@ -38523,8 +38462,12 @@
       "type": "H5P.PersonalityQuiz",
       "language": "en",
       "license": "U",
-      "description": "H5P.PersonalityQuiz: Where are you now in your career planning?. Estrutura: 5 images, 3 questions, 11 answers. Conteúdo original extraído: What stage are you at? | Understanding yourself helps you identify what’s important to you, what you enjoy and why. It also helps work out what you are good at and what suits you. You’ll make much better applications as a result and are more likely to find career fulfillment and satisfaction. https://careers.ed.ac.uk/explore-your-options/understand-yourself | Being curious and exploring different sectors, finding out about different roles, courses, employers and ways of working will help you work out what’s a good fit for you. This will support you in narrowing down the options and making decisions.",
-      "topics": [],
+      "description": "Autoavaliação de carreira com três perguntas, onze alternativas e cinco perfis sobre autoconhecimento, exploração profissional, experiência, profissionalização e estratégia de candidatura.",
+      "topics": [
+        "Orientação profissional",
+        "Planejamento de carreira",
+        "Autoavaliação"
+      ],
       "structure": {
         "images": 5,
         "questions": 3,
@@ -38532,7 +38475,7 @@
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "titleScreen.title.text",
@@ -38592,7 +38535,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Não é teste psicométrico validado."
+      ],
       "Categoria": "Gestão, carreira e comunicação"
     },
     {
@@ -38603,8 +38548,12 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Which pipette?. Estrutura: 10 nós, 4 questões, 12 imagens. Conteúdo original extraído: What pipette would you use to measure a volume of 0.125 ml? | What pipette would measure a volume of 14.5 μl? | What pipette would you use to measure a volume of 375 microlitres? | What pipette would you use to measure a volume of 0.5 μl ?",
-      "topics": [],
+      "description": "Cenário ramificado de dez nós com quatro questões para selecionar micropipetas pelo volume desejado, conversão de unidades, limites de capacidade e feedback por escolha.",
+      "topics": [
+        "Técnicas de laboratório",
+        "Micropipetas",
+        "Medição de volume"
+      ],
       "structure": {
         "nodes": 10,
         "questions": 4,
@@ -38615,7 +38564,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.2.type.params.branchingQuestion.question",
@@ -38780,8 +38729,12 @@
       "type": "Adivinhar a resposta",
       "language": "en",
       "license": "U",
-      "description": "Adivinhar a resposta: Would you anaesthetise these animals?. Estrutura: 1 imagens. Conteúdo original extraído: You are handed a cage of mice that are due to undergo a brief inhalation anaesthetic to obtain a skin biopsy. Looking at the image are they suitable candidates for this study and to undergo anaesthesia? | mice with alopecia | In this cage there are four mice with alopecia (fur loss) and one animal with intact fur. This animal has likely been over grooming or barbering the other animals in the cage. The skin appears intact and the inhalation a",
-      "topics": [],
+      "description": "Reflexão com fotografia de camundongos com alopecia e resposta revelável sobre adequação a procedimento anestésico e biópsia, comportamento de barbering e objetivos experimentais.",
+      "topics": [
+        "Anestesia veterinária",
+        "Camundongos",
+        "Bem-estar animal"
+      ],
       "structure": {
         "images": 1
       },
@@ -38789,7 +38742,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -38813,7 +38766,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Material didático original, não orientação clínica validada."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
@@ -38873,18 +38828,22 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: X-ray Drag and Drop. Estrutura: 2 images, 5 elements, 8 dropZones. Conteúdo original extraído: Drag and drop the correct text into the boxes below the images",
-      "topics": [],
+      "description": "Exercício de arrastar quatro rótulos sobre cristais, difração, elétrons e estrutura atômica para quatro zonas de uma imagem de fundo, com instrução incorporada.",
+      "topics": [
+        "Difração",
+        "Cristalografia",
+        "Estrutura atômica"
+      ],
       "structure": {
-        "images": 2,
+        "images": 1,
         "elements": 5,
-        "dropZones": 8
+        "dropZones": 4
       },
       "embeddedLibraries": [
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.4.type.params.text",
@@ -38900,8 +38859,10 @@
         ],
         "license": "U"
       },
-      "warnings": [],
-      "Categoria": "Medicina e saúde"
+      "warnings": [
+        "Conferir correspondência visual e rótulo Pattern."
+      ],
+      "Categoria": "Física, química e astronomia"
     },
     {
       "filename": "year-2-kylie-nutrition-metabolism-369",
@@ -38946,8 +38907,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Zebrafish tank card. Estrutura: 6 pontos interativos, 1 imagens. Conteúdo original extraído: PIL - Personal licence holder | Experimental request form number | Project licence number | Protocol number",
-      "topics": [],
+      "description": "Imagem interativa de seis pontos sobre identificação de tanques de zebrafish: licença pessoal e de projeto, protocolo, pedido experimental, limite de severidade e registro de procedimentos.",
+      "topics": [
+        "Zebrafish",
+        "Rastreabilidade",
+        "Bem-estar animal"
+      ],
       "structure": {
         "hotspots": 6,
         "images": 1
@@ -38956,7 +38921,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -39008,7 +38973,9 @@
         ],
         "license": "U"
       },
-      "warnings": [],
+      "warnings": [
+        "Referências regulatórias britânicas requerem conferência local."
+      ],
       "Categoria": "Medicina veterinária e bem-estar animal"
     },
     {
@@ -39019,8 +38986,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: zigzag model. Estrutura: 3 pontos interativos, 1 imagens. Conteúdo original extraído: The zig-zag model is a two-start helical arrangement, in which each linker sequence between adjacent nucleosomes crosses the helical axis. This requires longer linkers than the solenoid model. | Alternate nucleosomes interact in this model: that is n with n+2. | The linkers cross in the centre of the fibre's helical axis and the linker DNA is straighter than in the solenoid model.",
-      "topics": [],
+      "description": "Imagem molecular com três pontos sobre o modelo em zigue-zague da cromatina: arranjo helicoidal de duas entradas, interação de nucleossomos alternados e cruzamento do DNA ligante no eixo.",
+      "topics": [
+        "Cromatina",
+        "Nucleossomos",
+        "Organização do DNA"
+      ],
       "structure": {
         "hotspots": 3,
         "images": 1
@@ -39029,7 +39000,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -39059,20 +39030,20 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 18,
-    "remaining": 590,
+    "discarded": 23,
+    "remaining": 585,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 4,
+      "incomplete": 6,
       "duplicateContent": 12,
       "duplicateImages": 0,
       "emptyOrMediaOnly": 1,
       "testOrPlaceholder": 1,
-      "trivial": 0,
+      "trivial": 3,
       "manualSelection": 0,
       "restrictedLicense": 0
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player. Revisão semântica de 50 registros (pre-panel-33 a tap-purification-3): 39 preservados e 11 descartados. priority-task-20 apresenta oito zonas sem respostas corretas configuradas; protein-purification-tap-tag2-3 é versão anterior à variante compacta TAP-TAG3 com escolhas adicionais sobre EDTA; protein-purification-tap-tag4-7 é versão intermediária de 25 nós cuja temática e principais decisões são desenvolvidas na versão de 97 nós TAP-TAG7; protein-purification-tap-tag6-19 tem grafo de navegação e número de questões idênticos à versão TAP-TAG7, que contém revisão editorial e explicações mais claras. Preservada a versão compacta TAP-TAG3 e a simulação gamificada distinta tap-purification-3. severity-classification-43 repete a segunda questão do questionário severity-classification-2-44; spasticity-quiz-23 repete sete das oito afirmações de spasticity-quiz-2 e altera uma afirmação de possibilidade para inevitabilidade e respectivo gabarito, sem ampliar o escopo. Variantes do jogo Supercytes de Arek, Colin F, Jackie, Liam D e Marc são redundantes em modalidade e cobertura de tipos celulares quando comparadas ao conjunto de nove cartões de Karen, que foi preservado com ressalva de descrição conflitante no primeiro cartão; não houve comparação binária das imagens. Registros anteriores, histórico e alterações paralelas preservados. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Limpeza manual aprovada: seis pastas e seis registros anteriormente não classificados removidos (945-1-77, 976-1-176, 976-16-180, althaus-reid-37, posters-4, translated-versions-map-hotspots-5), por fragmentos narrativos, baixa utilidade independente ou seleção expressa após revisão. Inspeção visual representativa, sem execução do player; fotografias de althaus-reid-37 não recuperadas. Preservado o manifesto histórico, demais registros e marcações. Limpeza aprovada de 29/11/2026 após revisão de 14 pastas com demo, sample, template, untitled, draft, introduction ou welcome no nome: 4 pastas e 3 registros catalogados removidos; 1 pastas não catalogadas (20mph-hotspots-demo-1). Preservado 20mph-hotspots-demo-16, com os mesmos textos, posições de hotspots e nove mídias de 20mph-hotspots-demo-1; diferenças restritas a oito propriedades decorative no content.json. Descartados material de apresentação institucional, linha do tempo com dois slides provisórios e orientação de curso sem os cenários. Preservadas marcações pendentes fora do escopo, manifesto e demais registros. Análise dos JSONs e hashes, sem inspeção visual ou execução do player.",
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Revisão semântica de 50 registros (divinity-theology-and-religious-studies-1 a find-the-hotspot-1): 43 preservados e 7 descartados. drag-and-drop-1 repete o exercício do gênero Fragaria com o mesmo caminho de fundo e alternativas, preservando example-003-simple-drag-and-drop-3 pela instrução explícita. ecce-homo-behold-the-man-10 repete o comparador já catalogado com mesmos caminhos das fotografias, cujos metadados indicam copyright C. example-002-matching-game-with-auto-align-2 repete as seis associações de bandeiras e países de example-content-drag-and-drop-4. example-content-image-hotspots-8 tem SHA de content.json idêntico ao de example-content-image-hotspots-1. example-image-slider-the-wedding-party-4 repete a sequência de 16 caminhos de imagens e textos de 626-01-the-wedding-party-152. evaluating-sources-5 tem dois itens sem arquivos de imagem e sem descrição; find-the-frame-5 não configura elemento correto na única zona. Preservadas variantes com navegação distinta, conteúdo potencialmente visual e exemplos de diferentes modalidades de avaliação. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos. Limpeza solicitada: 229 registros marcados foram removidos do catálogo e suas pastas excluídas da árvore atual; o histórico de triagem foi preservado em removedCriteriaCounts. Pastas não catalogadas e manifesto original de downloads preservados. Revisão semântica de 50 registros (find-the-hotspot-14 a ica-week-1-activity-1-3-32): 46 preservados e 4 descartados. find-the-promoter-4 não possui elemento correto configurado em nenhuma das três zonas; fusion-scs-1 contém duas cenas panorâmicas sem ligação de navegação e texto provisório; gga2-conjugation-activity-new-2-22 repete o percurso da versão de vinte slides, omitindo a questão sobre o achatamento da curva; heart-failure-matters-videos-38 contém somente três vídeos externos com títulos e instruções de navegação. Preservadas variantes clínicas de protocolos distintos, marcadores gráficos intercambiáveis, atividades com conteúdo visual não inspecionado e materiais com ressalvas editoriais ou de gabarito. A limpeza anterior de 229 registros e respectivos critérios históricos foi preservada. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, revisão de atualidade clínica ou jurídica ou verificação de direitos. Limpeza manual de 29/11/2026: 15 pastas removidas por solicitação explícita, das quais 7 tinham registros no catálogo e 8 ainda não estavam catalogadas; 1 já estavam ausentes. Seleção baseada em baixa utilidade para reutilização, testes, duplicatas e demonstrações; sem inspeção visual ou execução do player. Manifesto histórico preservado. Revisão semântica de 50 registros (ica-week-1-activity-1-5-34 a leisure-important-27): 44 preservados e 6 descartados. interactive-book-2 contém apenas duas lacunas triviais sobre capitais; interactive-video-16 usa vídeo educativo sobre AVC, mas as duas questões tratam de atores e localização de série televisiva, sem avaliar o tema de saúde; interactive-video-example-2-42 é demonstração provisória com texto genérico e link de tutorial; kinship-care-in-scotland-56 repete a fonte de vídeo, cinco pontos de navegação e link da versão kinship-care-v1-55, que acrescenta três imagens informativas; knowledge-transfer-fruit-example-43 tem duas conclusões isoladas sem justificativa ou contexto; lab-book-variation-2-32 repete os 22 textos e os gabaritos das 30 zonas da variante anterior. Preservadas atividades jurídicas complementares, variantes de formato com conteúdo substancial e materiais dependentes de inspeção visual. Sinalizado copyright C em mídia interna de kinship-care-v1-55, sem alteração da licença global. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem execução do player, inspeção das mídias, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de 29/11/2026: 162 cópias de árvores Git integralmente idênticas em 81 grupos e nove conteúdos de baixa utilidade removidos (171 pastas; 8 registros catalogados, dos quais 0 duplicatas e 8 conteúdos selecionados; 163 pastas não catalogadas). Preservado o representante com melhor revisão semântica e metadados de cada grupo, preferindo o nome mais curto em caso de empate. Mantidas todas as demais marcações pendentes e o manifesto histórico. As duplicatas foram verificadas por igualdade de SHA da árvore completa, sem inspeção visual ou execução do player. Contadores históricos removedFromRepository e removedCriteriaCounts contabilizam registros catalogados removidos; as pastas não catalogadas estão contabilizadas separadamente nesta nota. Limpeza aprovada em 29/11/2026: 19 pastas e 17 registros removidos, incluindo 8 registros previamente marcados; 2 pastas não catalogadas. Duplicatas de conteúdo com diferenças de metadados: preservados confidence-interval-calculator-introduction-40, course-presentation-2-1de2a65dd1eb e crossword-31, com conteúdo e mídias idênticos às variantes excluídas. Preservados tap-purification-3 (mídias presentes), what-is-data-research-50, image-hotspots-3 e kinship-care-v1-55. Removidos os materiais explicitamente aprovados por redundância, mídia ausente ou baixa utilidade. Classificação do descarte da variante musical baseada na equivalência estrutural e decisão explícita, sem comparação audiovisual; vídeos clínicos selecionados removidos conforme aprovação, sem execução do player. Preservados o manifesto, a coluna Categoria, as marcações fora do escopo e os demais registros. Revisão semântica de 50 registros (m-xanthus-kin-recognition-and-communication-2-13 a pre-mortem-42): 43 preservados e 7 descartados. mass-and-density-3 tem duas questões com uma única alternativa cada, preservando a variante de lacunas; mastitis-in-dairy-cows-44 reúne somente três capturas de tela de vídeos com títulos, sem explicação ou atividade; mvm-cal1469-18-17 repete o caso já representado e contém Lorem ipsum; pain-management-11 está incorporado à apresentação de três casos pain-management-3-13; patient-a-23 é protótipo de migração com instruções editoriais e atividades ainda por implementar; planning-and-conducting-a-small-scale-practitioner-enquiry-19 não possui gabarito em nenhuma zona, preservado o acordeão correspondente; pre-eclampsia-animation-36 não contém o gráfico de crescimento necessário para interpretar os três rótulos. Preservados vídeos com intervenções pedagógicas pertinentes, modelos 3D, exemplos visuais e variantes com conteúdo complementar. Histórico das remoções paralelas preservado. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, renderização 3D, execução do player, validação clínica, atualização jurídica ou verificação de direitos. Limpeza aprovada de atividades com YouTube em 29/11/2026: removidas três pastas (example-content-arts-of-europe-2, cognition-and-insight-schizophrenia-18 e the-column-quiz-type-54), incluindo um registro catalogado e duas pastas não catalogadas. image-hotspots-38 e student-support-image-hotspot-example-1 já estavam ausentes em alterações paralelas e não foram contabilizadas novamente. course-presentation-2-1de2a65dd1eb foi preservada por ser a única cópia remanescente da apresentação sobre frutos após a exclusão paralela de course-presentation-1-a398210a8567. Preservados image-hotspots-3, example-content-arts-of-europe-10 e cognition-and-insight-15, o manifesto histórico e as demais marcações. Revalidação estrutural dos JSONs, sem reprodução de vídeos. Limpeza aprovada de 29/11/2026 após revisão das 47 pastas com text, test ou example no nome: 8 pastas e 7 registros catalogados removidos; 1 pastas não catalogadas (integration-examples-1). Já ausentes em alterações paralelas: example-content-arts-of-europe-2. Preservados example-content-arts-of-europe-10 e agamotto-example-46, os demais registros, as marcações de descarte fora do escopo e o manifesto original. Descartes por redundância, ausência de contexto ou elementos necessários, material institucional de baixa reutilização, demonstração histórica e gabarito ambíguo. Revisão estrutural dos JSONs e comparação de hashes, sem inspeção visual ou execução de player. Revisão semântica de 50 registros (pre-panel-33 a tap-purification-3): 39 preservados e 11 descartados. priority-task-20 apresenta oito zonas sem respostas corretas configuradas; protein-purification-tap-tag2-3 é versão anterior à variante compacta TAP-TAG3 com escolhas adicionais sobre EDTA; protein-purification-tap-tag4-7 é versão intermediária de 25 nós cuja temática e principais decisões são desenvolvidas na versão de 97 nós TAP-TAG7; protein-purification-tap-tag6-19 tem grafo de navegação e número de questões idênticos à versão TAP-TAG7, que contém revisão editorial e explicações mais claras. Preservada a versão compacta TAP-TAG3 e a simulação gamificada distinta tap-purification-3. severity-classification-43 repete a segunda questão do questionário severity-classification-2-44; spasticity-quiz-23 repete sete das oito afirmações de spasticity-quiz-2 e altera uma afirmação de possibilidade para inevitabilidade e respectivo gabarito, sem ampliar o escopo. Variantes do jogo Supercytes de Arek, Colin F, Jackie, Liam D e Marc são redundantes em modalidade e cobertura de tipos celulares quando comparadas ao conjunto de nove cartões de Karen, que foi preservado com ressalva de descrição conflitante no primeiro cartão; não houve comparação binária das imagens. Registros anteriores, histórico e alterações paralelas preservados. Revisão baseada nos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Limpeza manual aprovada: seis pastas e seis registros anteriormente não classificados removidos (945-1-77, 976-1-176, 976-16-180, althaus-reid-37, posters-4, translated-versions-map-hotspots-5), por fragmentos narrativos, baixa utilidade independente ou seleção expressa após revisão. Inspeção visual representativa, sem execução do player; fotografias de althaus-reid-37 não recuperadas. Preservado o manifesto histórico, demais registros e marcações. Limpeza aprovada de 29/11/2026 após revisão de 14 pastas com demo, sample, template, untitled, draft, introduction ou welcome no nome: 4 pastas e 3 registros catalogados removidos; 1 pastas não catalogadas (20mph-hotspots-demo-1). Preservado 20mph-hotspots-demo-16, com os mesmos textos, posições de hotspots e nove mídias de 20mph-hotspots-demo-1; diferenças restritas a oito propriedades decorative no content.json. Descartados material de apresentação institucional, linha do tempo com dois slides provisórios e orientação de curso sem os cenários. Preservadas marcações pendentes fora do escopo, manifesto e demais registros. Análise dos JSONs e hashes, sem inspeção visual ou execução do player. Revisão semântica final de 41 registros (tap-tagprotocolklg-lab-calmodulin-column-theory-and-practice-16 a zigzag-model-19): 36 preservados e 5 descartados. the-structure-of-a-new-views-article-4: Onze zonas, dez sem gabarito; apenas Strapline aceita elemento correto. thesis-hub-image-8: Seis pontos contêm somente links para unidades de um curso específico no Blackboard institucional, sem conteúdo autônomo. true-false-question-2: Questão isolada sobre Canberra ser a maior cidade australiana, com feedback simples, sem desenvolvimento temático. tutorials-and-seminar-course-timeline-semester-1-3: Calendário institucional de onze eventos de 2022, majoritariamente nomes de tutorias e seminários; preservado o acordeão com orientações pedagógicas. valence-electron-count-1: Quatro alternativas incorretas e imagem necessária para identificar X sem arquivo configurado. Preservadas variantes de bem-estar animal com indicadores específicos de espécies, questionários de psiquiatria com conjuntos distintos de questões, guias visuais de TAP-tag e modalidades complementares de navegação sobre intervalos de confiança. translated-versions-map-hotspots-5 já estava ausente na master por alteração paralela e não foi contabilizado novamente. Revisão dos content/content.json originais e metadados existentes no catálogo, sem inspeção das mídias, execução do player, validação clínica ou científica, atualização jurídica ou verificação de direitos. Marcações de descarte sem exclusão física; manifesto e histórico preservados.",
     "removedFromRepository": 278,
     "removedCriteriaCounts": {
       "incomplete": 25,
