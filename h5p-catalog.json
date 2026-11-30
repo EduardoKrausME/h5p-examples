@@ -13478,8 +13478,12 @@
       "type": "Adivinhar a resposta",
       "language": "en",
       "license": "U",
-      "description": "Adivinhar a resposta: Blood volume. Estrutura: 1 imagens. Conteúdo original extraído: What do you think is the total circulating blood volume of an average 6-8 week old mouse, weighing around 25g? | A 25g mouse has a circulating blood volume of just 1.5ml",
-      "topics": [],
+      "description": "Pergunta com resposta revelável sobre volume sanguíneo circulante de um camundongo jovem de aproximadamente 25 g, com imagem complementar.",
+      "topics": [
+        "Fisiologia animal",
+        "Roedores",
+        "Volume sanguíneo"
+      ],
       "structure": {
         "images": 1
       },
@@ -13487,7 +13491,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -13507,7 +13511,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Não constitui protocolo de coleta."
+      ]
     },
     {
       "filename": "bmedsci-evening-20",
@@ -13517,8 +13523,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: BMedSci evening. Estrutura: 2 slides, 5 imagens. Conteúdo original extraído: Biochemistry The molecular basis of life's chemical processes. how drugs bind and inhibit their targets how membranes and viruses interact how molecular machines work how cell signals are transmitted why processes going  | Our Biochemists Develop a critical approach to the experimental basis of biochemical knowledge Can analyse and interpret data Can solve problems Can design experimental research strategies Communicate well Have personal  | Raltegravir | Biochemistry Class",
-      "topics": [],
+      "description": "Dois slides ilustrados apresentam bioquímica molecular, interações de fármacos com alvos, membranas, sinalização celular e competências de investigação desenvolvidas na formação.",
+      "topics": [
+        "Bioquímica",
+        "Biologia molecular",
+        "Formação científica"
+      ],
       "structure": {
         "slides": 2,
         "images": 5
@@ -13528,7 +13538,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -13566,8 +13576,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Boards and committees: Membership/remit. Estrutura: 2 slides, 9 elements. Conteúdo original extraído: New College: Boards and committees Use the arrows to move between the various boards and committees within New College to read more about the memberships and remits. | School Management Group | &nbsp; &nbsp; Conveners Head of School Prof J Carrette Director of Postgraduate Studies Prof M Novenson Director of Research Prof H Holtschneider REF Unit of Assessment Co-ordinator &nbsp; Director of Teaching Dr S Parvis Director of Professional Services Ms J Robertson Director of Equality and Diversity Dr S Rahemtulla Teaching and Student Services Manager Ms R O'Fee",
-      "topics": [],
+      "description": "Apresentação navegável sobre composição e atribuições do grupo de gestão acadêmica de New College, incluindo finanças, pessoal, riscos e política acadêmica.",
+      "topics": [
+        "Gestão universitária",
+        "Governança",
+        "Administração"
+      ],
       "structure": {
         "slides": 2,
         "elements": 9
@@ -13578,7 +13592,7 @@
         "H5P.Table 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -13667,8 +13681,12 @@
       "type": "Cenário ramificado",
       "language": "en",
       "license": "U",
-      "description": "Cenário ramificado: Scenarios. Estrutura: 9 components, 1 images. Conteúdo original extraído: A pupil in a workshop asks you about entry requirements and information on a degree course. | Refer their questions to LEAPS staff | Answer as best you can, you remember information from when you were applying.",
-      "topics": [],
+      "description": "Cenários de decisão com feedback para orientadores de estudantes sobre encaminhamento de dúvidas de admissão, limites na divulgação de informações pessoais e atividades de integração universitária.",
+      "topics": [
+        "Orientação educacional",
+        "Comunicação",
+        "Tomada de decisão"
+      ],
       "structure": {
         "components": 9,
         "images": 1
@@ -13678,7 +13696,7 @@
         "H5P.BranchingQuestion 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "branchingScenario.content.0.type.params.text",
@@ -13752,8 +13770,12 @@
       "type": "Carrossel de imagens",
       "language": "en",
       "license": "U",
-      "description": "Carrossel de imagens: CAL 1 - 7 - t-distributions. Estrutura: 6 imagens. Conteúdo original extraído: Graph - vertical: Probability density 0.0, 0.2, 0.4; horizontal: t -3, 0, 3 | Recall that the area under curve is the same for every distribution (and that this value is 1), so when the curve peaks earlier the tails become fatter! | Standard Normal (df = ∞) n=∞ | t with df=20 n=21",
-      "topics": [],
+      "description": "Carrossel de seis imagens compara distribuição normal padrão e distribuições t de Student com diferentes graus de liberdade, destacando densidade e caudas.",
+      "topics": [
+        "Estatística",
+        "Distribuição t de Student",
+        "Probabilidade"
+      ],
       "structure": {
         "images": 6
       },
@@ -13762,7 +13784,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -13808,8 +13830,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: CAL 1 - 7 - t-distributions - formula for SE. Estrutura: 3 slides, 3 imagens. Conteúdo original extraído: True | formula for SE | Back to graph | Close formula for SE",
-      "topics": [],
+      "description": "Apresentação com navegação entre gráfico da distribuição t, explicação da largura do intervalo de confiança e fórmula do erro padrão em função do tamanho amostral.",
+      "topics": [
+        "Estatística",
+        "Erro padrão",
+        "Intervalos de confiança"
+      ],
       "structure": {
         "slides": 3,
         "images": 3
@@ -13818,7 +13844,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.title",
@@ -13868,8 +13894,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: CAL 2 - 5 - Confidence level. Estrutura: 8 pontos interativos, 1 imagens. Conteúdo original extraído: 95%: -7.2 | 95% confidence level 0 | 95% confidence level 1.5 | 95% confidence level 2.5",
-      "topics": [],
+      "description": "Oito pontos interativos comparam hipóteses sobre diferenças de médias e sua inclusão ou exclusão em intervalos de confiança de 95% e 99%, discutindo decisões de rejeição.",
+      "topics": [
+        "Estatística inferencial",
+        "Testes de hipóteses",
+        "Intervalos de confiança"
+      ],
       "structure": {
         "hotspots": 8,
         "images": 1
@@ -13878,7 +13908,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -13964,8 +13994,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: CAL 3 - 5 - Exploring the inverse relationship. Estrutura: 5 slides, 6 imagens. Conteúdo original extraído: next | previous | Select the next and previous buttons on the notebook for more information. | NNT remains fixed at 2",
-      "topics": [],
+      "description": "Cinco slides com navegação por botões ilustram relação inversa entre redução absoluta de risco (ARR) e número necessário para tratar (NNT), incluindo valores negativos.",
+      "topics": [
+        "Epidemiologia",
+        "Redução absoluta de risco",
+        "Número necessário para tratar"
+      ],
       "structure": {
         "slides": 5,
         "images": 6
@@ -13975,7 +14009,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.title",
@@ -14033,8 +14067,13 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: CAL 3: All cause mortality. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: 95% CI (0.322, 0.473) | 95% CI (0.445, 0.624) | 95% CI (0.253, 0.394)",
-      "topics": [],
+      "description": "Gráfico de mortalidade por todas as causas com quatro pontos que revelam intervalos de confiança, comparando análises por intenção de tratar e por tratamento recebido.",
+      "topics": [
+        "Epidemiologia",
+        "Ensaios clínicos",
+        "Mortalidade",
+        "Estatística"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -14043,7 +14082,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -14067,7 +14106,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gráfico não inspecionado, conferir valores e rótulos."
+      ]
     },
     {
       "filename": "cal-3-comparing-post-operative-outcomes-for-different-procedures-18",
@@ -14077,8 +14118,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: CAL 3: Comparing post-operative outcomes for different procedures. Estrutura: 4 pontos interativos, 1 imagens. Conteúdo original extraído: No. of open repair patients who had at least one post-operative complication | No. of endovascular patients who had at least one post-operative complication | No. of open repair patients who had no post-operative complication | No. of endovascular patients who had no post-operative complication",
-      "topics": [],
+      "description": "Tabela com quatro pontos interativos identifica células de contingência para presença ou ausência de complicações após reparo aberto ou endovascular.",
+      "topics": [
+        "Epidemiologia",
+        "Cirurgia",
+        "Tabela de contingência"
+      ],
       "structure": {
         "hotspots": 4,
         "images": 1
@@ -14087,7 +14132,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.content.0.params.text",
@@ -14149,8 +14194,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: CAL 790: Pregnancy wheel. Estrutura: 3 questões. Conteúdo original extraído: 1. If Hannah's last mentrual period (LMP) was 6th August 2004, when would the expected date of delivery (EDD) be? Fill in the missing dates below: | 2. When would Jane's EDD be if her LMP was 16th August 2004? Fill in the missing dates | 3. If Maria's LMP was 26th October 2004, when would her EDD be? Fill in the missing dates",
-      "topics": [],
+      "description": "Três questões de lacunas exercitam cálculo da data provável do parto a partir da data da última menstruação, usando casos datados de 2004.",
+      "topics": [
+        "Obstetrícia",
+        "Idade gestacional",
+        "Cálculo de datas"
+      ],
       "structure": {
         "questions": 3
       },
@@ -14158,7 +14207,7 @@
         "H5P.Blanks 1.12"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.text",
@@ -14182,7 +14231,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Exercício histórico não validado clinicamente."
+      ]
     },
     {
       "filename": "cal-979-16-209",
@@ -14192,8 +14243,12 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: CAL 979-16. slides: 2, images: 2. Conteúdo original extraído: Placeholder | Stages of retinopathy | Treatment of Diabetic Eye Disease",
-      "topics": [],
+      "description": "Carrossel de duas imagens identificadas como estágios da retinopatia e tratamento da doença ocular diabética.",
+      "topics": [
+        "Diabetes",
+        "Retinopatia diabética",
+        "Oftalmologia"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -14203,7 +14258,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -14228,7 +14283,8 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Imagens não inspecionadas e textos alternativos genéricos."
       ]
     },
     {
@@ -14283,8 +14339,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: CAL1469-18 Column True/False. Estrutura: 6 itens, 4 questões. Conteúdo original extraído: 1. Swab the ulcer for HSV and presumptively start aciclover till results are available. Feedback | 2. Take a blood test for syphilis serology and await results. | 3. Swab the ulcer for syphilis PCR and await results. | 4. Refer the patient urgently to GUM.",
-      "topics": [],
+      "description": "Coluna com quatro questões de verdadeiro ou falso sobre conduta diante de suspeita de sífilis com úlcera genital, seguida de acordeão explicativo.",
+      "topics": [
+        "Infectologia",
+        "Sífilis",
+        "Raciocínio clínico"
+      ],
       "structure": {
         "items": 6,
         "questions": 4
@@ -14295,7 +14355,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.1.content.params.question",
@@ -14335,7 +14395,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Gabarito e orientações clínicas não validados."
+      ]
     },
     {
       "filename": "cal1469-18-column-true-false-23",
@@ -14345,8 +14407,12 @@
       "type": "Coluna interativa",
       "language": "en",
       "license": "U",
-      "description": "Coluna interativa: CAL1469-18 Column Multiple choice. Estrutura: 2 itens, 1 questões. Conteúdo original extraído: As James's GP, how would you next proceed? Choose the single best answer. | Overall feedback | 1. Swab the ulcer for HSV and presumptively start aciclovir till results are available. | 2. Take a blood test for syphilis serology and await results.",
-      "topics": [],
+      "description": "Coluna combina questão de múltipla escolha com quatro alternativas comentadas e acordeão de feedback geral sobre diagnóstico diferencial e encaminhamento em suspeita de sífilis.",
+      "topics": [
+        "Infectologia",
+        "Sífilis",
+        "Diagnóstico diferencial"
+      ],
       "structure": {
         "items": 2,
         "questions": 1
@@ -14357,7 +14423,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "content.0.content.params.question",
@@ -14397,7 +14463,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Nome da pasta sugere verdadeiro/falso, mas contém múltipla escolha. Recomendações não validadas."
+      ]
     },
     {
       "filename": "cal1469-18-course-presentation-19",
@@ -14428,194 +14496,19 @@
     },
     {
       "filename": "cal1469-18-multiple-choice-6",
-      "folder": "cal1469-18-multiple-choice-6",
-      "title": "CAL1469-18 Multiple choice",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: CAL1469-18 Multiple choice. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: As James's GP, how would you next proceed? Choose the single best answer. | 1. Swab the ulcer for HSV and presumptively start aciclovir till results are available. | 2. Take a blood test for syphilis serology and await results. | 3. Swab the ulcer for syphilis PCR and await results.",
-      "topics": [],
-      "structure": {
-        "alternatives": 4,
-        "questions": 1
-      },
-      "embeddedLibraries": [
-        "H5P.Image 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question",
-          "text": "As James's GP, how would you next proceed? Choose the single best answer."
-        },
-        {
-          "path": "answers.0.text",
-          "text": "1. Swab the ulcer for HSV and presumptively start aciclovir till results are available."
-        },
-        {
-          "path": "answers.1.text",
-          "text": "2. Take a blood test for syphilis serology and await results."
-        },
-        {
-          "path": "answers.2.text",
-          "text": "3. Swab the ulcer for syphilis PCR and await results."
-        },
-        {
-          "path": "answers.3.text",
-          "text": "4. Refer the patient urgently to GUM."
-        }
-      ],
-      "metadata": {
-        "title": "CAL1469-18 Multiple choice",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal1469-18-multiple-choice-stewart-test-340",
-      "folder": "cal1469-18-multiple-choice-stewart-test-340",
-      "title": "CAL1469-18 Multiple choice (Stewart Test)",
-      "mainLibrary": "H5P.MultiChoice",
-      "type": "Múltipla escolha",
-      "language": "en",
-      "license": "U",
-      "description": "Múltipla escolha: CAL1469-18 Multiple choice (Stewart Test). Estrutura: 4 answers. Conteúdo original extraído: 1. Swab the ulcer for HSV and presumptively start aciclovir till results are available. | 2. Take a blood test for syphilis serology and await results. | 3. Swab the ulcer for syphilis PCR and await results.",
-      "topics": [],
-      "structure": {
-        "answers": 4
-      },
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "answers.0.text",
-          "text": "1. Swab the ulcer for HSV and presumptively start aciclovir till results are available."
-        },
-        {
-          "path": "answers.1.text",
-          "text": "2. Take a blood test for syphilis serology and await results."
-        },
-        {
-          "path": "answers.2.text",
-          "text": "3. Swab the ulcer for syphilis PCR and await results."
-        },
-        {
-          "path": "answers.3.text",
-          "text": "4. Refer the patient urgently to GUM."
-        },
-        {
-          "path": "question",
-          "text": "As James's GP, how would you next proceed? Choose the single best answer."
-        }
-      ],
-      "metadata": {
-        "title": "CAL1469-18 Multiple choice (Stewart Test)",
-        "language": "en",
-        "mainLibrary": "H5P.MultiChoice",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal1469-18-overall-feedback-accordian-20",
-      "folder": "cal1469-18-overall-feedback-accordian-20",
-      "title": "CAL1469-18 - Overall feedback - Accordian",
-      "mainLibrary": "H5P.Accordion",
-      "type": "Acordeão",
-      "language": "en",
-      "license": "U",
-      "description": "Acordeão: CAL1469-18 - Overall feedback - Accordian. Estrutura: 1 painéis. Conteúdo original extraído: Overall feedback | It is important that patients with a possible diagnosis of syphilis are tested and treated promptly, to prevent complications in the individual, and transmission of infection to partners. Patients with a possible diagnos",
-      "topics": [],
-      "structure": {
-        "panels": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "panels.0.title",
-          "text": "Overall feedback"
-        },
-        {
-          "path": "panels.0.content.params.text",
-          "text": "It is important that patients with a possible diagnosis of syphilis are tested and treated promptly, to prevent complications in the individual, and transmission of infection to partners. Patients with a possible diagnosis of syphilis must always have a blood test for serology, In addition, swabs should be taken from any genital lesions (e.g. a primary stage ulcer or secondary stage warty lesions) for PCR testing. A HSV PCR test should always be considered in a patient with a genital ulcer as a very common differential diagnosis of GUD. Patients with a presumptive diagnosis of syphilis should be referred urgently to GUM for empirical treatment and initiation of partner notification."
-        }
-      ],
-      "metadata": {
-        "title": "CAL1469-18 - Overall feedback - Accordian",
-        "language": "en",
-        "mainLibrary": "H5P.Accordion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal1469-18-question-set-21",
-      "folder": "cal1469-18-question-set-21",
-      "title": "CAL1469-18 Question set MCQ",
-      "mainLibrary": "H5P.QuestionSet",
-      "type": "Conjunto de questões",
-      "language": "en",
-      "license": "U",
-      "description": "Conjunto de questões: CAL1469-18 Question set MCQ. Estrutura: 1 questões. Conteúdo original extraído: As James's GP, how would you next proceed? Choose the single best answer. | 1. Swab the ulcer for HSV and presumptively start aciclovir till results are available. | 2. Take a blood test for syphilis serology and await results. | 3. Swab the ulcer for syphilis PCR and await results.",
-      "topics": [],
-      "structure": {
-        "questions": 1
-      },
-      "embeddedLibraries": [
-        "H5P.MultiChoice 1.14"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "questions.0.params.question",
-          "text": "As James's GP, how would you next proceed? Choose the single best answer."
-        },
-        {
-          "path": "questions.0.params.answers.0.text",
-          "text": "1. Swab the ulcer for HSV and presumptively start aciclovir till results are available."
-        },
-        {
-          "path": "questions.0.params.answers.1.text",
-          "text": "2. Take a blood test for syphilis serology and await results."
-        },
-        {
-          "path": "questions.0.params.answers.2.text",
-          "text": "3. Swab the ulcer for syphilis PCR and await results."
-        },
-        {
-          "path": "questions.0.params.answers.3.text",
-          "text": "4. Refer the patient urgently to GUM."
-        }
-      ],
-      "metadata": {
-        "title": "CAL1469-18 Question set MCQ",
-        "language": "en",
-        "mainLibrary": "H5P.QuestionSet",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cal1469-18-question-set-true-false-22",
@@ -14625,8 +14518,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: CAL1469-18 Question set True/false. Estrutura: 4 questões. Conteúdo original extraído: As James's GP, how would you next proceed? 1. Swab the ulcer for HSV and presumptively start aciclovir till results are available. | As James's GP, how would you next proceed? 2. Take a blood test for syphilis serology and await results. | As James's GP, how would you next proceed? 3. Swab the ulcer for syphilis PCR and await results. | As James's GP, how would you next proceed? 4. Refer the patient urgently to GUM.",
-      "topics": [],
+      "description": "Questionário sequencial com quatro afirmações de verdadeiro ou falso sobre possíveis condutas diante de suspeita de sífilis, com feedback geral ao término.",
+      "topics": [
+        "Infectologia",
+        "Sífilis",
+        "Avaliação clínica"
+      ],
       "structure": {
         "questions": 4
       },
@@ -14634,7 +14531,7 @@
         "H5P.TrueFalse 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -14662,7 +14559,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Variante de navegação de questionário. Recomendações clínicas não validadas."
+      ]
     },
     {
       "filename": "calculating-blood-volume-for-blood-sampling-35",
@@ -14672,15 +14571,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Calculating blood volume for blood sampling. Estrutura: 4 alternativas, 1 questões. Conteúdo original extraído: How many mls of blood can you safely withdraw from a 30 gram rodent? | 0.21ml | 3.1ml | 0.51ml",
-      "topics": [],
+      "description": "Questão de quatro alternativas sobre cálculo do volume de coleta sanguínea em um roedor de 30 g, com feedback que relaciona massa corporal, volume circulante e proporção coletada.",
+      "topics": [
+        "Medicina veterinária",
+        "Fisiologia animal",
+        "Cálculo de volume"
+      ],
       "structure": {
         "alternatives": 4,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -14712,7 +14615,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Parâmetros de coleta dependem de protocolo e avaliação veterinária."
+      ]
     },
     {
       "filename": "calculating-measures-of-central-tendency-in-hospital-costs-for-open-repair-of-aaas-11",
@@ -14763,15 +14668,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Calculating medetomidine dose for a rabbit - step 2. Estrutura: 5 alternativas, 1 questões. Conteúdo original extraído: If a rabbit requires 0.2mg of medetomidine and its availble as an injectable formulation of 1mg/ml, how many mls should be drawn up? | 0.2ml | 1ml | 2ml",
-      "topics": [],
+      "description": "Questão de cinco alternativas que exercita conversão de uma dose prescrita de medetomidina em volume de solução injetável a partir de sua concentração.",
+      "topics": [
+        "Farmacologia veterinária",
+        "Cálculo de medicamentos",
+        "Conversão de unidades"
+      ],
       "structure": {
         "alternatives": 5,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -14807,7 +14716,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Exercício aritmético, não valida dose ou administração."
+      ]
     },
     {
       "filename": "carbon-capture-storage-27",
@@ -14817,8 +14728,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Carbon capture Storage. Estrutura: 4 elementos arrastáveis, 12 zonas de destino, 5 imagens. Conteúdo original extraído: White Cursor | Red Cursor | CCS Arrow1 | CCS Arrow2",
-      "topics": [],
+      "description": "Diagrama de captura e armazenamento de carbono com quatro elementos gráficos arrastáveis, incluindo setas e cursores, distribuídos entre zonas de destino.",
+      "topics": [
+        "Meio ambiente",
+        "Captura e armazenamento de carbono",
+        "Mudanças climáticas"
+      ],
       "structure": {
         "draggables": 4,
         "dropZones": 12,
@@ -14828,7 +14743,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -14900,7 +14815,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Oito zonas sem elementos corretos. Finalidade gráfica exige inspeção do fundo e elementos."
+      ]
     },
     {
       "filename": "carbon-footprint-activity-2-10",
@@ -14910,14 +14827,19 @@
       "type": "Ordenação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Ordenação de imagens: Carbon footprint activity. Estrutura: 7 imagens. Conteúdo original extraído: Drag to arrange the images from the highest to the lowest carbon footprint (highest top left). Press \"Check\" when you think you have the right order. | Round trip flight from Edinburgh to London | Round trip train from Edinburgh to London | Shuttle bus from Central to Kings Buildings campus and back",
-      "topics": [],
+      "description": "Ordenação de sete imagens pela pegada de carbono, comparando deslocamentos aéreos e ferroviários, ônibus, carregamento de celular, água engarrafada, e-mail e água da torneira.",
+      "topics": [
+        "Sustentabilidade",
+        "Pegada de carbono",
+        "Transporte",
+        "Consumo"
+      ],
       "structure": {
         "images": 7
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -14962,7 +14884,9 @@
         "license": "U",
         "defaultLanguage": "en"
       },
-      "warnings": []
+      "warnings": [
+        "Ordem e estimativas de emissões não verificadas."
+      ]
     },
     {
       "filename": "carbon-footprint-activity-9",
@@ -14972,14 +14896,17 @@
       "type": "Ordenação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Ordenação de imagens: Carbon footprint activity. Estrutura: 3 imagens. Conteúdo original extraído: Drag to arrange the images from the highest to the lowest carbon footprint | Mt Etna volcanic eruption",
-      "topics": [],
+      "description": "Ordenação de três imagens por pegada de carbono, incluindo erupção do Etna. As demais comparações dependem de inspeção visual.",
+      "topics": [
+        "Mudanças climáticas",
+        "Pegada de carbono"
+      ],
       "structure": {
         "images": 3
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -14999,7 +14926,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Imagens e ordem não validadas."
+      ]
     },
     {
       "filename": "career-compass-1",
@@ -15009,8 +14938,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Career Compass. Estrutura: 5 pontos interativos, 1 imagens. Conteúdo original extraído: Understand yourself | Discover what's out there | Build experience | Become professional",
-      "topics": [],
+      "description": "Bússola de carreira com cinco pontos de exploração sobre autoconhecimento, pesquisa de oportunidades, experiência, profissionalização e estratégias de candidatura.",
+      "topics": [
+        "Orientação profissional",
+        "Empregabilidade",
+        "Carreira"
+      ],
       "structure": {
         "hotspots": 5,
         "images": 1
@@ -15019,7 +14952,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -15145,71 +15078,7 @@
     },
     {
       "filename": "case-study-4",
-      "folder": "case-study-4",
-      "title": "Case study",
-      "mainLibrary": "H5P.BranchingScenario",
-      "type": "Cenário ramificado",
-      "language": "en",
-      "license": "U",
-      "description": "Cenário ramificado: Case study. Estrutura: 4 components. Conteúdo original extraído: Introduction Jo Bloggs is a man in his seventies... | Introduction | Send Jo home with a packet of aspirin",
-      "topics": [],
-      "structure": {
-        "components": 4
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1",
-        "H5P.BranchingQuestion 1.0"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "branchingScenario.content.0.type.params.text",
-          "text": "Introduction Jo Bloggs is a man in his seventies..."
-        },
-        {
-          "path": "branchingScenario.content.0.type.metadata.title",
-          "text": "Introduction"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.0.text",
-          "text": "Send Jo home with a packet of aspirin"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.1.text",
-          "text": "Refer Jo to a specialist"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.2.text",
-          "text": "Send Jo for a scan"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.alternatives.3.text",
-          "text": "Phone an ambulance"
-        },
-        {
-          "path": "branchingScenario.content.1.type.params.branchingQuestion.question",
-          "text": "What will you do next?"
-        },
-        {
-          "path": "branchingScenario.content.1.type.metadata.title",
-          "text": "1. What will you do"
-        },
-        {
-          "path": "branchingScenario.content.2.type.params.text",
-          "text": "Jo needs immediate treatment so calling an ambulance is the correct thing to do."
-        }
-      ],
-      "metadata": {
-        "title": "Case study",
-        "language": "en",
-        "mainLibrary": "H5P.BranchingScenario",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "cell-beater-13",
@@ -15219,7 +15088,7 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Cell Beater. Estrutura: 4 slides, 3 imagens. Conteúdo original extraído: Work through all FOUR slides in this section.",
+      "description": "Apresentação de quatro slides com instrução para percorrer toda a sequência e três referências de imagem. O título Cell Beater não permite determinar com segurança o assunto das ilustrações.",
       "topics": [],
       "structure": {
         "slides": 4,
@@ -15229,7 +15098,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -15245,64 +15114,13 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Conteúdo visual não inspecionado, tema indeterminado."
+      ]
     },
     {
       "filename": "characteristics-of-different-types-of-articles-23",
-      "folder": "characteristics-of-different-types-of-articles-23",
-      "title": "Characteristics of different types of articles",
-      "mainLibrary": "H5P.DragQuestion",
-      "type": "Arrastar e soltar",
-      "language": "en",
-      "license": "U",
-      "description": "Arrastar e soltar: Characteristics of different types of articles. Estrutura: 4 elementos arrastáveis, 16 zonas de destino, 1 imagens. Conteúdo original extraído: For the public | Review | Scientific article | News and Views",
-      "topics": [],
-      "structure": {
-        "draggables": 4,
-        "dropZones": 16,
-        "images": 1
-      },
-      "embeddedLibraries": [
-        "H5P.AdvancedText 1.1"
-      ],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "question.task.elements.0.type.params.text",
-          "text": "For the public"
-        },
-        {
-          "path": "question.task.elements.1.type.params.text",
-          "text": "Review"
-        },
-        {
-          "path": "question.task.elements.2.type.params.text",
-          "text": "Scientific article"
-        },
-        {
-          "path": "question.task.elements.3.type.params.text",
-          "text": "News and Views"
-        },
-        {
-          "path": "question.task.dropZones.0.label",
-          "text": "Long"
-        },
-        {
-          "path": "question.task.dropZones.1.label",
-          "text": "Short"
-        }
-      ],
-      "metadata": {
-        "title": "Characteristics of different types of articles",
-        "language": "en",
-        "mainLibrary": "H5P.DragQuestion",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "child-protection-and-handling-disclosures-4",
@@ -15397,8 +15215,13 @@
       "type": "Vídeo interativo",
       "language": "en",
       "license": "U",
-      "description": "Vídeo interativo: CHSS Test Video. Estrutura: 6 interações, 1 questões, 2 arquivos de vídeo, 6 imagens. Conteúdo original extraído: Choose the correct statement. | What kind of berry is this? | Highlight the ingredients that have been added so far. | Interactive Video",
-      "topics": [],
+      "description": "Vídeo interativo sobre preparo de smoothie de frutas vermelhas, com lista de ingredientes, identificação de frutas, lacunas e seleção dos ingredientes usados, demonstrando diferentes interações H5P.",
+      "topics": [
+        "Alimentação",
+        "Vocabulário",
+        "Tecnologia educacional",
+        "Vídeo interativo"
+      ],
       "structure": {
         "interactions": 6,
         "questions": 1,
@@ -15416,7 +15239,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "interactiveVideo.summary.task.params.intro",
@@ -15577,8 +15400,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Clinical practice - archive. Estrutura: 28 pontos interativos, 2 imagens. Conteúdo original extraído: PLACE | PEOPLE | PRINCIPLES | PRECEDENT",
-      "topics": [],
+      "description": "Diagrama de 28 pontos sobre contexto e ética da prática clínica, com perguntas sobre lugar, pessoas, princípios e precedentes e etapas do percurso terapêutico.",
+      "topics": [
+        "Psicologia clínica",
+        "Ética profissional",
+        "Relação terapêutica"
+      ],
       "structure": {
         "hotspots": 28,
         "images": 2
@@ -15587,7 +15414,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -15695,7 +15522,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Versão de arquivo com descrições provisórias em parte dos pontos."
+      ]
     },
     {
       "filename": "clinical-practice-es-4",
@@ -15705,8 +15534,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Clinical practice-es - archive. Estrutura: 28 pontos interativos, 2 imagens. Conteúdo original extraído: PARTE O LUGAR | PERSONAS | PRINCIPIOS | PRECEDENTES",
-      "topics": [],
+      "description": "Versão em espanhol do diagrama de prática clínica com 28 pontos sobre contexto sociocultural, princípios assistenciais, encaminhamento, avaliação e intervenções.",
+      "topics": [
+        "Psicologia clínica",
+        "Ética profissional",
+        "Contexto sociocultural"
+      ],
       "structure": {
         "hotspots": 28,
         "images": 2
@@ -15715,7 +15548,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -15823,7 +15656,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Versão de arquivo com textos resumidos, mantida como variante linguística."
+      ]
     },
     {
       "filename": "clinical-practice-es-v2-7",
@@ -15833,8 +15668,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Clinical practice-es V2. Estrutura: 18 pontos interativos, 2 imagens. Conteúdo original extraído: PARTE O LUGAR | PERSONAS | PRINCIPIOS | PRECEDENTES",
-      "topics": [],
+      "description": "Diagrama em espanhol com 18 pontos sobre cultura institucional, relação terapêutica, formulação de caso, intervenção, acompanhamento e encerramento clínico.",
+      "topics": [
+        "Psicologia clínica",
+        "Ética profissional",
+        "Relação terapêutica"
+      ],
       "structure": {
         "hotspots": 18,
         "images": 2
@@ -15843,7 +15682,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -15951,7 +15790,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Quatro pontos iniciais têm textos abreviados."
+      ]
     },
     {
       "filename": "clinical-practice-v2-5",
@@ -15983,8 +15824,12 @@
       "type": "Imagem interativa",
       "language": "en",
       "license": "U",
-      "description": "Imagem interativa: Clinical practice - unused. Estrutura: 18 pontos interativos, 2 imagens. Conteúdo original extraído: PLACE | PEOPLE | PRINCIPLES | PRECEDENT",
-      "topics": [],
+      "description": "Diagrama de 18 pontos combina etapas da prática clínica com perguntas reflexivas sobre contexto, pessoas, princípios e precedentes, incluindo diferenças socioculturais e continuidade do cuidado.",
+      "topics": [
+        "Psicologia clínica",
+        "Ética profissional",
+        "Relação terapêutica"
+      ],
       "structure": {
         "hotspots": 18,
         "images": 2
@@ -15993,7 +15838,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "hotspots.0.header",
@@ -16101,7 +15946,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Marcado como não utilizado no título original. Perguntas contextuais diferem da versão v2."
+      ]
     },
     {
       "filename": "cognition-and-insight-15",
@@ -16158,34 +16005,7 @@
     },
     {
       "filename": "colliston-castle-quiz-1-3",
-      "folder": "colliston-castle-quiz-1-3",
-      "title": "Colliston Castle Quiz 1",
-      "mainLibrary": "H5P.FindTheWords",
-      "type": "H5P.FindTheWords",
-      "language": "en",
-      "license": "U",
-      "description": "H5P.FindTheWords: Colliston Castle Quiz 1. Estrutura: ver JSON original. Conteúdo original extraído: Find the words from the grid",
-      "topics": [],
-      "structure": {},
-      "embeddedLibraries": [],
-      "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
-      "contentExcerpts": [
-        {
-          "path": "taskDescription",
-          "text": "Find the words from the grid"
-        }
-      ],
-      "metadata": {
-        "title": "Colliston Castle Quiz 1",
-        "language": "en",
-        "mainLibrary": "H5P.FindTheWords",
-        "embedTypes": [
-          "div"
-        ],
-        "license": "U"
-      },
-      "warnings": []
+      "naoValeAPenaTrabalho": true
     },
     {
       "filename": "column-example-7",
@@ -16349,15 +16169,19 @@
       "type": "Múltipla escolha",
       "language": "en",
       "license": "U",
-      "description": "Múltipla escolha: Combining risk. Estrutura: 3 alternativas, 1 questões. Conteúdo original extraído: EROS - option for Latent MCQ/Don't know MCQ d) How would this error carry over to the estimation of the number needed to harm, NNT(harm)? | The NNT(harm) would be over-estimated. | This error should not affect the NNT(harm). | The NNT(harm) would be under-estimated.",
-      "topics": [],
+      "description": "Questão de três alternativas sobre propagação de erro na estimativa do número necessário para causar dano, com feedback explicando comportamento matemático do recíproco.",
+      "topics": [
+        "Epidemiologia",
+        "Estatística",
+        "Número necessário para causar dano"
+      ],
       "structure": {
         "alternatives": 3,
         "questions": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question",
@@ -16385,7 +16209,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Origem do erro depende de exercício anterior não incluído."
+      ]
     },
     {
       "filename": "complex-case-tutorial-2-the-teen-years-25",
@@ -16395,8 +16221,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Case Discussion 2: \"The Teen Years\": preparation. Estrutura: 10 slides, 3 imagens. Conteúdo original extraído: Child and Adolescent Psychiatry Case discussion 2: \"The Teen Years\" Preparatory work | Learning objectives | By the end of the live tutorial that accompanies this slide-set, you should be able to ... Explain some of the reasons for, and context of, self-harm in adolescents Ask questions that can help you assess mental state and | Task: watch the video and answer these questions You are the FY1 on for Liaison Psychiatry. You are asked to assess Ash, who is now 14. 1) How would you describe Ash's mental state? 2) What is good about the doctor's int",
-      "topics": [],
+      "description": "Dez slides preparatórios de psiquiatria da infância e adolescência discutem caso de sofrimento psíquico, avaliação de risco, confidencialidade e planejamento de conduta, com vídeos e perguntas para discussão.",
+      "topics": [
+        "Psiquiatria",
+        "Saúde mental",
+        "Adolescência",
+        "Ética clínica"
+      ],
       "structure": {
         "slides": 10,
         "images": 3
@@ -16407,7 +16238,7 @@
         "H5P.Video 1.3"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.action.params.text",
@@ -16471,7 +16302,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Material para formação profissional, conteúdo clínico e vídeos não validados."
+      ]
     },
     {
       "filename": "confidence-interval-21",
@@ -16503,8 +16336,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Confidence interval calculator introduction. Estrutura: 7 slides, 7 imagens. Conteúdo original extraído: Instructions box | Calculate button | Custom parameters | Previous parameters",
-      "topics": [],
+      "description": "Tutorial visual de sete slides com regiões clicáveis para explorar instruções, botão de cálculo, parâmetros personalizados, anteriores e padrão e amostras de uma calculadora de intervalos de confiança.",
+      "topics": [
+        "Estatística",
+        "Intervalos de confiança",
+        "Ferramentas de cálculo"
+      ],
       "structure": {
         "slides": 7,
         "images": 7
@@ -16515,7 +16352,7 @@
         "H5P.Shape 1.0"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.1.title",
@@ -16597,8 +16434,13 @@
       "type": "Sequência de imagens",
       "language": "en",
       "license": "U",
-      "description": "Sequência de imagens: Consumer behaviour theories. Estrutura: 5 imagens. Conteúdo original extraído: Consumer behaviour theories | Theory of Reasoned Action (TRA) This theory recognises that the intention to carry out certain behaviour is related to attitudes and the subjective norms an individual perceives from their social environment. These are d | Theory of Planned Behaviour (TPB) This theory adds an element of agency to the TRA – how much control over a certain behaviour does the individual have? Is there legislative control, are certain pesticides banned? Will t | Health Belief Model (HBM) This model comes from the public health area of study, and while it focuses on health, can be applied in other areas. A good way to think about the health belief model in relation to food system",
-      "topics": [],
+      "description": "Sequência Agamotto de cinco diagramas e explicações sobre ação racional, comportamento planejado, crenças em saúde, estágios de mudança e modelo individual-social-material, aplicados a escolhas de consumo e alimentação.",
+      "topics": [
+        "Comportamento do consumidor",
+        "Psicologia social",
+        "Alimentação",
+        "Mudança comportamental"
+      ],
       "structure": {
         "images": 5
       },
@@ -16606,7 +16448,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "title",
@@ -16895,8 +16737,12 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Course presentation - example. Estrutura: 6 slides, 5 imagens. Conteúdo original extraído: Next | Previous | ADR Scotland + Children's Data Rights | What is data research?",
-      "topics": [],
+      "description": "Apresentação de seis slides com navegação própria sobre pesquisa com dados, direitos de privacidade de crianças e participação na pesquisa, vinculada a ADR Scotland e SCADR.",
+      "topics": [
+        "Proteção de dados",
+        "Direitos da criança",
+        "Pesquisa"
+      ],
       "structure": {
         "slides": 6,
         "images": 5
@@ -16907,7 +16753,7 @@
         "H5P.Video 1.6"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.2.title",
@@ -16947,7 +16793,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Imagens e vídeo não inspecionados."
+      ]
     },
     {
       "filename": "course-presentation-example-6",
@@ -16957,8 +16805,12 @@
       "type": "Apresentação de curso",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de curso: Course presentation - example. slides: 9, images: 2. Conteúdo original extraído: As well as being able to add images, video, audio and links you can add other H5P quiz content types within this course presentation: Multiple choice Drag and drop True/false Fill in the blanks Single choice set Drag text Mark the words Dialog cards Interactive video | Plate of fish and chips with peas | Option 1",
-      "topics": [],
+      "description": "Demonstração de nove slides sobre composição de apresentações H5P, com exemplos de múltipla escolha, lacunas, escolha única e outros formatos interativos e instruções de configuração.",
+      "topics": [
+        "Tecnologia educacional",
+        "H5P",
+        "Autoria de atividades"
+      ],
       "structure": {
         "slides": 9,
         "images": 2
@@ -16976,7 +16828,7 @@
         "H5P.Summary 1.10"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.0.elements.0.action.params.text",
@@ -17080,14 +16932,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: SE Course Timeline - Semester 2. Estrutura: 1 imagens. Conteúdo original extraído: Discussion of ethics, health and safety, lab books, and grant proposal progress. | Structure of the report and composite figure preparation | Small group tutorials and student seminar presentations occuring on alternate weeks throughout the course.",
-      "topics": [],
+      "description": "Linha do tempo de um semestre acadêmico com tutoriais, seminários, ética de pesquisa, segurança de laboratório, relatórios e apresentações de projetos.",
+      "topics": [
+        "Metodologia científica",
+        "Planejamento acadêmico",
+        "Pesquisa"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -17121,8 +16977,12 @@
       "type": "Livro interativo",
       "language": "en",
       "license": "U",
-      "description": "Livro interativo: Critical friends. Estrutura: 5 images, 4 chapters, 13 components, 4 hotspots. Conteúdo original extraído: In academic writing, your two best critical friends are clarity &nbsp;and precision . Select each of the following cards to read what clarity and precision ask of you. | Precision asks... | Are you saying exactly what you mean and no more?",
-      "topics": [],
+      "description": "Livro interativo de quatro capítulos sobre clareza e precisão na escrita acadêmica, com cartões de diálogo, exemplos comentados de frases e pontos interativos para revisão de estilo.",
+      "topics": [
+        "Escrita acadêmica",
+        "Comunicação científica",
+        "Revisão textual"
+      ],
       "structure": {
         "images": 5,
         "chapters": 4,
@@ -17138,7 +16998,7 @@
         "H5P.Text 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "chapters.0.params.content.0.content.params.text",
@@ -17208,8 +17068,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Critical thinking. Estrutura: 28 elementos arrastáveis, 30 zonas de destino, 1 imagens. Conteúdo original extraído: Identifies the significance | Evaluates (judges the value) strengths and weaknesses | Draws conclusions | Lists details in any order",
-      "topics": [],
+      "description": "Exercício de arrastar e soltar que diferencia ações descritivas e analíticas, como relatar fatos, avaliar evidências, justificar escolhas e formular conclusões.",
+      "topics": [
+        "Pensamento crítico",
+        "Escrita acadêmica",
+        "Argumentação"
+      ],
       "structure": {
         "draggables": 28,
         "dropZones": 30,
@@ -17219,7 +17083,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.text",
@@ -17337,8 +17201,12 @@
       "type": "Palavras cruzadas",
       "language": "en",
       "license": "U",
-      "description": "Palavras cruzadas: Crossword. Estrutura: 5 itens. Conteúdo original extraído: Where are those located? | The city in US, over 8 mil. inhabitants | The Taj Mahal, is an ivory-white marble mausoleum on the southern bank of the river Yamuna in the Indian city of? | The Eiffel Tower is a wrought-iron lattice tower",
-      "topics": [],
+      "description": "Palavras cruzadas com cinco perguntas sobre localização de monumentos e paisagens conhecidas, incluindo Estátua da Liberdade, Taj Mahal, Torre Eiffel, Acrópole e Grand Canyon.",
+      "topics": [
+        "Geografia",
+        "Patrimônio cultural",
+        "Turismo"
+      ],
       "structure": {
         "items": 5
       },
@@ -17346,7 +17214,7 @@
         "H5P.AdvancedText 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -17425,14 +17293,18 @@
       "type": "Palavras cruzadas",
       "language": "en",
       "license": "U",
-      "description": "Palavras cruzadas: Crossword demo 2. Estrutura: 12 itens. Conteúdo original extraído: Cities in the UK. | Edinburgh | City known for the Fringe Festival | A fire broke out in 1666",
-      "topics": [],
+      "description": "Palavras cruzadas de doze cidades britânicas, identificadas por pistas históricas, culturais, industriais e geográficas.",
+      "topics": [
+        "Geografia",
+        "Reino Unido",
+        "História"
+      ],
       "structure": {
         "items": 12
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "taskDescription",
@@ -17710,8 +17582,12 @@
       "type": "Conjunto de questões",
       "language": "en",
       "license": "U",
-      "description": "Conjunto de questões: Demystifying the recruitment process. Estrutura: 4 questions. Conteúdo original extraído: 20% of the University of Edinburgh undergraduate population are mature students | Employers can ask for your age during the recruitment process and can set an age limit for a job posting &nbsp; | Employers can ask for your age during the recruitment process and can set an age limit for a job posting",
-      "topics": [],
+      "description": "Questionário de quatro afirmações de verdadeiro ou falso sobre estudantes adultos, idade no recrutamento, informações pessoais no currículo e limites de perguntas de empregadores.",
+      "topics": [
+        "Empregabilidade",
+        "Recrutamento",
+        "Direitos trabalhistas"
+      ],
       "structure": {
         "questions": 4
       },
@@ -17719,7 +17595,7 @@
         "H5P.TrueFalse 1.8"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "questions.0.params.question",
@@ -17751,7 +17627,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Contexto britânico, verificar legislação e dados institucionais antes de adaptar."
+      ]
     },
     {
       "filename": "detailed-history-356",
@@ -17801,14 +17679,18 @@
       "type": "Linha do tempo",
       "language": "en",
       "license": "U",
-      "description": "Linha do tempo: Diabetes Foot Screening timeline. Estrutura: 1 imagens. Conteúdo original extraído: 2011 NHS Scotland... | The addition of an NHS England section to Diabetes FRAME | Migration of Diabetes Foot Screening to new look website | NHS Scotland gets recreated in Articulate Rise...",
-      "topics": [],
+      "description": "Linha do tempo sobre evolução do site Diabetes FRAME para rastreamento do pé diabético, da iniciativa do NHS Scotland à expansão e migração da plataforma.",
+      "topics": [
+        "Diabetes",
+        "Educação em saúde",
+        "História de recursos digitais"
+      ],
       "structure": {
         "images": 1
       },
       "embeddedLibraries": [],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "timeline.date.0.text",
@@ -17871,8 +17753,11 @@
       "type": "Apresentação de imagens",
       "language": "en",
       "license": "U",
-      "description": "Apresentação de imagens: CAL 979-09. slides: 2, images: 2. Conteúdo original extraído: Placeholder | Mr Cann&#039;s perspective | Doctor&#039;s perspective",
-      "topics": [],
+      "description": "Carrossel de duas imagens contrapõe perspectivas do paciente Mr Cann e do médico. Detalhes das prioridades dependem da leitura das imagens.",
+      "topics": [
+        "Comunicação clínica",
+        "Relação médico-paciente"
+      ],
       "structure": {
         "slides": 2,
         "images": 2
@@ -17882,7 +17767,7 @@
         "H5P.ImageSlide 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "imageSlides.0.params.image.params.alt",
@@ -17907,7 +17792,8 @@
         "license": "U"
       },
       "warnings": [
-        "Conteúdo visual não inspecionado; manter para revisão pedagógica."
+        "Conteúdo visual não inspecionado; manter para revisão pedagógica.",
+        "Imagens não inspecionadas e textos alternativos genéricos."
       ]
     },
     {
@@ -17918,8 +17804,13 @@
       "type": "Apresentação interativa",
       "language": "en",
       "license": "U",
-      "description": "Apresentação interativa: Dilution. Estrutura: 13 slides, 2 questões, 16 imagens. Conteúdo original extraído: If I do 4 successive serial dilutions, each of these dilutions being a 5-fold dilution. What will be the final dilution in my fourth dilution tube? | I want to do a 500-fold dilution. Using 3 tubes, which dilutions would be correct? | In this activity you will acquire and apply an understanding of how we carry out dilutions and serial dilutions | I want to dilute my culture 10-fold. I would like a final volume of 1 ml.",
-      "topics": [],
+      "description": "Apresentação de treze slides sobre diluição simples e seriada de soluções, com diagramas, exemplos de fatores de diluição e exercícios de cálculo de volumes.",
+      "topics": [
+        "Química",
+        "Técnicas laboratoriais",
+        "Diluição",
+        "Microbiologia"
+      ],
       "structure": {
         "slides": 13,
         "questions": 2,
@@ -17932,7 +17823,7 @@
         "H5P.MultiChoice 1.14"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "presentation.slides.10.elements.1.action.params.question",
@@ -18051,8 +17942,12 @@
       "type": "Arrastar e soltar",
       "language": "en",
       "license": "U",
-      "description": "Arrastar e soltar: Direct Air Capture (DAC). Estrutura: 4 elementos arrastáveis, 12 zonas de destino, 5 imagens. Conteúdo original extraído: White Cursor | Red Cursor | CCS Arrow1 | DAC Arrow",
-      "topics": [],
+      "description": "Diagrama de captura direta de carbono do ar com quatro elementos gráficos arrastáveis, incluindo cursores e setas para DAC e CCS, destinados a zonas específicas.",
+      "topics": [
+        "Meio ambiente",
+        "Captura direta de ar",
+        "Captura de carbono"
+      ],
       "structure": {
         "draggables": 4,
         "dropZones": 12,
@@ -18062,7 +17957,7 @@
         "H5P.Image 1.1"
       ],
       "status": "catalogued",
-      "analysisMethod": "automatic_extraction",
+      "analysisMethod": "json_review",
       "contentExcerpts": [
         {
           "path": "question.task.elements.0.type.params.alt",
@@ -18134,7 +18029,9 @@
         ],
         "license": "U"
       },
-      "warnings": []
+      "warnings": [
+        "Zonas sem respostas e múltiplos destinos exigem inspeção do diagrama."
+      ]
     },
     {
       "filename": "divinity-theology-and-religious-studies-1",
@@ -43665,19 +43562,19 @@
   ],
   "triage": {
     "sourceCommit": "1f16b66f614d3bdbd72acddf18a9932b8d688186",
-    "discarded": 215,
-    "remaining": 671,
+    "discarded": 222,
+    "remaining": 664,
     "skipField": "naoValeAPenaTrabalho",
     "criteriaCounts": {
-      "incomplete": 16,
-      "duplicateContent": 79,
+      "incomplete": 18,
+      "duplicateContent": 83,
       "duplicateImages": 11,
       "emptyOrMediaOnly": 45,
       "testOrPlaceholder": 25,
-      "trivial": 28,
+      "trivial": 29,
       "manualSelection": 10,
       "restrictedLicense": 1
     },
-    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença."
+    "reviewNote": "Triagem complementar: foram descartadas variantes de conteúdo didático equivalente, demonstrações genéricas e vídeos sem interação pedagógica efetiva. Não descartar material apenas pela contagem reduzida de componentes ou ausência de texto extraído. Lote complementar: material clínico exclusivamente visual foi preservado quando seu valor não pôde ser confirmado sem inspeção das imagens; apresentação exclusivamente de vídeos sem interação e agradecimentos foram descartados. Foram também descartados o teste de linha do tempo com Lorem Ipsum, a atividade de apresentação de equipe com texto provisório e o tour de snowboard com apenas navegação e identificação de uma estação. As demonstrações com conteúdo didático substancial foram mantidas. A extração complementar não representa validação visual ou execução do player. Lote adicional: leitura de h5p.json e content/content.json de 45 novos diretórios. Duplicatas exatas de JSON identificadas por SHA; apresentações somente com vídeo e formas decorativas, vídeo sem interações e sem afirmações no resumo, e exercícios triviais foram descartados. Atividades com material substancial foram preservadas mesmo com títulos de teste ou modelo; imagens de potencial valor didático ficaram para análise visual. O método json_review indica síntese manual a partir da estrutura e de trechos extraídos, sem validação de mídia, player ou direitos de reutilização. Lote parcial adicional: extração dos JSONs de novos diretórios, com preservação de conteúdo visual potencialmente didático e descarte de vídeo sem interação ou apresentação exclusivamente de vídeo/formas quando demonstrado pela estrutura. Lote de 15 diretórios: cinco duplicatas exatas de árvore Git, linha do tempo com texto provisório e carrossel de agradecimento sem atividade pedagógica demonstrada descartados; exercício de gestão da mudança preservado apesar do título de teste. Análise baseada nos JSONs, sem execução do player ou validação visual. Lote complementar: doze duplicatas exatas de árvore Git de exemplos já catalogados foram descartadas; quatro carrosséis clínicos foram preservados por potencial valor didático visual, incluindo três com uma única imagem identificada por título específico. Nenhuma mídia foi inspecionada. Lote complementar: dez novos exemplos examinados pelos JSONs, nove preservados (incluindo um carrossel sem texto temático, pendente de inspeção visual), um vídeo sem interações e sem afirmações no resumo descartado. Vinte e seis duplicatas exatas de árvore Git foram descartadas, preservando um representante de cada árvore no catálogo ou na fila pendente. Não houve execução do player, inspeção de mídia ou validação de conteúdo clínico. Lote de 15 novos exemplos revisados pelos JSONs: doze preservados, incluindo demonstrações substanciais de composição H5P e materiais visuais ainda não inspecionados; três vídeos sem interações e sem afirmações no resumo descartados. Nenhuma execução de player ou revisão de atualidade clínica. Lote de dez exemplos: sete preservados, incluindo mapa gamificado, reflexão sobre talidomida e cartões de avaliação; descartados caça-palavras de termos desconexos sem objetivo temático demonstrado, vídeo sem interações e variante de preenchimento de lacunas com a mesma finalidade e os mesmos objetivos de avaliação do exercício DragText preservado. Não houve validação visual ou execução do player. Lote final de 25 diretórios: 16 preservados e nove descartados. Descartes incluem acordeão com a mesma definição de MAE em todos os nove painéis de métricas diferentes, questão sobre mortalidade materna sem alternativa correta e dependente de gráfico externo não incluído, cenário ramificado com duas etapas de Lorem ipsum, testes triviais e vídeos sem interações pedagógicas (tela de envio isolada não conta como interação). O exercício de lacuna isolado com resposta numérica 1 e referência a conteúdo anterior foi descartado como trivial. Todos os diretórios da árvore de origem estão representados no catálogo. Inspeção visual, execução de player, revisão de exatidão temática e verificação de direitos de reutilização não realizadas. Revisão semântica complementar: 11 registros de extração automática revisados em content/content.json, com descrições em português e classificação temática; seis registros adicionais descartados por igualdade exata de árvore Git, preservando o representante com análise mais completa. Não houve inspeção visual, execução do player, verificação de direitos ou validação clínica. Revisão semântica de 25 registros de extração automática: 23 preservados com descrições em português e classificação temática quando identificável; descartados o exercício 1469-17 por ausência de elementos corretos nas duas zonas de destino e a apresentação 1483-01 por conter exclusivamente vídeos e formas, sem interações pedagógicas configuradas. Imagens com potencial didático foram preservadas; 1207-08 permanece sem classificação temática até inspeção visual. Identificadas ressalvas editoriais e de gabarito em questões clínicas. Não houve inspeção de mídias, execução do player, validação clínica nem verificação de direitos. Revisão semântica complementar de 50 registros: 48 preservados, dois descartados. 1483-04 contém oito slides exclusivamente de vídeos e formas; 3385-01 repete a sequência temática de distribuição normal padrão já preservada em 2-a-note-on-the-standard-normal-distribution-16, com os mesmos intervalos centrais e explicações em cinco imagens em vez de oito (equivalência textual e pedagógica, não igualdade de arquivos de imagem). Variantes 20mph foram preservadas por navegação distinta ou diferenças de conteúdo/estrutura; demonstração 3D mantida pelo valor técnico. Corrigidas contagens estruturais discrepantes em atividades arrastáveis e acrescentadas contagens verificadas quando pertinente. Registros sem tema identificável permaneceram sem tópicos. Não houve inspeção visual, execução do player, revisão clínica nem verificação de direitos. Revisão semântica de 50 registros: 47 preservados e três descartados. 777-12 possui quatro slides exclusivamente de vídeos, sem interações; 828-21 utiliza os mesmos quatro valores do cenário de rastreamento de 858-20, mas fornece explicitamente todas as contagens a transcrever, sendo preservado o exercício que exige deduzir os valores; 945-16-81 compartilha os quatro arquivos de imagem por SHA Git com 945-17-82, que foi preservado por configuração de superfície ativa, resumo oculto e alteração de um destino de navegação. Mantidos recursos visuais sem tema identificável e apresentações com navegação não linear. O exercício 776-26 foi mantido apesar da equivalência dos rótulos com 3678-17 por possuir fundo GIF diferente, ainda não inspecionado. Não houve inspeção visual, execução do player, validação clínica ou verificação de direitos. Marcação manual solicitada de 4 exemplos específicos; 2 registros ainda não constavam do catálogo. Revisão semântica complementar de 50 registros: 44 preservados e seis descartados. A atividade accountability-33 contém letras como respostas e associa o mesmo elemento B a todas as zonas corretas; accountability-34 exige apenas preencher letras B/A/D/C/E sem apresentar as descrições dos pilares prometidas na instrução. Accordion-example contém apenas demonstração genérica e texto provisório; advent-calendar-test possui oito portas preenchidas de 24 e uma porta de vídeo sem fonte; apple-tree possui posição de sequência sem imagem; biochemistry-research-project tem cinco painéis sem conteúdo. Preservado acordeão substantivo de accountability com ressalva sobre títulos trocados, demonstrações visuais e variantes de navegação. Zonas vazias em diagramas gráficos de florestamento e BECCS não foram tratadas automaticamente como erro, pois sua finalidade exige inspeção visual. Não houve inspeção das mídias, execução do player, validação clínica ou de direitos. Triagem por licença: registros com license C marcados para descarte, preservando os metadados existentes. Triagem manual solicitada: registros com license CC0 1.0 marcados para descarte, preservando os metadados existentes; a seleção não implica restrição jurídica da licença. Revisão semântica de 50 registros (blood-volume-14 a direct-air-capture-dac-31): 43 preservados e 7 descartados. Quatro variantes de CAL1469-18 redundantes com caso e feedback já representados; duas contêm Lorem ipsum. case-study-4 não fornece contexto clínico suficiente; characteristics-of-different-types-of-articles-23 aceita todos os quatro elementos nas 16 zonas, sem discriminação; Colliston reúne termos desconexos. Duas variantes combination-lock-with-fruits foram excluídas da fila pela triagem CC0 paralela, preservada integralmente. Preservadas variantes linguísticas, de navegação, diagramas de potencial visual e demonstrações substanciais. Leitura dos content/content.json originais e metadados existentes no catálogo, sem inspeção de mídias, execução do player, validação clínica ou de direitos."
   }
 }
