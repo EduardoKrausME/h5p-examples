@@ -31,3 +31,9 @@ Recriar como rótulo HTML/CSS responsivo com texto real, contraste e quebra de l
 ## Preservação
 
 Imagem original intacta. Este documento não autoriza a exclusão do arquivo nem altera o H5P. A integração com o conteúdo e as interações deverá ser validada durante a migração.
+
+## Validação complementar do bloco 14
+
+- Inventário original: `ec0aeae207e62a17bbc8a6a2a4e125e5f9de800c`, imagem 134, bloco 14/223.
+
+O `content/content.json` original confirma 5 ocorrências em `H5P.Image 1.1`, dimensões declaradas 160 × 87 e licença `U` (não especificada; não presumir permissão de reutilização). O campo `alt` existente corresponde ao rótulo visual em todas as ocorrências; o campo `decorative` não está presente nesses parâmetros. Manter a distinção entre o rótulo dos slides e o controle de navegação sobreposto ao diagrama no slide 1. Nesse índice, o controle sobre `20mph activities` tem `title: Proximal factors` e `goToSlide: 17`; o destino é correto, mas o título diverge do rótulo, podendo afetar o nome acessível. Não alterar o JSON nesta análise.

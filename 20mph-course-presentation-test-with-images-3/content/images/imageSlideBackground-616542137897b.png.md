@@ -100,3 +100,9 @@ Reconstruir como HTML/CSS com oito grupos semânticos, títulos e 42 tópicos tr
 ## Preservação
 
 Imagem original intacta. Este documento não autoriza a exclusão do arquivo nem altera o H5P. A integração com o conteúdo e as interações deverá ser validada durante a migração.
+
+## Validação complementar do bloco 14
+
+- Inventário original: `ec0aeae207e62a17bbc8a6a2a4e125e5f9de800c`, imagem 131, bloco 14/223.
+
+O JSON original do commit de inventário confirma os 50 destinos distintos, 2 a 51, e um controle de retorno ao slide 1 em cada um dos 50 slides seguintes. A imagem de fundo não possui campo `alt` no objeto `imageSlideBackground`. Há uma inconsistência de rotulagem no slide 1: o controle sobre o terceiro cabeçalho visível `20mph activities` tem `title: Proximal factors`, repetindo o título do destino 12, embora seu `goToSlide: 17` esteja correto. Registrar como possível problema de nome acessível e corrigir somente na futura migração, sem alterar o destino. A exposição efetiva a leitores de tela e a execução dos controles não foram testadas. A composição contém 42 tópicos distribuídos em 9/4/4/3/3/7/7/5 por coluna.
