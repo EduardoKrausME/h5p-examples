@@ -3137,8 +3137,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 65,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 65,
+      "justificativaRevisao": "28/35 valor pedagógico, 13/30 interatividade, 14/20 reutilização, 13/15 viabilidade. Um PNG COMPLETE_VISUAL de duas fotografias clínicas, título e instrução raster; dois hotspots textuais com achados de mucosa e vulva, sem avaliação automática. Alt original só instrui rollover, não descreve imagens. Propor interface HTML responsiva com dois controles e painéis acessíveis, manter fotos clínicas originais sem retocar/redesenhar achados, aviso de conteúdo clínico quando adequado, verificar privacidade, consentimento e direitos. Não inferir etiologia por fotos, revisar associação clínica e evitar diagnóstico isolado. Ajuste -3 por revisão clínica e direitos/privacidade; licença U."
     },
     {
       "filename": "1575-06-281",
@@ -12221,10 +12221,10 @@
       ],
       "status": "catalogued",
       "Categoria": "Ciências sociais e cidadania",
-      "notaConversao": 64,
+      "notaConversao": 35,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 35,
+      "justificativaRevisao": "27/35 valor pedagógico, 10/30 interatividade, 9/20 reutilização, 12/15 viabilidade. Cinco PNG COMPLETE_VISUAL 760–764, sequência de quadrinhos ADR Scotland sobre dados administrativos, privacidade, direitos das crianças e participação, rótulos 01–05, snap/ticks/labels ativos, somente último item com descrição e links. Todos os cinco metadata H5P.Image declaram C e autoria University of Edinburgh; copyright dos arquivos U não anula C. Teto explícito de 35 aplicado (-23 sobre 58). Alt resumidos não substituem diálogos, contatos e vídeo externo não verificados, QR CODE é quadro ilustrativo sem matriz. Propor história própria em HTML com diálogos acessíveis e ilustrações originais, não adaptar quadrinhos protegidos sem autorização; revisar direitos e contexto jurídico, preservar arquivos."
     },
     {
       "filename": "agamotto-test-6",
@@ -12359,7 +12359,7 @@
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: dois slides, seis formas brancas sobrepostas, PNG COMPLETE_VISUAL 773 com fórmulas e GIF PARTIAL_VISUAL 774 (72 quadros de 100 ms, loop infinito, só primeiro quadro inspecionado); sem goToSlide próprio ou questão avaliativa. Botões raster see formula version/back não comprovam ação. Propor SVG único alternando nomes e fórmulas, com explicação do aumento da razão NADH/NAD+ e deslocamento das reações lactato/piruvato e malato/oxaloacetato, sem inferir transições ausentes ou apresentar desenho como equação estequiométrica completa. Preservar mídias e nota original até revisão integral do GIF; licença U."
     },
     {
       "filename": "amine-carbon-capture-plant-25",
@@ -13187,7 +13187,7 @@
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: sete componentes Column, três acordeões (quatro painéis), três colagens de três imagens e texto final. Nove Markdown 809–817, sete COMPLETE_VISUAL, dois PENDING_BINARY 812/816. Colagem de coelhos 3/3, peso/escore 2/3, bovinos 2/3; escala bovina 1–5 na imagem 814, não aplicar universalmente ou atribuir escore 3 ao arquivo indisponível. Propor tabela HTML de critérios e galeria responsiva com alt individual, preservar fotografias e recortes originais; não diagnosticar anemia/desidratação/dentição por fotos ou confirmar técnica. Revisão veterinária/ética e direitos necessários. Manter nota original por pendência visual."
     },
     {
       "filename": "bacterial-vaginosis-management-353",
@@ -14329,10 +14329,10 @@
       },
       "warnings": [],
       "Categoria": "Gestão, carreira e comunicação",
-      "notaConversao": 64,
+      "notaConversao": 46,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 46,
+      "justificativaRevisao": "19/35 valor pedagógico, 5/30 interatividade, 8/20 reutilização, 14/15 viabilidade. Dois slides, abertura e School Management Group, sem mídia nem Markdown. Segundo slide contém três formas, três cabeçalhos/textos de título, tabela de oito funções (uma sem nome) e atribuições sobre gestão acadêmica, finanças, RH, riscos e agendas. H5P.Table traz tabela vazia antes da tabela real, cabeçalhos vazios e largura fixa 500px; texto Remit repetido. Não há outros comitês apesar da instrução de navegar entre vários. Converter para página HTML com tabela semântica responsiva, papéis separados de titulares, lista de atribuições e atualização institucional, sem inventar vaga ou comitês. Baixa reutilização por contexto local e ausência de avaliação; licença U."
     },
     {
       "filename": "boards-committees-24",
@@ -16449,10 +16449,10 @@
         "Quatro pontos iniciais têm textos abreviados."
       ],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 70,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "29/35 valor pedagógico, 16/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE_VISUAL 939–940. Diagrama em espanhol de dez etapas não lineares e quatro dimensões transversais; 18 hotspots, dez com texto/reflexões e oito entradas repetidas de quatro dimensões, contendo somente título seguido de reticências. Ícone 939 duplicado por hash com 935,937,941,943,1106,1108,1827; configuração iconType=icon plus apesar de iconImage declarado, não presumir renderização. Manifesto en, conteúdo es e rodapé inglês. Ajuste -4 por placeholders e redundância. Propor HTML/SVG responsivo com dez etapas navegáveis, quatro dimensões compartilhadas, controles nomeados e conteúdo editorial a completar; não inventar os oito textos nem assumir protocolo linear ou equivalência à variante de vinte etapas. Licença U."
     },
     {
       "filename": "clinical-practice-v2-5",
@@ -17718,10 +17718,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 74,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 74,
+      "justificativaRevisao": "28/35 valor pedagógico, 15/30 interatividade, 17/20 reutilização, 14/15 viabilidade. Um slide, seis elementos: forma, três AdvancedText, PNG decorativo COMPLETE_VISUAL 994 e ExportableTextArea. Pergunta de reflexão sobre testes históricos de teratogenicidade da talidomida e texto de resposta, título Answer duplicado; sem questão automaticamente pontuada. Propor textarea com rótulo acessível, exportação explícita, resposta de referência revelada por ação após reflexão, sem presumir que a visibilidade original foi testada. Ícone decorativo pode ser CSS ou omitido na migração validada; preservar arquivo. Revisar contexto histórico, diferenças entre espécies e doses com fontes antes de reutilizar, não converter afirmações históricas em protocolo experimental. Licença U."
     },
     {
       "filename": "ct-stop-and-think-21",
@@ -27189,10 +27189,10 @@
         "Gabarito jurídico não atualizado."
       ],
       "Categoria": "Direito e legislação",
-      "notaConversao": 64,
+      "notaConversao": 76,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 76,
+      "justificativaRevisao": "28/35 valor pedagógico, 23/30 interatividade, 14/20 reutilização, 15/15 viabilidade. Seis alternativas com feedback escolhido, uma correta (4ª), MultiChoice type=multi, randomAnswers, retry/check/solution condicionada a entrada, passPercentage=100. Enunciado integral idêntico aos Ground no.2 e no.3 (Refinero/EmirOil, sede Inglaterra, lei contratual Utopia e lei da cláusula inglesa); três fundamentos distintos, não duplicatas de questão. Conteúdo aborda competência-competência e cita seção 30; feedback da segunda alternativa considera falsa uma formulação modal might not succeed, revisar ambiguidade e separar lei da sede/lei da cláusula. Ajuste -4 por repetição e dependência de jurisdição. Propor caso compartilhado e três questões acessíveis, preservar feedback/gabarito originais e validar legislação/versão antes de publicação. Sem imagens/Markdown; licença U."
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-2-22",
@@ -27258,10 +27258,10 @@
         "Gabarito jurídico não atualizado."
       ],
       "Categoria": "Direito e legislação",
-      "notaConversao": 64,
+      "notaConversao": 76,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 76,
+      "justificativaRevisao": "28/35 valor pedagógico, 23/30 interatividade, 14/20 reutilização, 15/15 viabilidade. Mesmo enunciado integral de Ground 1/3, seis alternativas, duas corretas (4ª e 6ª), feedback por seleção, randomAnswers, type=multi, passPercentage=100, solução após entrada. Trata separabilidade e seção 7; justificativas repetidas para corretas e para alternativas que atribuem lei diversa. Rever formulação absoluta sobre sobrevivência/invalidade e distinção entre sede, lei aplicável à convenção e contrato principal; não certificar gabarito jurídico. Ajuste -4 por enunciado redundante e contexto legal. Propor segundo passo do mesmo estudo de caso, fieldset/checkbox e feedback individual, sem revelar antes de resposta; preservar originais. Sem imagens/Markdown, licença U."
     },
     {
       "filename": "ica-week-4-activity-2-ground-no-3-23",
@@ -27327,10 +27327,10 @@
         "Gabarito e jurisprudência não atualizados."
       ],
       "Categoria": "Direito e legislação",
-      "notaConversao": 64,
+      "notaConversao": 77,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 77,
+      "justificativaRevisao": "29/35 valor pedagógico, 23/30 interatividade, 14/20 reutilização, 15/15 viabilidade. Mesmo enunciado integral de Ground 1/2, seis alternativas, duas corretas (3ª/4ª), quatro feedbacks incorretos repetem a mesma explicação e duas corretas repetem citação Fiona Trust [2007] parágrafo 13. Trata alcance da cláusula para pretensão extracontratual, lei inglesa expressamente escolhida, não regra universal. MultiChoice type=multi, randomAnswers, passPercentage=100, solução condicionada a entrada. Ajuste -4 por redundância e revisão jurídica. Propor terceiro passo do caso comum, feedback parametrizado sem perder justificativas individuais, fonte legal e contexto atual verificados antes de publicação. Sem imagens/Markdown, licença U."
     },
     {
       "filename": "ica-week-5-activity-1-a-24",
@@ -27406,8 +27406,8 @@
       "Categoria": "Direito e legislação",
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 64,
+      "justificativaRevisao": "27/35 valor pedagógico, 15/30 interatividade, 13/20 reutilização, 15/15 viabilidade. Sete alternativas todas correct=true, type=auto, randomAnswers, passPercentage=100, feedback geral All options are true, nenhum feedback individual. Caso Mathias/Utomic/Paul sobre impugnação de árbitro, regras UNCITRAL e Model Law 2006 em jurisdição fictícia. A ausência de distratores permite acertar marcando tudo; ajuste -6 pela baixa discriminação e necessidade de verificar regras/prazos/condições de revisão judicial, sem alterar gabarito. Propor sequência de decisões ou questões com justificativa após validação jurídica, mantendo sete afirmações e fonte originais. Sem mídia/Markdown, licença U."
     },
     {
       "filename": "ica-week-5-activity-1-b-25",
@@ -27913,10 +27913,10 @@
         "Gabarito jurídico não atualizado."
       ],
       "Categoria": "Direito e legislação",
-      "notaConversao": 64,
+      "notaConversao": 60,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 60,
+      "justificativaRevisao": "21/35 valor pedagógico, 12/30 interatividade, 12/20 reutilização, 15/15 viabilidade. TrueFalse com correct string true, retry/check/solutions ativos, feedback idêntico para acerto e erro. Uma afirmação sobre anti-suit injunctions, obrigação de não litigar controvérsia arbitrável; feedback também aborda litígio comercial. Comparar a atividade D (anti-arbitration injunction), conceitos complementares não equivalentes. Propor módulo HTML comparativo com duas questões, radio acessível, explicação posterior, sem generalizar disponibilidade da medida a todas as jurisdições. Validar fontes e legislação; sem mídia/Markdown, licença U."
     },
     {
       "filename": "ica-week-7-activity-2-d-47",
@@ -27957,10 +27957,10 @@
         "Gabarito jurídico não atualizado."
       ],
       "Categoria": "Direito e legislação",
-      "notaConversao": 64,
+      "notaConversao": 60,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 60,
+      "justificativaRevisao": "21/35 valor pedagógico, 12/30 interatividade, 12/20 reutilização, 15/15 viabilidade. TrueFalse com correct string true, retry/check ativos e solutions desativado, feedback idêntico para acerto e erro. Afirmação sobre anti-arbitration injunction e validade da convenção; feedback destaca controvérsia com competência-competência. Complementa atividade B, não confundir impedir litígio judicial com impedir arbitragem. Propor módulo comparativo HTML com feedback e preservar diferença da configuração de solução, revisar alcance jurídico conforme jurisdição. Sem mídia/Markdown, licença U."
     },
     {
       "filename": "ica-week-8-activity-1-49",
@@ -28177,10 +28177,10 @@
         "Métodos invasivos e requisitos regulatórios exigem avaliação especializada."
       ],
       "Categoria": "Medicina veterinária e bem-estar animal",
-      "notaConversao": 64,
+      "notaConversao": 35,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 35,
+      "justificativaRevisao": "27/35 valor pedagógico, 20/30 interatividade, 12/20 reutilização, 12/15 viabilidade. Três slides, quatro imagens COMPLETE_VISUAL 1381–1384 (1381 prévia reduzida), três Dialogcards sobre recorte de nadadeira, VIE e variação fenotípica; retry, ordem fixa, autoavaliação e maxProficiency=5. Imagem 1384 contém copyright explícito ©Carolina Biological Supply Company, aplicar teto 35 (-36 sobre 71) conforme conversionScoring mesmo com U no pacote. Duas imagens de cartões sem alt; figura de regeneração com condições experimentais não é protocolo, referência VIE em texto sem URL clicável, não validar permissões PPL/PIL fora do contexto. Propor cartões HTML acessíveis, comparação de métodos e ilustrações próprias autorizadas, sem instruções operacionais ou alegações de segurança. Preservar todos os arquivos e créditos; revisão veterinária, ética e direitos."
     },
     {
       "filename": "identify-different-types-of-writing-25",
@@ -31825,10 +31825,10 @@
         "Estatísticas e resultados de estudos não verificados."
       ],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 59,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 59,
+      "justificativaRevisao": "26/35 valor pedagógico, 6/30 interatividade, 15/20 reutilização, 15/15 viabilidade. Três slides, três PNG COMPLETE_VISUAL 1608–1610 de balões vazios, cores/proporções distintas, sem duplicata binária; textos separados AdvancedText. Recriar balões com CSS/blockquote, alt vazio decorativo e texto real responsivo, sem gerar novos depoimentos. Original cita percentuais de percepção, coorte de 7.689 usuários e subgrupo n=943, HbA1c e retorno modelado 6:1; sem referências primárias explícitas, distinguir autorrelato, comparação observacional, significância e projeção econômica, não afirmar causalidade nem confirmar eficácia. Ajuste -3 por fontes ausentes/contexto institucional. Licença U."
     },
     {
       "filename": "named-persons-53",
@@ -32673,7 +32673,7 @@
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: 14 slides, oito JPEG 1675–1682, sete COMPLETE_VISUAL e um PARTIAL_VISUAL 1681 por inscrição ocluída; duplicatas exatas 1675/1678 (marca) e 1679/1682 (bebê), funções distintas. Três vídeos YouTube incorporados nos slides 4/6/8, não reproduzidos; texto diz legendas disponíveis, não verificadas; referências adicionais externas e sessão ao vivo. Caso narrativo do nascimento aos sete anos, quatro blocos de reflexão (slides 5/7/9/11), sem respostas avaliadas no JSON. Propor timeline HTML de caso, etapas e respostas reflexivas sem inventar falas, transcrições, gabaritos ou diagnóstico. Validar consentimento, privacidade, direitos de imagens de crianças/marca, contexto escocês e diretrizes clínicas/jurídicas; não associar fotografias à personagem. Classificar pendência principal audiovisual, registrar pendência visual adicional sem dupla contagem; preservar nota original."
     },
     {
       "filename": "orbital-mechanics-introductory-8",
@@ -41729,10 +41729,10 @@
       ],
       "status": "catalogued",
       "Categoria": "Medicina veterinária e bem-estar animal",
-      "notaConversao": 64,
+      "notaConversao": 70,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "28/35 valor pedagógico, 13/30 interatividade, 15/20 reutilização, 14/15 viabilidade. GuessTheAnswer, uma foto COMPLETE_VISUAL 2211, pergunta de aptidão pré-anestésica em caso C57BL/6J-Min, botão de revelação com explicação sobre suspeita de anemia e adenomas, sem avaliação automática. Preservar foto e alt descritivo sem antecipar solução, converter para HTML com reflexão e botão revelar feedback, não inferir diagnóstico por palidez ou aptidão anestésica por fotografia; revisar formulação com veterinário e protocolo ético, corrigir erro subcutanaous apenas em futura migração. Complementa módulo de avaliação de animais, não duplicata; licença U."
     },
     {
       "filename": "x-ray-drag-and-drop-5",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 119,
-    "scored": 77,
-    "reviewedWithPendingVisual": 30,
-    "notIndividuallyReviewed": 476,
-    "markdownRead": 432,
-    "originalJsonRead": 240,
+    "documentedReview": 136,
+    "scored": 91,
+    "reviewedWithPendingVisual": 32,
+    "notIndividuallyReviewed": 459,
+    "markdownRead": 468,
+    "originalJsonRead": 274,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,9 +42058,9 @@
       "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
-    "reviewedWithPendingAudiovisual": 12,
-    "latestEvidenceSourceCommit": "40c158c49eb785ac9a54f70c3d18a86b063c9c05",
-    "latestPublicationBaseCommit": "40c158c49eb785ac9a54f70c3d18a86b063c9c05",
+    "reviewedWithPendingAudiovisual": 13,
+    "latestEvidenceSourceCommit": "b20c4be43d7a952cd600da78b68ffa62986b82f8",
+    "latestPublicationBaseCommit": "b20c4be43d7a952cd600da78b68ffa62986b82f8",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42141,6 +42141,15 @@
         "pendingAudiovisual": 0,
         "markdownRead": 43,
         "originalJsonRead": 22
+      },
+      {
+        "sourceCommit": "b20c4be43d7a952cd600da78b68ffa62986b82f8",
+        "documented": 17,
+        "scored": 14,
+        "pendingVisual": 2,
+        "pendingAudiovisual": 1,
+        "markdownRead": 36,
+        "originalJsonRead": 34
       }
     ]
   }
