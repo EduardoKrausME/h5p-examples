@@ -541,8 +541,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 47,
       "notaConversaoOriginal": 47,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 55,
+      "justificativaRevisao": "23/35 valor pedagógico, 10/30 interatividade, 8/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT: apresentação do médico e pergunta aberta sobre anamnese. Recriar diálogo e pergunta reflexiva em HTML, controles reais e foco; não atribuir gabarito automático inexistente. Fragmento da narrativa Becks, melhor integrado ao caso do que convertido isoladamente; licença U."
     },
     {
       "filename": "1181-05-becks-039-glycaemic-control-191",
@@ -579,8 +579,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 42,
       "notaConversaoOriginal": 42,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 60,
+      "justificativaRevisao": "25/35 valor pedagógico, 8/30 interatividade, 13/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT: resultado de HbA1c 9,2% no caso, conceito, formação e métodos de medição antes ocultos no bitmap. Recriar em HTML semântico, relações textuais e navegação real; não inventar questão pontuada. Valores-alvo e periodicidade histórica exigem revisão clínica. Integrar à trajetória de Becks; licença U."
     },
     {
       "filename": "1181-06-becks-meets-dr-jaap-192",
@@ -1067,8 +1067,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 47,
       "notaConversaoOriginal": 47,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 51,
+      "justificativaRevisao": "22/35 valor pedagógico, 6/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT: contexto familiar/profissional e participação do companheiro na atenção à hipoglicemia; alt do primeiro truncado. Diálogo HTML em ordem funcional 047→046, identificação textual do interlocutor e navegação acessível; retrato opcional. Fragmento complementar de Becks, não redundância demonstrada; licença U."
     },
     {
       "filename": "1181-12-booking-visit-12-weeks-198",
@@ -1135,8 +1135,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 47,
       "notaConversaoOriginal": 47,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 52,
+      "justificativaRevisao": "23/35 valor pedagógico, 6/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT: acompanhamento conjunto obstetra/diabetologista, divisão de responsabilidades e referência a Hannah; primeiro alt truncado. HTML com identificação da fala, ordem 048→049, verificar referência sem inventar URL; revisão clínica e institucional. Integrar ao caso Becks, licença U."
     },
     {
       "filename": "1181-15-revision-of-diabetic-neuropathy-199",
@@ -1245,8 +1245,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 51,
       "notaConversaoOriginal": 51,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 59,
+      "justificativaRevisao": "26/35 valor pedagógico, 10/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT, contextualização e pergunta aberta sobre causas e consequências do tamanho fetal. HTML semântico e navegação acessível, sem pontuação inventada. Revisão obrigatória da distinção entre macrossomia e grande para idade gestacional e do percentil histórico. Integrar ao caso Becks; licença U."
     },
     {
       "filename": "1181-17-becks-at-36-weeks-201",
@@ -1298,8 +1298,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 51,
       "notaConversaoOriginal": 51,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 52,
+      "justificativaRevisao": "23/35 valor pedagógico, 6/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT, ansiedade com parto e acompanhamento/recursos neonatais no caso. HTML dialogado, navegação real e texto visível, sem transformar frequência de consultas e local do parto em recomendações universais. Fragmento complementar de Becks; licença U."
     },
     {
       "filename": "1181-18-becks-goes-into-labour-202",
@@ -1544,7 +1544,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-6122894de9261.mp4 (1.032.655 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "1255-05-305",
@@ -1594,7 +1594,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-612289d07b7de.mp4 (677.748 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "1405-2-parameters-167",
@@ -6571,8 +6571,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 45,
       "notaConversaoOriginal": 45,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 62,
+      "justificativaRevisao": "29/35 valor pedagógico, 9/30 interatividade, 12/20 reutilização, 12/15 viabilidade. Dezesseis Markdown COMPLETE/RECREATE_HTML, introdução e 15 personagens fictícios com depoimentos substanciais sobre álcool, pressão social, família, trabalho e vulnerabilidade. JSON apenas navegação sequencial; instrução histórica de explorar imagem não comprova hotspots. Recriar fichas narrativas HTML com ordem e foco, texto integral (alt incompletos), retratos opcionais se autorizados; abordagem não estigmatizante e proteção de adolescentes. Contextualiza outros casos, não duplicata demonstrada. Licença U."
     },
     {
       "filename": "627-13-hepatocyte-137",
@@ -6702,7 +6702,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-61226fcfc3d99.mp4 (377.575 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "744-04-293-697911f12e0f",
@@ -6752,7 +6752,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-612270266f6e2.mp4 (451.622 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "744-08-294",
@@ -6802,7 +6802,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-6122704065af1.mp4 (76.327 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "744-10-296-67b748053e5d",
@@ -6852,7 +6852,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-6122706c26c3c.mp4 (85.458 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "744-11-299",
@@ -6897,7 +6897,7 @@
       "notaConversao": 32,
       "notaConversaoOriginal": 32,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.CoursePresentation de dois slides, dois MP4 locais (sources-612270ba29350.mp4, 78.764 bytes; sources-612270d24614d.mp4, 119.796 bytes), quatro formas gráficas, sem questão ou texto didático nos elementos. Nenhuma imagem/Markdown associado. Tema e valor dependem da reprodução, verificar legendas/transcrição e acessibilidade; licença U, manter por critério explícito de vídeo local. Sem nova nota ou descarte."
     },
     {
       "filename": "745-02-286",
@@ -6947,7 +6947,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-612266b0452fe.mp4 (2.063.321 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "745-05-289-7d17df466ae0",
@@ -6997,7 +6997,7 @@
       "notaConversao": 30,
       "notaConversaoOriginal": 30,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: H5P.InteractiveVideo, MP4 local files-6122674a2a4c1.mp4 (613.775 bytes) presente na árvore, sem intervenções pedagógicas configuradas e resumo com grupo sem afirmações. Não há imagens nem Markdown associados. Tema, qualidade audiovisual e valor pedagógico não verificados; reproduzir vídeo, conferir legendas/transcrição e alternativa acessível antes de nova nota. Licença U; manter por critério explícito de preservação de vídeo local, sem descarte ou inferência de redundância."
     },
     {
       "filename": "775-06-128",
@@ -10173,8 +10173,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 47,
       "notaConversaoOriginal": 47,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 61,
+      "justificativaRevisao": "27/35 valor pedagógico, 8/30 interatividade, 13/20 reutilização, 13/15 viabilidade. Três PNG completos IMAGE_AND_TEXT com relato contínuo sobre consumo de álcool, percepção de problema, tentativa de interrupção e sintomas relatados. JSON sem alt informativo nos três slides. Consolidar diálogo acessível, retrato opcional sob autorização, preservar sequência e linguagem sem normalizar consumo ou inferir diagnóstico. Complementa a apresentação do personagem em 626-01-the-wedding-party-152, não é duplicata. Licença U."
     },
     {
       "filename": "944-04-63",
@@ -15043,8 +15043,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 51,
       "notaConversaoOriginal": 51,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 56,
+      "justificativaRevisao": "27/35 valor pedagógico, 8/30 interatividade, 11/20 reutilização, 10/15 viabilidade. Dois PNG completos TRANSLATE_IMAGE: quadro de estágios com simulação de desfoque e painel de tratamento/catarata com imagens clínicas. Recriar tabela e texto semântico, preservar fotografias sob autorização, descrever efeitos visuais sem simular diagnóstico, corrigir alt Placeholder. Classificação, intervalos de acompanhamento e indicação de laser/cirurgia históricos exigem atualização especializada. Licença U."
     },
     {
       "filename": "cal-979-20-242",
@@ -18087,8 +18087,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 46,
       "notaConversaoOriginal": 46,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 61,
+      "justificativaRevisao": "27/35 valor pedagógico, 8/30 interatividade, 12/20 reutilização, 14/15 viabilidade. Dois PNG completos REPLACE_WITH_TEXT revelam perspectivas conflitantes do paciente e médico sobre diabetes e adesão; útil para reflexão sobre comunicação e cuidado compartilhado. HTML com monólogos identificados, comparação lado a lado ou alternância acessível, sem depender de azul/vermelho, substituir alt Placeholder. Falas históricas não são prognósticos validados; evitar culpabilização. Sem resposta pontuada no JSON; licença U."
     },
     {
       "filename": "dilution-2",
@@ -20730,8 +20730,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 37,
+      "justificativaRevisao": "26/35 valor pedagógico, 7/30 interatividade, 3/20 reutilização, 13/15 viabilidade, ajuste -12 por redundância. Quatro PNG completos RECREATE_HTML (1170–1173) com texto e composição equivalentes aos três painéis e base de 978-6-aims-of-treatment-in-diabetes-111 e ao slider a-few-days-later-365, hashes distintos. JSON é ImageSlider, não hotspots; candidato a não converter separadamente. Preservar originais, licença U e ressalvas clínicas históricas (prevalência, HONK, never work)."
     },
     {
       "filename": "example-image-slider-3",
@@ -39830,8 +39830,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 51,
       "notaConversaoOriginal": 51,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 58,
+      "justificativaRevisao": "24/35 valor pedagógico, 16/30 interatividade, 8/20 reutilização, 10/15 viabilidade. Dois JPEG completos KEEP_IMAGE com estados corporais diferentes e rótulos externos de contexto hospitalar. Comparador vertical 50%, imagens 750×300, preservar alinhamento e estados nomeados, teclado e descrição alternativa. Não inferir eficácia ou adequação clínica. Sem duplicata binária no inventário; licença U."
     },
     {
       "filename": "test-your-knowledge-of-communication-models-and-traditions-35",
@@ -42035,14 +42035,14 @@
     "status": "partial",
     "evidenceSourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
-    "method": "Revisão editorial individual dos JSONs h5p.json e content/content.json e de todos os Markdown de imagem existentes nos 14 diretórios selecionados. Subpontuações na justificativa seguem os pesos originais 35/30/20/15, com ajustes explícitos por redundância conforme conversionScoring. Sem validação de player, verificação externa de direitos ou atualidade clínica; não representa conclusão dos 595 itens. Nota revisada null significa não concluída, nunca zero ou descarte.",
+    "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 14,
-    "scored": 7,
+    "documentedReview": 35,
+    "scored": 19,
     "reviewedWithPendingVisual": 7,
-    "notIndividuallyReviewed": 581,
-    "markdownRead": 34,
-    "originalJsonRead": 28,
+    "notIndividuallyReviewed": 560,
+    "markdownRead": 75,
+    "originalJsonRead": 70,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42053,8 +42053,29 @@
       "a-few-days-later-365",
       "human-anatomy-2-3",
       "human-anatomy-joe-33",
-      "human-anatomy-somebody-30"
+      "human-anatomy-somebody-30",
+      "example-image-hotspots-insulin-aims-6"
     ],
-    "noDeletion": true
+    "noDeletion": true,
+    "reviewedWithPendingAudiovisual": 9,
+    "latestEvidenceSourceCommit": "778a3b2c6f6cfd13286d94d7f4167f1205367d09",
+    "latestPublicationBaseCommit": "a131e1a76e024dd38fc7c75e83683c281d80c385",
+    "batches": [
+      {
+        "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
+        "documented": 14,
+        "scored": 7,
+        "markdownRead": 34,
+        "originalJsonRead": 28
+      },
+      {
+        "sourceCommit": "778a3b2c6f6cfd13286d94d7f4167f1205367d09",
+        "documented": 21,
+        "scored": 12,
+        "pendingAudiovisual": 9,
+        "markdownRead": 41,
+        "originalJsonRead": 42
+      }
+    ]
   }
 }
