@@ -7,33 +7,33 @@
 - Dimensões verificadas no cabeçalho JPEG SOF e no JSON: 1600 × 800
 - Estado: `COMPLETE`
 - Classificação: `KEEP_IMAGE`
-- Idioma: CC BY-SA 4.0 declarada no campo copyright do fundo; título cloudberry-bg.jpg, Frode Petterson, http://h5p.org; duplicata elemento com licença U. Pacote U. Fonte genérica, confirmar procedência e condições..
-- Duplicatas binárias no inventário original: Fotografia panorâmica de cloudberry alaranjada à direita, drupas brilhantes e fundo verde desfocado com espaço visual à esquerda; idêntica à imagem 979.
-- Licença: file-56682ea16678b.jpg (mesmo diretório).
+- Idioma: sem texto.
+- Duplicatas binárias no inventário original: file-56682ea16678b.jpg (mesmo diretório).
+- Licença: CC BY-SA 4.0 declarada no campo copyright do fundo; título cloudberry-bg.jpg, Frode Petterson, http://h5p.org; duplicata elemento com licença U. Pacote U. Fonte genérica, confirmar procedência e condições.
 
 ## Descrição visual
 
-Nenhum texto legível.
+Fotografia panorâmica de cloudberry alaranjada à direita, drupas brilhantes e fundo verde desfocado com espaço visual à esquerda; idêntica à imagem 979.
 
 ## Texto original da imagem
 
-Não se aplica ao raster.
+Nenhum texto legível.
 
 ## Tradução sugerida (pt_BR)
 
-Se decorativo, alt vazio; se usado para identificação, cloudberry alaranjada em close, com drupas arredondadas.
+Não se aplica ao raster.
 
 ## Texto alternativo sugerido
 
-CoursePresentation 1.26; presentation.globalBackgroundSelector.imageGlobalBackground, sem alt próprio; fundo global, com fundos específicos nos slides 4–9. Não é elemento H5P.Image independente. O mesmo binário no slide 7 tem alt explícito.
+Se decorativo, alt vazio; se usado para identificação, cloudberry alaranjada em close, com drupas arredondadas.
 
 ## Finalidade didática e contexto H5P
 
-Usar como fundo CSS decorativo quando a informação estiver no HTML; se fotografia for conteúdo didático, oferecer imagem semântica e descrição. Garantir contraste com sobreposição, legibilidade, recorte responsivo e créditos fora do fundo. Preservar distinção entre papéis e licenças registradas.
+CoursePresentation 1.26; presentation.globalBackgroundSelector.imageGlobalBackground, sem alt próprio; fundo global, com fundos específicos nos slides 4–9. Não é elemento H5P.Image independente. O mesmo binário no slide 7 tem alt explícito.
 
 ## Recomendação para tradução e acessibilidade
 
-undefined
+Usar como fundo CSS decorativo quando a informação estiver no HTML; se fotografia for conteúdo didático, oferecer imagem semântica e descrição. Garantir contraste com sobreposição, legibilidade, recorte responsivo e créditos fora do fundo. Preservar distinção entre papéis e licenças registradas.
 
 ## Preservação e ressalvas
 
