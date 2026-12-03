@@ -4075,10 +4075,10 @@
       },
       "warnings": [],
       "Categoria": "Ciências sociais e cidadania",
-      "notaConversao": 65,
+      "notaConversao": 58,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 58,
+      "justificativaRevisao": "30/35 valor pedagógico, 19/30 interatividade, 10/20 reutilização, 12/15 viabilidade. 51 slides, 309 elementos: 142 controles de navegação (50 no índice, 50 retornos, 42 subtópicos), 100 AdvancedText, 50 Image e 17 Shape. Nove PNG/JPEG COMPLETE_VISUAL (132–140), oito rótulos de categoria reutilizados nos 50 slides e fundo com oito grupos/42 tópicos. Comparação integral do content.json com 20mph-logic-model-interactive-book-demo-25 (292 elementos): mesmos 42 tópicos e destinos, títulos das oito categorias substituídos por rótulos raster, ordem de alguns elementos e navegação interna alteradas; fundos 140/159 visualmente equivalentes mas hashes distintos. Erro do título Proximal factors para destino 17 persiste; slides 7/8 repetem as duas afirmações sobre liderança. Não declarar identidade binária ou equivalência funcional. Ajuste -13 pela forte sobreposição com variante já revisada e contexto local, além de revisão de dados e direitos. Propor módulo único HTML/CSS com oito grupos, 42 tópicos, destinos e retornos, rótulos reais e resultados contextualizados; distinguir estimativas/IC, percepções e lacunas; 20 mph ≈32,2 km/h, não equivalência legal. Preservar variantes e fontes, licença U."
     },
     {
       "filename": "20mph-hotspots-demo-16",
@@ -4777,10 +4777,10 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 66,
+      "notaConversao": 49,
       "notaConversaoOriginal": 66,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 49,
+      "justificativaRevisao": "26/35 valor pedagógico, 7/30 interatividade, 10/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE_VISUAL 178–179, fundo 178 repetido nos dois slides e duplicata binária de 169 em 3382-1-251; caixa 179 semanticamente equivalente à 175, não binária. Oito controles do slide 1 (quatro pontos em cada nível de confiança), todos goToSlide=2, único feedback sobre -7,2 a 95%, sem retorno próprio no slide 2; sete escolhas não recebem explicação correspondente. Valores impressos -2,60±3,55=[-6,15;0,95] vs extremos raster -6,1/0,9, discrepância de arredondamento não esclarecida; -2,60±4,67=[-7,27;2,07]. Ajuste -8 por redundância, beta incompleto e erro de destino. Propor SVG/HTML compartilhado com versão 3382-1-251 e 3391-1-confidence-interval-212, explicar inclusão/não rejeição sem provar igualdade, feedback por ponto/nível como melhoria após validação; não inventar amostra, graus de liberdade ou gabarito original. Licença U."
     },
     {
       "filename": "3382-1-hotspots-32",
@@ -7310,7 +7310,7 @@
       "notaConversao": 66,
       "notaConversaoOriginal": 66,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: dois slides, dois GIF (350 COMPLETE nominal mas texto explicita visualização de um quadro sem validação temporal, 351 PARTIAL com 201 quadros, primeiro quadro apenas), dois títulos AdvancedText, sem alt e sem questão. Adição de conjugado e competição em três concentrações qualitativas de cortisol; não inferir movimentos, quantidades, duração ou cinética. Complementa 775-11-130 e 775-25-142, propor SVG único de poços e legenda acessível com etapas e pausa, sem reproduzir animações incompletamente inspecionadas; manter nota original e mídia até inspeção integral, licença U."
     },
     {
       "filename": "775-25-142",
@@ -7414,10 +7414,10 @@
       },
       "warnings": [],
       "Categoria": "Biologia e bioquímica",
-      "notaConversao": 66,
+      "notaConversao": 68,
       "notaConversaoOriginal": 66,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 68,
+      "justificativaRevisao": "28/35 valor pedagógico, 9/30 interatividade, 17/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE 352–353, dois slides com Shape branco e AdvancedText de título; manifesto 775_24 diverge de nome da pasta, alt Image/ausente. Três poços em cada estado após lavagem e após substrato; intensidade azul qualitativamente inversa à concentração de cortisol. Título incorporado add enzyme substrate vs externo After enzyme substrate, distinguir ação e resultado. Reutilizar componente SVG dos ensaios competitivos 775-11-130 e 775-20-141 com estados, legenda e equivalentes textuais além de cor; sem inventar curva de calibração, valores diagnósticos ou quantidades. Sem questão, preservar fontes e direitos U."
     },
     {
       "filename": "776-1-144",
@@ -10039,7 +10039,7 @@
       "notaConversao": 65,
       "notaConversaoOriginal": 65,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: seis PNG PARTIAL_TRANSCRIPTION (557–562), um hotspot alwaysFullscreen contendo cinco imagens em ordem. Leituras didáticas confirmadas 135/85, 130/80, 120/70, 110/65, 100/55, intervalos sucessivos de dez minutos (40 minutos entre primeira e quinta); unidade não explicitada no material, rótulos incidentais de monitor/folha incompletos. Botões next results e see them again estão rasterizados, não há cinco destinos ou controle de retorno correspondente no JSON. Consolidar seis estados em HTML/SVG com monitor e números como texto real, revelação sequencial, botão de revisão e foco; manter fotografias conforme direitos, não inferir diagnóstico nem outros valores. Relacionar 895-13-52 e caso Hannah sem afirmar equivalência. Manter nota original por transcrição visual incompleta, licença U."
     },
     {
       "filename": "895-13-52",
@@ -10414,7 +10414,7 @@
       "notaConversao": 65,
       "notaConversaoOriginal": 65,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: oito PNG PARTIAL_VISUAL (592–599), mesma ficha-base de histórico feminino e sete painéis sobre antecedentes médicos, cervical, pessoal/social, obstétrico, exames, contraceptivo e menstrual. Sete destinos iniciais e cinco controles em cada um dos sete slides seguintes (42 no total), sem retorno explícito ao slide 1, alguns destinos apontam ao próprio slide. Campos encobertos/cortados, número manuscrito e abreviações não confirmados; caixas vazias não são resultados preenchidos. Consolidar em ficha HTML com sete painéis, fieldsets, rótulos e retorno acessível, sem recriar oito bitmaps. Relacionar 945-8-80; revisar histórico de DIU, anti-inflamatórios, rastreamento, álcool/tabaco e critérios clínicos, sem orientar suspensão de tratamento ou inferir dados da personagem. Preservar mídias, privacidade e nota original até resolver transcrição, licença U."
     },
     {
       "filename": "945-6-tom-039-s-history-79",
@@ -10503,7 +10503,7 @@
       "notaConversao": 65,
       "notaConversaoOriginal": 65,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: quatro PNG (606 COMPLETE_VISUAL, 607–609 PARTIAL_VISUAL por rótulos de materiais, formulário e vacina cortados/ilegíveis), quatro slides com quatro destinos 1–4 em cada (16 controles), activeSurface e resumo oculto. Mesmo menu e quatro explicações repetidas: ovulação/progesterona, estado tubário, rastreamento cervical, rubéola; ilustrações distintas. Pergunta de momento da dosagem não tem resposta no JSON. Propor HTML de quatro tópicos e SVG anatômico, preservar imagens clínicas sem inventar marcas, laudo ou texto ausente. Revisar condutas históricas: exame isolado não comprova toda função lútea ou permeabilidade, rastreamento não é diagnóstico de infertilidade, vacina viva não administrada durante gestação; validar diretrizes antes da migração. Complementa 945-5-78, preservar nota original por pendência visual e licença U."
     },
     {
       "filename": "946-04-this-is-tom-039-s-karyotyping-28",
@@ -12304,10 +12304,10 @@
       },
       "warnings": [],
       "Categoria": "Meio ambiente e sustentabilidade",
-      "notaConversao": 65,
+      "notaConversao": 77,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 77,
+      "justificativaRevisao": "29/35 valor pedagógico, 14/30 interatividade, 19/20 reutilização, 15/15 viabilidade. Seis JPEG COMPLETE_VISUAL 767–772: estados cumulativos, duas superfícies e setas incidentes/refletidas. Incidência normalizada 100% em cada, reflexão final 80% e 10%, albedos ilustrativos 0,8 e 0,1, não universais; ausência de seta na etapa 5 não significa zero. Todos sem alt, descrições vazias e labels=false; snap/ticks ativos, nenhuma questão pontuada. Recriar um SVG/HTML com seis etapas e controles acessíveis; opcional seletor de albedo como extensão nova, explicitar hipótese de superfície opaca antes de interpretar energia restante como absorvida. Preservar valores, ordem, arquivos e licença U."
     },
     {
       "filename": "alcohol-overload-and-blood-glucose-370",
@@ -21854,10 +21854,10 @@
       },
       "warnings": [],
       "Categoria": "Pesquisa e escrita acadêmica",
-      "notaConversao": 65,
+      "notaConversao": 58,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 58,
+      "justificativaRevisao": "24/35 valor pedagógico, 6/30 interatividade, 13/20 reutilização, 15/15 viabilidade. Cinco painéis textuais, sem mídia/Markdown, sobre proposta trienal, experimentos independentes, co-investigação, colaboração e dados preliminares. A resposta sobre independência não resolve diretamente a pergunta sobre hipóteses; custos de viagem e apoio salarial dependem do edital, consentimento do orientador não substitui direitos/ética. Propor FAQ HTML acessível agrupado com faq-rgp-equipment-and-access-charges-27 e faq-rgp-referencing-28 já revisados, checklist de viabilidade/recursos como extensão sem inventar critérios de avaliação. Dependência de regras do curso, licença U."
     },
     {
       "filename": "faq-rgp-referencing-28",
@@ -22000,10 +22000,10 @@
         "Limites específicos do curso de origem."
       ],
       "Categoria": "Pesquisa e escrita acadêmica",
-      "notaConversao": 65,
+      "notaConversao": 44,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 44,
+      "justificativaRevisao": "18/35 valor pedagógico, 6/30 interatividade, 8/20 reutilização, 15/15 viabilidade. Seis painéis sem mídia/Markdown, limite histórico de 5.000 palavras nas seções 1–5, resumo incluído, oito itens de exibição (figuras ou tabelas), referências/agradecimentos/apêndices/lista de abreviações excluídos. Primeiro e sexto painéis repetem contagem de legendas, sexto não esclarece se conteúdo das células conta; 200 palavras do resumo surge na pergunta, não confirmação independente. Ajuste -3 por redundância e dependência do manual. Consolidar com FAQ de estrutura de relatório em HTML com regras parametrizadas e fonte/versionamento, sem tratar números como universais nem inventar resposta. Licença U."
     },
     {
       "filename": "faqs-structure-of-project-report-22",
@@ -22088,10 +22088,10 @@
       },
       "warnings": [],
       "Categoria": "Pesquisa e escrita acadêmica",
-      "notaConversao": 65,
+      "notaConversao": 57,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 57,
+      "justificativaRevisao": "25/35 valor pedagógico, 6/30 interatividade, 13/20 reutilização, 15/15 viabilidade. Seis painéis sem mídia/Markdown sobre combinação resultados/discussão, apêndices, reutilização da proposta, dedicatória, nome e mudança de título. Projeto de 12 semanas vs proposta mais ampla; orientação local de que apêndices não são lidos pelos examinadores e texto de proposta deve ser adaptado. Não universalizar regras de autoplágio ou afirmar que software identifica todas as fontes. Dois painéis finais sobre título são complementares, podem compartilhar seção. Ajuste -2 por dependência do curso. Integrar ao FAQ word limits, com HTML details/summary, exemplos próprios e regras institucionais datadas, sem inventar critérios. Licença U."
     },
     {
       "filename": "fieldnotes-and-interviews-35",
@@ -28691,7 +28691,7 @@
       "notaConversao": 65,
       "notaConversaoOriginal": 65,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: StoryMap 24 waypoints, 24 AdvancedText, um vídeo YouTube BBC 2021, um JPEG COMPLETE_VISUAL 1445 e um MP3 local de 48.456 bytes, não reproduzidos. Mapa esriNATGeoWorldMap, caminhos/minimapa ativos, coordenadas em longitudes contínuas até 359,89 (tratar cruzamento do antimeridiano sem ligar pelo caminho longo); Londres início/fim. Títulos New Cork City e Pragyagraj divergem da nomenclatura textual; revisar cronologia, sequência de Aouda, trajetos e contexto literário em edição fonte, não tratar ficção como história documentada. Vídeo e gravura metadata C (crédito ©DR/Photorail), áudio metadata CC BY 4.0 com autoria, pacote U; teto de 35 a aplicar quando concluir avaliação se copyright permanecer. Propor mapa SVG/HTML e lista cronológica equivalentes, fontes cartográficas autorizadas, mídias próprias e alternativas acessíveis; não presumir domínio público das adaptações/gravura ou transcrever áudio não ouvido. Manter nota original por pendência audiovisual e todos os arquivos."
     },
     {
       "filename": "influences-10",
@@ -29502,10 +29502,10 @@
       },
       "warnings": [],
       "Categoria": "Meio ambiente e sustentabilidade",
-      "notaConversao": 65,
+      "notaConversao": 70,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "29/35 valor pedagógico, 8/30 interatividade, 18/20 reutilização, 15/15 viabilidade. Seis painéis AdvancedText sem mídia/Markdown, equidade inter/intrageracional, precaução, voluntariedade, poluidor-pagador, apoio a comunidades vulneráveis e limites ambientais. Conteúdo reutilizável, interação apenas revelação, sem avaliação. Propor HTML semântico com seis princípios e exemplos contextualizados, eventual estudo de caso novo sem inventar gabarito original. Distinguir precaução de ausência de evidência, voluntariedade de obrigação legal e princípio econômico de responsabilidade jurídica concreta; custos ao consumidor não são inevitáveis. Rever referências ao contexto de certificação alimentar e fontes, licença U."
     },
     {
       "filename": "lab-book-variation-31",
@@ -40529,10 +40529,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 65,
+      "notaConversao": 67,
       "notaConversaoOriginal": 65,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 67,
+      "justificativaRevisao": "26/35 valor pedagógico, 12/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Cinco imagens COMPLETE_VISUAL 2100–2104, dois hotspots alwaysFullscreen, cada um foto e texto. Platform 1 itens 1.15/1.16, Platform 5 item 5.11. Dois originais 2100/2101 vinculados aos recortes 2102/2103 via originalImage, hashes distintos, recortes têm assinatura PNG apesar de .jpg e MIME JPEG declarados. Fundo com pictogramas e pontos raster, sem alt; alt do primeiro recorte contém sthethoscope e postura não demonstrada. Converter para dois cartões HTML com ícones SVG e textos existentes, manter fotos autorizadas responsivas, nomes acessíveis e retorno de foco. Validar versão/fonte dos padrões profissionais antes de publicar; não inventar outras plataformas, preservar originais/recortes e licença U."
     },
     {
       "filename": "understanding-movement-multiple-choice-7",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 136,
-    "scored": 91,
-    "reviewedWithPendingVisual": 32,
-    "notIndividuallyReviewed": 459,
-    "markdownRead": 468,
-    "originalJsonRead": 274,
+    "documentedReview": 150,
+    "scored": 100,
+    "reviewedWithPendingVisual": 36,
+    "notIndividuallyReviewed": 445,
+    "markdownRead": 513,
+    "originalJsonRead": 303,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,9 +42058,9 @@
       "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
-    "reviewedWithPendingAudiovisual": 13,
-    "latestEvidenceSourceCommit": "b20c4be43d7a952cd600da78b68ffa62986b82f8",
-    "latestPublicationBaseCommit": "b20c4be43d7a952cd600da78b68ffa62986b82f8",
+    "reviewedWithPendingAudiovisual": 14,
+    "latestEvidenceSourceCommit": "7a31187132127a3ac10942de8464f6803cd761a6",
+    "latestPublicationBaseCommit": "7a31187132127a3ac10942de8464f6803cd761a6",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42150,6 +42150,20 @@
         "pendingAudiovisual": 1,
         "markdownRead": 36,
         "originalJsonRead": 34
+      },
+      {
+        "sourceCommit": "7a31187132127a3ac10942de8464f6803cd761a6",
+        "documented": 14,
+        "scored": 9,
+        "pendingVisual": 4,
+        "pendingAudiovisual": 1,
+        "markdownRead": 45,
+        "originalJsonRead": 29,
+        "comparisonOnly": {
+          "folder": "20mph-logic-model-interactive-book-demo-25",
+          "markdownRead": 0,
+          "originalJsonRead": 1
+        }
       }
     ]
   }
