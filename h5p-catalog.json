@@ -4930,10 +4930,10 @@
       },
       "warnings": [],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 60,
+      "notaConversao": 70,
       "notaConversaoOriginal": 60,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "30/35 valor pedagógico, 9/30 interatividade, 17/20 reutilização, 14/15 viabilidade. 11 PNG COMPLETE_VISUAL/RECREATE_HTML (181–191), todos os Markdown e JSON cruzados. Recalculei os 31 valores de duração de infusão: soma 515, média 16,6129, mediana 16; acrescentar 52 dá n=32, soma 567, média 17,71875, mediana 16. Slides 3–4 repetem a fórmula com denominador 31 indevidamente igualada a 567/32; separar antes/depois e distinguir horas de dose/concentração. Slides 6–8 repetem histograma de Parsonnet com destaques da média 11,38 e mediana 10; frequências aparentes totalizam 29, mas não inventar dados individuais nem limite da última classe. Recriar HTML com tabela, MathML, controle para adicionar extremo e gráfico SVG com estados acessíveis; exemplos históricos sem uso clínico, não descartar extremos automaticamente. Seis slides finais sem alt; último aponta ao histórico do navegador, não a um destino interno configurado. Preservar créditos e licença U."
     },
     {
       "filename": "3389-01-an-introduction-to-the-confidence-interval-calculator-226",
@@ -5626,10 +5626,10 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 61,
+      "notaConversao": 63,
       "notaConversaoOriginal": 61,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 63,
+      "justificativaRevisao": "27/35 valor pedagógico, 7/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Cinco PNG COMPLETE (242–246), uma ilustração KEEP_IMAGE e quatro RECREATE_HTML: capa e três pares de páginas com definição do NNT e contexto EVAR trial 2 (mortalidade por todas as causas em até 12 meses). Alt de páginas não transmite conteúdo. Converter em leitura HTML responsiva e seção introdutória comum a 3396-2-222 e 3396-3-223; mesma estrutura de livro mas conceitos complementares, não duplicatas binárias. Rever exactly one como benefício adicional esperado em média versus comparador, não garantia individual; NNT maior não determina sozinho valor clínico. Preservar horizonte, desfecho, população e créditos; licença U, sem avaliação original."
     },
     {
       "filename": "3396-2-222",
@@ -5713,7 +5713,7 @@
       "notaConversao": 61,
       "notaConversaoOriginal": 61,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: cinco slides, quatro PNG COMPLETE e GIF PARTIAL_VISUAL (247; 40 descritores, somente quadro inicial examinado no Markdown, curva ainda ausente). Os quatro PNG repetem gráfico com notas 2–5; ARR 5%/NNT 20 e 32,3%/NNT 4 após arredondamento; eixo até 60%, não mostra 100% nem ARR negativa. Propor gráfico SVG/HTML com recíproco contínuo e arredondado distinguidos, riscos de referência e intervenção válidos, estado ARR=0 sem NNT finito e NNH positivo quando ARR<0, tabela acessível e controle de movimento. Corrigir ideia de benefício garantido no primeiro ou segundo paciente e separar intenção de tratar de tratamento recebido. Integrar com 3396-1 e 3396-3, sem declarar duplicata; preservar GIF e nota original até inspeção de todos os quadros. Licença U."
     },
     {
       "filename": "3396-3-223",
@@ -5782,10 +5782,10 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 61,
+      "notaConversao": 66,
       "notaConversaoOriginal": 61,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 66,
+      "justificativaRevisao": "29/35 valor pedagógico, 7/30 interatividade, 16/20 reutilização, 14/15 viabilidade. Sete PNG COMPLETE (252–258): ilustração KEEP_IMAGE distinta de 242, capa e cinco pares de páginas RECREATE_HTML sobre NNH, danos tardios em EVAR, viés de publicação, exemplo histórico de glucocorticoides pós-natais e potenciais desfechos neurológicos. Formato e explicação temporal repetem 3396-1-221, porém conteúdo de dano e incerteza é complementar; não duplicata binária. Recriar HTML semântico em unidade NNT/NNH com referência bibliográfica validada antes de publicação; distinguir evento adicional esperado de pelo menos um evento garantido e viés de publicação de relato seletivo. NNH menor não basta para decidir valor da intervenção; não extrapolar evidência histórica, validar referências e contexto clínico. Alt Need/Needed e rótulos genéricos de páginas; licença U."
     },
     {
       "filename": "3396-4-224",
@@ -10370,7 +10370,7 @@
       "notaConversao": 61,
       "notaConversaoOriginal": 61,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: oito slides, 13 imagens (oito PNG COMPLETE_VISUAL e cinco GIF, não quatro como na descrição anterior), sete destinos do menu para slides 2–8 e sete retornos para slide 1; activeSurface=true e resumo oculto, nenhuma questão avaliativa. GIF 588 COMPLETE_VISUAL com 150 quadros e atrasos declarados zero; 582, 584, 586 e 591 PENDING_VISUAL sem quadros inspecionados. Consolidar fundos, definições repetidas e navegação em glossário HTML/CSS com SVG esquemático após validação das animações, botões nomeados, pausa e alternativa estática; não deduzir motilidade, vitalidade ou proporções dos desenhos. Rever limiares seminais históricos, grafias e distinção entre imobilidade e morte celular; associação com infecção não comprova diagnóstico. Manter nota original e mídias, licença U."
     },
     {
       "filename": "945-5-78",
@@ -23963,7 +23963,7 @@
       "notaConversao": 61,
       "notaConversaoOriginal": 61,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural e documental: Column com InteractiveVideo local files-5f034ac59d34e.mp4 (1.794.531 bytes) e ImageSlider de quatro PNG COMPLETE_VISUAL (1306–1309), cenas 2–5 de 5. Vídeo com autoplay e som desativado, track de legenda sem arquivo, assets vazio e resumo sem afirmações. PNG repetem composição e esquema cardiovascular, mas falas e progresso diferem; não duplicatas binárias. Cena 1 não consta do carrossel, alt genérico remete a alternativa textual não incluída no JSON. Recriar diálogo HTML por interlocutor e etapa, SVG de coração/vaso após validação, vídeo com controles, legendas e transcrição completa após reprodução; não inventar cena inicial nem atribuir infarto ao estresse relatado. Não confirmar equivalência audiovisual, preservar MP4 e nota original por pendência audiovisual. Licença U."
     },
     {
       "filename": "he05-intro-cr-bacpr-comp-28",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 89,
-    "scored": 60,
-    "reviewedWithPendingVisual": 19,
-    "notIndividuallyReviewed": 506,
-    "markdownRead": 316,
-    "originalJsonRead": 178,
+    "documentedReview": 95,
+    "scored": 63,
+    "reviewedWithPendingVisual": 21,
+    "notIndividuallyReviewed": 500,
+    "markdownRead": 361,
+    "originalJsonRead": 190,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,9 +42058,9 @@
       "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
-    "reviewedWithPendingAudiovisual": 10,
-    "latestEvidenceSourceCommit": "e4ac1b555bf842f4f1caa4e79c818c060aa8d6c9",
-    "latestPublicationBaseCommit": "e4ac1b555bf842f4f1caa4e79c818c060aa8d6c9",
+    "reviewedWithPendingAudiovisual": 11,
+    "latestEvidenceSourceCommit": "1e74ae43b6ba55c0c2be957855f06c8d048b8f5e",
+    "latestPublicationBaseCommit": "1e74ae43b6ba55c0c2be957855f06c8d048b8f5e",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42109,6 +42109,15 @@
         "pendingAudiovisual": 1,
         "markdownRead": 15,
         "originalJsonRead": 18
+      },
+      {
+        "sourceCommit": "1e74ae43b6ba55c0c2be957855f06c8d048b8f5e",
+        "documented": 6,
+        "scored": 3,
+        "pendingVisual": 2,
+        "pendingAudiovisual": 1,
+        "markdownRead": 45,
+        "originalJsonRead": 12
       }
     ]
   }
