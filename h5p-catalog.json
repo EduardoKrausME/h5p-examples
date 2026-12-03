@@ -5176,8 +5176,8 @@
       "Categoria": "Matemática e estatística",
       "notaConversao": 56,
       "notaConversaoOriginal": 56,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 61,
+      "justificativaRevisao": "25/35 valor pedagógico, 9/30 interatividade, 13/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE_VISUAL 208–209, mesmas quatro curvas normal/t20/t10/t1 e segundo estado com área t1 sombreada. JSON ImageSlider sem alt. Integrar à atividade sobre distribuição t, com SVG calculado a partir das densidades, seletor de df, tabela e descrição textual. Alturas rasterizadas divergentes, modos em zero (peaks earlier impreciso), área visível truncada não igual à integral unitária; t1 não possui média/variância finitas. Preservar transcrição e distinguir correção. Licença U."
     },
     {
       "filename": "3391-7-t-distribution-215",
@@ -5490,7 +5490,7 @@
       "notaConversao": 56,
       "notaConversaoOriginal": 56,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: dois GIF PARTIAL_VISUAL 239–240, nove descritores cada, só primeiro quadro visualizado. JSON ImageSlider com alt contendo NUL. Para OR=theta entre 0 e 1, RR=theta/(1-p0+p0*theta), erro relativo ao RR=100*p0*(1-theta); para theta=0,1 o supremo é 90%, não superior a 90%. Recriar gráfico SVG parametrizado, tabela, alternativa estática, pausa e foco; preservar original e corrigir explicitamente. Não confirmar quadros posteriores. Licença U; nova nota null."
     },
     {
       "filename": "3394-1-unexpected-risk-220",
@@ -5870,8 +5870,8 @@
       "Categoria": "Matemática e estatística",
       "notaConversao": 56,
       "notaConversaoOriginal": 56,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 65,
+      "justificativaRevisao": "28/35 valor pedagógico, 10/30 interatividade, 13/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE 263–264 com estudo de caso de ajuste do NNT, cálculo 16/5=3,2 arredondado para 4. JSON ImageSlider sem alt, sem pergunta pontuada. Recriar texto, fórmula e calculadora didática HTML com riscos válidos, hipótese explícita de efeito relativo constante, preferir ARR não arredondada; não transformar exemplo histórico em prescrição nem inferir benefício líquido. Foto creditada a Steve Perrin, licença Creative Commons sem versão, manifesto U. Complementar outros conteúdos NNT, não duplicata comprovada."
     },
     {
       "filename": "3400-6-227",
@@ -6075,8 +6075,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 68,
+      "justificativaRevisao": "29/35 valor pedagógico, 12/30 interatividade, 14/20 reutilização, 13/15 viabilidade. Três imagens COMPLETE 289–291: anatomia base, estímulo TRH/TSH e retroalimentação negativa T3/T4. JSON ImageSlider sem alt e sem questão. Consolidar em SVG responsivo com três estados, rótulos HTML, relações causais textuais e teclado; não confundir eixo regulatório com síntese bioquímica. Representante estático provisório em relação à variante animada 3678-thyroid-hormone-synthesis-344-10416052b8c1-2, cuja inspeção permanece pendente. Licença U."
     },
     {
       "filename": "3678-17-pituitary-gland-106",
@@ -6368,7 +6368,7 @@
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: ImageSlider com três estados (295–297), um PNG COMPLETE e dois GIF PARTIAL de 30 quadros cada, somente quadros iniciais verificados. Alt indica estímulo TRH/TSH e feedback negativo, mas não comprova sequência visual. Forte equivalência conceitual com 3678-15-thyroid-hormone-synthesis-105 (289–291), não duplicata binária; título not used não comprova desuso. Considerar representação única SVG/HTML acessível com etapas, pausa, redução de movimento e alternativa estática. Licença U; manter nova nota null até conferir todos os quadros."
     },
     {
       "filename": "3712-1-175",
@@ -9716,8 +9716,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 64,
+      "justificativaRevisao": "27/35 valor pedagógico, 11/30 interatividade, 13/20 reutilização, 13/15 viabilidade. Três PNG COMPLETE_VISUAL 531–533, ordem real 531→533→532: néfron, ampliação do túbulo distal/ducto coletor, transporte Na+/K+. JSON ImageSlider, instrução roll over desenhada não é hotspot. Recriar SVG anatômico com regiões identificadas, ampliação por teclado/toque, texto equivalente e setas. Conferir cientificamente concentração urinária, permeabilidade à água e regulação segmentar; complementar 777-17, não duplicata. Licença U."
     },
     {
       "filename": "777-17-mineralocorticoid-actions-90",
@@ -9769,8 +9769,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 71,
+      "justificativaRevisao": "29/35 valor pedagógico, 13/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Três PNG COMPLETE_VISUAL 534–536 na ordem real 535→534→536: base, aldosterona alta/baixa com duas vias de feedback, retenção de Na+, excreção K+/H+, volume, pressão, renina e angiotensina II. JSON ImageSlider, sem botões internos funcionais. Recriar um SVG/HTML parametrizado qualitativo, controles acessíveis e tabela de sinais, sem depender de cor ou simular dados clínicos. Complementar 777-15; licença U e revisão científica independente pendente."
     },
     {
       "filename": "858-20-statistics-intro-53",
@@ -10855,7 +10855,7 @@
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: três PNG (624–626), dois COMPLETE_VISUAL e um PARTIAL_VISUAL com hora/data pequenas não confirmadas; leitura principal 5,8 mmol/L confirmada. JSON ImageSlider sem alt, hotspot ou gabarito apesar de instruções desenhadas. Recriar demonstração HTML em três etapas com fotos separadas, texto e controles reais; não induzir punção nem interpretar medida isolada como diagnóstico; aparelho histórico. Manter null pelo estado visual parcial, licença U."
     },
     {
       "filename": "974-5-blood-109",
@@ -10951,7 +10951,7 @@
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: quatro PNG (634–637), três COMPLETE_VISUAL e um PARTIAL_VISUAL por inscrições incidentais do copo; texto pedagógico recuperado. JSON ImageSlider com alt genéricos. Recriar etapas e tabela de critérios em HTML, sem inventar curva ou gabarito. Os limites históricos apresentam operadores estritos e potencial sobreposição de categorias, requerem revisão clínica e não devem ser usados como algoritmo diagnóstico. Manter nova nota null por consistência com tratamento anterior de PARTIAL_VISUAL; licença U."
     },
     {
       "filename": "978-6-aims-of-treatment-in-diabetes-111",
@@ -18006,8 +18006,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 58,
       "notaConversaoOriginal": 58,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 48,
+      "justificativaRevisao": "15/35 valor pedagógico, 10/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Quatro marcos 2011/2016/2021/2026 sobre histórico do site Diabetes FRAME, não técnica clínica de exame dos pés. Único PNG COMPLETE_VISUAL 998 é pegada ornamental sem texto. Recriar timeline HTML/CSS responsiva com lista cronológica, teclado e datas preservadas; confirmar externamente os marcos antes de uso público, não inferir evento confirmado de 2026. Usar fundo decorativo somente se autorizado. Licença U; baixa prioridade como conteúdo pedagógico independente."
     },
     {
       "filename": "dialog-cards-9",
@@ -31509,8 +31509,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 59,
       "notaConversaoOriginal": 59,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 67,
+      "justificativaRevisao": "29/35 valor pedagógico, 10/30 interatividade, 14/20 reutilização, 14/15 viabilidade. Cinco painéis textuais com estudo de caso sobre independência de auditoria, QMS, TMF/ISF, documentação, amostras de biobanco e aprovação de emendas. Sem imagens/Markdown ou mídia. Recriar perguntas e revelação de feedback acessíveis, listas e tabela de responsabilidades, sem inventar pontuação. Quarto título truncado no JSON após there were 5; não completar por inferência. Atualizar normas britânicas/GCP e tratamento de dados antes de uso. Licença U."
     },
     {
       "filename": "mood-depression-22",
@@ -32216,8 +32216,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 55,
+      "justificativaRevisao": "23/35 valor pedagógico, 6/30 interatividade, 12/20 reutilização, 14/15 viabilidade. Três painéis AdvancedText sobre doenças cardiovasculares, câncer e diabetes; nenhum arquivo de imagem/Markdown ou mídia no diretório. HTML já disponível, converter para details/summary acessível ou seções semânticas, preservar listas, citações e links, verificar destinos e atualizar dados WCRF 2018/IDF 2019 e classificações antes de publicação. Não há questões ou pontuação. Licença U; não há redundância demonstrada."
     },
     {
       "filename": "normal-movement-multiple-choice-17",
@@ -32526,8 +32526,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 58,
       "notaConversaoOriginal": 58,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 69,
+      "justificativaRevisao": "29/35 valor pedagógico, 12/30 interatividade, 14/20 reutilização, 14/15 viabilidade. Nove painéis textuais com perguntas de observação pós-AVC e orientações condicionais sim/não: mobilidade, posicionamento, simetria, movimento da cabeça, órtese, deslizamento, transferências, fatores agravantes. Nenhuma imagem/Markdown ou mídia; JSON Accordion sem escolha registrada, gabarito ou pontuação. Recriar checklist didático acessível, resposta condicional explicitamente proposta como melhoria, nunca decisão clínica automatizada. Preservar contraindicações e revisar recomendações clínicas. CC BY-NC-SA 4.0, fonte e créditos no manifesto."
     },
     {
       "filename": "ocean-fertilisation-32",
@@ -37983,8 +37983,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 58,
       "notaConversaoOriginal": 58,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 49,
+      "justificativaRevisao": "19/35 valor pedagógico, 7/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Três painéis de texto curto sobre objetivo epistêmico, custo ético e custo epistêmico, nenhum caso ou avaliação configurados. Sem imagens/Markdown ou mídia. HTML semântico, corrigir estilos inline, contextualizar definição simplificada de custo epistêmico e preservar distinções conceituais. Melhor como pequeno glossário integrado a estudo de caso, não conversão isolada prioritária; nenhuma duplicata comprovada. Licença U."
     },
     {
       "filename": "structural-biology-interactive-course-summary-8",
@@ -40677,7 +40677,7 @@
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: dois JPEG PARTIAL_VISUAL 2105–2106, capturas Open.Ed antes/depois com texto cortado ou intencionalmente desfocado. JSON ImageJuxtaposition horizontal 50%, alt existentes. Preservar efeito comparativo e oferecer descrição textual equivalente, controle por teclado e alternativa lado a lado; não representar simulação como experiência universal nem inferir diagnóstico. Pacote CC BY 4.0, imagens U; conservar créditos e verificar direitos. Nova nota null por documentação parcial."
     },
     {
       "filename": "week-2-teamwork-strengths-belbin-matching-game-7",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 47,
-    "scored": 30,
-    "reviewedWithPendingVisual": 8,
-    "notIndividuallyReviewed": 548,
-    "markdownRead": 116,
-    "originalJsonRead": 94,
+    "documentedReview": 62,
+    "scored": 40,
+    "reviewedWithPendingVisual": 13,
+    "notIndividuallyReviewed": 533,
+    "markdownRead": 144,
+    "originalJsonRead": 124,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,8 +42058,8 @@
     ],
     "noDeletion": true,
     "reviewedWithPendingAudiovisual": 9,
-    "latestEvidenceSourceCommit": "b68d7733fa7b7424af9570932cc42726f1fd88f8",
-    "latestPublicationBaseCommit": "b68d7733fa7b7424af9570932cc42726f1fd88f8",
+    "latestEvidenceSourceCommit": "ddb1fb8448f47fc2b59336e33e06e82a79413aeb",
+    "latestPublicationBaseCommit": "ddb1fb8448f47fc2b59336e33e06e82a79413aeb",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42083,6 +42083,14 @@
         "pendingVisual": 1,
         "markdownRead": 41,
         "originalJsonRead": 24
+      },
+      {
+        "sourceCommit": "ddb1fb8448f47fc2b59336e33e06e82a79413aeb",
+        "documented": 15,
+        "scored": 10,
+        "pendingVisual": 5,
+        "markdownRead": 28,
+        "originalJsonRead": 30
       }
     ]
   }
