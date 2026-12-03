@@ -864,8 +864,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 63,
+      "justificativaRevisao": "27/35 valor pedagógico, 9/30 interatividade, 13/20 reutilização, 14/15 viabilidade. Sete PNG COMPLETE_VISUAL com seis falas e tabela Blood Tests (28 valores em oito linhas, quatro células vazias, sem datas/unidades), sequência 028–034. JSON ImageSlider, alt apenas 1–7. Representante técnico provisório da duplicata exata 1181-10, sete hashes e ordem iguais; conservar ambos os títulos e contextos. Recriar diálogo e tabela HTML com cabeçalhos, indicação de dados ausentes e navegação acessível; não inventar unidade, data, dose ou gabarito. Metas e recomendações históricas conflitantes exigem revisão clínica. Licença U."
     },
     {
       "filename": "1181-09-how-do-insulin-requirements-change-during-pregnancy-195",
@@ -999,8 +999,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 36,
+      "justificativaRevisao": "25/35 valor pedagógico, 7/30 interatividade, 4/20 reutilização, 14/15 viabilidade, ajuste -14 por redundância. Sete PNG COMPLETE_VISUAL (041–047 na série correspondente), seis diálogos e uma tabela, mesmos sete hashes e mesma ordem, mesmos alt numéricos e configuração de navegação de 1181-08-becks-comes-back-to-see-dr-jaap-a-week-later-194; IDs internos e títulos diferem. Candidato a não converter separadamente, preservar referência temporal de 11 semanas e ambos os originais. HTML dialogado e tabela acessível com 28 valores, quatro células vazias, sem inventar datas/unidades. Revisão clínica das metas pré/pós-prandiais e expressão as low as possible; licença U."
     },
     {
       "filename": "1181-11-chris-039-role-197",
@@ -1358,8 +1358,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 56,
       "notaConversaoOriginal": 56,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 56,
+      "justificativaRevisao": "24/35 valor pedagógico, 8/30 interatividade, 11/20 reutilização, 13/15 viabilidade. Quatro PNG COMPLETE_VISUAL 059–062 repetem esquema de duas linhas de infusão, com explicações distintas sobre parto e pós-parto. JSON ImageSlider, alt numéricos. Consolidar desenho SVG responsivo e parágrafos HTML por estado, preservar distinção entre bomba de seringa e linha de glicose. Valores, metas e frequências históricos exigem revisão clínica prioritária, não converter em protocolo operacional ou calculadora de dosagem. Complementar caso Becks; licença U."
     },
     {
       "filename": "1207-02-244",
@@ -1398,8 +1398,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "29/35 valor pedagógico, 13/30 interatividade, 14/20 reutilização, 14/15 viabilidade. Quatro PNG COMPLETE_VISUAL 063–066: perguntas e respostas sobre sintomas, histórico médico, medicamentoso e social na investigação de hipertensão. JSON ImageSlider, alt numéricos, sem ações individuais. Recriar acordeão HTML com foco, aria-expanded, associação de painel e revelação progressiva; nenhuma arte independente necessária. Revisar terminologia, associações clínicas e generalizações demográficas, evitar recomendação de suspensão de medicamentos ou diagnóstico automático. Licença U."
     },
     {
       "filename": "1207-08-245",
@@ -3881,8 +3881,8 @@
       "Categoria": "Matemática e estatística",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 68,
+      "justificativaRevisao": "27/35 valor pedagógico, 12/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Oito PNG COMPLETE_VISUAL 115–122, densidade normal padrão, simetria, área central e intervalos 68/90/95/99%. JSON ImageSlider sem controles internos. Recriar gráfico SVG matematicamente calculado e seletor HTML, tabela de quantis, limites proporcionais e descrição de áreas. Corrigir explicitamente confusão entre desvio-padrão 1 e erro-padrão da média, arredondamentos e geometria; não confundir intervalos de probabilidade com IC. Complementar distribuição t; licença U."
     },
     {
       "filename": "20mph-course-presentation-test-with-images-3",
@@ -5321,7 +5321,7 @@
       "notaConversao": 59,
       "notaConversaoOriginal": 59,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: CoursePresentation de três slides, activeSurface true, dois goToSlide na base e retornos cruzados, quatro recortes a,b,c,d e tabela 2x2 estática COMPLETE_VISUAL, dois GIF PARTIAL_VISUAL (29 e 22 descritores, primeiro quadro apenas). Recriar tabela HTML semântica, fórmulas acessíveis e estados Open/Endovascular com nomes e destinos preservados; diferenciar risco, odds e OR, não inventar contagens, tratar denominadores nulos. Preservar peculiaridade de recorte d ausente como elemento separado no slide 2. Licença U; nova nota null até verificar todos os quadros."
     },
     {
       "filename": "3392-4-234",
@@ -5996,7 +5996,7 @@
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: 13 Markdown, doze PNG COMPLETE e um GIF PARTIAL_VISUAL de 30 descritores, primeiro quadro somente. Diálogo sobre modelos de efeito comum/aleatórios, causas de heterogeneidade, precisão e exemplo de metanálise. Tabela de oito estudos tem todos os ARI incompatíveis com as contagens da respectiva linha; provável deslocamento de valores, causa não demonstrada. Recriar HTML/MathML, tabela calculada separada do original, preservar referências e revisar interpretação de p>0,05, tau², IC e seleção de modelo. Alt truncados/NUL; não confirmar estado posterior do GIF nem transformar exemplo em recomendação clínica. Licença U, nova nota null."
     },
     {
       "filename": "3678-13-pituitary-gland-104",
@@ -9450,8 +9450,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 55,
       "notaConversaoOriginal": 55,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 72,
+      "justificativaRevisao": "29/35 valor pedagógico, 14/30 interatividade, 16/20 reutilização, 13/15 viabilidade. Dez PNG COMPLETE_VISUAL 511–520: introdução e nove estados sistema imune, osso, músculo, cérebro, fígado, coração, trato gastrointestinal, rins e adiposo. Ordem JSON começa base e sistema imune, depois demais órgãos; botões desenhados não são hotspots. Recriar mapa anatômico SVG com camadas independentes, menu HTML acessível, descrição espacial, ampliação de células e texto por órgão. Revisar afirmações absolutas sobre glicogênio hepático/muscular e absorção intestinal de cálcio. Complementar aos conteúdos renais e de aldosterona, não duplicata. Licença U."
     },
     {
       "filename": "777-05-glucocorticoids-1-metabolic-homeostasis-102",
@@ -9904,8 +9904,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 55,
       "notaConversaoOriginal": 55,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 72,
+      "justificativaRevisao": "30/35 valor pedagógico, 13/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Oito PNG COMPLETE_VISUAL 537–544: painel obstétrico inicial e sete feedbacks vinculados a campos, incluindo comparação de pressão, proteinúria, altura uterina, FHH, FMF, cansaço e edema. JSON ImageSlider sem seleções avaliadas. Recriar tabela/lista de descrição HTML e revelação individual de feedback com botões acessíveis, manter perguntas abertas, conferir referências 28 weeks e siglas no contexto; não inventar diagnóstico, gabarito, unidade ou URL. Revisão clínica obrigatória. Licença U."
     },
     {
       "filename": "895-09-49",
@@ -11094,8 +11094,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 55,
       "notaConversaoOriginal": 55,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "29/35 valor pedagógico, 12/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Cinco PNG COMPLETE_VISUAL 646–650, ordem JSON 646→649→648→647→650, construção acumulada de perfis esquemáticos de insulina em duas aplicações. Quatro caixas desenhadas sem ação individual, alt ausentes. Recriar gráfico SVG com cinco estados e controles reais, padrões além da cor, legenda textual; preservar eixo temporal 0–24 h e segmento residual inicial, sem valores de y, farmacocinética precisa, soma de áreas ou recomendações de dose. Revisão científica e direitos U pendentes."
     },
     {
       "filename": "978-9-insulin-pen-114",
@@ -11373,7 +11373,7 @@
       "notaConversao": 55,
       "notaConversaoOriginal": 55,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: MG3 practical virtual tour, H5P.ThreeImage, dez cenas static (2–11), 44 interações textuais e 13 navegações entre cenas, 18 JPEG com Markdown, incluindo originais #tmp e derivados. PENDING_VISUAL em vários originais e em scenesrc diretamente utilizado de cenas 7/10; versões reduzidas PARTIAL_VISUAL por inscrições. Menu inicial é RECREATE_HTML; preservar fotos e grafo de destinos, oferecer lista linear de pontos com nomes acessíveis, teclado, foco e retorno de foco. Não assumir panorama 360°, equivalência pixel a pixel entre original/derivado, nem transformar visita em protocolo experimental; revisão de segurança laboratorial e direitos U antes de uso. Nova nota null até recuperar imagens."
     },
     {
       "filename": "a-brief-and-incomplete-timeline-of-healthcare-and-social-care-support-in-scotland-the-uk-and-6",
@@ -13541,8 +13541,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 43,
+      "justificativaRevisao": "13/35 valor pedagógico, 8/30 interatividade, 10/20 reutilização, 12/15 viabilidade. Onze PNG COMPLETE_VISUAL 825–835: dez a zero copos preenchidos, progressão de desfoque e escurecimento. JSON ImageSlider sem mecanismo de jogo, alt repetidos e por vezes inexatos; não comprova consumo, dose ou relação entre número de copos e deterioração visual. Preservar imagens se autorizadas e fornecer estados textuais acessíveis, navegação e contraste; eventual CSS ilustrativo apenas com enquadramento preventivo revisto, sem incentivar consumo ou representar relação clínica quantitativa. Baixa prioridade, não duplicata demonstrada. Licença U."
     },
     {
       "filename": "being-an-ethical-researcher-25",
@@ -15092,8 +15092,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 55,
       "notaConversaoOriginal": 55,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 49,
+      "justificativaRevisao": "21/35 valor pedagógico, 7/30 interatividade, 9/20 reutilização, 12/15 viabilidade. Três PNG COMPLETE_VISUAL 889–891 sobre relação albumina/creatinina urinária, fatores e progressão de doença renal; manifesto CAL 979-19, alt Placeholder. HTML semântico e ilustrações separadas se autorizadas; não replicar identificadores de caso, não vincular fotografia a diagnóstico. Inconsistência título exame de sangue versus análise urinária, unidade mg/umol atípica, atribuição causal e progressão/indicação de diálise simplificadas; corrigir explicitamente após validação clínica antes de uso. Licença U, prioridade reduzida; não duplicata demonstrada."
     },
     {
       "filename": "cal1469-18-column-18",
@@ -20780,7 +20780,7 @@
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: cinco PNG 1174–1178, dois COMPLETE_VISUAL, três PARTIAL_VISUAL por inscrições pequenas e legenda incompleta. Sequência ELISA de placa revestida, pipetas, amostras, tampão e comparação qualitativa de cortisol; JSON ImageSlider, setas desenhadas sem ação interna. Recriar diagramas SVG e texto HTML, preservar fotos se autorizadas e alternativa linear. Não inferir escala, curva de calibração, composição, pH ou protocolo laboratorial completo; conferir inscrições e legenda antes de nova nota. Licença U."
     },
     {
       "filename": "example-quiz-question-set-genital-ulceration-8",
@@ -24232,7 +24232,7 @@
       "notaConversao": 54,
       "notaConversaoOriginal": 54,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: quatro PNG PARTIAL_VISUAL 1316–1319, diálogos completos sobre retorno ao cirurgião, recuperação de ferida, hábitos e reabilitação, cartaz cardíaco secundário parcialmente encoberto. JSON ImageSlider 1.0, alt Scene 2/3/4 e referência a alternativa textual sem arquivo correspondente confirmado. HTML com falas identificadas, progresso e foco, manter ilustrações se autorizadas; não completar cartaz, não universalizar restrição pós-operatória de 12 semanas ou retorno ao exercício. Licença U, nova nota null por consistência com documentação parcial."
     },
     {
       "filename": "he05-michal-s-follow-up-36",
@@ -28660,7 +28660,7 @@
       "notaConversao": 52,
       "notaConversaoOriginal": 52,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: manifesto Image slider test - not used, 32 slides ImageSlider, 31 JPEG com Markdown; slide 5 (4 work packages) tem alt/título mas não file. Documentação do Highway Code 1931 PARTIAL_VISUAL por letras miúdas. Estudo histórico 20mph em Edimburgo/Belfast: métodos, processos políticos, apoio, pilotos, implementação, entrevistas e comparação de escala. Modelo conceitual com 42 caixas em oito grupos, não resultados causais; reconstruir em HTML/SVG responsivo e lista equivalente, sem inventar conexões. Converter slides textuais e tabelas em HTML, preservar créditos, conferir estatísticas e fontes, não extrapolar resultados ou legislação. not used não comprova desuso. Licença U com créditos de terceiros distintos; nova nota null até resolver slide sem arquivo e pendência visual."
     },
     {
       "filename": "in-80-days-around-the-world-40",
@@ -29052,8 +29052,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 59,
       "notaConversaoOriginal": 59,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 71,
+      "justificativaRevisao": "29/35 valor pedagógico, 13/30 interatividade, 16/20 reutilização, 13/15 viabilidade. Sete PNG COMPLETE_VISUAL: base, glicemia após refeição, secreção pancreática, tecido adiposo, fígado, músculo e efeito geral. JSON ImageSlider, primeiro alt inadequado, proporção quase quadrada. Preservar imagens originais; oportunidade de reconstruir diagramas em SVG por camadas com texto HTML, setas e descrição por etapa, sem inventar valores ou dose. Revisar distinção de transporte GLUT4 em músculo/adiposo e metabolismo hepático, oposição insulina/glucagon dependente do tecido. Complementar conteúdos sobre resposta à hipoglicemia; licença U."
     },
     {
       "filename": "interactive-book-2-7f1dd2d9a265",
@@ -41818,8 +41818,8 @@
       "Categoria": "Alimentação e nutrição",
       "notaConversao": 57,
       "notaConversaoOriginal": 57,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 64,
+      "justificativaRevisao": "28/35 valor pedagógico, 9/30 interatividade, 14/20 reutilização, 13/15 viabilidade. Cinco PNG COMPLETE_VISUAL 2214–2218: quatro mecanismos de alteração de consciência associada ao álcool (efeito cerebral, interação medicamentosa, trauma, metabolismo), menu repetido e painéis ilustrados. JSON ImageSlider, alt omitem partes e referências. Recriar acordeão HTML acessível, separar ilustrações e citações; não atribuir coma exclusivamente ao álcool, conferir pertinência da referência de 2003 e contexto clínico, sem dosagens. Complementar caso Kylie, não duplicata binária. Licença U."
     },
     {
       "filename": "zebrafish-tank-card-50",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 62,
-    "scored": 40,
-    "reviewedWithPendingVisual": 13,
-    "notIndividuallyReviewed": 533,
-    "markdownRead": 144,
-    "originalJsonRead": 124,
+    "documentedReview": 80,
+    "scored": 52,
+    "reviewedWithPendingVisual": 19,
+    "notIndividuallyReviewed": 515,
+    "markdownRead": 301,
+    "originalJsonRead": 160,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42054,12 +42054,13 @@
       "human-anatomy-2-3",
       "human-anatomy-joe-33",
       "human-anatomy-somebody-30",
-      "example-image-hotspots-insulin-aims-6"
+      "example-image-hotspots-insulin-aims-6",
+      "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
     "reviewedWithPendingAudiovisual": 9,
-    "latestEvidenceSourceCommit": "ddb1fb8448f47fc2b59336e33e06e82a79413aeb",
-    "latestPublicationBaseCommit": "ddb1fb8448f47fc2b59336e33e06e82a79413aeb",
+    "latestEvidenceSourceCommit": "efd496d97447b8d1c268a8c0998e1d34eb91dfb0",
+    "latestPublicationBaseCommit": "efd496d97447b8d1c268a8c0998e1d34eb91dfb0",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42091,6 +42092,14 @@
         "pendingVisual": 5,
         "markdownRead": 28,
         "originalJsonRead": 30
+      },
+      {
+        "sourceCommit": "efd496d97447b8d1c268a8c0998e1d34eb91dfb0",
+        "documented": 18,
+        "scored": 12,
+        "pendingVisual": 6,
+        "markdownRead": 157,
+        "originalJsonRead": 36
       }
     ]
   }
