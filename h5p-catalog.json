@@ -2899,7 +2899,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural e documental: seis slides, seis MP4 locais confirmados na árvore, seis blocos AdvancedText, seis retângulos e quatro PNG COMPLETE_VISUAL/RECREATE_SVG com legendas GLUT2/glicose, canal de K+/potássio, canal de Ca2+/cálcio e grânulo/insulina. Vídeos com controles, autoplay e loop; não reproduzidos, sem questões avaliativas. Erro científico no texto do slide 4: aumento de ATP fecha canais KATP, reduz efluxo de K+ e promove despolarização, não aumenta abertura e saída de K+ como afirma o original. Revisar modelo dependente da espécie para GLUT2 e papel da glucocinase; não inferir o movimento dos vídeos pelas legendas. Propor diagrama SVG por etapas, legenda HTML comum, controles e alternativa textual, após revisão dos seis vídeos e correção científica explícita. Preservar arquivos, nota original e licença U; pendência audiovisual."
     },
     {
       "filename": "1490-08-163",
@@ -6450,7 +6450,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: três GIFs PARTIAL (298–300), 2, 15 e 29 quadros declarados, apenas primeiros quadros visualizados no Markdown. Gráfico esquemático de 0–6 meses, quatro fases e seletores TSH e hormônio tireoidiano; dois destinos invisíveis no slide inicial e navegação cruzada 2↔3, sem questões ou alt. Consolidar os fundos em um SVG com seleção real de séries, descrição de tendências, pausa e alternativa estática, sem deduzir curvas ou dados dos quadros ausentes. Eixo vertical sem unidade; curso da tireoidite varia e recuperação não é universal. Preservar animações e nota original até inspeção integral, licença U."
     },
     {
       "filename": "626-01-the-wedding-party-152",
@@ -7574,7 +7574,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: PNG COMPLETE (357) e GIF PARTIAL (358), 24 quadros de 200 ms, somente inicial inspecionado. Dois slides, área sobre ACTH com destino 2, sem retorno explícito, activeSurface=true e resumo oculto; instrução raster de rollover não demonstra hover funcional. Fundo e texto repetidos; propor componente SVG da suprarrenal com seletor ACTH, descrição e retorno acessíveis, compartilhável com 776-18-165 sem equiparar estímulos e zonas. Não identificar hormônios mostrados em quadros não verificados. Preservar GIF e nota original por pendência visual, licença U."
     },
     {
       "filename": "776-11-154",
@@ -7993,7 +7993,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: três slides, PNG COMPLETE (381) e dois GIF PARTIAL (379–380; 32 e 23 quadros de 200 ms, apenas iniciais observados), navegação 1→2→3→1; duas formas e texto Go Back, sem questões ou alt nas imagens. Esquema repetido de hipotálamo, hipófise anterior, suprarrenais, CRH/ACTH/cortisol e retroalimentação negativa no início do terceiro slide. Recriar um diagrama SVG com etapas e setas semanticamente descritas, botões HTML, pausa e retorno, sem presumir estados intermediários ou cinética. Relacionar ao módulo de fatores tróficos 776-10 e 776-18, mas preservar objetivos distintos. Manter nota original e mídias até inspeção integral; licença U."
     },
     {
       "filename": "776-17-164",
@@ -8155,7 +8155,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: três slides, PNG COMPLETE (383), dois GIF PARTIAL (384–385, 28 e 30 quadros de 200 ms, composição integral relatada mas somente quatro amostras visuais de cada); menu com dois destinos e navegação cruzada 2↔3, sem alt ou avaliação. Amostras mostram ambos os estímulos associados à zona glomerulosa e aldosterona. Baixo consumo de sódio atua indiretamente via renina-angiotensina; não extrair cinética. Reutilizar componente SVG de corte adrenal com 776-10-153, separar ACTH de angiotensina II e K+ plasmático e oferecer controles nomeados, foco, pausa e alternativa estática. Não declarar duplicata binária nem revisão integral dos GIFs; preservar nota original, licença U."
     },
     {
       "filename": "776-19-166",
@@ -14538,8 +14538,8 @@
       "Categoria": "Matemática e estatística",
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 62,
+      "justificativaRevisao": "28/35 valor pedagógico, 10/30 interatividade, 15/20 reutilização, 13/15 viabilidade. Seis PNG COMPLETE_VISUAL (865–870), classificados KEEP_IMAGE no inventário: quatro curvas normal/t20/t10/t1, explicação da área unitária e quatro estados de preenchimento. Mesmo conjunto de distribuições e propósito parcialmente sobreposto a 3391-3-standard-normal-curve-peaks-239, cuja revisão anterior documenta picos e sombreamento apenas de caudas, não igualdade binária nem equivalência integral. Ajuste -4 por sobreposição e conveniência de unidade única. Recriar gráfico SVG de densidades calculadas, alternar área total e caudas, selecionar graus de liberdade, oferecer tabela e padrões além de cor. Corrigir peaks earlier: picos em zero, alturas diferentes; área 1 no suporte completo e não só janela desenhada; df=n−1 apenas no contexto adequado. Cinco alt com NUL, See for yourself raster sem botão próprio. Preservar originais, licença U."
     },
     {
       "filename": "cal-1-7-t-distributions-formula-for-se-2",
@@ -21440,10 +21440,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 62,
+      "notaConversao": 74,
       "notaConversaoOriginal": 62,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 74,
+      "justificativaRevisao": "28/35 valor pedagógico, 15/30 interatividade, 17/20 reutilização, 14/15 viabilidade. PNG COMPLETE_VISUAL/RECREATE_HTML (1230), infográfico vertical de sete tópicos; sete hotspots textuais junto à borda direita, sem alt de fundo, nenhuma avaliação. Recriar lista responsiva com sete controles details/summary ou acordeão e ícones SVG decorativos, rótulos reais, foco, teclado e toque; preservar revelação. Comparação integral adicional com promoting-user-engagement-early-13: três ações de conscientizar, envolver e capacitar, com quarto objeto sem header/content; complementa fatores de engajamento e permite um módulo integrado, não duplicata. Evitar generalizar afirmações sobre especialidades, idade profissional, segurança e adoção sem contexto ou evidência; atualizar referências se houver publicação. Licença U."
     },
     {
       "filename": "fantasy-map-59",
@@ -21910,10 +21910,10 @@
       },
       "warnings": [],
       "Categoria": "Pesquisa e escrita acadêmica",
-      "notaConversao": 63,
+      "notaConversao": 49,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 49,
+      "justificativaRevisao": "20/35 valor pedagógico, 6/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Dois painéis AdvancedText, sem mídia ou Markdown: estilo bibliográfico não especificado na proposta e referência a método inédito como dado não publicado/comunicação pessoal. Dependente do workshop e regras locais; não apresentar ausência de estilo ou citação pessoal como regra universal. Integrar ao FAQ RGP de custos já revisado, com HTML details/summary e exemplos próprios de referência após verificar normas e consentimento para comunicação pessoal. Sem questões ou pontuação; licença U."
     },
     {
       "filename": "faq-word-limits-23",
@@ -25470,10 +25470,10 @@
       },
       "warnings": [],
       "Categoria": "Saúde digital e gestão em saúde",
-      "notaConversao": 63,
+      "notaConversao": 67,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 67,
+      "justificativaRevisao": "29/35 valor pedagógico, 8/30 interatividade, 16/20 reutilização, 14/15 viabilidade. Seis painéis textuais sem mídia ou Markdown: visão do projeto, objetivo, público, escopo, restrições e inspiração; desafio sobre transporte, sinalização, agendamento, ambiente hospitalar e bem-estar da equipe. Mesmo esquema de briefing que Design brief 2, mas problema, público e restrições distintos; frase sobre cartas de agendamento aparece literalmente também no escopo do segundo. Converter a estrutura em template HTML de projeto, checklist de requisitos e entregáveis propostos, sem criar rubrica/gabarito inexistente. Fontes de inspiração são sugestões genéricas sem referências identificáveis; revisar privacidade e contexto local antes do uso. Licença U."
     },
     {
       "filename": "hein11086-design-brief-2-embracing-connections-redefining-communications-in-care-homes-28-0d7f92ba4ab4",
@@ -25522,10 +25522,10 @@
       },
       "warnings": [],
       "Categoria": "Saúde digital e gestão em saúde",
-      "notaConversao": 63,
+      "notaConversao": 62,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 62,
+      "justificativaRevisao": "28/35 valor pedagógico, 8/30 interatividade, 15/20 reutilização, 14/15 viabilidade. Seis painéis textuais sem mídia ou Markdown; projeto de comunicação entre residentes de instituições de cuidado, família, amigos e cuidadores, com alfabetização digital, mobilidade, autonomia, segurança e recursos limitados. Comparação direta com Design brief 1: mesmo template, casos complementares; escopo repete parágrafo inicial em três bullets e reproduz literalmente o item sobre cartas de agendamento do briefing hospitalar, sem contexto claro. Ajuste -3 pela redundância editorial. Usar template HTML comum com objetivos e restrições próprios, revisão do item copiado e checklist de privacidade/autonomia; não inventar referências, avaliação nem rubrica. Licença U."
     },
     {
       "filename": "highlighting-46",
@@ -30202,10 +30202,10 @@
       },
       "warnings": [],
       "Categoria": "Educação e tecnologia educacional",
-      "notaConversao": 63,
+      "notaConversao": 67,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 67,
+      "justificativaRevisao": "28/35 valor pedagógico, 8/30 interatividade, 17/20 reutilização, 14/15 viabilidade. Três painéis AdvancedText, sem mídia ou Markdown, antes/durante/depois da aula. Quatro métodos no painel central: tópicos, anotação de slides, Cornell e notas gráficas. Converter em HTML semântico e modelo Cornell responsivo/imprimível com espaços para notas, perguntas e resumo, como melhoria proposta sem pontuação original. Preservar a possibilidade de diferentes estratégias, não afirmar superioridade por estilo de aprendizagem; link externo de 2020 para consultores precisa de validação antes de publicação. Licença U."
     },
     {
       "filename": "management-of-tone-spasticity-after-stroke-clip-1-interactive-video-11",
@@ -30835,7 +30835,7 @@
       "notaConversao": 62,
       "notaConversaoOriginal": 62,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: cinco JPEG, três PENDING_VISUAL (1538–1540; binários acima de 1 MB não recuperados no trabalho anterior), dois COMPLETE_VISUAL (1541–1542) com metáforas de tabelas/personagens. Três alt truncados, quarto diverge do texto visual tidy TOOLS; não completar citações ou células por inferência. Metadados internos H5P.Image marcam licença C nos cinco slides, embora pacote e copyright do arquivo indiquem U; créditos e fontes Julia Lowndes/Allison Horst presentes (grafia AAllison em um). Bloqueio de reutilização da arte até confirmar direitos; regra de teto 35 de conversionScoring deve ser aplicada se copyright C permanecer confirmado na revisão definitiva. Propor exemplos próprios de tabelas HTML e transformação de dados, sem copiar personagens ou completar dados ausentes; manter nota original por pendência visual, preservar todos os arquivos e não declarar autorização."
     },
     {
       "filename": "methods-to-help-you-learn-at-university-19",
@@ -40434,10 +40434,10 @@
         "Instruções específicas do Learn; adaptar à plataforma utilizada."
       ],
       "Categoria": "Educação e tecnologia educacional",
-      "notaConversao": 63,
+      "notaConversao": 43,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 43,
+      "justificativaRevisao": "18/35 valor pedagógico, 4/30 interatividade, 7/20 reutilização, 14/15 viabilidade. Um painel AdvancedText sem mídia ou Markdown: transcrição de tutorial de entrega no Learn, localizar atividade, iniciar tentativa, adicionar arquivo/texto, salvar, revisar, submeter, confirmar e guardar recibo. Texto tem palavras concatenadas e depende da interface institucional; não há vídeo associado nesta pasta, nem avaliação. Converter em HTML com passos numerados e indicação da versão da plataforma; preservar como transcrição contextual, não transpor fluxo para Moodle sem validar a interface correspondente, não inventar imagens ou vídeo. Licença U."
     },
     {
       "filename": "tutorials-and-se-course-outline-2",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 95,
-    "scored": 63,
-    "reviewedWithPendingVisual": 21,
-    "notIndividuallyReviewed": 500,
-    "markdownRead": 361,
-    "originalJsonRead": 190,
+    "documentedReview": 108,
+    "scored": 70,
+    "reviewedWithPendingVisual": 26,
+    "notIndividuallyReviewed": 487,
+    "markdownRead": 389,
+    "originalJsonRead": 218,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,9 +42058,9 @@
       "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
-    "reviewedWithPendingAudiovisual": 11,
-    "latestEvidenceSourceCommit": "1e74ae43b6ba55c0c2be957855f06c8d048b8f5e",
-    "latestPublicationBaseCommit": "1e74ae43b6ba55c0c2be957855f06c8d048b8f5e",
+    "reviewedWithPendingAudiovisual": 12,
+    "latestEvidenceSourceCommit": "c089026c8f3ec700601d06c1ad819f562b8a57f9",
+    "latestPublicationBaseCommit": "c089026c8f3ec700601d06c1ad819f562b8a57f9",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42118,6 +42118,20 @@
         "pendingAudiovisual": 1,
         "markdownRead": 45,
         "originalJsonRead": 12
+      },
+      {
+        "sourceCommit": "c089026c8f3ec700601d06c1ad819f562b8a57f9",
+        "documented": 13,
+        "scored": 7,
+        "pendingVisual": 5,
+        "pendingAudiovisual": 1,
+        "markdownRead": 28,
+        "originalJsonRead": 28,
+        "comparisonOnly": {
+          "folder": "promoting-user-engagement-early-13",
+          "markdownRead": 1,
+          "originalJsonRead": 2
+        }
       }
     ]
   }
