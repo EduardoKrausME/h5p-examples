@@ -4335,10 +4335,10 @@
       ],
       "status": "catalogued",
       "Categoria": "Ciências sociais e cidadania",
-      "notaConversao": 64,
+      "notaConversao": 70,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "30/35 valor pedagógico, 19/30 interatividade, 14/20 reutilização, 13/15 viabilidade. 51 slides, 292 elementos: 142 controles de navegação (50 no índice, 50 retornos ao índice e 42 ligações de subtópicos), 50 Shapes e 100 AdvancedText; uma imagem de fundo COMPLETE_VISUAL 159, oito grupos e 42 tópicos. Manifesto CoursePresentation, não Interactive Book. Fundo duplicado por hash com imagens 131,149,158 de outras variantes; não implica conteúdo idêntico. Índice para slide 17 tem title Proximal factors mas destino 20mph activities correto; slides 7 e 8 repetem literalmente os dois itens sobre liderança política, sob títulos distintos. Há estimativas de velocidade, volume, colisões e percepções de Edimburgo/Belfast, com IC e dados ausentes; distinguir medidas, percepções, hipóteses e direção dos IC antes de converter, sem extrapolar causalidade ou legislação atual. 20 mph ≈32,2 km/h, não equivalência legal de 30 km/h. Recriar oito grupos em HTML/CSS, navegação sem coordenadas, preservar 50 destinos e retornos, nome acessível corrigido em migração, tabelas de resultados e fontes verificadas. Ajuste -6 por redundância interna/variantes e contexto institucional. Licença U; não excluir variantes."
     },
     {
       "filename": "3-steps-to-writing-an-effective-cv-11",
@@ -5825,10 +5825,10 @@
         "Tema identificado por inspeção de imagens representativas; revisão pedagógica integral e execução do player ainda pendentes."
       ],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 64,
+      "notaConversao": 61,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 61,
+      "justificativaRevisao": "28/35 valor pedagógico, 10/30 interatividade, 16/20 reutilização, 14/15 viabilidade. Quatro PNG COMPLETE (259–262), mesmo gráfico NNH/ARI com exemplos e anotações progressivas; sem alt. Complementa 3396-1/2/3 já revisados, estrutura e conceito recíproco reutilizáveis. 1/0,095=10,5263 e 1/0,14=7,1429; floor resulta 10 e 7, ceil 11 e 8. A convenção floor é explicitada no original, não universal; mostrar valor exato e convenção. Erro relevante nos slides 3–4: ARI>50% e NNH arredondado a 1 não garantem dano no primeiro paciente nem paralisia cerebral; exemplo matemático p0=0,1 e p1=0,7 dá ARI=0,6 com risco tratado 70%. Não validar estudo ou inferir definição de contamination of results sem fonte. Ajuste -7 por erro probabilístico e sobreposição. Propor calculadora única NNT/NNH em HTML/SVG com risco comparador/intervenção, zero sem recíproco finito, domínio completo e tabela; preservar créditos, original e licença U."
     },
     {
       "filename": "3396-6-225",
@@ -7105,7 +7105,7 @@
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: três slides, cinco imagens (331–335), três PNG COMPLETE e dois GIF PARTIAL com 165 e 167 quadros (6,6 e 6,68 s), somente primeiros quadros inspecionados; três formas, sem avaliação e sem goToSlide próprio para next raster. Legendas de cortisol/anticorpo/conjugado repetidas; sequência mistura competitiva, lavagem, substrato/produto e absorbância. Recriar um componente SVG/HTML com símbolos compartilhados, etapas acionáveis, alternativa estática e pausa após inspeção integral. Distinguir ELISA competitivo de demais formatos, sinal enzimático de massa direta e curva calibrada de linearidade assumida; não inferir cinética ou eficiência de lavagem. Relacionar a requirements-of-immunoassays-362 sem afirmar identidade. Manter nota original e mídias por pendência visual, licença U."
     },
     {
       "filename": "775-12-131",
@@ -7747,10 +7747,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 71,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 71,
+      "justificativaRevisao": "28/35 valor pedagógico, 12/30 interatividade, 17/20 reutilização, 14/15 viabilidade. Dois PNG COMPLETE (363–364), um fundo com localização da hipófise e ampliação em hotspot único alwaysFullscreen. Mesma composição com e sem detalhe; alt genérico idêntico e erro detaling, não comprova rollover. O esquema associa ACTH, FSH, LH, TSH, GH e prolactina à anterior; ocitocina e vasopressina à posterior, esta libera hormônios sintetizados no hipotálamo. Recriar SVG anatômico único com ampliação e rótulos HTML, lista equivalente, botão nomeado e retorno de foco; componente pode integrar 776-10/16/18 de controle hormonal, preservando objetivos diferentes. Não transformar esquema em diagnóstico, validar anatomia e direitos U."
     },
     {
       "filename": "776-13-156",
@@ -10090,7 +10090,7 @@
       "notaConversao": 64,
       "notaConversaoOriginal": 64,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: um slide, um PNG PARTIAL_TRANSCRIPTION (563; título legível, rótulos incidentais de recipientes ilegíveis), AdvancedText com alterações renais na gestação e caso Hannah, sem avaliação ou hotspots. Erro importante de unidade: texto usa mmol/l para concentrações de creatinina 80–90 e 60–120, que devem ser revisadas como possível µmol/L, sem validar limites clínicos históricos. ACR não mede diretamente grau de lesão renal; interpretar proteinúria e função renal no contexto, sem inferir diagnóstico ou valores do caso. Link institucional externo de pré-eclâmpsia não verificado. Propor HTML com fluxo fisiológico e SVG urinário, preservar foto/arte conforme direitos, sem inventar marcas, resultados ou inscrições. Manter nota original por transcrição visual pendente, revisão clínica necessária e licença U."
     },
     {
       "filename": "895-3-48",
@@ -10545,10 +10545,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 69,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 69,
+      "justificativaRevisao": "28/35 valor pedagógico, 12/30 interatividade, 16/20 reutilização, 13/15 viabilidade. Dois PNG COMPLETE_VISUAL 610–611; fundo com cromossomos dispersos e grade vazia 1–22/X/Y, único hotspot alwaysFullscreen revela cariótipo organizado 46,XY e explicação. Não há drag-and-drop nem gabarito de arraste no JSON. Consolidar em componente HTML de revelação com grade, imagem cromossômica preservada/zoom e rótulos reais; eventual exercício de classificação é proposta nova, não original. Explicar 22 pares de autossomos e X/Y, revisar expressão histórica normal male, não equiparar cariótipo a identidade nem inferir diagnóstico individual ou ausência de alterações. Alt de fundo ausente e botão show me raster; licença U."
     },
     {
       "filename": "946-13-visual-pathways-27",
@@ -10573,10 +10573,10 @@
       ],
       "status": "catalogued",
       "Categoria": "Medicina e saúde",
-      "notaConversao": 64,
+      "notaConversao": 73,
       "notaConversaoOriginal": 64,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 73,
+      "justificativaRevisao": "30/35 valor pedagógico, 13/30 interatividade, 17/20 reutilização, 13/15 viabilidade. Três PNG COMPLETE_VISUAL 612–614; originalImage 613 (1350×900) e derivado de fundo 614 (840×560) explicitamente vinculados no JSON, não duplicatas binárias. Único hotspot central alwaysFullscreen revela 612 com campos coloridos e perguntas sobre tumor hipofisário, sem resposta registrada; instrução rollover my eyeballs não corresponde a dois controles. Recriar SVG único com estados de vias e campos, legendas/padrões além de cor, texto HTML e botão acessível; preservar perguntas sem antecipar resposta. Fibras nasais cruzam e temporais não, compressão quiasmática pode causar perda bitemporal, mas sem lateralidade explícita ou diagnóstico pelo desenho. Relacionar 776-12-155 e exercício subsequente de campos visuais indicado no Markdown, sem afirmar equivalência. Licença U; validar anatomia."
     },
     {
       "filename": "946-14-visual-field-test-29",
@@ -11460,7 +11460,7 @@
       "notaConversao": 63,
       "notaConversaoOriginal": 63,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: Timeline com quatro entradas, três miniaturas locais (675–677), duas COMPLETE_VISUAL e uma PARTIAL_VISUAL por inscrições incidentais ilegíveis na folha da imagem 677. Quatro mídias principais externas, links de leitura/áudio e referência a licença institucional ERA, não validados externamente. Datas técnicas startDate 1,4,2,3 são índices artificiais, não anos históricos; usar períodos declarados nos títulos, validar datas reais antes de cronologia proporcional. Placeholder Insert further reading e grafias Nightengale, Ellen Gates Star, Hull Hosue requerem revisão editorial. Miniatura 676 é duplicata binária de 2125, week-3-a-timeline-of-healthcare-and-social-care-support-16, sem equivalência de contexto ou direitos. Propor timeline HTML responsiva com períodos e referências, imagens e créditos separados, sem inventar leitura, inscrições ou licença. Manter nota original até completar inspeção visual e revisão dos recursos externos; licença U."
     },
     {
       "filename": "a-few-days-later-365",
@@ -18372,10 +18372,10 @@
         "Tema específico depende de inspeção visual."
       ],
       "Categoria": "Ciências sociais e cidadania",
-      "notaConversao": 63,
+      "notaConversao": 68,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 68,
+      "justificativaRevisao": "24/35 valor pedagógico, 12/30 interatividade, 17/20 reutilização, 15/15 viabilidade. Sete JPEG COMPLETE_VISUAL (1031–1037), não fotografias como indica descrição anterior: sete estados cumulativos de diagrama radial com Divinity, Theology, Religious Studies ao centro, adicionando Filosofia, História, Estudos textuais, Literatura, Antropologia e Ciências sociais, nessa ordem. Primeiro REPLACE_WITH_TEXT, demais RECREATE_HTML. Nenhuma descrição ou alt, labels=false, snap/ticks ativos; sem questões. Substituição proposta por componente único HTML/CSS ou SVG com lista equivalente, progressão em sete estados, foco e controles acessíveis, sem depender de cor. Sobreposição é associação, não inclusão formal ou hierarquia. Validar acepção acadêmica de Divinity e direitos U; conservar originais."
     },
     {
       "filename": "diy-film-school-storyboard-26",
@@ -24793,8 +24793,8 @@
       "Categoria": "Saúde digital e gestão em saúde",
       "notaConversao": 63,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 63,
+      "justificativaRevisao": "27/35 valor pedagógico, 11/30 interatividade, 16/20 reutilização, 14/15 viabilidade. 27 eventos entre 1989 e 2025, com datas anuais repetidas (2007, 2017, 2019, 2020); nenhum recurso de mídia por evento, fundo JPEG COMPLETE_VISUAL 1341 sem texto, CC BY 4.0 declarado para Freepik, verificar termos originais. Cronologia com telemedicina, comunidades, robótica, genômica, dispositivos vestíveis, regulação, IA e estratégias de saúde. A linha do tempo não contém fontes primárias dos eventos; alegações de primeiros, aprovação regulatória, desempenho GPT-4 52,7% vs 36%, 140 terapias em 2024 e Cera Care 97%/2.000 por dia em 2025 requerem verificação antes de republicar, não tratá-las como fatos confirmados ou eficácia clínica. Ajuste -5 por ausência de evidência e revisão editorial. Recriar HTML com agrupamento por ano, categorias e referências por evento; fundo decorativo opcional, sem necessidade de rasterizar textos. Preservar original e créditos; não acrescentar marcos atuais sem fontes."
     },
     {
       "filename": "hein11063-defining-evaluation-2-54",
@@ -38888,7 +38888,7 @@
       "notaConversao": 63,
       "notaConversaoOriginal": 63,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual documental: Agamotto de 14 JPEG (2044–2057), todos PENDING_VISUAL/REVIEW_REQUIRED por recuperação binária anterior malsucedida, sem duplicatas por hash reportadas. Todos decorative=false, sem alt e descrições vazias, apenas itens 1 e 2 têm labelText Before/After, configuração labels=false, snap/ticks ativos. Não inferir equipamentos, lugares, sete pares nem mudanças específicas a partir do título. Propor componente de comparação HTML com rótulos, seletor por teclado, descrição de diferenças e imagens responsivas após obter originais; manter todos os arquivos, ordem e nota original. Licença U."
     },
     {
       "filename": "terminology-2-42",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 108,
-    "scored": 70,
-    "reviewedWithPendingVisual": 26,
-    "notIndividuallyReviewed": 487,
-    "markdownRead": 389,
-    "originalJsonRead": 218,
+    "documentedReview": 119,
+    "scored": 77,
+    "reviewedWithPendingVisual": 30,
+    "notIndividuallyReviewed": 476,
+    "markdownRead": 432,
+    "originalJsonRead": 240,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42059,8 +42059,8 @@
     ],
     "noDeletion": true,
     "reviewedWithPendingAudiovisual": 12,
-    "latestEvidenceSourceCommit": "c089026c8f3ec700601d06c1ad819f562b8a57f9",
-    "latestPublicationBaseCommit": "c089026c8f3ec700601d06c1ad819f562b8a57f9",
+    "latestEvidenceSourceCommit": "40c158c49eb785ac9a54f70c3d18a86b063c9c05",
+    "latestPublicationBaseCommit": "40c158c49eb785ac9a54f70c3d18a86b063c9c05",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42132,6 +42132,15 @@
           "markdownRead": 1,
           "originalJsonRead": 2
         }
+      },
+      {
+        "sourceCommit": "40c158c49eb785ac9a54f70c3d18a86b063c9c05",
+        "documented": 11,
+        "scored": 7,
+        "pendingVisual": 4,
+        "pendingAudiovisual": 0,
+        "markdownRead": 43,
+        "originalJsonRead": 22
       }
     ]
   }
