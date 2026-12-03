@@ -5036,10 +5036,10 @@
       },
       "warnings": [],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 60,
+      "notaConversao": 70,
       "notaConversaoOriginal": 60,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 70,
+      "justificativaRevisao": "29/35 valor pedagógico, 10/30 interatividade, 17/20 reutilização, 14/15 viabilidade. Três PNG COMPLETE_VISUAL/RECREATE_HTML, slides 68%, 95%, 99% com c=1, 1.96, 2.58, centro X̄ e largura 2cs/√n. Mesma composição, estados distintos, sem duplicata binária conforme Markdown. Consolidar em seletor acessível de nível e fórmula MathML com eixo SVG e tabela; preservar valores e destacar aproximação normal versus t com n−1 quando s estimado sob pressupostos adequados, sem interpretar cobertura como probabilidade posterior. Primeiro alt contém NUL; chaves não são densidades. Licença U."
     },
     {
       "filename": "3391-10-zoe-216",
@@ -5131,10 +5131,10 @@
         "Conteúdo visual não inspecionado; manter para revisão pedagógica."
       ],
       "Categoria": "Matemática e estatística",
-      "notaConversao": 61,
+      "notaConversao": 66,
       "notaConversaoOriginal": 61,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 66,
+      "justificativaRevisao": "28/35 valor pedagógico, 10/30 interatividade, 16/20 reutilização, 12/15 viabilidade. Quatro PNG COMPLETE_VISUAL/RECREATE_HTML: normal, t20, t10 e t1 destacadas sucessivamente, com curvas e caudas repetidas; não duplicatas binárias. Redesenhar um gráfico SVG com densidades calculadas, seletor de df, padrões de linha, tabela acessível e descrição de picos/caudas. Markdown indica alturas rasterizadas quantitativamente inexatas; não inferir quantis de linhas sem rótulos. df=n−1 apenas em contexto adequado; t1 não tem média/variância finita. Alt repetido e primeiro com NUL. Complementar intervalo de confiança sem confundir densidade e largura. Licença U."
     },
     {
       "filename": "3391-4-fatter-tails-213",
@@ -11578,10 +11578,10 @@
       },
       "warnings": [],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 63,
+      "notaConversao": 42,
       "notaConversaoOriginal": 63,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 42,
+      "justificativaRevisao": "22/35 valor pedagógico, 6/30 interatividade, 8/20 reutilização, 14/15 viabilidade. Cinco painéis sem mídia ou Markdown; mesmos textos do pre-panel-33, com títulos diferentes e espaços adicionais. Professional rotula a definição legal; Societal rotula a profissional; Legal rotula a pública. Ethical e Employment correspondem ao conteúdo. Ajuste -8 por redundância e erro editorial. Consolidar com a etapa A–E em HTML semântico com revelação de respostas após revisão das correspondências e normas/citações britânicas; não apagar nenhuma variante nem tratar o gabarito original como validado. Licença U."
     },
     {
       "filename": "a-note-on-the-standard-normal-distribution-course-presentation-17",
@@ -16173,8 +16173,8 @@
       "Categoria": "Medicina e saúde",
       "notaConversao": 60,
       "notaConversaoOriginal": 60,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 60,
+      "justificativaRevisao": "24/35 valor pedagógico, 15/30 interatividade, 10/20 reutilização, 11/15 viabilidade. Dois PNG COMPLETE_VISUAL: ícone decorativo KEEP_IMAGE e percurso RECREATE_AS_HTML; 28 hotspots, oito com listas nos quatro temas éticos repetidos em ambos os extremos e 20 numerados com textos provisórios que apenas repetem o título. Alguns temas e perguntas se sobrepõem, mas variam no contexto e extensão. Recriar percurso não linear em SVG/HTML com lista semântica de 20 etapas, controles nomeados, painéis de quatro dimensões e alternativas por teclado; não preencher lacunas clínicas por inferência. JSON usa iconType=icon, plus; iconImage também referenciado, preservar sem assumir que está ativo. Sem avaliação, licença U."
     },
     {
       "filename": "clinical-practice-es-4",
@@ -16733,10 +16733,10 @@
         "A mensagem de sucesso remete a um segundo desafio não incluído neste conteúdo; adaptar para uso independente. A licença principal CC0 1.0 permite reutilização; player não executado."
       ],
       "Categoria": "Educação e tecnologia educacional",
-      "notaConversao": 61,
+      "notaConversao": 68,
       "notaConversaoOriginal": 61,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 68,
+      "justificativaRevisao": "12/35 valor pedagógico, 23/30 interatividade, 19/20 reutilização, 14/15 viabilidade. Manifesto CC0 1.0, Oliver Tacke, 2022. JSON com três lacunas sobre shortcake, alfabeto de sete frutas, solução três morangos, três tentativas, verificação manual, sem reinício ou botão de solução; feedback revela código 647 para Puzzle Two. Sem mídia ou Markdown. Conteúdo vocabular simples, mas mecânica de escape room reutilizável; recriar em HTML/CSS/JS com três seletores de símbolos nomeados, teclado, foco, anúncio de tentativas e bloqueio, preservando regras e sem fingir que a etapa seguinte está incluída. Histórico do catálogo registra variante -9 não restaurada por equivalência; não é nova comparação com arquivo ausente."
     },
     {
       "filename": "combining-risk-13",
@@ -21774,10 +21774,10 @@
         "Orientações específicas de uma proposta acadêmica hipotética."
       ],
       "Categoria": "Pesquisa e escrita acadêmica",
-      "notaConversao": 60,
+      "notaConversao": 55,
       "notaConversaoOriginal": 60,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 55,
+      "justificativaRevisao": "25/35 valor pedagógico, 7/30 interatividade, 9/20 reutilização, 14/15 viabilidade. Oito painéis AdvancedText, nenhum Markdown ou mídia. Painéis 1 e 5 repetem a premissa de equipamento básico disponível; 7 e 8 tratam da classificação de acesso a instalações, com distinção útil entre proposta hipotética e regras de financiadores. O painel do robô Art Robbins remete a uma página Learn sem fornecer valores. Consolidar em FAQ HTML details/summary com tabela de custos e justificativas, sem inventar tarifas ou regras locais; preservar nuances, não apresentar como orientação universal. Licença U."
     },
     {
       "filename": "faq-rgp-experimental-planning-and-preliminary-data-25",
@@ -29248,7 +29248,7 @@
       "notaConversao": 61,
       "notaConversaoOriginal": 61,
       "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "justificativaRevisao": "Revisão individual estrutural: GuessTheAnswer com vídeo local sources-5f11c97be6b85.mp4 (7.182.882 bytes, confirmado na árvore), pergunta reflexiva sobre comportamento de camundongos sem pelos e revelação textual que os descreve dormindo; sem gabarito registrado, imagens ou Markdown. Recriar vídeo HTML com controles e botão de revelação, alternativa textual e legendas após revisão do vídeo; não inferir sinais observados ou adequação do manejo. Não reproduzido, pendência audiovisual, nota original mantida. Licença U."
     },
     {
       "filename": "joint-goal-setting-3",
@@ -34167,10 +34167,10 @@
         "Painéis identificados apenas pelas letras A a E, dependem do contexto de uma atividade anterior."
       ],
       "Categoria": "Medicina e saúde",
-      "notaConversao": 60,
+      "notaConversao": 48,
       "notaConversaoOriginal": 60,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 48,
+      "justificativaRevisao": "23/35 valor pedagógico, 8/30 interatividade, 8/20 reutilização, 14/15 viabilidade. Cinco painéis A–E, sem mídia ou Markdown. Comparação integral com a-framework-of-accountability-answers-35: os mesmos cinco textos em ordem, diferenças cosméticas e títulos. A=legal, B=ética, C=profissional, D=contratual, E=pública/societal pelo sentido dos textos; a versão Answers troca os rótulos A, C e E. Não converter separadamente: preservar a fase de reflexão A–E e revelar correspondências corrigidas após revisão especializada, em HTML acessível, sem inventar gabarito original. Ajuste -5 por redundância e dependência contextual; referências jurídicas/profissionais britânicas antigas e licença U."
     },
     {
       "filename": "preanaesthetic-agents-or-premedication-21-3-21-4-8",
@@ -35765,8 +35765,8 @@
       "Categoria": "Biologia e bioquímica",
       "notaConversao": 61,
       "notaConversaoOriginal": 61,
-      "notaConversaoRevisada": null,
-      "justificativaRevisao": "Pendente: JSON original e todos os Markdown associados ainda não foram cruzados individualmente nesta rodada; nota original preservada, sem inferência de nota revisada."
+      "notaConversaoRevisada": 61,
+      "justificativaRevisao": "26/35 valor pedagógico, 9/30 interatividade, 15/20 reutilização, 11/15 viabilidade. Seis PNG COMPLETE_VISUAL/RECREATE_AS_HTML: menu inicial e cinco requisitos (volume, sensibilidade, precisão, rapidez, especificidade); menu raster repetido, não são botões funcionais no original. Recriar como navegação HTML/CSS acessível com cinco painéis e estado inicial, preservar três estruturas esteroides como imagens ou SVG somente após validação química, pois alt final omite frase sobre reação cruzada. Corrigir em revisão explícita divergência 200.500pM no alt versus 200-500pM no raster; <10% não é critério universal nem CV definido. Sem avaliação ou pontuação original, licença U."
     },
     {
       "filename": "research-approval-quiz-2",
@@ -42037,12 +42037,12 @@
     "publicationBaseCommit": "0625317376e64398c9dc0580b6a1e901ca99a10a",
     "method": "Revisão editorial individual em lotes dos JSONs h5p.json, content/content.json e todos os Markdown de imagem existentes nos diretórios selecionados; subpontuações seguem 35/30/20/15 e ajustes explícitos de conversionScoring. Sem execução do player, revisão clínica independente, confirmação externa de direitos ou reprodução dos vídeos. Null indica revisão não concluída, nunca descarte ou zero.",
     "total": 595,
-    "documentedReview": 80,
-    "scored": 52,
+    "documentedReview": 89,
+    "scored": 60,
     "reviewedWithPendingVisual": 19,
-    "notIndividuallyReviewed": 515,
-    "markdownRead": 301,
-    "originalJsonRead": 160,
+    "notIndividuallyReviewed": 506,
+    "markdownRead": 316,
+    "originalJsonRead": 178,
     "weights": {
       "pedagogicalValue": 35,
       "interaction": 30,
@@ -42058,9 +42058,9 @@
       "1181-10-visit-to-the-clinic-11-weeks-pregnant-196"
     ],
     "noDeletion": true,
-    "reviewedWithPendingAudiovisual": 9,
-    "latestEvidenceSourceCommit": "efd496d97447b8d1c268a8c0998e1d34eb91dfb0",
-    "latestPublicationBaseCommit": "efd496d97447b8d1c268a8c0998e1d34eb91dfb0",
+    "reviewedWithPendingAudiovisual": 10,
+    "latestEvidenceSourceCommit": "e4ac1b555bf842f4f1caa4e79c818c060aa8d6c9",
+    "latestPublicationBaseCommit": "e4ac1b555bf842f4f1caa4e79c818c060aa8d6c9",
     "batches": [
       {
         "sourceCommit": "c85d43d4481fda47191bd2254413d7e99f99341b",
@@ -42100,6 +42100,15 @@
         "pendingVisual": 6,
         "markdownRead": 157,
         "originalJsonRead": 36
+      },
+      {
+        "sourceCommit": "e4ac1b555bf842f4f1caa4e79c818c060aa8d6c9",
+        "documented": 9,
+        "scored": 8,
+        "pendingVisual": 0,
+        "pendingAudiovisual": 1,
+        "markdownRead": 15,
+        "originalJsonRead": 18
       }
     ]
   }
