@@ -8,7 +8,7 @@
   "sourceManifestBlob": "019cfb8f4c915ab5ed2feb39184d162994e36977",
   "destinationRepository": "EduardoKrausME/moodle-mod_mcp",
   "destinationBranch": "docs",
-  "destinationCommit": "835a620d4d8364f8a9be05272e66d87e39f4bb7e",
+  "destinationCommit": "44b69344542d8de820a3d1bad5e2c98a2b35a8d9",
   "policy": {
     "sort": "notaConversaoRevisada ?? notaConversao, decrescente; desempate alfabético por pasta",
     "excludeUnknown": true,
@@ -22,13 +22,10 @@
   "counts": {
     "total": 595,
     "excluded_unverified_permission": 585,
-    "published": 9,
-    "eligible_noncommercial_source": 1,
+    "published": 10,
     "priorIndividualBlocks": 18
   },
-  "activeQueue": [
-    "exacerbating-factors-drag-and-drop-8"
-  ],
+  "activeQueue": [],
   "manifestOutside": [
     {
       "file": "acute-medicine-1-enid-31.h5p",
@@ -1277,13 +1274,15 @@
       "score": 83,
       "library": "H5P.DragQuestion",
       "declaredLicense": "U",
-      "state": "eligible_noncommercial_source",
+      "state": "published",
       "verifiedLicense": "CC BY-NC-SA 4.0",
       "evidence": "https://www.chsselearning.org.uk/advancing-modules/management-of-tone-and-spasticity/treatment/exacerbating-factors-which-influence-spasticity/",
-      "reason": "Página oficial CHSS/Edinburgh com licença explícita e correspondência dos 15 fatores e duas categorias com o JSON. Fundo também declara CC BY-NC-SA 4.0. Usar apenas conteúdo autorizado, reconstruir recursos e revisar precisão clínica na conversão.",
+      "reason": "Publicado após confirmação da fonte oficial, conferência dos 15 fatores e duas categorias, revisão documental e reconstrução dos recursos em HTML/CSS/SVG. Uso exclusivamente não comercial.",
       "manifestSources": [
         "https://html5.is.ed.ac.uk/stars/wp-admin/admin-ajax.php?action=h5p_embed&id=8"
-      ]
+      ],
+      "publishedPath": "drag-question/fatores-agravantes-espasticidade.html",
+      "publishedCommit": "44b69344542d8de820a3d1bad5e2c98a2b35a8d9"
     },
     {
       "folder": "example-003-simple-drag-and-drop-3",
